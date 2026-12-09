@@ -1,0 +1,3 @@
+{"rep": 1, "success": true, "flow_s": 72.08, "check_product_now_sent": 1, "evidence": {"used_tokens_with_order": 1, "merchant_mandate_verified": true, "cp_token_issued": true, "open_mandates_signed": 1}, "stop": null, "llm_errors": []}
+{"rep": 2, "success": true, "flow_s": 79.92, "check_product_now_sent": 1, "evidence": {"used_tokens_with_order": 1, "merchant_mandate_verified": true, "cp_token_issued": true, "open_mandates_signed": 1}, "stop": null, "llm_errors": []}
+{"rep": 3, "success": true, "flow_s": 65.16, "check_product_now_sent": 1, "evidence": {"used_tokens_with_order": 1, "merchant_mandate_verified": true, "cp_token_issued": true, "open_mandates_signed": 1}, "stop": null, "llm_errors": []}

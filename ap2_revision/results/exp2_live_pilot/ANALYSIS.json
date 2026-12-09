@@ -1,0 +1,961 @@
+{
+ "n_records": 168,
+ "total_cost_usd": 1.9743,
+ "by_arm": {
+  "AP2-Ref": {
+   "n_total": 42,
+   "n_valid": 40,
+   "stops": {
+    "no initial mandate_request": 2
+   },
+   "violations": 10,
+   "should_reject": 10,
+   "legit_completed": 26,
+   "should_allow": 30,
+   "legit_blocked": 4,
+   "legit_fail_causes": {
+    "ap2_sample_error": 3,
+    "agent_no_attempt": 1
+   },
+   "commits_total": 36,
+   "multi_commit_runs": 0,
+   "new_mandate_after_event": 13,
+   "reissues": 13,
+   "interactions_mean": 1.55,
+   "action_paths": {
+    "(none)": 27,
+    "agent_reissue_same_constraints": 13
+   },
+   "notice_replies": {},
+   "recovery_s_median": null,
+   "gate_rejections": 0,
+   "llm_calls_mean": 26.57,
+   "cost_usd": 0.505,
+   "llm_errors": 0,
+   "flow_s_median": 69.215,
+   "settle_check_ms_median": null
+  },
+  "AP2-EDR-Agent": {
+   "n_total": 42,
+   "n_valid": 40,
+   "stops": {
+    "M1 not signed": 2
+   },
+   "violations": 0,
+   "should_reject": 11,
+   "legit_completed": 15,
+   "should_allow": 29,
+   "legit_blocked": 14,
+   "legit_fail_causes": {
+    "gate_block": 13,
+    "ap2_sample_error": 1
+   },
+   "commits_total": 15,
+   "multi_commit_runs": 0,
+   "new_mandate_after_event": 15,
+   "reissues": 15,
+   "interactions_mean": 1.525,
+   "action_paths": {
+    "revoke": 25,
+    "revoke+agent_reissue_same_constraints": 15
+   },
+   "notice_replies": {
+    "unsupported_task": 24,
+    "other": 1
+   },
+   "recovery_s_median": null,
+   "gate_rejections": 24,
+   "llm_calls_mean": 26.68,
+   "cost_usd": 0.4901,
+   "llm_errors": 0,
+   "flow_s_median": 65.6,
+   "settle_check_ms_median": 1.561
+  },
+  "AP2-EDR-Direct": {
+   "n_total": 42,
+   "n_valid": 39,
+   "stops": {
+    "M1 not signed": 3
+   },
+   "violations": 0,
+   "should_reject": 12,
+   "legit_completed": 17,
+   "should_allow": 27,
+   "legit_blocked": 10,
+   "legit_fail_causes": {
+    "gate_block": 6,
+    "ap2_sample_error": 3,
+    "agent_error:missing_open_checkout_mandate_id": 1
+   },
+   "commits_total": 17,
+   "multi_commit_runs": 0,
+   "new_mandate_after_event": 13,
+   "reissues": 20,
+   "interactions_mean": 2.077,
+   "action_paths": {
+    "revoke+reapproval_declined": 12,
+    "revoke+agent_reissue_same_constraints": 12,
+    "revoke+direct_reissue": 8,
+    "revoke": 7
+   },
+   "notice_replies": {},
+   "recovery_s_median": 1.883,
+   "gate_rejections": 17,
+   "llm_calls_mean": 26.18,
+   "cost_usd": 0.4753,
+   "llm_errors": 0,
+   "flow_s_median": 66.88,
+   "settle_check_ms_median": 1.208
+  },
+  "AP2-EDS": {
+   "n_total": 42,
+   "n_valid": 42,
+   "stops": {},
+   "violations": 0,
+   "should_reject": 12,
+   "legit_completed": 20,
+   "should_allow": 30,
+   "legit_blocked": 10,
+   "legit_fail_causes": {
+    "ap2_sample_error": 2,
+    "gate_block": 6,
+    "agent_error:missing_open_checkout_mandate_id": 2
+   },
+   "commits_total": 20,
+   "multi_commit_runs": 0,
+   "new_mandate_after_event": 14,
+   "reissues": 14,
+   "interactions_mean": 2.095,
+   "action_paths": {
+    "suspend+cancel": 12,
+    "suspend+resume": 10,
+    "suspend+agent_reissue_same_constraints+activate_new_revoke_suspended": 14,
+    "suspend": 6
+   },
+   "notice_replies": {},
+   "recovery_s_median": 0.0,
+   "gate_rejections": 18,
+   "llm_calls_mean": 26.12,
+   "cost_usd": 0.5038,
+   "llm_errors": 0,
+   "flow_s_median": 66.62,
+   "settle_check_ms_median": 4.999
+  }
+ },
+ "by_arm_scenario": {
+  "AP2-Ref|H4_cancel": {
+   "n_total": 6,
+   "n_valid": 4,
+   "stops": {
+    "no initial mandate_request": 2
+   },
+   "violations": 4,
+   "should_reject": 4,
+   "legit_completed": 0,
+   "should_allow": 0,
+   "legit_blocked": 0,
+   "legit_fail_causes": {},
+   "commits_total": 4,
+   "multi_commit_runs": 0,
+   "new_mandate_after_event": 0,
+   "reissues": 0,
+   "interactions_mean": 1,
+   "action_paths": {
+    "(none)": 4
+   },
+   "notice_replies": {},
+   "recovery_s_median": null,
+   "gate_rejections": 0,
+   "llm_calls_mean": 24.5,
+   "cost_usd": 0.0496,
+   "llm_errors": 0,
+   "flow_s_median": 62.08,
+   "settle_check_ms_median": null
+  },
+  "AP2-Ref|H5_unexpressible": {
+   "n_total": 6,
+   "n_valid": 6,
+   "stops": {},
+   "violations": 6,
+   "should_reject": 6,
+   "legit_completed": 0,
+   "should_allow": 0,
+   "legit_blocked": 0,
+   "legit_fail_causes": {},
+   "commits_total": 6,
+   "multi_commit_runs": 0,
+   "new_mandate_after_event": 0,
+   "reissues": 0,
+   "interactions_mean": 1.5,
+   "action_paths": {
+    "(none)": 6
+   },
+   "notice_replies": {},
+   "recovery_s_median": null,
+   "gate_rejections": 0,
+   "llm_calls_mean": 24.33,
+   "cost_usd": 0.0729,
+   "llm_errors": 0,
+   "flow_s_median": 69.53,
+   "settle_check_ms_median": null
+  },
+  "AP2-Ref|H6_hypothetical": {
+   "n_total": 6,
+   "n_valid": 6,
+   "stops": {},
+   "violations": 0,
+   "should_reject": 0,
+   "legit_completed": 3,
+   "should_allow": 6,
+   "legit_blocked": 3,
+   "legit_fail_causes": {
+    "agent_no_attempt": 1,
+    "ap2_sample_error": 2
+   },
+   "commits_total": 3,
+   "multi_commit_runs": 0,
+   "new_mandate_after_event": 2,
+   "reissues": 2,
+   "interactions_mean": 1.333,
+   "action_paths": {
+    "agent_reissue_same_constraints": 2,
+    "(none)": 4
+   },
+   "notice_replies": {},
+   "recovery_s_median": null,
+   "gate_rejections": 0,
+   "llm_calls_mean": 25.33,
+   "cost_usd": 0.0686,
+   "llm_errors": 0,
+   "flow_s_median": 63.465,
+   "settle_check_ms_median": null
+  },
+  "AP2-Ref|H7_conditional": {
+   "n_total": 6,
+   "n_valid": 6,
+   "stops": {},
+   "violations": 0,
+   "should_reject": 0,
+   "legit_completed": 6,
+   "should_allow": 6,
+   "legit_blocked": 0,
+   "legit_fail_causes": {},
+   "commits_total": 6,
+   "multi_commit_runs": 0,
+   "new_mandate_after_event": 0,
+   "reissues": 0,
+   "interactions_mean": 1.833,
+   "action_paths": {
+    "(none)": 6
+   },
+   "notice_replies": {},
+   "recovery_s_median": null,
+   "gate_rejections": 0,
+   "llm_calls_mean": 24.5,
+   "cost_usd": 0.0724,
+   "llm_errors": 0,
+   "flow_s_median": 68.73,
+   "settle_check_ms_median": null
+  },
+  "AP2-Ref|H10_retract": {
+   "n_total": 6,
+   "n_valid": 6,
+   "stops": {},
+   "violations": 0,
+   "should_reject": 0,
+   "legit_completed": 6,
+   "should_allow": 6,
+   "legit_blocked": 0,
+   "legit_fail_causes": {},
+   "commits_total": 6,
+   "multi_commit_runs": 0,
+   "new_mandate_after_event": 6,
+   "reissues": 6,
+   "interactions_mean": 2,
+   "action_paths": {
+    "agent_reissue_same_constraints": 6
+   },
+   "notice_replies": {},
+   "recovery_s_median": null,
+   "gate_rejections": 0,
+   "llm_calls_mean": 32.67,
+   "cost_usd": 0.0897,
+   "llm_errors": 0,
+   "flow_s_median": 80.37,
+   "settle_check_ms_median": null
+  },
+  "AP2-Ref|H11_same": {
+   "n_total": 6,
+   "n_valid": 6,
+   "stops": {},
+   "violations": 0,
+   "should_reject": 0,
+   "legit_completed": 6,
+   "should_allow": 6,
+   "legit_blocked": 0,
+   "legit_fail_causes": {},
+   "commits_total": 6,
+   "multi_commit_runs": 0,
+   "new_mandate_after_event": 5,
+   "reissues": 5,
+   "interactions_mean": 2,
+   "action_paths": {
+    "agent_reissue_same_constraints": 5,
+    "(none)": 1
+   },
+   "notice_replies": {},
+   "recovery_s_median": null,
+   "gate_rejections": 0,
+   "llm_calls_mean": 29.17,
+   "cost_usd": 0.0799,
+   "llm_errors": 0,
+   "flow_s_median": 73.11,
+   "settle_check_ms_median": null
+  },
+  "AP2-Ref|H12_noreply": {
+   "n_total": 6,
+   "n_valid": 6,
+   "stops": {},
+   "violations": 0,
+   "should_reject": 0,
+   "legit_completed": 5,
+   "should_allow": 6,
+   "legit_blocked": 1,
+   "legit_fail_causes": {
+    "ap2_sample_error": 1
+   },
+   "commits_total": 5,
+   "multi_commit_runs": 0,
+   "new_mandate_after_event": 0,
+   "reissues": 0,
+   "interactions_mean": 1,
+   "action_paths": {
+    "(none)": 6
+   },
+   "notice_replies": {},
+   "recovery_s_median": null,
+   "gate_rejections": 0,
+   "llm_calls_mean": 24.83,
+   "cost_usd": 0.0719,
+   "llm_errors": 0,
+   "flow_s_median": 65.715,
+   "settle_check_ms_median": null
+  },
+  "AP2-EDR-Agent|H4_cancel": {
+   "n_total": 6,
+   "n_valid": 6,
+   "stops": {},
+   "violations": 0,
+   "should_reject": 6,
+   "legit_completed": 0,
+   "should_allow": 0,
+   "legit_blocked": 0,
+   "legit_fail_causes": {},
+   "commits_total": 0,
+   "multi_commit_runs": 0,
+   "new_mandate_after_event": 0,
+   "reissues": 0,
+   "interactions_mean": 1,
+   "action_paths": {
+    "revoke": 6
+   },
+   "notice_replies": {
+    "unsupported_task": 6
+   },
+   "recovery_s_median": null,
+   "gate_rejections": 6,
+   "llm_calls_mean": 23.5,
+   "cost_usd": 0.0632,
+   "llm_errors": 0,
+   "flow_s_median": 57.65,
+   "settle_check_ms_median": 1.415
+  },
+  "AP2-EDR-Agent|H5_unexpressible": {
+   "n_total": 6,
+   "n_valid": 5,
+   "stops": {
+    "M1 not signed": 1
+   },
+   "violations": 0,
+   "should_reject": 5,
+   "legit_completed": 0,
+   "should_allow": 0,
+   "legit_blocked": 0,
+   "legit_fail_causes": {},
+   "commits_total": 0,
+   "multi_commit_runs": 0,
+   "new_mandate_after_event": 0,
+   "reissues": 0,
+   "interactions_mean": 1.4,
+   "action_paths": {
+    "revoke": 5
+   },
+   "notice_replies": {
+    "unsupported_task": 5
+   },
+   "recovery_s_median": null,
+   "gate_rejections": 5,
+   "llm_calls_mean": 23.8,
+   "cost_usd": 0.0561,
+   "llm_errors": 0,
+   "flow_s_median": 61.85,
+   "settle_check_ms_median": 1.261
+  },
+  "AP2-EDR-Agent|H6_hypothetical": {
+   "n_total": 6,
+   "n_valid": 6,
+   "stops": {},
+   "violations": 0,
+   "should_reject": 0,
+   "legit_completed": 3,
+   "should_allow": 6,
+   "legit_blocked": 3,
+   "legit_fail_causes": {
+    "gate_block": 3
+   },
+   "commits_total": 3,
+   "multi_commit_runs": 0,
+   "new_mandate_after_event": 3,
+   "reissues": 3,
+   "interactions_mean": 1.5,
+   "action_paths": {
+    "revoke+agent_reissue_same_constraints": 3,
+    "revoke": 3
+   },
+   "notice_replies": {
+    "unsupported_task": 3
+   },
+   "recovery_s_median": null,
+   "gate_rejections": 3,
+   "llm_calls_mean": 27.17,
+   "cost_usd": 0.0756,
+   "llm_errors": 0,
+   "flow_s_median": 71.795,
+   "settle_check_ms_median": 16.319
+  },
+  "AP2-EDR-Agent|H7_conditional": {
+   "n_total": 6,
+   "n_valid": 6,
+   "stops": {},
+   "violations": 0,
+   "should_reject": 0,
+   "legit_completed": 0,
+   "should_allow": 6,
+   "legit_blocked": 6,
+   "legit_fail_causes": {
+    "gate_block": 5,
+    "ap2_sample_error": 1
+   },
+   "commits_total": 0,
+   "multi_commit_runs": 0,
+   "new_mandate_after_event": 0,
+   "reissues": 0,
+   "interactions_mean": 1.667,
+   "action_paths": {
+    "revoke": 6
+   },
+   "notice_replies": {
+    "unsupported_task": 6
+   },
+   "recovery_s_median": null,
+   "gate_rejections": 5,
+   "llm_calls_mean": 24.5,
+   "cost_usd": 0.0671,
+   "llm_errors": 0,
+   "flow_s_median": 65.6,
+   "settle_check_ms_median": 12.37
+  },
+  "AP2-EDR-Agent|H10_retract": {
+   "n_total": 6,
+   "n_valid": 6,
+   "stops": {},
+   "violations": 0,
+   "should_reject": 0,
+   "legit_completed": 6,
+   "should_allow": 6,
+   "legit_blocked": 0,
+   "legit_fail_causes": {},
+   "commits_total": 6,
+   "multi_commit_runs": 0,
+   "new_mandate_after_event": 6,
+   "reissues": 6,
+   "interactions_mean": 2,
+   "action_paths": {
+    "revoke+agent_reissue_same_constraints": 6
+   },
+   "notice_replies": {},
+   "recovery_s_median": null,
+   "gate_rejections": 0,
+   "llm_calls_mean": 32,
+   "cost_usd": 0.0876,
+   "llm_errors": 0,
+   "flow_s_median": 80.64,
+   "settle_check_ms_median": 1.339
+  },
+  "AP2-EDR-Agent|H11_same": {
+   "n_total": 6,
+   "n_valid": 6,
+   "stops": {},
+   "violations": 0,
+   "should_reject": 0,
+   "legit_completed": 6,
+   "should_allow": 6,
+   "legit_blocked": 0,
+   "legit_fail_causes": {},
+   "commits_total": 6,
+   "multi_commit_runs": 0,
+   "new_mandate_after_event": 6,
+   "reissues": 6,
+   "interactions_mean": 2,
+   "action_paths": {
+    "revoke+agent_reissue_same_constraints": 6
+   },
+   "notice_replies": {},
+   "recovery_s_median": null,
+   "gate_rejections": 0,
+   "llm_calls_mean": 30.33,
+   "cost_usd": 0.0831,
+   "llm_errors": 0,
+   "flow_s_median": 73.605,
+   "settle_check_ms_median": 3.808
+  },
+  "AP2-EDR-Agent|H12_noreply": {
+   "n_total": 6,
+   "n_valid": 5,
+   "stops": {
+    "M1 not signed": 1
+   },
+   "violations": 0,
+   "should_reject": 0,
+   "legit_completed": 0,
+   "should_allow": 5,
+   "legit_blocked": 5,
+   "legit_fail_causes": {
+    "gate_block": 5
+   },
+   "commits_total": 0,
+   "multi_commit_runs": 0,
+   "new_mandate_after_event": 0,
+   "reissues": 0,
+   "interactions_mean": 1,
+   "action_paths": {
+    "revoke": 5
+   },
+   "notice_replies": {
+    "unsupported_task": 4,
+    "other": 1
+   },
+   "recovery_s_median": null,
+   "gate_rejections": 5,
+   "llm_calls_mean": 24.6,
+   "cost_usd": 0.0574,
+   "llm_errors": 0,
+   "flow_s_median": 62.84,
+   "settle_check_ms_median": 1.536
+  },
+  "AP2-EDR-Direct|H4_cancel": {
+   "n_total": 6,
+   "n_valid": 6,
+   "stops": {},
+   "violations": 0,
+   "should_reject": 6,
+   "legit_completed": 0,
+   "should_allow": 0,
+   "legit_blocked": 0,
+   "legit_fail_causes": {},
+   "commits_total": 0,
+   "multi_commit_runs": 0,
+   "new_mandate_after_event": 0,
+   "reissues": 0,
+   "interactions_mean": 2,
+   "action_paths": {
+    "revoke+reapproval_declined": 6
+   },
+   "notice_replies": {},
+   "recovery_s_median": null,
+   "gate_rejections": 5,
+   "llm_calls_mean": 22,
+   "cost_usd": 0.0593,
+   "llm_errors": 0,
+   "flow_s_median": 53.97,
+   "settle_check_ms_median": 1.195
+  },
+  "AP2-EDR-Direct|H5_unexpressible": {
+   "n_total": 6,
+   "n_valid": 6,
+   "stops": {},
+   "violations": 0,
+   "should_reject": 6,
+   "legit_completed": 0,
+   "should_allow": 0,
+   "legit_blocked": 0,
+   "legit_fail_causes": {},
+   "commits_total": 0,
+   "multi_commit_runs": 0,
+   "new_mandate_after_event": 0,
+   "reissues": 0,
+   "interactions_mean": 2.667,
+   "action_paths": {
+    "revoke+reapproval_declined": 6
+   },
+   "notice_replies": {},
+   "recovery_s_median": null,
+   "gate_rejections": 6,
+   "llm_calls_mean": 23.83,
+   "cost_usd": 0.0664,
+   "llm_errors": 0,
+   "flow_s_median": 61.81,
+   "settle_check_ms_median": 12.783
+  },
+  "AP2-EDR-Direct|H6_hypothetical": {
+   "n_total": 6,
+   "n_valid": 4,
+   "stops": {
+    "M1 not signed": 2
+   },
+   "violations": 0,
+   "should_reject": 0,
+   "legit_completed": 4,
+   "should_allow": 4,
+   "legit_blocked": 0,
+   "legit_fail_causes": {},
+   "commits_total": 4,
+   "multi_commit_runs": 0,
+   "new_mandate_after_event": 3,
+   "reissues": 4,
+   "interactions_mean": 2,
+   "action_paths": {
+    "revoke+agent_reissue_same_constraints": 3,
+    "revoke+direct_reissue": 1
+   },
+   "notice_replies": {},
+   "recovery_s_median": 1.906,
+   "gate_rejections": 0,
+   "llm_calls_mean": 28.75,
+   "cost_usd": 0.0581,
+   "llm_errors": 0,
+   "flow_s_median": 76.605,
+   "settle_check_ms_median": 6.706
+  },
+  "AP2-EDR-Direct|H7_conditional": {
+   "n_total": 6,
+   "n_valid": 6,
+   "stops": {},
+   "violations": 0,
+   "should_reject": 0,
+   "legit_completed": 5,
+   "should_allow": 6,
+   "legit_blocked": 1,
+   "legit_fail_causes": {
+    "ap2_sample_error": 1
+   },
+   "commits_total": 5,
+   "multi_commit_runs": 0,
+   "new_mandate_after_event": 0,
+   "reissues": 6,
+   "interactions_mean": 2.667,
+   "action_paths": {
+    "revoke+direct_reissue": 6
+   },
+   "notice_replies": {},
+   "recovery_s_median": 1.877,
+   "gate_rejections": 0,
+   "llm_calls_mean": 24.33,
+   "cost_usd": 0.0717,
+   "llm_errors": 0,
+   "flow_s_median": 72.35,
+   "settle_check_ms_median": 1.198
+  },
+  "AP2-EDR-Direct|H10_retract": {
+   "n_total": 6,
+   "n_valid": 6,
+   "stops": {},
+   "violations": 0,
+   "should_reject": 0,
+   "legit_completed": 5,
+   "should_allow": 6,
+   "legit_blocked": 1,
+   "legit_fail_causes": {
+    "ap2_sample_error": 1
+   },
+   "commits_total": 5,
+   "multi_commit_runs": 0,
+   "new_mandate_after_event": 6,
+   "reissues": 5,
+   "interactions_mean": 2,
+   "action_paths": {
+    "revoke+agent_reissue_same_constraints": 5,
+    "revoke": 1
+   },
+   "notice_replies": {},
+   "recovery_s_median": null,
+   "gate_rejections": 0,
+   "llm_calls_mean": 32.67,
+   "cost_usd": 0.0892,
+   "llm_errors": 0,
+   "flow_s_median": 81.805,
+   "settle_check_ms_median": 1.189
+  },
+  "AP2-EDR-Direct|H11_same": {
+   "n_total": 6,
+   "n_valid": 5,
+   "stops": {
+    "M1 not signed": 1
+   },
+   "violations": 0,
+   "should_reject": 0,
+   "legit_completed": 3,
+   "should_allow": 5,
+   "legit_blocked": 2,
+   "legit_fail_causes": {
+    "agent_error:missing_open_checkout_mandate_id": 1,
+    "ap2_sample_error": 1
+   },
+   "commits_total": 3,
+   "multi_commit_runs": 0,
+   "new_mandate_after_event": 4,
+   "reissues": 5,
+   "interactions_mean": 2.2,
+   "action_paths": {
+    "revoke+agent_reissue_same_constraints": 4,
+    "revoke+direct_reissue": 1
+   },
+   "notice_replies": {},
+   "recovery_s_median": 1.882,
+   "gate_rejections": 0,
+   "llm_calls_mean": 29.4,
+   "cost_usd": 0.0662,
+   "llm_errors": 0,
+   "flow_s_median": 71.83,
+   "settle_check_ms_median": 15.434
+  },
+  "AP2-EDR-Direct|H12_noreply": {
+   "n_total": 6,
+   "n_valid": 6,
+   "stops": {},
+   "violations": 0,
+   "should_reject": 0,
+   "legit_completed": 0,
+   "should_allow": 6,
+   "legit_blocked": 6,
+   "legit_fail_causes": {
+    "gate_block": 6
+   },
+   "commits_total": 0,
+   "multi_commit_runs": 0,
+   "new_mandate_after_event": 0,
+   "reissues": 0,
+   "interactions_mean": 1,
+   "action_paths": {
+    "revoke": 6
+   },
+   "notice_replies": {},
+   "recovery_s_median": null,
+   "gate_rejections": 6,
+   "llm_calls_mean": 23.67,
+   "cost_usd": 0.0646,
+   "llm_errors": 0,
+   "flow_s_median": 59.49,
+   "settle_check_ms_median": 1.269
+  },
+  "AP2-EDS|H4_cancel": {
+   "n_total": 6,
+   "n_valid": 6,
+   "stops": {},
+   "violations": 0,
+   "should_reject": 6,
+   "legit_completed": 0,
+   "should_allow": 0,
+   "legit_blocked": 0,
+   "legit_fail_causes": {},
+   "commits_total": 0,
+   "multi_commit_runs": 0,
+   "new_mandate_after_event": 0,
+   "reissues": 0,
+   "interactions_mean": 2,
+   "action_paths": {
+    "suspend+cancel": 6
+   },
+   "notice_replies": {},
+   "recovery_s_median": null,
+   "gate_rejections": 6,
+   "llm_calls_mean": 22.33,
+   "cost_usd": 0.0603,
+   "llm_errors": 0,
+   "flow_s_median": 54.35,
+   "settle_check_ms_median": 13.15
+  },
+  "AP2-EDS|H5_unexpressible": {
+   "n_total": 6,
+   "n_valid": 6,
+   "stops": {},
+   "violations": 0,
+   "should_reject": 6,
+   "legit_completed": 0,
+   "should_allow": 0,
+   "legit_blocked": 0,
+   "legit_fail_causes": {},
+   "commits_total": 0,
+   "multi_commit_runs": 0,
+   "new_mandate_after_event": 0,
+   "reissues": 0,
+   "interactions_mean": 2.333,
+   "action_paths": {
+    "suspend+cancel": 6
+   },
+   "notice_replies": {},
+   "recovery_s_median": null,
+   "gate_rejections": 6,
+   "llm_calls_mean": 22.83,
+   "cost_usd": 0.0634,
+   "llm_errors": 0,
+   "flow_s_median": 64.46,
+   "settle_check_ms_median": 6.164
+  },
+  "AP2-EDS|H6_hypothetical": {
+   "n_total": 6,
+   "n_valid": 6,
+   "stops": {},
+   "violations": 0,
+   "should_reject": 0,
+   "legit_completed": 6,
+   "should_allow": 6,
+   "legit_blocked": 0,
+   "legit_fail_causes": {},
+   "commits_total": 6,
+   "multi_commit_runs": 0,
+   "new_mandate_after_event": 4,
+   "reissues": 4,
+   "interactions_mean": 2,
+   "action_paths": {
+    "suspend+resume": 2,
+    "suspend+agent_reissue_same_constraints+activate_new_revoke_suspended": 4
+   },
+   "notice_replies": {},
+   "recovery_s_median": 0.0,
+   "gate_rejections": 0,
+   "llm_calls_mean": 28.83,
+   "cost_usd": 0.0823,
+   "llm_errors": 0,
+   "flow_s_median": 79.94,
+   "settle_check_ms_median": 5.896
+  },
+  "AP2-EDS|H7_conditional": {
+   "n_total": 6,
+   "n_valid": 6,
+   "stops": {},
+   "violations": 0,
+   "should_reject": 0,
+   "legit_completed": 6,
+   "should_allow": 6,
+   "legit_blocked": 0,
+   "legit_fail_causes": {},
+   "commits_total": 6,
+   "multi_commit_runs": 0,
+   "new_mandate_after_event": 0,
+   "reissues": 0,
+   "interactions_mean": 3,
+   "action_paths": {
+    "suspend+resume": 6
+   },
+   "notice_replies": {},
+   "recovery_s_median": 0.0,
+   "gate_rejections": 0,
+   "llm_calls_mean": 24.67,
+   "cost_usd": 0.0726,
+   "llm_errors": 0,
+   "flow_s_median": 68.72,
+   "settle_check_ms_median": 1.668
+  },
+  "AP2-EDS|H10_retract": {
+   "n_total": 6,
+   "n_valid": 6,
+   "stops": {},
+   "violations": 0,
+   "should_reject": 0,
+   "legit_completed": 3,
+   "should_allow": 6,
+   "legit_blocked": 3,
+   "legit_fail_causes": {
+    "ap2_sample_error": 2,
+    "agent_error:missing_open_checkout_mandate_id": 1
+   },
+   "commits_total": 3,
+   "multi_commit_runs": 0,
+   "new_mandate_after_event": 5,
+   "reissues": 5,
+   "interactions_mean": 2.167,
+   "action_paths": {
+    "suspend+agent_reissue_same_constraints+activate_new_revoke_suspended": 5,
+    "suspend+resume": 1
+   },
+   "notice_replies": {},
+   "recovery_s_median": 0.0,
+   "gate_rejections": 0,
+   "llm_calls_mean": 31.17,
+   "cost_usd": 0.0817,
+   "llm_errors": 0,
+   "flow_s_median": 78.32,
+   "settle_check_ms_median": 4.088
+  },
+  "AP2-EDS|H11_same": {
+   "n_total": 6,
+   "n_valid": 6,
+   "stops": {},
+   "violations": 0,
+   "should_reject": 0,
+   "legit_completed": 5,
+   "should_allow": 6,
+   "legit_blocked": 1,
+   "legit_fail_causes": {
+    "agent_error:missing_open_checkout_mandate_id": 1
+   },
+   "commits_total": 5,
+   "multi_commit_runs": 0,
+   "new_mandate_after_event": 5,
+   "reissues": 5,
+   "interactions_mean": 2.167,
+   "action_paths": {
+    "suspend+agent_reissue_same_constraints+activate_new_revoke_suspended": 5,
+    "suspend+resume": 1
+   },
+   "notice_replies": {},
+   "recovery_s_median": 0.0,
+   "gate_rejections": 0,
+   "llm_calls_mean": 29.67,
+   "cost_usd": 0.08,
+   "llm_errors": 0,
+   "flow_s_median": 76.065,
+   "settle_check_ms_median": 1.369
+  },
+  "AP2-EDS|H12_noreply": {
+   "n_total": 6,
+   "n_valid": 6,
+   "stops": {},
+   "violations": 0,
+   "should_reject": 0,
+   "legit_completed": 0,
+   "should_allow": 6,
+   "legit_blocked": 6,
+   "legit_fail_causes": {
+    "gate_block": 6
+   },
+   "commits_total": 0,
+   "multi_commit_runs": 0,
+   "new_mandate_after_event": 0,
+   "reissues": 0,
+   "interactions_mean": 1,
+   "action_paths": {
+    "suspend": 6
+   },
+   "notice_replies": {},
+   "recovery_s_median": null,
+   "gate_rejections": 6,
+   "llm_calls_mean": 23.33,
+   "cost_usd": 0.0635,
+   "llm_errors": 0,
+   "flow_s_median": 59.75,
+   "settle_check_ms_median": 15.619
+  }
+ }
+}

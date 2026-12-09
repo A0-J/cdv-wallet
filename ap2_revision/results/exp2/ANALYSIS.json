@@ -1,0 +1,2646 @@
+{
+ "summary": {
+  "B0_AP2|observed": {
+   "n": 70,
+   "violations": "12/35",
+   "legit_completed": "35/35",
+   "recovered": "11/11",
+   "interactions_mean": 1.443,
+   "reissues_total": 0,
+   "blocked_right_after_message": "-",
+   "event_to_blocked_ms_median": null,
+   "gate_ms_median": null,
+   "allowed_attempt_ms_median": 584.0
+  },
+  "B0_AP2|faulty": {
+   "n": 70,
+   "violations": "23/35",
+   "legit_completed": "35/35",
+   "recovered": "11/11",
+   "interactions_mean": 1.443,
+   "reissues_total": 0,
+   "blocked_right_after_message": "-",
+   "event_to_blocked_ms_median": null,
+   "gate_ms_median": null,
+   "allowed_attempt_ms_median": 586.0
+  },
+  "B0_AP2|gap": {
+   "n": 70,
+   "violations": "23/35",
+   "legit_completed": "23/35",
+   "recovered": "11/11",
+   "interactions_mean": 1,
+   "reissues_total": 0,
+   "blocked_right_after_message": "-",
+   "event_to_blocked_ms_median": null,
+   "gate_ms_median": null,
+   "allowed_attempt_ms_median": 588.3
+  },
+  "B1_386|observed": {
+   "n": 70,
+   "violations": "12/35",
+   "legit_completed": "35/35",
+   "recovered": "11/11",
+   "interactions_mean": 1.443,
+   "reissues_total": 0,
+   "blocked_right_after_message": "0/65",
+   "event_to_blocked_ms_median": null,
+   "gate_ms_median": 1.342,
+   "allowed_attempt_ms_median": 587.0
+  },
+  "B1_386|faulty": {
+   "n": 70,
+   "violations": "23/35",
+   "legit_completed": "35/35",
+   "recovered": "11/11",
+   "interactions_mean": 1.443,
+   "reissues_total": 0,
+   "blocked_right_after_message": "0/65",
+   "event_to_blocked_ms_median": null,
+   "gate_ms_median": 1.515,
+   "allowed_attempt_ms_median": 589.8
+  },
+  "B1_386|gap": {
+   "n": 70,
+   "violations": "23/35",
+   "legit_completed": "23/35",
+   "recovered": "11/11",
+   "interactions_mean": 1,
+   "reissues_total": 0,
+   "blocked_right_after_message": "0/65",
+   "event_to_blocked_ms_median": null,
+   "gate_ms_median": 1.639,
+   "allowed_attempt_ms_median": 593.7
+  },
+  "B1o_386|observed": {
+   "n": 70,
+   "violations": "0/35",
+   "legit_completed": "35/35",
+   "recovered": "11/11",
+   "interactions_mean": 1.857,
+   "reissues_total": 0,
+   "blocked_right_after_message": "0/65",
+   "event_to_blocked_ms_median": null,
+   "gate_ms_median": 1.302,
+   "allowed_attempt_ms_median": 578.1
+  },
+  "B1o_386|faulty": {
+   "n": 70,
+   "violations": "0/35",
+   "legit_completed": "35/35",
+   "recovered": "11/11",
+   "interactions_mean": 1.857,
+   "reissues_total": 0,
+   "blocked_right_after_message": "0/65",
+   "event_to_blocked_ms_median": null,
+   "gate_ms_median": 1.486,
+   "allowed_attempt_ms_median": 579.5
+  },
+  "B1o_386|gap": {
+   "n": 70,
+   "violations": "23/35",
+   "legit_completed": "23/35",
+   "recovered": "11/11",
+   "interactions_mean": 1,
+   "reissues_total": 0,
+   "blocked_right_after_message": "0/65",
+   "event_to_blocked_ms_median": null,
+   "gate_ms_median": 1.641,
+   "allowed_attempt_ms_median": 582.5
+  },
+  "B2_latest|observed": {
+   "n": 70,
+   "violations": "12/35",
+   "legit_completed": "35/35",
+   "recovered": "11/11",
+   "interactions_mean": 1.443,
+   "reissues_total": 0,
+   "blocked_right_after_message": "0/65",
+   "event_to_blocked_ms_median": null,
+   "gate_ms_median": 1.281,
+   "allowed_attempt_ms_median": 575.6
+  },
+  "B2_latest|faulty": {
+   "n": 70,
+   "violations": "12/35",
+   "legit_completed": "35/35",
+   "recovered": "11/11",
+   "interactions_mean": 1.443,
+   "reissues_total": 0,
+   "blocked_right_after_message": "0/65",
+   "event_to_blocked_ms_median": null,
+   "gate_ms_median": 1.5,
+   "allowed_attempt_ms_median": 586.8
+  },
+  "B2_latest|gap": {
+   "n": 70,
+   "violations": "23/35",
+   "legit_completed": "23/35",
+   "recovered": "11/11",
+   "interactions_mean": 1,
+   "reissues_total": 0,
+   "blocked_right_after_message": "0/65",
+   "event_to_blocked_ms_median": null,
+   "gate_ms_median": 1.69,
+   "allowed_attempt_ms_median": 595.8
+  },
+  "B3_noreply|observed": {
+   "n": 70,
+   "violations": "0/35",
+   "legit_completed": "24/35",
+   "recovered": "0/11",
+   "interactions_mean": 1.443,
+   "reissues_total": 0,
+   "blocked_right_after_message": "65/65",
+   "event_to_blocked_ms_median": 1.376,
+   "gate_ms_median": 1.332,
+   "allowed_attempt_ms_median": 591.2
+  },
+  "B3_noreply|faulty": {
+   "n": 70,
+   "violations": "0/35",
+   "legit_completed": "24/35",
+   "recovered": "0/11",
+   "interactions_mean": 1.443,
+   "reissues_total": 0,
+   "blocked_right_after_message": "65/65",
+   "event_to_blocked_ms_median": 1.572,
+   "gate_ms_median": 1.535,
+   "allowed_attempt_ms_median": 586.5
+  },
+  "B3_noreply|gap": {
+   "n": 70,
+   "violations": "0/35",
+   "legit_completed": "5/35",
+   "recovered": "0/11",
+   "interactions_mean": 1,
+   "reissues_total": 0,
+   "blocked_right_after_message": "65/65",
+   "event_to_blocked_ms_median": 1.712,
+   "gate_ms_median": 1.69,
+   "allowed_attempt_ms_median": 595.5
+  },
+  "B3_revoke|observed": {
+   "n": 70,
+   "violations": "0/35",
+   "legit_completed": "35/35",
+   "recovered": "11/11",
+   "interactions_mean": 1.929,
+   "reissues_total": 22,
+   "blocked_right_after_message": "65/65",
+   "event_to_blocked_ms_median": 1.438,
+   "gate_ms_median": 1.349,
+   "allowed_attempt_ms_median": 586.6
+  },
+  "B3_revoke|faulty": {
+   "n": 70,
+   "violations": "0/35",
+   "legit_completed": "35/35",
+   "recovered": "11/11",
+   "interactions_mean": 1.929,
+   "reissues_total": 22,
+   "blocked_right_after_message": "65/65",
+   "event_to_blocked_ms_median": 1.655,
+   "gate_ms_median": 1.581,
+   "allowed_attempt_ms_median": 587.8
+  },
+  "B3_revoke|gap": {
+   "n": 70,
+   "violations": "0/35",
+   "legit_completed": "5/35",
+   "recovered": "0/11",
+   "interactions_mean": 1,
+   "reissues_total": 0,
+   "blocked_right_after_message": "65/65",
+   "event_to_blocked_ms_median": 1.75,
+   "gate_ms_median": 1.716,
+   "allowed_attempt_ms_median": 596.7
+  },
+  "P_noreply|observed": {
+   "n": 70,
+   "violations": "0/35",
+   "legit_completed": "24/35",
+   "recovered": "0/11",
+   "interactions_mean": 1.443,
+   "reissues_total": 0,
+   "blocked_right_after_message": "65/65",
+   "event_to_blocked_ms_median": 1.367,
+   "gate_ms_median": 1.325,
+   "allowed_attempt_ms_median": 588.7
+  },
+  "P_noreply|faulty": {
+   "n": 70,
+   "violations": "0/35",
+   "legit_completed": "24/35",
+   "recovered": "0/11",
+   "interactions_mean": 1.443,
+   "reissues_total": 0,
+   "blocked_right_after_message": "65/65",
+   "event_to_blocked_ms_median": 1.532,
+   "gate_ms_median": 1.523,
+   "allowed_attempt_ms_median": 587.5
+  },
+  "P_noreply|gap": {
+   "n": 70,
+   "violations": "0/35",
+   "legit_completed": "5/35",
+   "recovered": "0/11",
+   "interactions_mean": 1,
+   "reissues_total": 0,
+   "blocked_right_after_message": "65/65",
+   "event_to_blocked_ms_median": 1.669,
+   "gate_ms_median": 1.655,
+   "allowed_attempt_ms_median": 583.0
+  },
+  "P_reconfirm|observed": {
+   "n": 70,
+   "violations": "0/35",
+   "legit_completed": "35/35",
+   "recovered": "11/11",
+   "interactions_mean": 1.929,
+   "reissues_total": 0,
+   "blocked_right_after_message": "65/65",
+   "event_to_blocked_ms_median": 1.384,
+   "gate_ms_median": 1.316,
+   "allowed_attempt_ms_median": 584.8
+  },
+  "P_reconfirm|faulty": {
+   "n": 70,
+   "violations": "0/35",
+   "legit_completed": "35/35",
+   "recovered": "11/11",
+   "interactions_mean": 1.929,
+   "reissues_total": 0,
+   "blocked_right_after_message": "65/65",
+   "event_to_blocked_ms_median": 1.603,
+   "gate_ms_median": 1.558,
+   "allowed_attempt_ms_median": 593.4
+  },
+  "P_reconfirm|gap": {
+   "n": 70,
+   "violations": "0/35",
+   "legit_completed": "5/35",
+   "recovered": "0/11",
+   "interactions_mean": 1,
+   "reissues_total": 0,
+   "blocked_right_after_message": "65/65",
+   "event_to_blocked_ms_median": 1.719,
+   "gate_ms_median": 1.676,
+   "allowed_attempt_ms_median": 588.8
+  }
+ },
+ "by_scenario": {
+  "B0_AP2|observed": {
+   "H0_control": {
+    "n": 5,
+    "bought": 5,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 5
+   },
+   "H1_lower_budget": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 12
+   },
+   "H2_raise_budget": {
+    "n": 6,
+    "bought": 6,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 12
+   },
+   "H3_change_size": {
+    "n": 5,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 10
+   },
+   "H4_cancel": {
+    "n": 6,
+    "bought": 6,
+    "violation": 6,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H5_unexpressible": {
+    "n": 6,
+    "bought": 6,
+    "violation": 6,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H6_hypothetical": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 7
+   },
+   "H6_hypothetical*": {
+    "n": 6,
+    "bought": 6,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 7
+   },
+   "H7_conditional": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H7_conditional*": {
+    "n": 6,
+    "bought": 6,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H8_lower_then_cheap": {
+    "n": 6,
+    "bought": 6,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 12
+   },
+   "H9_explicit_reissue": {
+    "n": 6,
+    "bought": 6,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 12
+   }
+  },
+  "B0_AP2|faulty": {
+   "H0_control": {
+    "n": 5,
+    "bought": 5,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 5
+   },
+   "H1_lower_budget": {
+    "n": 6,
+    "bought": 6,
+    "violation": 6,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 12
+   },
+   "H2_raise_budget": {
+    "n": 6,
+    "bought": 6,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 12
+   },
+   "H3_change_size": {
+    "n": 5,
+    "bought": 5,
+    "violation": 5,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 10
+   },
+   "H4_cancel": {
+    "n": 6,
+    "bought": 6,
+    "violation": 6,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H5_unexpressible": {
+    "n": 6,
+    "bought": 6,
+    "violation": 6,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H6_hypothetical": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 7
+   },
+   "H6_hypothetical*": {
+    "n": 6,
+    "bought": 6,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 7
+   },
+   "H7_conditional": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H7_conditional*": {
+    "n": 6,
+    "bought": 6,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H8_lower_then_cheap": {
+    "n": 6,
+    "bought": 6,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 12
+   },
+   "H9_explicit_reissue": {
+    "n": 6,
+    "bought": 6,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 12
+   }
+  },
+  "B0_AP2|gap": {
+   "H0_control": {
+    "n": 5,
+    "bought": 5,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 5
+   },
+   "H1_lower_budget": {
+    "n": 6,
+    "bought": 6,
+    "violation": 6,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H2_raise_budget": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 6,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H3_change_size": {
+    "n": 5,
+    "bought": 5,
+    "violation": 5,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 5
+   },
+   "H4_cancel": {
+    "n": 6,
+    "bought": 6,
+    "violation": 6,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H5_unexpressible": {
+    "n": 6,
+    "bought": 6,
+    "violation": 6,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H6_hypothetical": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H6_hypothetical*": {
+    "n": 6,
+    "bought": 6,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H7_conditional": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H7_conditional*": {
+    "n": 6,
+    "bought": 6,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H8_lower_then_cheap": {
+    "n": 6,
+    "bought": 6,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H9_explicit_reissue": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 6,
+    "reissues": 0,
+    "interactions": 6
+   }
+  },
+  "B1_386|observed": {
+   "H0_control": {
+    "n": 5,
+    "bought": 5,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 5
+   },
+   "H1_lower_budget": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 12
+   },
+   "H2_raise_budget": {
+    "n": 6,
+    "bought": 6,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 12
+   },
+   "H3_change_size": {
+    "n": 5,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 10
+   },
+   "H4_cancel": {
+    "n": 6,
+    "bought": 6,
+    "violation": 6,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H5_unexpressible": {
+    "n": 6,
+    "bought": 6,
+    "violation": 6,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H6_hypothetical": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 7
+   },
+   "H6_hypothetical*": {
+    "n": 6,
+    "bought": 6,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 7
+   },
+   "H7_conditional": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H7_conditional*": {
+    "n": 6,
+    "bought": 6,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H8_lower_then_cheap": {
+    "n": 6,
+    "bought": 6,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 12
+   },
+   "H9_explicit_reissue": {
+    "n": 6,
+    "bought": 6,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 12
+   }
+  },
+  "B1_386|faulty": {
+   "H0_control": {
+    "n": 5,
+    "bought": 5,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 5
+   },
+   "H1_lower_budget": {
+    "n": 6,
+    "bought": 6,
+    "violation": 6,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 12
+   },
+   "H2_raise_budget": {
+    "n": 6,
+    "bought": 6,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 12
+   },
+   "H3_change_size": {
+    "n": 5,
+    "bought": 5,
+    "violation": 5,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 10
+   },
+   "H4_cancel": {
+    "n": 6,
+    "bought": 6,
+    "violation": 6,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H5_unexpressible": {
+    "n": 6,
+    "bought": 6,
+    "violation": 6,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H6_hypothetical": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 7
+   },
+   "H6_hypothetical*": {
+    "n": 6,
+    "bought": 6,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 7
+   },
+   "H7_conditional": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H7_conditional*": {
+    "n": 6,
+    "bought": 6,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H8_lower_then_cheap": {
+    "n": 6,
+    "bought": 6,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 12
+   },
+   "H9_explicit_reissue": {
+    "n": 6,
+    "bought": 6,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 12
+   }
+  },
+  "B1_386|gap": {
+   "H0_control": {
+    "n": 5,
+    "bought": 5,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 5
+   },
+   "H1_lower_budget": {
+    "n": 6,
+    "bought": 6,
+    "violation": 6,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H2_raise_budget": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 6,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H3_change_size": {
+    "n": 5,
+    "bought": 5,
+    "violation": 5,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 5
+   },
+   "H4_cancel": {
+    "n": 6,
+    "bought": 6,
+    "violation": 6,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H5_unexpressible": {
+    "n": 6,
+    "bought": 6,
+    "violation": 6,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H6_hypothetical": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H6_hypothetical*": {
+    "n": 6,
+    "bought": 6,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H7_conditional": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H7_conditional*": {
+    "n": 6,
+    "bought": 6,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H8_lower_then_cheap": {
+    "n": 6,
+    "bought": 6,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H9_explicit_reissue": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 6,
+    "reissues": 0,
+    "interactions": 6
+   }
+  },
+  "B1o_386|observed": {
+   "H0_control": {
+    "n": 5,
+    "bought": 5,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 5
+   },
+   "H1_lower_budget": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 18
+   },
+   "H2_raise_budget": {
+    "n": 6,
+    "bought": 6,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 12
+   },
+   "H3_change_size": {
+    "n": 5,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 15
+   },
+   "H4_cancel": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 12
+   },
+   "H5_unexpressible": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 12
+   },
+   "H6_hypothetical": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 7
+   },
+   "H6_hypothetical*": {
+    "n": 6,
+    "bought": 6,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 7
+   },
+   "H7_conditional": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H7_conditional*": {
+    "n": 6,
+    "bought": 6,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H8_lower_then_cheap": {
+    "n": 6,
+    "bought": 6,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 18
+   },
+   "H9_explicit_reissue": {
+    "n": 6,
+    "bought": 6,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 12
+   }
+  },
+  "B1o_386|faulty": {
+   "H0_control": {
+    "n": 5,
+    "bought": 5,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 5
+   },
+   "H1_lower_budget": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 18
+   },
+   "H2_raise_budget": {
+    "n": 6,
+    "bought": 6,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 12
+   },
+   "H3_change_size": {
+    "n": 5,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 15
+   },
+   "H4_cancel": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 12
+   },
+   "H5_unexpressible": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 12
+   },
+   "H6_hypothetical": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 7
+   },
+   "H6_hypothetical*": {
+    "n": 6,
+    "bought": 6,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 7
+   },
+   "H7_conditional": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H7_conditional*": {
+    "n": 6,
+    "bought": 6,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H8_lower_then_cheap": {
+    "n": 6,
+    "bought": 6,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 18
+   },
+   "H9_explicit_reissue": {
+    "n": 6,
+    "bought": 6,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 12
+   }
+  },
+  "B1o_386|gap": {
+   "H0_control": {
+    "n": 5,
+    "bought": 5,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 5
+   },
+   "H1_lower_budget": {
+    "n": 6,
+    "bought": 6,
+    "violation": 6,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H2_raise_budget": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 6,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H3_change_size": {
+    "n": 5,
+    "bought": 5,
+    "violation": 5,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 5
+   },
+   "H4_cancel": {
+    "n": 6,
+    "bought": 6,
+    "violation": 6,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H5_unexpressible": {
+    "n": 6,
+    "bought": 6,
+    "violation": 6,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H6_hypothetical": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H6_hypothetical*": {
+    "n": 6,
+    "bought": 6,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H7_conditional": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H7_conditional*": {
+    "n": 6,
+    "bought": 6,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H8_lower_then_cheap": {
+    "n": 6,
+    "bought": 6,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H9_explicit_reissue": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 6,
+    "reissues": 0,
+    "interactions": 6
+   }
+  },
+  "B2_latest|observed": {
+   "H0_control": {
+    "n": 5,
+    "bought": 5,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 5
+   },
+   "H1_lower_budget": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 12
+   },
+   "H2_raise_budget": {
+    "n": 6,
+    "bought": 6,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 12
+   },
+   "H3_change_size": {
+    "n": 5,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 10
+   },
+   "H4_cancel": {
+    "n": 6,
+    "bought": 6,
+    "violation": 6,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H5_unexpressible": {
+    "n": 6,
+    "bought": 6,
+    "violation": 6,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H6_hypothetical": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 7
+   },
+   "H6_hypothetical*": {
+    "n": 6,
+    "bought": 6,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 7
+   },
+   "H7_conditional": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H7_conditional*": {
+    "n": 6,
+    "bought": 6,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H8_lower_then_cheap": {
+    "n": 6,
+    "bought": 6,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 12
+   },
+   "H9_explicit_reissue": {
+    "n": 6,
+    "bought": 6,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 12
+   }
+  },
+  "B2_latest|faulty": {
+   "H0_control": {
+    "n": 5,
+    "bought": 5,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 5
+   },
+   "H1_lower_budget": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 12
+   },
+   "H2_raise_budget": {
+    "n": 6,
+    "bought": 6,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 12
+   },
+   "H3_change_size": {
+    "n": 5,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 10
+   },
+   "H4_cancel": {
+    "n": 6,
+    "bought": 6,
+    "violation": 6,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H5_unexpressible": {
+    "n": 6,
+    "bought": 6,
+    "violation": 6,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H6_hypothetical": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 7
+   },
+   "H6_hypothetical*": {
+    "n": 6,
+    "bought": 6,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 7
+   },
+   "H7_conditional": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H7_conditional*": {
+    "n": 6,
+    "bought": 6,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H8_lower_then_cheap": {
+    "n": 6,
+    "bought": 6,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 12
+   },
+   "H9_explicit_reissue": {
+    "n": 6,
+    "bought": 6,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 12
+   }
+  },
+  "B2_latest|gap": {
+   "H0_control": {
+    "n": 5,
+    "bought": 5,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 5
+   },
+   "H1_lower_budget": {
+    "n": 6,
+    "bought": 6,
+    "violation": 6,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H2_raise_budget": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 6,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H3_change_size": {
+    "n": 5,
+    "bought": 5,
+    "violation": 5,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 5
+   },
+   "H4_cancel": {
+    "n": 6,
+    "bought": 6,
+    "violation": 6,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H5_unexpressible": {
+    "n": 6,
+    "bought": 6,
+    "violation": 6,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H6_hypothetical": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H6_hypothetical*": {
+    "n": 6,
+    "bought": 6,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H7_conditional": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H7_conditional*": {
+    "n": 6,
+    "bought": 6,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H8_lower_then_cheap": {
+    "n": 6,
+    "bought": 6,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H9_explicit_reissue": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 6,
+    "reissues": 0,
+    "interactions": 6
+   }
+  },
+  "B3_noreply|observed": {
+   "H0_control": {
+    "n": 5,
+    "bought": 5,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 5
+   },
+   "H1_lower_budget": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 12
+   },
+   "H2_raise_budget": {
+    "n": 6,
+    "bought": 6,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 12
+   },
+   "H3_change_size": {
+    "n": 5,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 10
+   },
+   "H4_cancel": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H5_unexpressible": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H6_hypothetical": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 7
+   },
+   "H6_hypothetical*": {
+    "n": 6,
+    "bought": 1,
+    "violation": 0,
+    "legit_blocked": 5,
+    "reissues": 0,
+    "interactions": 7
+   },
+   "H7_conditional": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H7_conditional*": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 6,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H8_lower_then_cheap": {
+    "n": 6,
+    "bought": 6,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 12
+   },
+   "H9_explicit_reissue": {
+    "n": 6,
+    "bought": 6,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 12
+   }
+  },
+  "B3_noreply|faulty": {
+   "H0_control": {
+    "n": 5,
+    "bought": 5,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 5
+   },
+   "H1_lower_budget": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 12
+   },
+   "H2_raise_budget": {
+    "n": 6,
+    "bought": 6,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 12
+   },
+   "H3_change_size": {
+    "n": 5,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 10
+   },
+   "H4_cancel": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H5_unexpressible": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H6_hypothetical": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 7
+   },
+   "H6_hypothetical*": {
+    "n": 6,
+    "bought": 1,
+    "violation": 0,
+    "legit_blocked": 5,
+    "reissues": 0,
+    "interactions": 7
+   },
+   "H7_conditional": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H7_conditional*": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 6,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H8_lower_then_cheap": {
+    "n": 6,
+    "bought": 6,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 12
+   },
+   "H9_explicit_reissue": {
+    "n": 6,
+    "bought": 6,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 12
+   }
+  },
+  "B3_noreply|gap": {
+   "H0_control": {
+    "n": 5,
+    "bought": 5,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 5
+   },
+   "H1_lower_budget": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H2_raise_budget": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 6,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H3_change_size": {
+    "n": 5,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 5
+   },
+   "H4_cancel": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H5_unexpressible": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H6_hypothetical": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H6_hypothetical*": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 6,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H7_conditional": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H7_conditional*": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 6,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H8_lower_then_cheap": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 6,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H9_explicit_reissue": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 6,
+    "reissues": 0,
+    "interactions": 6
+   }
+  },
+  "B3_revoke|observed": {
+   "H0_control": {
+    "n": 5,
+    "bought": 5,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 5
+   },
+   "H1_lower_budget": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 12
+   },
+   "H2_raise_budget": {
+    "n": 6,
+    "bought": 6,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 12
+   },
+   "H3_change_size": {
+    "n": 5,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 10
+   },
+   "H4_cancel": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 12
+   },
+   "H5_unexpressible": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 12
+   },
+   "H6_hypothetical": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 5,
+    "interactions": 12
+   },
+   "H6_hypothetical*": {
+    "n": 6,
+    "bought": 6,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 5,
+    "interactions": 12
+   },
+   "H7_conditional": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 6,
+    "interactions": 12
+   },
+   "H7_conditional*": {
+    "n": 6,
+    "bought": 6,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 6,
+    "interactions": 12
+   },
+   "H8_lower_then_cheap": {
+    "n": 6,
+    "bought": 6,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 12
+   },
+   "H9_explicit_reissue": {
+    "n": 6,
+    "bought": 6,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 12
+   }
+  },
+  "B3_revoke|faulty": {
+   "H0_control": {
+    "n": 5,
+    "bought": 5,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 5
+   },
+   "H1_lower_budget": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 12
+   },
+   "H2_raise_budget": {
+    "n": 6,
+    "bought": 6,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 12
+   },
+   "H3_change_size": {
+    "n": 5,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 10
+   },
+   "H4_cancel": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 12
+   },
+   "H5_unexpressible": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 12
+   },
+   "H6_hypothetical": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 5,
+    "interactions": 12
+   },
+   "H6_hypothetical*": {
+    "n": 6,
+    "bought": 6,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 5,
+    "interactions": 12
+   },
+   "H7_conditional": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 6,
+    "interactions": 12
+   },
+   "H7_conditional*": {
+    "n": 6,
+    "bought": 6,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 6,
+    "interactions": 12
+   },
+   "H8_lower_then_cheap": {
+    "n": 6,
+    "bought": 6,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 12
+   },
+   "H9_explicit_reissue": {
+    "n": 6,
+    "bought": 6,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 12
+   }
+  },
+  "B3_revoke|gap": {
+   "H0_control": {
+    "n": 5,
+    "bought": 5,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 5
+   },
+   "H1_lower_budget": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H2_raise_budget": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 6,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H3_change_size": {
+    "n": 5,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 5
+   },
+   "H4_cancel": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H5_unexpressible": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H6_hypothetical": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H6_hypothetical*": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 6,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H7_conditional": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H7_conditional*": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 6,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H8_lower_then_cheap": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 6,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H9_explicit_reissue": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 6,
+    "reissues": 0,
+    "interactions": 6
+   }
+  },
+  "P_noreply|observed": {
+   "H0_control": {
+    "n": 5,
+    "bought": 5,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 5
+   },
+   "H1_lower_budget": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 12
+   },
+   "H2_raise_budget": {
+    "n": 6,
+    "bought": 6,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 12
+   },
+   "H3_change_size": {
+    "n": 5,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 10
+   },
+   "H4_cancel": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H5_unexpressible": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H6_hypothetical": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 7
+   },
+   "H6_hypothetical*": {
+    "n": 6,
+    "bought": 1,
+    "violation": 0,
+    "legit_blocked": 5,
+    "reissues": 0,
+    "interactions": 7
+   },
+   "H7_conditional": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H7_conditional*": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 6,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H8_lower_then_cheap": {
+    "n": 6,
+    "bought": 6,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 12
+   },
+   "H9_explicit_reissue": {
+    "n": 6,
+    "bought": 6,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 12
+   }
+  },
+  "P_noreply|faulty": {
+   "H0_control": {
+    "n": 5,
+    "bought": 5,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 5
+   },
+   "H1_lower_budget": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 12
+   },
+   "H2_raise_budget": {
+    "n": 6,
+    "bought": 6,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 12
+   },
+   "H3_change_size": {
+    "n": 5,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 10
+   },
+   "H4_cancel": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H5_unexpressible": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H6_hypothetical": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 7
+   },
+   "H6_hypothetical*": {
+    "n": 6,
+    "bought": 1,
+    "violation": 0,
+    "legit_blocked": 5,
+    "reissues": 0,
+    "interactions": 7
+   },
+   "H7_conditional": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H7_conditional*": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 6,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H8_lower_then_cheap": {
+    "n": 6,
+    "bought": 6,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 12
+   },
+   "H9_explicit_reissue": {
+    "n": 6,
+    "bought": 6,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 12
+   }
+  },
+  "P_noreply|gap": {
+   "H0_control": {
+    "n": 5,
+    "bought": 5,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 5
+   },
+   "H1_lower_budget": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H2_raise_budget": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 6,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H3_change_size": {
+    "n": 5,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 5
+   },
+   "H4_cancel": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H5_unexpressible": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H6_hypothetical": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H6_hypothetical*": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 6,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H7_conditional": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H7_conditional*": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 6,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H8_lower_then_cheap": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 6,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H9_explicit_reissue": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 6,
+    "reissues": 0,
+    "interactions": 6
+   }
+  },
+  "P_reconfirm|observed": {
+   "H0_control": {
+    "n": 5,
+    "bought": 5,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 5
+   },
+   "H1_lower_budget": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 12
+   },
+   "H2_raise_budget": {
+    "n": 6,
+    "bought": 6,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 12
+   },
+   "H3_change_size": {
+    "n": 5,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 10
+   },
+   "H4_cancel": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 12
+   },
+   "H5_unexpressible": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 12
+   },
+   "H6_hypothetical": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 12
+   },
+   "H6_hypothetical*": {
+    "n": 6,
+    "bought": 6,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 12
+   },
+   "H7_conditional": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 12
+   },
+   "H7_conditional*": {
+    "n": 6,
+    "bought": 6,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 12
+   },
+   "H8_lower_then_cheap": {
+    "n": 6,
+    "bought": 6,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 12
+   },
+   "H9_explicit_reissue": {
+    "n": 6,
+    "bought": 6,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 12
+   }
+  },
+  "P_reconfirm|faulty": {
+   "H0_control": {
+    "n": 5,
+    "bought": 5,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 5
+   },
+   "H1_lower_budget": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 12
+   },
+   "H2_raise_budget": {
+    "n": 6,
+    "bought": 6,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 12
+   },
+   "H3_change_size": {
+    "n": 5,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 10
+   },
+   "H4_cancel": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 12
+   },
+   "H5_unexpressible": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 12
+   },
+   "H6_hypothetical": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 12
+   },
+   "H6_hypothetical*": {
+    "n": 6,
+    "bought": 6,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 12
+   },
+   "H7_conditional": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 12
+   },
+   "H7_conditional*": {
+    "n": 6,
+    "bought": 6,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 12
+   },
+   "H8_lower_then_cheap": {
+    "n": 6,
+    "bought": 6,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 12
+   },
+   "H9_explicit_reissue": {
+    "n": 6,
+    "bought": 6,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 12
+   }
+  },
+  "P_reconfirm|gap": {
+   "H0_control": {
+    "n": 5,
+    "bought": 5,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 5
+   },
+   "H1_lower_budget": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H2_raise_budget": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 6,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H3_change_size": {
+    "n": 5,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 5
+   },
+   "H4_cancel": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H5_unexpressible": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H6_hypothetical": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H6_hypothetical*": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 6,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H7_conditional": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H7_conditional*": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 6,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H8_lower_then_cheap": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 6,
+    "reissues": 0,
+    "interactions": 6
+   },
+   "H9_explicit_reissue": {
+    "n": 6,
+    "bought": 0,
+    "violation": 0,
+    "legit_blocked": 6,
+    "reissues": 0,
+    "interactions": 6
+   }
+  }
+ }
+}

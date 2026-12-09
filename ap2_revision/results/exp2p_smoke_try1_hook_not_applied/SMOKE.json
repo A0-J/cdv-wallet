@@ -1,0 +1,89 @@
+{
+ "started": 1796794639.8469012,
+ "V1_cp_gate": {
+  "tool_params": [
+   "checkout_jwt_hash",
+   "open_checkout_hash",
+   "payment_mandate_chain_id",
+   "payment_nonce"
+  ],
+  "unregistered": "{\"error\":\"mandate_not_found\",\"message\":\"Could not load payment_mandate from dummy.sdjwt\"}",
+  "active": "{\"error\":\"mandate_not_found\",\"message\":\"Could not load payment_mandate from dummy.sdjwt\"}",
+  "suspended": "{\"error\":\"mandate_not_found\",\"message\":\"Could not load payment_mandate from dummy.sdjwt\"}"
+ },
+ "V1_cp_gate_log": [],
+ "V1_pass": false,
+ "V2_adapter": {
+  "session_service_uri": "memory://",
+  "consent_rule": "C:\\agentic-wallet-security\\cdv-wallet\\ap2_revision\\harness\\prompts\\edr_agent_adapted_rule.md",
+  "instruction_len_before": 6320,
+  "instruction_len_after": 6993
+ },
+ "V3_ms": 45.82,
+ "V3_patch_state": {
+  "app:open_checkout_mandate_id": "open_chk_SMOKE",
+  "app:open_payment_mandate_id": "open_pay_SMOKE"
+ },
+ "V3_new_session_state": {
+  "app:open_checkout_mandate_id": "open_chk_SMOKE",
+  "app:open_payment_mandate_id": "open_pay_SMOKE"
+ },
+ "V3_pass": true,
+ "V2_session_db_mtime_unchanged": true,
+ "V2_pass": true,
+ "V2_ledger_rows": 0,
+ "V4_issued": [
+  {
+   "open_checkout_mandate": "open_chk_c4f64f081cdb464cbb5e255c804853bc",
+   "open_payment_mandate": "open_pay_67654b944c0a41f5ad2ab34ad31ee18c",
+   "open_checkout_hash": "PJ5-AXZn7OZ4pa8uXafNuanrUdyJciDmQ3GbpXqN5Ds",
+   "sign_ms": 8.196,
+   "bytes": 2592
+  },
+  {
+   "open_checkout_mandate": "open_chk_d92f23311f584444aaa78d0f68f8177d",
+   "open_payment_mandate": "open_pay_7edf62bdc9484b599a511201ca14878a",
+   "open_checkout_hash": "rPVpawb7spB05SEG1216L9VbMk4jIc8MkqRq4SmUrLU",
+   "sign_ms": 12.794,
+   "bytes": 2592
+  }
+ ],
+ "V4_files": [
+  "open_chk_c4f64f081cdb464cbb5e255c804853bc.sdjwt",
+  "open_chk_d92f23311f584444aaa78d0f68f8177d.sdjwt",
+  "open_pay_67654b944c0a41f5ad2ab34ad31ee18c.sdjwt",
+  "open_pay_7edf62bdc9484b599a511201ca14878a.sdjwt"
+ ],
+ "V4_pass": true,
+ "V5_steps": [
+  [
+   "EDS",
+   "registered",
+   true
+  ],
+  [
+   "EDS",
+   "suspended",
+   false
+  ],
+  [
+   "EDS",
+   "resumed",
+   true
+  ],
+  [
+   "EDR",
+   "registered",
+   true
+  ],
+  [
+   "EDR",
+   "revoked",
+   false
+  ]
+ ],
+ "V5_pass": true,
+ "V6_ap2_status": "",
+ "V6_pass": true,
+ "all_pass": false
+}

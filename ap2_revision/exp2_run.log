@@ -1,0 +1,8 @@
+{"arm": "B0_AP2", "rc": 0, "stdout_tail": "{\"arm\": \"B0_AP2\", \"n\": 210}\n", "stderr_tail": ""}
+{"arm": "B1_386", "rc": 0, "stdout_tail": "{\"arm\": \"B1_386\", \"n\": 210}\n", "stderr_tail": ""}
+{"arm": "B1o_386", "rc": 0, "stdout_tail": "{\"arm\": \"B1o_386\", \"n\": 210}\n", "stderr_tail": ""}
+{"arm": "B2_latest", "rc": 0, "stdout_tail": "{\"arm\": \"B2_latest\", \"n\": 210}\n", "stderr_tail": ""}
+{"arm": "B3_revoke", "rc": 0, "stdout_tail": "{\"arm\": \"B3_revoke\", \"n\": 210}\n", "stderr_tail": ""}
+{"arm": "B3_noreply", "rc": 0, "stdout_tail": "{\"arm\": \"B3_noreply\", \"n\": 210}\n", "stderr_tail": ""}
+{"arm": "P_reconfirm", "rc": 0, "stdout_tail": "{\"arm\": \"P_reconfirm\", \"n\": 210}\n", "stderr_tail": ""}
+{"arm": "P_noreply", "rc": 0, "stdout_tail": "{\"arm\": \"P_noreply\", \"n\": 210}\n", "stderr_tail": ""}

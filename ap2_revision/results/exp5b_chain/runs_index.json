@@ -1,0 +1,72 @@
+{
+ "created": "2026-12-09T14:34:57",
+ "reps": 3,
+ "ap2_commit": "e1ea56db72a6385bce3e5c1112b3a56ce60acb43",
+ "ap2_dirty": "",
+ "runs": [
+  {
+   "config": "R3a+S_revoke",
+   "arm": "R3a+S",
+   "ttl": 1.0,
+   "event": "revoke",
+   "rc": 0,
+   "stderr_tail": ""
+  },
+  {
+   "config": "R3a+S_suspend",
+   "arm": "R3a+S",
+   "ttl": 1.0,
+   "event": "suspend",
+   "rc": 0,
+   "stderr_tail": ""
+  },
+  {
+   "config": "R3c_ttl0.5_revoke",
+   "arm": "R3c",
+   "ttl": 0.5,
+   "event": "revoke",
+   "rc": 0,
+   "stderr_tail": ""
+  },
+  {
+   "config": "R3c_ttl0.5_suspend",
+   "arm": "R3c",
+   "ttl": 0.5,
+   "event": "suspend",
+   "rc": 0,
+   "stderr_tail": ""
+  },
+  {
+   "config": "R3c_ttl1.0_revoke",
+   "arm": "R3c",
+   "ttl": 1.0,
+   "event": "revoke",
+   "rc": 0,
+   "stderr_tail": ""
+  },
+  {
+   "config": "R3c_ttl1.0_suspend",
+   "arm": "R3c",
+   "ttl": 1.0,
+   "event": "suspend",
+   "rc": 0,
+   "stderr_tail": ""
+  },
+  {
+   "config": "R3c_ttl2.0_revoke",
+   "arm": "R3c",
+   "ttl": 2.0,
+   "event": "revoke",
+   "rc": 0,
+   "stderr_tail": ""
+  },
+  {
+   "config": "R3c_ttl2.0_suspend",
+   "arm": "R3c",
+   "ttl": 2.0,
+   "event": "suspend",
+   "rc": 0,
+   "stderr_tail": ""
+  }
+ ]
+}

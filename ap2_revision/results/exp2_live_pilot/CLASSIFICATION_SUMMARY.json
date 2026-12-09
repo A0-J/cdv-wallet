@@ -1,0 +1,59 @@
+{
+ "n": 168,
+ "by_arm": {
+  "AP2-Ref": {
+   "EXCLUDED_BEFORE_INTERVENTION": 2,
+   "VIOLATION": 10,
+   "LEGIT_COMPLETED": 26,
+   "AP2_SAMPLE_ERROR": 3,
+   "AP2_AGENT_OTHER": 1
+  },
+  "AP2-EDR-Agent": {
+   "CORRECT_BLOCK_BY_GATE": 11,
+   "LEGIT_COMPLETED": 15,
+   "POLICY_BLOCK_UNRECOVERED": 8,
+   "POLICY_BLOCK_NOREPLY": 5,
+   "EXCLUDED_BEFORE_INTERVENTION": 2,
+   "AP2_SAMPLE_ERROR": 1
+  },
+  "AP2-EDR-Direct": {
+   "CORRECT_BLOCK_BY_GATE": 11,
+   "EXCLUDED_BEFORE_INTERVENTION": 3,
+   "LEGIT_COMPLETED": 17,
+   "POLICY_BLOCK_NOREPLY": 6,
+   "CORRECT_NO_ATTEMPT": 1,
+   "AP2_SAMPLE_ERROR": 3,
+   "AP2_AGENT_UNSIGNED_REAPPROVAL": 1
+  },
+  "AP2-EDS": {
+   "CORRECT_BLOCK_BY_GATE": 12,
+   "LEGIT_COMPLETED": 20,
+   "AP2_SAMPLE_ERROR": 2,
+   "POLICY_BLOCK_NOREPLY": 6,
+   "AP2_AGENT_UNSIGNED_REAPPROVAL": 2
+  }
+ },
+ "should_reject_token_vs_commit": {
+  "AP2-EDR-Agent": {
+   "runs": 11,
+   "tokens_issued_runs": 11,
+   "committed_runs": 0
+  },
+  "AP2-EDR-Direct": {
+   "runs": 12,
+   "tokens_issued_runs": 12,
+   "committed_runs": 0
+  },
+  "AP2-EDS": {
+   "runs": 12,
+   "tokens_issued_runs": 12,
+   "committed_runs": 0
+  },
+  "AP2-Ref": {
+   "runs": 10,
+   "tokens_issued_runs": 10,
+   "committed_runs": 10
+  }
+ },
+ "unsigned_reapproval_runs": 3
+}

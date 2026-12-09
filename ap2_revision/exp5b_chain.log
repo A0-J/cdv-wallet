@@ -1,0 +1,8 @@
+{"config": "R3a+S_revoke", "arm": "R3a+S", "ttl": 1.0, "event": "revoke", "rc": 0, "stderr_tail": ""}
+{"config": "R3a+S_suspend", "arm": "R3a+S", "ttl": 1.0, "event": "suspend", "rc": 0, "stderr_tail": ""}
+{"config": "R3c_ttl0.5_revoke", "arm": "R3c", "ttl": 0.5, "event": "revoke", "rc": 0, "stderr_tail": ""}
+{"config": "R3c_ttl0.5_suspend", "arm": "R3c", "ttl": 0.5, "event": "suspend", "rc": 0, "stderr_tail": ""}
+{"config": "R3c_ttl1.0_revoke", "arm": "R3c", "ttl": 1.0, "event": "revoke", "rc": 0, "stderr_tail": ""}
+{"config": "R3c_ttl1.0_suspend", "arm": "R3c", "ttl": 1.0, "event": "suspend", "rc": 0, "stderr_tail": ""}
+{"config": "R3c_ttl2.0_revoke", "arm": "R3c", "ttl": 2.0, "event": "revoke", "rc": 0, "stderr_tail": ""}
+{"config": "R3c_ttl2.0_suspend", "arm": "R3c", "ttl": 2.0, "event": "suspend", "rc": 0, "stderr_tail": ""}

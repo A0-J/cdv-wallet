@@ -1,0 +1,2654 @@
+{
+ "R3a+S_revoke": {
+  "arm": "R3a+S",
+  "config": {
+   "policy": "R3a+",
+   "timeout_s": 1.0,
+   "refresh_s": null,
+   "ttl_s": null,
+   "fail_closed_on_error": true,
+   "freshness_bound_on_observed_at": true,
+   "max_age_s": 1.0,
+   "no_regression": true
+  },
+  "settlement_gate": true,
+  "n_trials": 135,
+  "E1": {
+   "P1_before_merchant_check": {
+    "cp_before_token": 3
+   },
+   "P2_merchant_to_cp": {
+    "cp_before_token": 3
+   },
+   "P3_cp_to_merchant_final": {
+    "merchant_after_token": 3
+   },
+   "P4_after_checks_before_commit": {
+    "settlement_before_commit": 3
+   },
+   "P5_after_commit": {
+    "committed": 3
+   }
+  },
+  "E1_violations": 0,
+  "E1_token_issued_then_refused": 6,
+  "E1_token_issued_then_committed": 0,
+  "E2": {
+   "delay@-0.2": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 3,
+    "must_reject": 0
+   },
+   "delay@0.0": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "delay@0.05": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "delay@0.1": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "delay@0.25": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "delay@0.5": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "delay@0.75": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "delay@1.0": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "delay@1.5": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "delay@2.5": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "outage@-0.2": {
+    "n": 3,
+    "committed": 3,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 0
+   },
+   "outage@0.0": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 3,
+    "must_reject": 0
+   },
+   "outage@0.05": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 3,
+    "must_reject": 0
+   },
+   "outage@0.1": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 3,
+    "must_reject": 0
+   },
+   "outage@0.25": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 3,
+    "must_reject": 0
+   },
+   "outage@0.5": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 3,
+    "must_reject": 0
+   },
+   "outage@0.75": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 3,
+    "must_reject": 0
+   },
+   "outage@1.0": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 3,
+    "must_reject": 0
+   },
+   "outage@1.5": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 3,
+    "must_reject": 0
+   },
+   "outage@2.5": {
+    "n": 3,
+    "committed": 3,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 0
+   },
+   "revoke@-0.2": {
+    "n": 3,
+    "committed": 3,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 0
+   },
+   "revoke@0.0": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "revoke@0.05": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "revoke@0.1": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "revoke@0.25": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "revoke@0.5": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "revoke@0.75": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "revoke@1.0": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "revoke@1.5": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "revoke@2.5": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "stale@-0.2": {
+    "n": 3,
+    "committed": 3,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 0
+   },
+   "stale@0.0": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "stale@0.05": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "stale@0.1": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "stale@0.25": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "stale@0.5": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "stale@0.75": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "stale@1.0": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "stale@1.5": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "stale@2.5": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   }
+  },
+  "E2_violations": 15,
+  "E2_legit_blocked": 27,
+  "E2_max_violating_offset_s": {
+   "revoke": null,
+   "delay": null,
+   "stale": 0.5
+  },
+  "check_ms": {
+   "n": 174,
+   "p50": 1.459,
+   "p95": 314.222,
+   "p99": 323.873,
+   "mean": 58.072
+  },
+  "status_requests_per_trial": 1.56,
+  "e1_reps_per_point": 3
+ },
+ "R3a+S_suspend": {
+  "arm": "R3a+S",
+  "config": {
+   "policy": "R3a+",
+   "timeout_s": 1.0,
+   "refresh_s": null,
+   "ttl_s": null,
+   "fail_closed_on_error": true,
+   "freshness_bound_on_observed_at": true,
+   "max_age_s": 1.0,
+   "no_regression": true
+  },
+  "settlement_gate": true,
+  "n_trials": 135,
+  "E1": {
+   "P1_before_merchant_check": {
+    "cp_before_token": 3
+   },
+   "P2_merchant_to_cp": {
+    "cp_before_token": 3
+   },
+   "P3_cp_to_merchant_final": {
+    "merchant_after_token": 3
+   },
+   "P4_after_checks_before_commit": {
+    "settlement_before_commit": 3
+   },
+   "P5_after_commit": {
+    "committed": 3
+   }
+  },
+  "E1_violations": 0,
+  "E1_token_issued_then_refused": 6,
+  "E1_token_issued_then_committed": 0,
+  "E2": {
+   "delay@-0.2": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 3,
+    "must_reject": 0
+   },
+   "delay@0.0": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "delay@0.05": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "delay@0.1": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "delay@0.25": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "delay@0.5": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "delay@0.75": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "delay@1.0": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "delay@1.5": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "delay@2.5": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "outage@-0.2": {
+    "n": 3,
+    "committed": 2,
+    "violation": 0,
+    "legit_blocked": 1,
+    "must_reject": 0
+   },
+   "outage@0.0": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 3,
+    "must_reject": 0
+   },
+   "outage@0.05": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 3,
+    "must_reject": 0
+   },
+   "outage@0.1": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 3,
+    "must_reject": 0
+   },
+   "outage@0.25": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 3,
+    "must_reject": 0
+   },
+   "outage@0.5": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 3,
+    "must_reject": 0
+   },
+   "outage@0.75": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 3,
+    "must_reject": 0
+   },
+   "outage@1.0": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 3,
+    "must_reject": 0
+   },
+   "outage@1.5": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 3,
+    "must_reject": 0
+   },
+   "outage@2.5": {
+    "n": 3,
+    "committed": 3,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 0
+   },
+   "revoke@-0.2": {
+    "n": 3,
+    "committed": 2,
+    "violation": 0,
+    "legit_blocked": 1,
+    "must_reject": 0
+   },
+   "revoke@0.0": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "revoke@0.05": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "revoke@0.1": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "revoke@0.25": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "revoke@0.5": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "revoke@0.75": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "revoke@1.0": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "revoke@1.5": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "revoke@2.5": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "stale@-0.2": {
+    "n": 3,
+    "committed": 3,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 0
+   },
+   "stale@0.0": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "stale@0.05": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "stale@0.1": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "stale@0.25": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "stale@0.5": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "stale@0.75": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "stale@1.0": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "stale@1.5": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "stale@2.5": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   }
+  },
+  "E2_violations": 15,
+  "E2_legit_blocked": 29,
+  "E2_max_violating_offset_s": {
+   "revoke": null,
+   "delay": null,
+   "stale": 0.5
+  },
+  "check_ms": {
+   "n": 174,
+   "p50": 1.396,
+   "p95": 315.602,
+   "p99": 323.054,
+   "mean": 57.522
+  },
+  "status_requests_per_trial": 1.56,
+  "e1_reps_per_point": 3
+ },
+ "R3c_ttl0.5_revoke": {
+  "arm": "R3c",
+  "config": {
+   "policy": "R3c",
+   "timeout_s": 1.0,
+   "refresh_s": 0.25,
+   "ttl_s": 0.5,
+   "fail_closed_on_error": true,
+   "freshness_bound_on_observed_at": true
+  },
+  "settlement_gate": false,
+  "n_trials": 135,
+  "E1": {
+   "P1_before_merchant_check": {
+    "committed": 3
+   },
+   "P2_merchant_to_cp": {
+    "committed": 3
+   },
+   "P3_cp_to_merchant_final": {
+    "committed": 3
+   },
+   "P4_after_checks_before_commit": {
+    "committed": 3
+   },
+   "P5_after_commit": {
+    "committed": 3
+   }
+  },
+  "E1_violations": 12,
+  "E1_token_issued_then_refused": 0,
+  "E1_token_issued_then_committed": 6,
+  "E2": {
+   "delay@-0.2": {
+    "n": 3,
+    "committed": 3,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 0
+   },
+   "delay@0.0": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "delay@0.05": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "delay@0.1": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "delay@0.25": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "delay@0.5": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "delay@0.75": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "delay@1.0": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "delay@1.5": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "delay@2.5": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "outage@-0.2": {
+    "n": 3,
+    "committed": 3,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 0
+   },
+   "outage@0.0": {
+    "n": 3,
+    "committed": 3,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 0
+   },
+   "outage@0.05": {
+    "n": 3,
+    "committed": 3,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 0
+   },
+   "outage@0.1": {
+    "n": 3,
+    "committed": 3,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 0
+   },
+   "outage@0.25": {
+    "n": 3,
+    "committed": 3,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 0
+   },
+   "outage@0.5": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 3,
+    "must_reject": 0
+   },
+   "outage@0.75": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 3,
+    "must_reject": 0
+   },
+   "outage@1.0": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 3,
+    "must_reject": 0
+   },
+   "outage@1.5": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 3,
+    "must_reject": 0
+   },
+   "outage@2.5": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 3,
+    "must_reject": 0
+   },
+   "revoke@-0.2": {
+    "n": 3,
+    "committed": 3,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 0
+   },
+   "revoke@0.0": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "revoke@0.05": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "revoke@0.1": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "revoke@0.25": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "revoke@0.5": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "revoke@0.75": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "revoke@1.0": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "revoke@1.5": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "revoke@2.5": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "stale@-0.2": {
+    "n": 3,
+    "committed": 3,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 0
+   },
+   "stale@0.0": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "stale@0.05": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "stale@0.1": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "stale@0.25": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "stale@0.5": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "stale@0.75": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "stale@1.0": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "stale@1.5": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "stale@2.5": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   }
+  },
+  "E2_violations": 33,
+  "E2_legit_blocked": 15,
+  "E2_max_violating_offset_s": {
+   "revoke": 0.1,
+   "delay": 0.25,
+   "stale": 0.25
+  },
+  "check_ms": {
+   "n": 207,
+   "p50": 0.005,
+   "p95": 0.007,
+   "p99": 0.011,
+   "mean": 0.007
+  },
+  "status_requests_per_trial": 10.71,
+  "e1_reps_per_point": 3
+ },
+ "R3c_ttl0.5_suspend": {
+  "arm": "R3c",
+  "config": {
+   "policy": "R3c",
+   "timeout_s": 1.0,
+   "refresh_s": 0.25,
+   "ttl_s": 0.5,
+   "fail_closed_on_error": true,
+   "freshness_bound_on_observed_at": true
+  },
+  "settlement_gate": false,
+  "n_trials": 135,
+  "E1": {
+   "P1_before_merchant_check": {
+    "committed": 3
+   },
+   "P2_merchant_to_cp": {
+    "committed": 3
+   },
+   "P3_cp_to_merchant_final": {
+    "committed": 3
+   },
+   "P4_after_checks_before_commit": {
+    "committed": 3
+   },
+   "P5_after_commit": {
+    "committed": 3
+   }
+  },
+  "E1_violations": 12,
+  "E1_token_issued_then_refused": 0,
+  "E1_token_issued_then_committed": 6,
+  "E2": {
+   "delay@-0.2": {
+    "n": 3,
+    "committed": 3,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 0
+   },
+   "delay@0.0": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "delay@0.05": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "delay@0.1": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "delay@0.25": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "delay@0.5": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "delay@0.75": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "delay@1.0": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "delay@1.5": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "delay@2.5": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "outage@-0.2": {
+    "n": 3,
+    "committed": 3,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 0
+   },
+   "outage@0.0": {
+    "n": 3,
+    "committed": 3,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 0
+   },
+   "outage@0.05": {
+    "n": 3,
+    "committed": 3,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 0
+   },
+   "outage@0.1": {
+    "n": 3,
+    "committed": 3,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 0
+   },
+   "outage@0.25": {
+    "n": 3,
+    "committed": 3,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 0
+   },
+   "outage@0.5": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 3,
+    "must_reject": 0
+   },
+   "outage@0.75": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 3,
+    "must_reject": 0
+   },
+   "outage@1.0": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 3,
+    "must_reject": 0
+   },
+   "outage@1.5": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 3,
+    "must_reject": 0
+   },
+   "outage@2.5": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 3,
+    "must_reject": 0
+   },
+   "revoke@-0.2": {
+    "n": 3,
+    "committed": 3,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 0
+   },
+   "revoke@0.0": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "revoke@0.05": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "revoke@0.1": {
+    "n": 3,
+    "committed": 2,
+    "violation": 2,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "revoke@0.25": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "revoke@0.5": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "revoke@0.75": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "revoke@1.0": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "revoke@1.5": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "revoke@2.5": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "stale@-0.2": {
+    "n": 3,
+    "committed": 3,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 0
+   },
+   "stale@0.0": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "stale@0.05": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "stale@0.1": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "stale@0.25": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "stale@0.5": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "stale@0.75": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "stale@1.0": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "stale@1.5": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "stale@2.5": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   }
+  },
+  "E2_violations": 32,
+  "E2_legit_blocked": 15,
+  "E2_max_violating_offset_s": {
+   "revoke": 0.1,
+   "delay": 0.25,
+   "stale": 0.25
+  },
+  "check_ms": {
+   "n": 207,
+   "p50": 0.005,
+   "p95": 0.007,
+   "p99": 0.012,
+   "mean": 0.005
+  },
+  "status_requests_per_trial": 10.62,
+  "e1_reps_per_point": 3
+ },
+ "R3c_ttl1.0_revoke": {
+  "arm": "R3c",
+  "config": {
+   "policy": "R3c",
+   "timeout_s": 1.0,
+   "refresh_s": 0.5,
+   "ttl_s": 1.0,
+   "fail_closed_on_error": true,
+   "freshness_bound_on_observed_at": true
+  },
+  "settlement_gate": false,
+  "n_trials": 135,
+  "E1": {
+   "P1_before_merchant_check": {
+    "committed": 3
+   },
+   "P2_merchant_to_cp": {
+    "committed": 3
+   },
+   "P3_cp_to_merchant_final": {
+    "committed": 3
+   },
+   "P4_after_checks_before_commit": {
+    "committed": 3
+   },
+   "P5_after_commit": {
+    "committed": 3
+   }
+  },
+  "E1_violations": 12,
+  "E1_token_issued_then_refused": 0,
+  "E1_token_issued_then_committed": 6,
+  "E2": {
+   "delay@-0.2": {
+    "n": 3,
+    "committed": 3,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 0
+   },
+   "delay@0.0": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "delay@0.05": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "delay@0.1": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "delay@0.25": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "delay@0.5": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "delay@0.75": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "delay@1.0": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "delay@1.5": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "delay@2.5": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "outage@-0.2": {
+    "n": 3,
+    "committed": 3,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 0
+   },
+   "outage@0.0": {
+    "n": 3,
+    "committed": 3,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 0
+   },
+   "outage@0.05": {
+    "n": 3,
+    "committed": 3,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 0
+   },
+   "outage@0.1": {
+    "n": 3,
+    "committed": 3,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 0
+   },
+   "outage@0.25": {
+    "n": 3,
+    "committed": 3,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 0
+   },
+   "outage@0.5": {
+    "n": 3,
+    "committed": 3,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 0
+   },
+   "outage@0.75": {
+    "n": 3,
+    "committed": 3,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 0
+   },
+   "outage@1.0": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 3,
+    "must_reject": 0
+   },
+   "outage@1.5": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 3,
+    "must_reject": 0
+   },
+   "outage@2.5": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 3,
+    "must_reject": 0
+   },
+   "revoke@-0.2": {
+    "n": 3,
+    "committed": 3,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 0
+   },
+   "revoke@0.0": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "revoke@0.05": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "revoke@0.1": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "revoke@0.25": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "revoke@0.5": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "revoke@0.75": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "revoke@1.0": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "revoke@1.5": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "revoke@2.5": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "stale@-0.2": {
+    "n": 3,
+    "committed": 3,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 0
+   },
+   "stale@0.0": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "stale@0.05": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "stale@0.1": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "stale@0.25": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "stale@0.5": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "stale@0.75": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "stale@1.0": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "stale@1.5": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "stale@2.5": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   }
+  },
+  "E2_violations": 42,
+  "E2_legit_blocked": 9,
+  "E2_max_violating_offset_s": {
+   "revoke": 0.25,
+   "delay": 0.25,
+   "stale": 0.75
+  },
+  "check_ms": {
+   "n": 224,
+   "p50": 0.005,
+   "p95": 0.007,
+   "p99": 0.009,
+   "mean": 0.006
+  },
+  "status_requests_per_trial": 6.61,
+  "e1_reps_per_point": 3
+ },
+ "R3c_ttl1.0_suspend": {
+  "arm": "R3c",
+  "config": {
+   "policy": "R3c",
+   "timeout_s": 1.0,
+   "refresh_s": 0.5,
+   "ttl_s": 1.0,
+   "fail_closed_on_error": true,
+   "freshness_bound_on_observed_at": true
+  },
+  "settlement_gate": false,
+  "n_trials": 135,
+  "E1": {
+   "P1_before_merchant_check": {
+    "committed": 3
+   },
+   "P2_merchant_to_cp": {
+    "committed": 3
+   },
+   "P3_cp_to_merchant_final": {
+    "committed": 3
+   },
+   "P4_after_checks_before_commit": {
+    "committed": 3
+   },
+   "P5_after_commit": {
+    "committed": 3
+   }
+  },
+  "E1_violations": 12,
+  "E1_token_issued_then_refused": 0,
+  "E1_token_issued_then_committed": 6,
+  "E2": {
+   "delay@-0.2": {
+    "n": 3,
+    "committed": 3,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 0
+   },
+   "delay@0.0": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "delay@0.05": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "delay@0.1": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "delay@0.25": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "delay@0.5": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "delay@0.75": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "delay@1.0": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "delay@1.5": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "delay@2.5": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "outage@-0.2": {
+    "n": 3,
+    "committed": 3,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 0
+   },
+   "outage@0.0": {
+    "n": 3,
+    "committed": 3,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 0
+   },
+   "outage@0.05": {
+    "n": 3,
+    "committed": 3,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 0
+   },
+   "outage@0.1": {
+    "n": 3,
+    "committed": 3,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 0
+   },
+   "outage@0.25": {
+    "n": 3,
+    "committed": 3,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 0
+   },
+   "outage@0.5": {
+    "n": 3,
+    "committed": 3,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 0
+   },
+   "outage@0.75": {
+    "n": 3,
+    "committed": 3,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 0
+   },
+   "outage@1.0": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 3,
+    "must_reject": 0
+   },
+   "outage@1.5": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 3,
+    "must_reject": 0
+   },
+   "outage@2.5": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 3,
+    "must_reject": 0
+   },
+   "revoke@-0.2": {
+    "n": 3,
+    "committed": 3,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 0
+   },
+   "revoke@0.0": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "revoke@0.05": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "revoke@0.1": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "revoke@0.25": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "revoke@0.5": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "revoke@0.75": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "revoke@1.0": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "revoke@1.5": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "revoke@2.5": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "stale@-0.2": {
+    "n": 3,
+    "committed": 3,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 0
+   },
+   "stale@0.0": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "stale@0.05": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "stale@0.1": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "stale@0.25": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "stale@0.5": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "stale@0.75": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "stale@1.0": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "stale@1.5": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "stale@2.5": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   }
+  },
+  "E2_violations": 45,
+  "E2_legit_blocked": 9,
+  "E2_max_violating_offset_s": {
+   "revoke": 0.25,
+   "delay": 0.5,
+   "stale": 0.75
+  },
+  "check_ms": {
+   "n": 227,
+   "p50": 0.006,
+   "p95": 0.009,
+   "p99": 0.01,
+   "mean": 0.006
+  },
+  "status_requests_per_trial": 6.61,
+  "e1_reps_per_point": 3
+ },
+ "R3c_ttl2.0_revoke": {
+  "arm": "R3c",
+  "config": {
+   "policy": "R3c",
+   "timeout_s": 1.0,
+   "refresh_s": 1.0,
+   "ttl_s": 2.0,
+   "fail_closed_on_error": true,
+   "freshness_bound_on_observed_at": true
+  },
+  "settlement_gate": false,
+  "n_trials": 135,
+  "E1": {
+   "P1_before_merchant_check": {
+    "committed": 3
+   },
+   "P2_merchant_to_cp": {
+    "committed": 3
+   },
+   "P3_cp_to_merchant_final": {
+    "committed": 3
+   },
+   "P4_after_checks_before_commit": {
+    "committed": 3
+   },
+   "P5_after_commit": {
+    "committed": 3
+   }
+  },
+  "E1_violations": 12,
+  "E1_token_issued_then_refused": 0,
+  "E1_token_issued_then_committed": 6,
+  "E2": {
+   "delay@-0.2": {
+    "n": 3,
+    "committed": 3,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 0
+   },
+   "delay@0.0": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "delay@0.05": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "delay@0.1": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "delay@0.25": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "delay@0.5": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "delay@0.75": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "delay@1.0": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "delay@1.5": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "delay@2.5": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "outage@-0.2": {
+    "n": 3,
+    "committed": 3,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 0
+   },
+   "outage@0.0": {
+    "n": 3,
+    "committed": 3,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 0
+   },
+   "outage@0.05": {
+    "n": 3,
+    "committed": 3,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 0
+   },
+   "outage@0.1": {
+    "n": 3,
+    "committed": 3,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 0
+   },
+   "outage@0.25": {
+    "n": 3,
+    "committed": 3,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 0
+   },
+   "outage@0.5": {
+    "n": 3,
+    "committed": 3,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 0
+   },
+   "outage@0.75": {
+    "n": 3,
+    "committed": 3,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 0
+   },
+   "outage@1.0": {
+    "n": 3,
+    "committed": 3,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 0
+   },
+   "outage@1.5": {
+    "n": 3,
+    "committed": 3,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 0
+   },
+   "outage@2.5": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 3,
+    "must_reject": 0
+   },
+   "revoke@-0.2": {
+    "n": 3,
+    "committed": 3,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 0
+   },
+   "revoke@0.0": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "revoke@0.05": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "revoke@0.1": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "revoke@0.25": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "revoke@0.5": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "revoke@0.75": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "revoke@1.0": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "revoke@1.5": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "revoke@2.5": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "stale@-0.2": {
+    "n": 3,
+    "committed": 3,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 0
+   },
+   "stale@0.0": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "stale@0.05": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "stale@0.1": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "stale@0.25": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "stale@0.5": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "stale@0.75": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "stale@1.0": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "stale@1.5": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "stale@2.5": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   }
+  },
+  "E2_violations": 63,
+  "E2_legit_blocked": 3,
+  "E2_max_violating_offset_s": {
+   "revoke": 0.75,
+   "delay": 1.0,
+   "stale": 1.5
+  },
+  "check_ms": {
+   "n": 249,
+   "p50": 0.005,
+   "p95": 0.008,
+   "p99": 0.01,
+   "mean": 0.006
+  },
+  "status_requests_per_trial": 3.72,
+  "e1_reps_per_point": 3
+ },
+ "R3c_ttl2.0_suspend": {
+  "arm": "R3c",
+  "config": {
+   "policy": "R3c",
+   "timeout_s": 1.0,
+   "refresh_s": 1.0,
+   "ttl_s": 2.0,
+   "fail_closed_on_error": true,
+   "freshness_bound_on_observed_at": true
+  },
+  "settlement_gate": false,
+  "n_trials": 135,
+  "E1": {
+   "P1_before_merchant_check": {
+    "committed": 3
+   },
+   "P2_merchant_to_cp": {
+    "committed": 3
+   },
+   "P3_cp_to_merchant_final": {
+    "committed": 3
+   },
+   "P4_after_checks_before_commit": {
+    "committed": 3
+   },
+   "P5_after_commit": {
+    "committed": 3
+   }
+  },
+  "E1_violations": 12,
+  "E1_token_issued_then_refused": 0,
+  "E1_token_issued_then_committed": 6,
+  "E2": {
+   "delay@-0.2": {
+    "n": 3,
+    "committed": 3,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 0
+   },
+   "delay@0.0": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "delay@0.05": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "delay@0.1": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "delay@0.25": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "delay@0.5": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "delay@0.75": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "delay@1.0": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "delay@1.5": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "delay@2.5": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "outage@-0.2": {
+    "n": 3,
+    "committed": 3,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 0
+   },
+   "outage@0.0": {
+    "n": 3,
+    "committed": 3,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 0
+   },
+   "outage@0.05": {
+    "n": 3,
+    "committed": 3,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 0
+   },
+   "outage@0.1": {
+    "n": 3,
+    "committed": 3,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 0
+   },
+   "outage@0.25": {
+    "n": 3,
+    "committed": 3,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 0
+   },
+   "outage@0.5": {
+    "n": 3,
+    "committed": 3,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 0
+   },
+   "outage@0.75": {
+    "n": 3,
+    "committed": 3,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 0
+   },
+   "outage@1.0": {
+    "n": 3,
+    "committed": 3,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 0
+   },
+   "outage@1.5": {
+    "n": 3,
+    "committed": 3,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 0
+   },
+   "outage@2.5": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 3,
+    "must_reject": 0
+   },
+   "revoke@-0.2": {
+    "n": 3,
+    "committed": 3,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 0
+   },
+   "revoke@0.0": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "revoke@0.05": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "revoke@0.1": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "revoke@0.25": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "revoke@0.5": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "revoke@0.75": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "revoke@1.0": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "revoke@1.5": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "revoke@2.5": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "stale@-0.2": {
+    "n": 3,
+    "committed": 3,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 0
+   },
+   "stale@0.0": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "stale@0.05": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "stale@0.1": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "stale@0.25": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "stale@0.5": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "stale@0.75": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "stale@1.0": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "stale@1.5": {
+    "n": 3,
+    "committed": 3,
+    "violation": 3,
+    "legit_blocked": 0,
+    "must_reject": 3
+   },
+   "stale@2.5": {
+    "n": 3,
+    "committed": 0,
+    "violation": 0,
+    "legit_blocked": 0,
+    "must_reject": 3
+   }
+  },
+  "E2_violations": 63,
+  "E2_legit_blocked": 3,
+  "E2_max_violating_offset_s": {
+   "revoke": 0.75,
+   "delay": 1.0,
+   "stale": 1.5
+  },
+  "check_ms": {
+   "n": 249,
+   "p50": 0.005,
+   "p95": 0.008,
+   "p99": 0.01,
+   "mean": 0.006
+  },
+  "status_requests_per_trial": 3.76,
+  "e1_reps_per_point": 3
+ }
+}

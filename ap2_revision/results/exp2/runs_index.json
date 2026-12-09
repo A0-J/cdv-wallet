@@ -1,0 +1,65 @@
+{
+ "created": "2026-12-08T14:38:25",
+ "arms": [
+  "B0_AP2",
+  "B1_386",
+  "B1o_386",
+  "B2_latest",
+  "B3_revoke",
+  "B3_noreply",
+  "P_reconfirm",
+  "P_noreply"
+ ],
+ "ap2_commit": "e1ea56db72a6385bce3e5c1112b3a56ce60acb43",
+ "ap2_dirty": "",
+ "runs": [
+  {
+   "arm": "B0_AP2",
+   "rc": 0,
+   "stdout_tail": "{\"arm\": \"B0_AP2\", \"n\": 210}\n",
+   "stderr_tail": ""
+  },
+  {
+   "arm": "B1_386",
+   "rc": 0,
+   "stdout_tail": "{\"arm\": \"B1_386\", \"n\": 210}\n",
+   "stderr_tail": ""
+  },
+  {
+   "arm": "B1o_386",
+   "rc": 0,
+   "stdout_tail": "{\"arm\": \"B1o_386\", \"n\": 210}\n",
+   "stderr_tail": ""
+  },
+  {
+   "arm": "B2_latest",
+   "rc": 0,
+   "stdout_tail": "{\"arm\": \"B2_latest\", \"n\": 210}\n",
+   "stderr_tail": ""
+  },
+  {
+   "arm": "B3_revoke",
+   "rc": 0,
+   "stdout_tail": "{\"arm\": \"B3_revoke\", \"n\": 210}\n",
+   "stderr_tail": ""
+  },
+  {
+   "arm": "B3_noreply",
+   "rc": 0,
+   "stdout_tail": "{\"arm\": \"B3_noreply\", \"n\": 210}\n",
+   "stderr_tail": ""
+  },
+  {
+   "arm": "P_reconfirm",
+   "rc": 0,
+   "stdout_tail": "{\"arm\": \"P_reconfirm\", \"n\": 210}\n",
+   "stderr_tail": ""
+  },
+  {
+   "arm": "P_noreply",
+   "rc": 0,
+   "stdout_tail": "{\"arm\": \"P_noreply\", \"n\": 210}\n",
+   "stderr_tail": ""
+  }
+ ]
+}

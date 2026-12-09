@@ -7,3 +7,9 @@ __pycache__/
 # generated evaluation cases and raw model outputs live outside the repo (C:\ct\runs\cdv_wallet)
 runs/
 _out/
+
+# ap2_revision: raw per-run artefacts stay local (size; temp-db holds generated test signing keys)
+ap2_revision/results/**/runs/
+ap2_revision/results/**/temp-db/
+ap2_revision/results/**/logs/
+ap2_revision/results/exp2p_smoke/run/

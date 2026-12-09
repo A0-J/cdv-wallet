@@ -1,0 +1,2 @@
+{"t": 1796710131.8084998, "model": "claude-haiku-5-5", "ms": 1154.0, "input_tokens": 383, "output_tokens": 55, "cost_usd": 6.58e-05, "purpose": "connectivity_check", "route": "anthropic/", "error": null}
+{"t": 1796710136.625049, "model": "gemini-3.5-flash-lite", "ms": 1548.7, "input_tokens": 62, "output_tokens": 22, "cost_usd": 7.36e-05, "purpose": "connectivity_check", "route": "gemini/", "error": null}

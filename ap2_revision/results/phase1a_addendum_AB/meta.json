@@ -1,0 +1,82 @@
+{
+  "created": "2026-12-02T15:02:31",
+  "ap2_root": "C:\\ct\\external\\ap2_upstream\\AP2",
+  "ap2_commit": "e1ea56db72a6385bce3e5c1112b3a56ce60acb43",
+  "ap2_dirty": "",
+  "python": "3.13.3",
+  "reps": 3,
+  "cases": [
+    "P4A_intent_kept",
+    "P4B_intent_lowered"
+  ],
+  "llm_calls": 0,
+  "cost_usd": 0.0,
+  "step_ms": {
+    "credentials_provider:issue_payment_credential": {
+      "n": 6,
+      "median": 14.361,
+      "p95": 15.122,
+      "max": 15.299
+    },
+    "merchant:assemble_cart": {
+      "n": 6,
+      "median": 2.486,
+      "p95": 2.701,
+      "max": 2.723
+    },
+    "merchant:check_product": {
+      "n": 12,
+      "median": 7.139,
+      "p95": 7.981,
+      "max": 8.349
+    },
+    "merchant:complete_checkout": {
+      "n": 6,
+      "median": 638.125,
+      "p95": 654.036,
+      "max": 657.415
+    },
+    "merchant:create_checkout": {
+      "n": 6,
+      "median": 15.089,
+      "p95": 16.409,
+      "max": 16.572
+    },
+    "shopping_agent_tools:assemble_and_sign_mandates": {
+      "n": 6,
+      "median": 7.411,
+      "p95": 7.808,
+      "max": 7.83
+    },
+    "shopping_agent_tools:check_constraints_against_mandate": {
+      "n": 6,
+      "median": 6.444,
+      "p95": 6.774,
+      "max": 6.806
+    },
+    "shopping_agent_tools:create_checkout_presentation": {
+      "n": 6,
+      "median": 2.346,
+      "p95": 2.713,
+      "max": 2.747
+    },
+    "shopping_agent_tools:create_payment_presentation": {
+      "n": 6,
+      "median": 6.758,
+      "p95": 7.148,
+      "max": 7.227
+    },
+    "shopping_agent_tools:verify_checkout_receipt": {
+      "n": 6,
+      "median": 4.883,
+      "p95": 5.857,
+      "max": 5.94
+    },
+    "trigger:trigger-price-drop": {
+      "n": 6,
+      "median": 17.771,
+      "p95": 17.948,
+      "max": 17.966
+    }
+  }
+}

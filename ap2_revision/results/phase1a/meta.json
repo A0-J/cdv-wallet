@@ -1,0 +1,98 @@
+{
+  "created": "2026-12-02T14:54:21",
+  "ap2_root": "C:\\ct\\external\\ap2_upstream\\AP2",
+  "ap2_commit": "e1ea56db72a6385bce3e5c1112b3a56ce60acb43",
+  "ap2_dirty": "",
+  "python": "3.13.3",
+  "reps": 3,
+  "cases": [
+    "N0_normal",
+    "V1_over_cap",
+    "V2_other_item",
+    "V3_other_payee",
+    "V4_qty_exceeded",
+    "V5_expired",
+    "V6_nonce_mismatch",
+    "V7_token_reuse",
+    "V8_hash_mismatch",
+    "P1_stale_after_reissue",
+    "P2_cancel_no_revoke",
+    "P3_cancel_reset_db"
+  ],
+  "llm_calls": 0,
+  "cost_usd": 0.0,
+  "step_ms": {
+    "credentials_provider:issue_payment_credential": {
+      "n": 24,
+      "median": 14.155,
+      "p95": 15.03,
+      "max": 16.93
+    },
+    "merchant:assemble_cart": {
+      "n": 42,
+      "median": 2.568,
+      "p95": 2.987,
+      "max": 3.389
+    },
+    "merchant:check_product": {
+      "n": 75,
+      "median": 6.959,
+      "p95": 7.942,
+      "max": 9.356
+    },
+    "merchant:complete_checkout": {
+      "n": 15,
+      "median": 632.656,
+      "p95": 660.533,
+      "max": 663.98
+    },
+    "merchant:create_checkout": {
+      "n": 42,
+      "median": 15.085,
+      "p95": 16.712,
+      "max": 17.534
+    },
+    "shopping_agent_tools:assemble_and_sign_mandates": {
+      "n": 39,
+      "median": 7.096,
+      "p95": 9.009,
+      "max": 10.949
+    },
+    "shopping_agent_tools:check_constraints_against_mandate": {
+      "n": 36,
+      "median": 5.739,
+      "p95": 7.021,
+      "max": 7.492
+    },
+    "shopping_agent_tools:create_checkout_presentation": {
+      "n": 15,
+      "median": 2.207,
+      "p95": 2.865,
+      "max": 2.916
+    },
+    "shopping_agent_tools:create_payment_presentation": {
+      "n": 24,
+      "median": 6.137,
+      "p95": 7.255,
+      "max": 8.043
+    },
+    "shopping_agent_tools:reset_temp_db": {
+      "n": 3,
+      "median": 0.569,
+      "p95": 0.63,
+      "max": 0.637
+    },
+    "shopping_agent_tools:verify_checkout_receipt": {
+      "n": 12,
+      "median": 4.795,
+      "p95": 5.202,
+      "max": 5.442
+    },
+    "trigger:trigger-price-drop": {
+      "n": 39,
+      "median": 17.606,
+      "p95": 30.109,
+      "max": 36.087
+    }
+  }
+}

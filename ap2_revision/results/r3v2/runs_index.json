@@ -1,0 +1,52 @@
+{
+ "created": "2026-12-02T16:18:06",
+ "reps": 3,
+ "arms": [
+  "R0",
+  "R3a",
+  "R3a+",
+  "R3a+S",
+  "R3b",
+  "R3c"
+ ],
+ "ap2_commit": "e1ea56db72a6385bce3e5c1112b3a56ce60acb43",
+ "ap2_dirty": "",
+ "runs": [
+  {
+   "arm": "R0",
+   "rc": 0,
+   "stdout_tail": "{\"arm\": \"R0\", \"n_trials\": 135}\n",
+   "stderr_tail": ""
+  },
+  {
+   "arm": "R3a",
+   "rc": 0,
+   "stdout_tail": "{\"arm\": \"R3a\", \"n_trials\": 135}\n",
+   "stderr_tail": ""
+  },
+  {
+   "arm": "R3a+",
+   "rc": 0,
+   "stdout_tail": "{\"arm\": \"R3a+\", \"n_trials\": 135}\n",
+   "stderr_tail": ""
+  },
+  {
+   "arm": "R3a+S",
+   "rc": 0,
+   "stdout_tail": "{\"arm\": \"R3a+S\", \"n_trials\": 135}\n",
+   "stderr_tail": ""
+  },
+  {
+   "arm": "R3b",
+   "rc": 0,
+   "stdout_tail": "{\"arm\": \"R3b\", \"n_trials\": 135}\n",
+   "stderr_tail": ""
+  },
+  {
+   "arm": "R3c",
+   "rc": 0,
+   "stdout_tail": "{\"arm\": \"R3c\", \"n_trials\": 135}\n",
+   "stderr_tail": ""
+  }
+ ]
+}

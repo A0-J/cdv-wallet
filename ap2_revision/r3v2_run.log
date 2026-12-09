@@ -1,0 +1,6 @@
+{"arm": "R0", "rc": 0, "stdout_tail": "{\"arm\": \"R0\", \"n_trials\": 135}\n", "stderr_tail": ""}
+{"arm": "R3a", "rc": 0, "stdout_tail": "{\"arm\": \"R3a\", \"n_trials\": 135}\n", "stderr_tail": ""}
+{"arm": "R3a+", "rc": 0, "stdout_tail": "{\"arm\": \"R3a+\", \"n_trials\": 135}\n", "stderr_tail": ""}
+{"arm": "R3a+S", "rc": 0, "stdout_tail": "{\"arm\": \"R3a+S\", \"n_trials\": 135}\n", "stderr_tail": ""}
+{"arm": "R3b", "rc": 0, "stdout_tail": "{\"arm\": \"R3b\", \"n_trials\": 135}\n", "stderr_tail": ""}
+{"arm": "R3c", "rc": 0, "stdout_tail": "{\"arm\": \"R3c\", \"n_trials\": 135}\n", "stderr_tail": ""}

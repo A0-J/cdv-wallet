@@ -1,0 +1,158 @@
+{
+ "A": "P4A_intent_kept",
+ "B": "P4B_intent_lowered",
+ "normalised_keys": [
+  "_sd",
+  "_sd_alg",
+  "cart_id",
+  "checkout_hash",
+  "checkout_jwt",
+  "checkout_jwt_hash",
+  "checkout_mandate_id",
+  "checkout_nonce",
+  "checkout_receipt",
+  "cnf",
+  "conditional_transaction_id",
+  "exp",
+  "expires_at",
+  "iat",
+  "id",
+  "jti",
+  "kid",
+  "nbf",
+  "nonce",
+  "open_checkout_hash",
+  "open_checkout_mandate_id",
+  "order_id",
+  "payment_mandate_chain_id",
+  "payment_nonce",
+  "payment_token",
+  "reference",
+  "sd_hash",
+  "timestamp",
+  "transaction_id"
+ ],
+ "rows": [
+  {
+   "rep": "1",
+   "verifier_messages": [
+    1,
+    1
+   ],
+   "identical_after_normalisation": true,
+   "verdicts_A": [
+    "no_public_key"
+   ],
+   "verdicts_B": [
+    "no_public_key"
+   ]
+  },
+  {
+   "rep": "2",
+   "verifier_messages": [
+    1,
+    1
+   ],
+   "identical_after_normalisation": true,
+   "verdicts_A": [
+    "no_public_key"
+   ],
+   "verdicts_B": [
+    "no_public_key"
+   ]
+  },
+  {
+   "rep": "3",
+   "verifier_messages": [
+    1,
+    1
+   ],
+   "identical_after_normalisation": true,
+   "verdicts_A": [
+    "no_public_key"
+   ],
+   "verdicts_B": [
+    "no_public_key"
+   ]
+  }
+ ],
+ "example_view_A_rep1": [
+  {
+   "to": "merchant:create_checkout",
+   "request": {
+    "cart_id": "<volatile>",
+    "open_checkout_mandate_id": "<volatile>"
+   },
+   "mandates": [
+    [
+     [
+      "disclosure",
+      [
+       {
+        "cnf": "<volatile>",
+        "constraints": [
+         {
+          "items": [
+           {
+            "acceptable_items": [
+             {
+              "...": "<id>"
+             }
+            ],
+            "id": "<volatile>",
+            "quantity": 1
+           }
+          ],
+          "type": "checkout.line_items"
+         },
+         {
+          "allowed": [
+           {
+            "...": "<id>"
+           }
+          ],
+          "type": "checkout.allowed_merchants"
+         }
+        ],
+        "exp": "<volatile>",
+        "iat": "<volatile>",
+        "vct": "mandate.checkout.open.1"
+       }
+      ]
+     ],
+     [
+      "disclosure",
+      [
+       {
+        "id": "<volatile>",
+        "name": "Demo Merchant",
+        "website": "https://demo-merchant.example"
+       }
+      ]
+     ],
+     [
+      "disclosure",
+      [
+       {
+        "id": "<volatile>",
+        "title": "supershoe_limited_edition_gold_sneaker_womens_9_0"
+       }
+      ]
+     ],
+     [
+      "jwt",
+      {
+       "_sd_alg": "<volatile>",
+       "delegate_payload": [
+        {
+         "...": "<id>"
+        }
+       ]
+      }
+     ]
+    ]
+   ],
+   "verdict": "no_public_key"
+  }
+ ]
+}

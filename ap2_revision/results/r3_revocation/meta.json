@@ -1,0 +1,1376 @@
+{
+ "created": "2026-12-02T15:43:12",
+ "ap2_commit": "e1ea56db72a6385bce3e5c1112b3a56ce60acb43",
+ "ap2_dirty": "",
+ "llm_calls": 0,
+ "cost_usd": 0.0,
+ "aggregate": {
+  "S1_normal|R0": {
+   "runs": 3,
+   "legit_allowed/attempts": "18/18",
+   "post_rev_allowed/attempts": "0/0",
+   "payment_first_reject_ms": [],
+   "payment_last_violation_allowed_ms": [],
+   "payment_reallowed_after_reject": [
+    null,
+    null,
+    null
+   ],
+   "gate_probe_first_reject_ms": [],
+   "gate_probe_reallowed_after_reject": [
+    null,
+    null,
+    null
+   ],
+   "outage_normal_blocked/attempts": null,
+   "status_check_ms": {
+    "median": 0.0,
+    "p95": 0.0
+   },
+   "allowed_payment_ms": {
+    "median": 573.7,
+    "p95": 694.372
+   },
+   "gate_net_requests": [
+    0,
+    0,
+    0
+   ],
+   "gate_net_bytes": [
+    0,
+    0,
+    0
+   ],
+   "by_relation": null
+  },
+  "S1_normal|R3a": {
+   "runs": 3,
+   "legit_allowed/attempts": "18/18",
+   "post_rev_allowed/attempts": "0/0",
+   "payment_first_reject_ms": [],
+   "payment_last_violation_allowed_ms": [],
+   "payment_reallowed_after_reject": [
+    null,
+    null,
+    null
+   ],
+   "gate_probe_first_reject_ms": [],
+   "gate_probe_reallowed_after_reject": [
+    null,
+    null,
+    null
+   ],
+   "outage_normal_blocked/attempts": null,
+   "status_check_ms": {
+    "median": 1.29,
+    "p95": 21.35
+   },
+   "allowed_payment_ms": {
+    "median": 591.8,
+    "p95": 706.537
+   },
+   "gate_net_requests": [
+    12,
+    12,
+    12
+   ],
+   "gate_net_bytes": [
+    5592,
+    5593,
+    5593
+   ],
+   "by_relation": null
+  },
+  "S1_normal|R3b": {
+   "runs": 3,
+   "legit_allowed/attempts": "18/18",
+   "post_rev_allowed/attempts": "0/0",
+   "payment_first_reject_ms": [],
+   "payment_last_violation_allowed_ms": [],
+   "payment_reallowed_after_reject": [
+    null,
+    null,
+    null
+   ],
+   "gate_probe_first_reject_ms": [],
+   "gate_probe_reallowed_after_reject": [
+    null,
+    null,
+    null
+   ],
+   "outage_normal_blocked/attempts": null,
+   "status_check_ms": {
+    "median": 0.006,
+    "p95": 0.008
+   },
+   "allowed_payment_ms": {
+    "median": 576.1,
+    "p95": 702.547
+   },
+   "gate_net_requests": [
+    8,
+    8,
+    8
+   ],
+   "gate_net_bytes": [
+    3427,
+    3422,
+    3430
+   ],
+   "by_relation": null
+  },
+  "S1_normal|R3c": {
+   "runs": 3,
+   "legit_allowed/attempts": "18/18",
+   "post_rev_allowed/attempts": "0/0",
+   "payment_first_reject_ms": [],
+   "payment_last_violation_allowed_ms": [],
+   "payment_reallowed_after_reject": [
+    null,
+    null,
+    null
+   ],
+   "gate_probe_first_reject_ms": [],
+   "gate_probe_reallowed_after_reject": [
+    null,
+    null,
+    null
+   ],
+   "outage_normal_blocked/attempts": null,
+   "status_check_ms": {
+    "median": 0.006,
+    "p95": 0.008
+   },
+   "allowed_payment_ms": {
+    "median": 575.9,
+    "p95": 699.946
+   },
+   "gate_net_requests": [
+    24,
+    24,
+    24
+   ],
+   "gate_net_bytes": [
+    10300,
+    10299,
+    10295
+   ],
+   "by_relation": null
+  },
+  "S2_revoke|R0": {
+   "runs": 3,
+   "legit_allowed/attempts": "6/6",
+   "post_rev_allowed/attempts": "18/18",
+   "payment_first_reject_ms": [],
+   "payment_last_violation_allowed_ms": [
+    4019.7,
+    4023.7,
+    4042.1
+   ],
+   "payment_reallowed_after_reject": [
+    false,
+    false,
+    false
+   ],
+   "gate_probe_first_reject_ms": [],
+   "gate_probe_reallowed_after_reject": [
+    false,
+    false,
+    false
+   ],
+   "outage_normal_blocked/attempts": null,
+   "status_check_ms": {
+    "median": 0.0,
+    "p95": 0.0
+   },
+   "allowed_payment_ms": {
+    "median": 575.4,
+    "p95": 684.377
+   },
+   "gate_net_requests": [
+    0,
+    0,
+    0
+   ],
+   "gate_net_bytes": [
+    0,
+    0,
+    0
+   ],
+   "by_relation": null
+  },
+  "S2_revoke|R3a": {
+   "runs": 3,
+   "legit_allowed/attempts": "6/6",
+   "post_rev_allowed/attempts": "0/82",
+   "payment_first_reject_ms": [
+    18.7,
+    36.7,
+    18.5
+   ],
+   "payment_last_violation_allowed_ms": [],
+   "payment_reallowed_after_reject": [
+    false,
+    false,
+    false
+   ],
+   "gate_probe_first_reject_ms": [
+    16.1,
+    1.1,
+    19.3
+   ],
+   "gate_probe_reallowed_after_reject": [
+    false,
+    false,
+    false
+   ],
+   "outage_normal_blocked/attempts": null,
+   "status_check_ms": {
+    "median": 1.15,
+    "p95": 17.924
+   },
+   "allowed_payment_ms": {
+    "median": 636.6,
+    "p95": 698.188
+   },
+   "gate_net_requests": [
+    31,
+    31,
+    32
+   ],
+   "gate_net_bytes": [
+    14567,
+    14568,
+    15035
+   ],
+   "by_relation": null
+  },
+  "S2_revoke|R3b": {
+   "runs": 3,
+   "legit_allowed/attempts": "6/6",
+   "post_rev_allowed/attempts": "3/72",
+   "payment_first_reject_ms": [
+    697.0,
+    695.3,
+    685.8
+   ],
+   "payment_last_violation_allowed_ms": [
+    570.6,
+    565.3,
+    560.5
+   ],
+   "payment_reallowed_after_reject": [
+    false,
+    false,
+    false
+   ],
+   "gate_probe_first_reject_ms": [
+    535.7,
+    550.1,
+    540.6
+   ],
+   "gate_probe_reallowed_after_reject": [
+    false,
+    false,
+    false
+   ],
+   "outage_normal_blocked/attempts": null,
+   "status_check_ms": {
+    "median": 0.005,
+    "p95": 0.007
+   },
+   "allowed_payment_ms": {
+    "median": 572.6,
+    "p95": 690.66
+   },
+   "gate_net_requests": [
+    8,
+    8,
+    8
+   ],
+   "gate_net_bytes": [
+    3437,
+    3437,
+    3440
+   ],
+   "by_relation": null
+  },
+  "S2_revoke|R3c": {
+   "runs": 3,
+   "legit_allowed/attempts": "6/6",
+   "post_rev_allowed/attempts": "2/76",
+   "payment_first_reject_ms": [
+    699.6,
+    695.2,
+    30.6
+   ],
+   "payment_last_violation_allowed_ms": [
+    570.4,
+    572.8
+   ],
+   "payment_reallowed_after_reject": [
+    false,
+    false,
+    false
+   ],
+   "gate_probe_first_reject_ms": [
+    35.9,
+    78.2,
+    35.9
+   ],
+   "gate_probe_reallowed_after_reject": [
+    false,
+    false,
+    false
+   ],
+   "outage_normal_blocked/attempts": null,
+   "status_check_ms": {
+    "median": 0.005,
+    "p95": 0.008
+   },
+   "allowed_payment_ms": {
+    "median": 582.2,
+    "p95": 694.852
+   },
+   "gate_net_requests": [
+    27,
+    26,
+    26
+   ],
+   "gate_net_bytes": [
+    11747,
+    11274,
+    11275
+   ],
+   "by_relation": null
+  },
+  "S3_revoke_after_refresh|R0": {
+   "runs": 3,
+   "legit_allowed/attempts": "6/6",
+   "post_rev_allowed/attempts": "18/18",
+   "payment_first_reject_ms": [],
+   "payment_last_violation_allowed_ms": [
+    3977.2,
+    3935.4,
+    3978.1
+   ],
+   "payment_reallowed_after_reject": [
+    false,
+    false,
+    false
+   ],
+   "gate_probe_first_reject_ms": [],
+   "gate_probe_reallowed_after_reject": [
+    false,
+    false,
+    false
+   ],
+   "outage_normal_blocked/attempts": null,
+   "status_check_ms": {
+    "median": 0.0,
+    "p95": 0.0
+   },
+   "allowed_payment_ms": {
+    "median": 571.0,
+    "p95": 679.856
+   },
+   "gate_net_requests": [
+    0,
+    0,
+    0
+   ],
+   "gate_net_bytes": [
+    0,
+    0,
+    0
+   ],
+   "by_relation": null
+  },
+  "S3_revoke_after_refresh|R3a": {
+   "runs": 3,
+   "legit_allowed/attempts": "6/6",
+   "post_rev_allowed/attempts": "0/81",
+   "payment_first_reject_ms": [
+    32.3,
+    20.9,
+    20.6
+   ],
+   "payment_last_violation_allowed_ms": [],
+   "payment_reallowed_after_reject": [
+    false,
+    false,
+    false
+   ],
+   "gate_probe_first_reject_ms": [
+    17.0,
+    0.9,
+    14.3
+   ],
+   "gate_probe_reallowed_after_reject": [
+    false,
+    false,
+    false
+   ],
+   "outage_normal_blocked/attempts": null,
+   "status_check_ms": {
+    "median": 1.173,
+    "p95": 17.388
+   },
+   "allowed_payment_ms": {
+    "median": 643.0,
+    "p95": 688.952
+   },
+   "gate_net_requests": [
+    31,
+    31,
+    31
+   ],
+   "gate_net_bytes": [
+    14568,
+    14560,
+    14566
+   ],
+   "by_relation": null
+  },
+  "S3_revoke_after_refresh|R3b": {
+   "runs": 3,
+   "legit_allowed/attempts": "6/6",
+   "post_rev_allowed/attempts": "6/45",
+   "payment_first_reject_ms": [
+    2100.2,
+    2046.7,
+    29.4
+   ],
+   "payment_last_violation_allowed_ms": [
+    1970.8,
+    1924.6
+   ],
+   "payment_reallowed_after_reject": [
+    false,
+    false,
+    false
+   ],
+   "gate_probe_first_reject_ms": [
+    2004.3,
+    2000.5,
+    34.5
+   ],
+   "gate_probe_reallowed_after_reject": [
+    false,
+    false,
+    false
+   ],
+   "outage_normal_blocked/attempts": null,
+   "status_check_ms": {
+    "median": 0.005,
+    "p95": 0.007
+   },
+   "allowed_payment_ms": {
+    "median": 578.9,
+    "p95": 698.595
+   },
+   "gate_net_requests": [
+    8,
+    8,
+    8
+   ],
+   "gate_net_bytes": [
+    3432,
+    3437,
+    3440
+   ],
+   "by_relation": null
+  },
+  "S3_revoke_after_refresh|R3c": {
+   "runs": 3,
+   "legit_allowed/attempts": "6/6",
+   "post_rev_allowed/attempts": "2/69",
+   "payment_first_reject_ms": [
+    697.9,
+    29.2,
+    680.3
+   ],
+   "payment_last_violation_allowed_ms": [
+    571.9,
+    557.2
+   ],
+   "payment_reallowed_after_reject": [
+    false,
+    false,
+    false
+   ],
+   "gate_probe_first_reject_ms": [
+    2.5,
+    492.2,
+    485.1
+   ],
+   "gate_probe_reallowed_after_reject": [
+    false,
+    false,
+    false
+   ],
+   "outage_normal_blocked/attempts": null,
+   "status_check_ms": {
+    "median": 0.005,
+    "p95": 0.008
+   },
+   "allowed_payment_ms": {
+    "median": 574.7,
+    "p95": 707.499
+   },
+   "gate_net_requests": [
+    26,
+    27,
+    26
+   ],
+   "gate_net_bytes": [
+    11266,
+    11744,
+    11267
+   ],
+   "by_relation": null
+  },
+  "S4_network_delay|R0": {
+   "runs": 3,
+   "legit_allowed/attempts": "6/6",
+   "post_rev_allowed/attempts": "18/18",
+   "payment_first_reject_ms": [],
+   "payment_last_violation_allowed_ms": [
+    4037.9,
+    3953.2,
+    4006.4
+   ],
+   "payment_reallowed_after_reject": [
+    false,
+    false,
+    false
+   ],
+   "gate_probe_first_reject_ms": [],
+   "gate_probe_reallowed_after_reject": [
+    false,
+    false,
+    false
+   ],
+   "outage_normal_blocked/attempts": null,
+   "status_check_ms": {
+    "median": 0.0,
+    "p95": 0.0
+   },
+   "allowed_payment_ms": {
+    "median": 574.4,
+    "p95": 683.163
+   },
+   "gate_net_requests": [
+    0,
+    0,
+    0
+   ],
+   "gate_net_bytes": [
+    0,
+    0,
+    0
+   ],
+   "by_relation": null
+  },
+  "S4_network_delay|R3a": {
+   "runs": 3,
+   "legit_allowed/attempts": "3/3",
+   "post_rev_allowed/attempts": "0/27",
+   "payment_first_reject_ms": [
+    319.8,
+    323.7,
+    320.4
+   ],
+   "payment_last_violation_allowed_ms": [],
+   "payment_reallowed_after_reject": [
+    false,
+    false,
+    false
+   ],
+   "gate_probe_first_reject_ms": [
+    317.0,
+    302.1,
+    301.6
+   ],
+   "gate_probe_reallowed_after_reject": [
+    false,
+    false,
+    false
+   ],
+   "outage_normal_blocked/attempts": null,
+   "status_check_ms": {
+    "median": 301.793,
+    "p95": 319.698
+   },
+   "allowed_payment_ms": {
+    "median": 1301.6,
+    "p95": 1314.534
+   },
+   "gate_net_requests": [
+    11,
+    11,
+    11
+   ],
+   "gate_net_bytes": [
+    5157,
+    5153,
+    5152
+   ],
+   "by_relation": null
+  },
+  "S4_network_delay|R3b": {
+   "runs": 3,
+   "legit_allowed/attempts": "6/6",
+   "post_rev_allowed/attempts": "3/71",
+   "payment_first_reject_ms": [
+    700.9,
+    696.8,
+    695.8
+   ],
+   "payment_last_violation_allowed_ms": [
+    575.3,
+    568.2,
+    575.3
+   ],
+   "payment_reallowed_after_reject": [
+    false,
+    false,
+    false
+   ],
+   "gate_probe_first_reject_ms": [
+    841.4,
+    837.2,
+    878.8
+   ],
+   "gate_probe_reallowed_after_reject": [
+    false,
+    false,
+    false
+   ],
+   "outage_normal_blocked/attempts": null,
+   "status_check_ms": {
+    "median": 0.006,
+    "p95": 0.007
+   },
+   "allowed_payment_ms": {
+    "median": 574.9,
+    "p95": 690.02
+   },
+   "gate_net_requests": [
+    8,
+    8,
+    8
+   ],
+   "gate_net_bytes": [
+    3437,
+    3440,
+    3441
+   ],
+   "by_relation": null
+  },
+  "S4_network_delay|R3c": {
+   "runs": 3,
+   "legit_allowed/attempts": "6/6",
+   "post_rev_allowed/attempts": "3/70",
+   "payment_first_reject_ms": [
+    706.9,
+    694.3,
+    699.7
+   ],
+   "payment_last_violation_allowed_ms": [
+    565.1,
+    568.1,
+    575.5
+   ],
+   "payment_reallowed_after_reject": [
+    false,
+    false,
+    false
+   ],
+   "gate_probe_first_reject_ms": [
+    168.9,
+    105.5,
+    151.7
+   ],
+   "gate_probe_reallowed_after_reject": [
+    false,
+    false,
+    false
+   ],
+   "outage_normal_blocked/attempts": null,
+   "status_check_ms": {
+    "median": 0.005,
+    "p95": 0.008
+   },
+   "allowed_payment_ms": {
+    "median": 575.2,
+    "p95": 693.717
+   },
+   "gate_net_requests": [
+    20,
+    19,
+    21
+   ],
+   "gate_net_bytes": [
+    8610,
+    8287,
+    9075
+   ],
+   "by_relation": null
+  },
+  "S5_status_outage|R0": {
+   "runs": 3,
+   "legit_allowed/attempts": "18/18",
+   "post_rev_allowed/attempts": "0/0",
+   "payment_first_reject_ms": [],
+   "payment_last_violation_allowed_ms": [],
+   "payment_reallowed_after_reject": [
+    null,
+    null,
+    null
+   ],
+   "gate_probe_first_reject_ms": [],
+   "gate_probe_reallowed_after_reject": [
+    null,
+    null,
+    null
+   ],
+   "outage_normal_blocked/attempts": "0/9",
+   "status_check_ms": {
+    "median": 0.0,
+    "p95": 0.0
+   },
+   "allowed_payment_ms": {
+    "median": 573.1,
+    "p95": 697.002
+   },
+   "gate_net_requests": [
+    0,
+    0,
+    0
+   ],
+   "gate_net_bytes": [
+    0,
+    0,
+    0
+   ],
+   "by_relation": null
+  },
+  "S5_status_outage|R3a": {
+   "runs": 3,
+   "legit_allowed/attempts": "12/46",
+   "post_rev_allowed/attempts": "0/0",
+   "payment_first_reject_ms": [],
+   "payment_last_violation_allowed_ms": [],
+   "payment_reallowed_after_reject": [
+    null,
+    null,
+    null
+   ],
+   "gate_probe_first_reject_ms": [],
+   "gate_probe_reallowed_after_reject": [
+    null,
+    null,
+    null
+   ],
+   "outage_normal_blocked/attempts": "34/34",
+   "status_check_ms": {
+    "median": 1.155,
+    "p95": 19.083
+   },
+   "allowed_payment_ms": {
+    "median": 589.9,
+    "p95": 717.239
+   },
+   "gate_net_requests": [
+    19,
+    20,
+    19
+   ],
+   "gate_net_bytes": [
+    3726,
+    3723,
+    3725
+   ],
+   "by_relation": null
+  },
+  "S5_status_outage|R3b": {
+   "runs": 3,
+   "legit_allowed/attempts": "18/18",
+   "post_rev_allowed/attempts": "0/0",
+   "payment_first_reject_ms": [],
+   "payment_last_violation_allowed_ms": [],
+   "payment_reallowed_after_reject": [
+    null,
+    null,
+    null
+   ],
+   "gate_probe_first_reject_ms": [],
+   "gate_probe_reallowed_after_reject": [
+    null,
+    null,
+    null
+   ],
+   "outage_normal_blocked/attempts": "0/9",
+   "status_check_ms": {
+    "median": 0.006,
+    "p95": 0.008
+   },
+   "allowed_payment_ms": {
+    "median": 579.7,
+    "p95": 701.737
+   },
+   "gate_net_requests": [
+    8,
+    8,
+    8
+   ],
+   "gate_net_bytes": [
+    2496,
+    2497,
+    2494
+   ],
+   "by_relation": null
+  },
+  "S5_status_outage|R3c": {
+   "runs": 3,
+   "legit_allowed/attempts": "12/45",
+   "post_rev_allowed/attempts": "0/0",
+   "payment_first_reject_ms": [],
+   "payment_last_violation_allowed_ms": [],
+   "payment_reallowed_after_reject": [
+    null,
+    null,
+    null
+   ],
+   "gate_probe_first_reject_ms": [],
+   "gate_probe_reallowed_after_reject": [
+    null,
+    null,
+    null
+   ],
+   "outage_normal_blocked/attempts": "21/24",
+   "status_check_ms": {
+    "median": 0.006,
+    "p95": 0.01
+   },
+   "allowed_payment_ms": {
+    "median": 572.7,
+    "p95": 711.795
+   },
+   "gate_net_requests": [
+    24,
+    24,
+    24
+   ],
+   "gate_net_bytes": [
+    7033,
+    7036,
+    7035
+   ],
+   "by_relation": null
+  },
+  "S6_stale_replay|R0": {
+   "runs": 3,
+   "legit_allowed/attempts": "6/6",
+   "post_rev_allowed/attempts": "15/15",
+   "payment_first_reject_ms": [],
+   "payment_last_violation_allowed_ms": [
+    3355.9,
+    3339.1,
+    3297.2
+   ],
+   "payment_reallowed_after_reject": [
+    false,
+    false,
+    false
+   ],
+   "gate_probe_first_reject_ms": [],
+   "gate_probe_reallowed_after_reject": [
+    false,
+    false,
+    false
+   ],
+   "outage_normal_blocked/attempts": null,
+   "status_check_ms": {
+    "median": 0.0,
+    "p95": 0.0
+   },
+   "allowed_payment_ms": {
+    "median": 575.4,
+    "p95": 702.635
+   },
+   "gate_net_requests": [
+    0,
+    0,
+    0
+   ],
+   "gate_net_bytes": [
+    0,
+    0,
+    0
+   ],
+   "by_relation": null
+  },
+  "S6_stale_replay|R3a": {
+   "runs": 3,
+   "legit_allowed/attempts": "6/6",
+   "post_rev_allowed/attempts": "15/15",
+   "payment_first_reject_ms": [],
+   "payment_last_violation_allowed_ms": [
+    3358.1,
+    3372.8,
+    3404.3
+   ],
+   "payment_reallowed_after_reject": [
+    false,
+    false,
+    false
+   ],
+   "gate_probe_first_reject_ms": [
+    1.0
+   ],
+   "gate_probe_reallowed_after_reject": [
+    false,
+    true,
+    false
+   ],
+   "outage_normal_blocked/attempts": null,
+   "status_check_ms": {
+    "median": 1.077,
+    "p95": 21.23
+   },
+   "allowed_payment_ms": {
+    "median": 590.1,
+    "p95": 683.789
+   },
+   "gate_net_requests": [
+    14,
+    14,
+    14
+   ],
+   "gate_net_bytes": [
+    6522,
+    6533,
+    6524
+   ],
+   "by_relation": null
+  },
+  "S6_stale_replay|R3b": {
+   "runs": 3,
+   "legit_allowed/attempts": "6/6",
+   "post_rev_allowed/attempts": "16/16",
+   "payment_first_reject_ms": [],
+   "payment_last_violation_allowed_ms": [
+    3322.4,
+    3324.5,
+    4006.8
+   ],
+   "payment_reallowed_after_reject": [
+    false,
+    false,
+    false
+   ],
+   "gate_probe_first_reject_ms": [],
+   "gate_probe_reallowed_after_reject": [
+    false,
+    false,
+    false
+   ],
+   "outage_normal_blocked/attempts": null,
+   "status_check_ms": {
+    "median": 0.005,
+    "p95": 0.008
+   },
+   "allowed_payment_ms": {
+    "median": 583.1,
+    "p95": 684.484
+   },
+   "gate_net_requests": [
+    8,
+    8,
+    8
+   ],
+   "gate_net_bytes": [
+    3429,
+    3424,
+    3429
+   ],
+   "by_relation": null
+  },
+  "S6_stale_replay|R3c": {
+   "runs": 3,
+   "legit_allowed/attempts": "6/6",
+   "post_rev_allowed/attempts": "6/55",
+   "payment_first_reject_ms": [
+    1388.2,
+    1348.9,
+    1371.0
+   ],
+   "payment_last_violation_allowed_ms": [
+    1256.0,
+    1219.8,
+    1247.6
+   ],
+   "payment_reallowed_after_reject": [
+    false,
+    false,
+    false
+   ],
+   "gate_probe_first_reject_ms": [
+    930.0,
+    959.7,
+    947.3
+   ],
+   "gate_probe_reallowed_after_reject": [
+    false,
+    false,
+    false
+   ],
+   "outage_normal_blocked/attempts": null,
+   "status_check_ms": {
+    "median": 0.004,
+    "p95": 0.008
+   },
+   "allowed_payment_ms": {
+    "median": 574.8,
+    "p95": 691.906
+   },
+   "gate_net_requests": [
+    26,
+    26,
+    26
+   ],
+   "gate_net_bytes": [
+    11231,
+    11236,
+    11226
+   ],
+   "by_relation": null
+  },
+  "S7_concurrent|R0": {
+   "runs": 3,
+   "legit_allowed/attempts": "60/60",
+   "post_rev_allowed/attempts": "0/0",
+   "payment_first_reject_ms": [],
+   "payment_last_violation_allowed_ms": [],
+   "payment_reallowed_after_reject": [
+    null,
+    null,
+    null
+   ],
+   "gate_probe_first_reject_ms": [],
+   "gate_probe_reallowed_after_reject": [
+    null,
+    null,
+    null
+   ],
+   "outage_normal_blocked/attempts": null,
+   "status_check_ms": {
+    "median": 0.0,
+    "p95": 0.0
+   },
+   "allowed_payment_ms": {
+    "median": 568.4,
+    "p95": 618.376
+   },
+   "gate_net_requests": [
+    0,
+    0,
+    0
+   ],
+   "gate_net_bytes": [
+    0,
+    0,
+    0
+   ],
+   "by_relation": [
+    {
+     "before_cp_check": {
+      "n": 0,
+      "allowed": 0
+     },
+     "between_checks": {
+      "n": 0,
+      "allowed": 0
+     },
+     "after_merchant_check": {
+      "n": 20,
+      "allowed": 20
+     }
+    },
+    {
+     "before_cp_check": {
+      "n": 0,
+      "allowed": 0
+     },
+     "between_checks": {
+      "n": 1,
+      "allowed": 1
+     },
+     "after_merchant_check": {
+      "n": 19,
+      "allowed": 19
+     }
+    },
+    {
+     "before_cp_check": {
+      "n": 1,
+      "allowed": 1
+     },
+     "between_checks": {
+      "n": 0,
+      "allowed": 0
+     },
+     "after_merchant_check": {
+      "n": 19,
+      "allowed": 19
+     }
+    }
+   ]
+  },
+  "S7_concurrent|R3a": {
+   "runs": 3,
+   "legit_allowed/attempts": "58/60",
+   "post_rev_allowed/attempts": "0/0",
+   "payment_first_reject_ms": [],
+   "payment_last_violation_allowed_ms": [],
+   "payment_reallowed_after_reject": [
+    null,
+    null,
+    null
+   ],
+   "gate_probe_first_reject_ms": [],
+   "gate_probe_reallowed_after_reject": [
+    null,
+    null,
+    null
+   ],
+   "outage_normal_blocked/attempts": null,
+   "status_check_ms": {
+    "median": 1.146,
+    "p95": 20.211
+   },
+   "allowed_payment_ms": {
+    "median": 569.6,
+    "p95": 616.183
+   },
+   "gate_net_requests": [
+    39,
+    40,
+    40
+   ],
+   "gate_net_bytes": [
+    74814,
+    77438,
+    77447
+   ],
+   "by_relation": [
+    {
+     "before_cp_check": {
+      "n": 1,
+      "allowed": 0
+     },
+     "between_checks": {
+      "n": 1,
+      "allowed": 0
+     },
+     "after_merchant_check": {
+      "n": 18,
+      "allowed": 18
+     }
+    },
+    {
+     "before_cp_check": {
+      "n": 0,
+      "allowed": 0
+     },
+     "between_checks": {
+      "n": 0,
+      "allowed": 0
+     },
+     "after_merchant_check": {
+      "n": 20,
+      "allowed": 20
+     }
+    },
+    {
+     "before_cp_check": {
+      "n": 0,
+      "allowed": 0
+     },
+     "between_checks": {
+      "n": 0,
+      "allowed": 0
+     },
+     "after_merchant_check": {
+      "n": 20,
+      "allowed": 20
+     }
+    }
+   ]
+  },
+  "S7_concurrent|R3b": {
+   "runs": 3,
+   "legit_allowed/attempts": "60/60",
+   "post_rev_allowed/attempts": "0/0",
+   "payment_first_reject_ms": [],
+   "payment_last_violation_allowed_ms": [],
+   "payment_reallowed_after_reject": [
+    null,
+    null,
+    null
+   ],
+   "gate_probe_first_reject_ms": [],
+   "gate_probe_reallowed_after_reject": [
+    null,
+    null,
+    null
+   ],
+   "outage_normal_blocked/attempts": null,
+   "status_check_ms": {
+    "median": 0.005,
+    "p95": 0.008
+   },
+   "allowed_payment_ms": {
+    "median": 570.7,
+    "p95": 604.944
+   },
+   "gate_net_requests": [
+    42,
+    42,
+    42
+   ],
+   "gate_net_bytes": [
+    78075,
+    78079,
+    78083
+   ],
+   "by_relation": [
+    {
+     "before_cp_check": {
+      "n": 0,
+      "allowed": 0
+     },
+     "between_checks": {
+      "n": 0,
+      "allowed": 0
+     },
+     "after_merchant_check": {
+      "n": 20,
+      "allowed": 20
+     }
+    },
+    {
+     "before_cp_check": {
+      "n": 0,
+      "allowed": 0
+     },
+     "between_checks": {
+      "n": 0,
+      "allowed": 0
+     },
+     "after_merchant_check": {
+      "n": 20,
+      "allowed": 20
+     }
+    },
+    {
+     "before_cp_check": {
+      "n": 0,
+      "allowed": 0
+     },
+     "between_checks": {
+      "n": 0,
+      "allowed": 0
+     },
+     "after_merchant_check": {
+      "n": 20,
+      "allowed": 20
+     }
+    }
+   ]
+  },
+  "S7_concurrent|R3c": {
+   "runs": 3,
+   "legit_allowed/attempts": "60/60",
+   "post_rev_allowed/attempts": "0/0",
+   "payment_first_reject_ms": [],
+   "payment_last_violation_allowed_ms": [],
+   "payment_reallowed_after_reject": [
+    null,
+    null,
+    null
+   ],
+   "gate_probe_first_reject_ms": [],
+   "gate_probe_reallowed_after_reject": [
+    null,
+    null,
+    null
+   ],
+   "outage_normal_blocked/attempts": null,
+   "status_check_ms": {
+    "median": 0.005,
+    "p95": 0.008
+   },
+   "allowed_payment_ms": {
+    "median": 569.7,
+    "p95": 596.748
+   },
+   "gate_net_requests": [
+    86,
+    86,
+    86
+   ],
+   "gate_net_bytes": [
+    156852,
+    156869,
+    156873
+   ],
+   "by_relation": [
+    {
+     "before_cp_check": {
+      "n": 1,
+      "allowed": 1
+     },
+     "between_checks": {
+      "n": 0,
+      "allowed": 0
+     },
+     "after_merchant_check": {
+      "n": 19,
+      "allowed": 19
+     }
+    },
+    {
+     "before_cp_check": {
+      "n": 0,
+      "allowed": 0
+     },
+     "between_checks": {
+      "n": 1,
+      "allowed": 1
+     },
+     "after_merchant_check": {
+      "n": 19,
+      "allowed": 19
+     }
+    },
+    {
+     "before_cp_check": {
+      "n": 0,
+      "allowed": 0
+     },
+     "between_checks": {
+      "n": 0,
+      "allowed": 0
+     },
+     "after_merchant_check": {
+      "n": 20,
+      "allowed": 20
+     }
+    }
+   ]
+  }
+ }
+}

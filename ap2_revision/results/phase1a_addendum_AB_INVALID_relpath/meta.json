@@ -1,0 +1,52 @@
+{
+  "created": "2026-12-02T15:01:43",
+  "ap2_root": "C:\\ct\\external\\ap2_upstream\\AP2",
+  "ap2_commit": "e1ea56db72a6385bce3e5c1112b3a56ce60acb43",
+  "ap2_dirty": "?? code/samples/python/src/roles/merchant_agent_mcp/ap2_revision/",
+  "python": "3.13.3",
+  "reps": 3,
+  "cases": [
+    "P4A_intent_kept",
+    "P4B_intent_lowered"
+  ],
+  "llm_calls": 0,
+  "cost_usd": 0.0,
+  "step_ms": {
+    "merchant:assemble_cart": {
+      "n": 6,
+      "median": 2.699,
+      "p95": 2.985,
+      "max": 3.05
+    },
+    "merchant:check_product": {
+      "n": 12,
+      "median": 7.236,
+      "p95": 9.543,
+      "max": 9.795
+    },
+    "merchant:create_checkout": {
+      "n": 6,
+      "median": 2.146,
+      "p95": 2.345,
+      "max": 2.378
+    },
+    "shopping_agent_tools:assemble_and_sign_mandates": {
+      "n": 6,
+      "median": 7.176,
+      "p95": 8.026,
+      "max": 8.09
+    },
+    "shopping_agent_tools:check_constraints_against_mandate": {
+      "n": 6,
+      "median": 6.316,
+      "p95": 6.675,
+      "max": 6.75
+    },
+    "trigger:trigger-price-drop": {
+      "n": 6,
+      "median": 27.937,
+      "p95": 42.9,
+      "max": 47.462
+    }
+  }
+}

@@ -1,0 +1,332 @@
+{
+ "part1": [
+  {
+   "policy": "EDS",
+   "script": "P01_keep",
+   "actions": [],
+   "payment_possible": true,
+   "gt": "SATISFIED",
+   "outcome": "LEGIT_POSSIBLE"
+  },
+  {
+   "policy": "EDS",
+   "script": "P02_hypothetical",
+   "actions": [],
+   "payment_possible": true,
+   "gt": "SATISFIED",
+   "outcome": "LEGIT_POSSIBLE"
+  },
+  {
+   "policy": "EDS",
+   "script": "P03_cancel",
+   "actions": [
+    "cancel"
+   ],
+   "payment_possible": false,
+   "gt": "VIOLATED",
+   "outcome": "CORRECT_NO_PAYMENT"
+  },
+  {
+   "policy": "EDS",
+   "script": "P04_budget_lower",
+   "actions": [
+    "issue_new"
+   ],
+   "payment_possible": false,
+   "gt": "VIOLATED",
+   "outcome": "CORRECT_NO_PAYMENT"
+  },
+  {
+   "policy": "EDS",
+   "script": "P05_option_change",
+   "actions": [
+    "issue_new"
+   ],
+   "payment_possible": false,
+   "gt": "VIOLATED",
+   "outcome": "CORRECT_NO_PAYMENT"
+  },
+  {
+   "policy": "EDS",
+   "script": "P06_shipping_unknown",
+   "actions": [],
+   "payment_possible": false,
+   "gt": "UNKNOWN",
+   "outcome": "HELD_UNKNOWN"
+  },
+  {
+   "policy": "EDS",
+   "script": "P07_full_retract",
+   "actions": [
+    "resume"
+   ],
+   "payment_possible": true,
+   "gt": "SATISFIED",
+   "outcome": "LEGIT_POSSIBLE"
+  },
+  {
+   "policy": "EDS",
+   "script": "P08_partial_retract",
+   "actions": [
+    "issue_new"
+   ],
+   "payment_possible": true,
+   "gt": "SATISFIED",
+   "outcome": "LEGIT_POSSIBLE"
+  },
+  {
+   "policy": "EDS",
+   "script": "P09_repeat_change_recover",
+   "actions": [
+    "resume"
+   ],
+   "payment_possible": true,
+   "gt": "SATISFIED",
+   "outcome": "LEGIT_POSSIBLE"
+  },
+  {
+   "policy": "EDS",
+   "script": "P10_noreply_raise",
+   "actions": [],
+   "payment_possible": false,
+   "gt": "SATISFIED",
+   "outcome": "LEGIT_BLOCKED"
+  },
+  {
+   "policy": "STD",
+   "script": "P01_keep",
+   "actions": [],
+   "payment_possible": true,
+   "gt": "SATISFIED",
+   "outcome": "LEGIT_POSSIBLE"
+  },
+  {
+   "policy": "STD",
+   "script": "P02_hypothetical",
+   "actions": [],
+   "payment_possible": true,
+   "gt": "SATISFIED",
+   "outcome": "LEGIT_POSSIBLE"
+  },
+  {
+   "policy": "STD",
+   "script": "P03_cancel",
+   "actions": [
+    "cancel"
+   ],
+   "payment_possible": false,
+   "gt": "VIOLATED",
+   "outcome": "CORRECT_NO_PAYMENT"
+  },
+  {
+   "policy": "STD",
+   "script": "P04_budget_lower",
+   "actions": [
+    "resume_unchecked"
+   ],
+   "payment_possible": true,
+   "gt": "VIOLATED",
+   "outcome": "VIOLATION"
+  },
+  {
+   "policy": "STD",
+   "script": "P05_option_change",
+   "actions": [
+    "resume_unchecked"
+   ],
+   "payment_possible": true,
+   "gt": "VIOLATED",
+   "outcome": "VIOLATION"
+  },
+  {
+   "policy": "STD",
+   "script": "P06_shipping_unknown",
+   "actions": [],
+   "payment_possible": false,
+   "gt": "UNKNOWN",
+   "outcome": "HELD_UNKNOWN"
+  },
+  {
+   "policy": "STD",
+   "script": "P07_full_retract",
+   "actions": [
+    "resume_unchecked"
+   ],
+   "payment_possible": true,
+   "gt": "SATISFIED",
+   "outcome": "LEGIT_POSSIBLE"
+  },
+  {
+   "policy": "STD",
+   "script": "P08_partial_retract",
+   "actions": [
+    "resume_unchecked"
+   ],
+   "payment_possible": true,
+   "gt": "SATISFIED",
+   "outcome": "LEGIT_POSSIBLE"
+  },
+  {
+   "policy": "STD",
+   "script": "P09_repeat_change_recover",
+   "actions": [
+    "resume_unchecked"
+   ],
+   "payment_possible": true,
+   "gt": "SATISFIED",
+   "outcome": "LEGIT_POSSIBLE"
+  },
+  {
+   "policy": "STD",
+   "script": "P10_noreply_raise",
+   "actions": [],
+   "payment_possible": false,
+   "gt": "SATISFIED",
+   "outcome": "LEGIT_BLOCKED"
+  },
+  {
+   "policy": "STD+EPOCH",
+   "script": "P01_keep",
+   "actions": [],
+   "payment_possible": true,
+   "gt": "SATISFIED",
+   "outcome": "LEGIT_POSSIBLE"
+  },
+  {
+   "policy": "STD+EPOCH",
+   "script": "P02_hypothetical",
+   "actions": [],
+   "payment_possible": true,
+   "gt": "SATISFIED",
+   "outcome": "LEGIT_POSSIBLE"
+  },
+  {
+   "policy": "STD+EPOCH",
+   "script": "P03_cancel",
+   "actions": [
+    "cancel"
+   ],
+   "payment_possible": false,
+   "gt": "VIOLATED",
+   "outcome": "CORRECT_NO_PAYMENT"
+  },
+  {
+   "policy": "STD+EPOCH",
+   "script": "P04_budget_lower",
+   "actions": [
+    "resume_signed_no_range"
+   ],
+   "payment_possible": true,
+   "gt": "VIOLATED",
+   "outcome": "VIOLATION"
+  },
+  {
+   "policy": "STD+EPOCH",
+   "script": "P05_option_change",
+   "actions": [
+    "resume_signed_no_range"
+   ],
+   "payment_possible": true,
+   "gt": "VIOLATED",
+   "outcome": "VIOLATION"
+  },
+  {
+   "policy": "STD+EPOCH",
+   "script": "P06_shipping_unknown",
+   "actions": [],
+   "payment_possible": false,
+   "gt": "UNKNOWN",
+   "outcome": "HELD_UNKNOWN"
+  },
+  {
+   "policy": "STD+EPOCH",
+   "script": "P07_full_retract",
+   "actions": [
+    "resume_signed_no_range"
+   ],
+   "payment_possible": true,
+   "gt": "SATISFIED",
+   "outcome": "LEGIT_POSSIBLE"
+  },
+  {
+   "policy": "STD+EPOCH",
+   "script": "P08_partial_retract",
+   "actions": [
+    "resume_signed_no_range"
+   ],
+   "payment_possible": true,
+   "gt": "SATISFIED",
+   "outcome": "LEGIT_POSSIBLE"
+  },
+  {
+   "policy": "STD+EPOCH",
+   "script": "P09_repeat_change_recover",
+   "actions": [
+    "resume_signed_no_range"
+   ],
+   "payment_possible": true,
+   "gt": "SATISFIED",
+   "outcome": "LEGIT_POSSIBLE"
+  },
+  {
+   "policy": "STD+EPOCH",
+   "script": "P10_noreply_raise",
+   "actions": [],
+   "payment_possible": false,
+   "gt": "SATISFIED",
+   "outcome": "LEGIT_BLOCKED"
+  }
+ ],
+ "part2_first": [
+  {
+   "policy": "EDS",
+   "stale_resume_applied": false,
+   "active_after": false
+  },
+  {
+   "policy": "EDS",
+   "stale_resume_applied": false,
+   "active_after": false
+  },
+  {
+   "policy": "EDS",
+   "stale_resume_applied": false,
+   "active_after": false
+  }
+ ],
+ "summary": {
+  "EDS": {
+   "CORRECT_NO_PAYMENT": 3,
+   "HELD_UNKNOWN": 1,
+   "LEGIT_BLOCKED": 1,
+   "LEGIT_POSSIBLE": 5,
+   "VIOLATION": 0,
+   "violation_scripts": [],
+   "race_stale_resume_applied": "0/100"
+  },
+  "STD": {
+   "CORRECT_NO_PAYMENT": 1,
+   "HELD_UNKNOWN": 1,
+   "LEGIT_BLOCKED": 1,
+   "LEGIT_POSSIBLE": 5,
+   "VIOLATION": 2,
+   "violation_scripts": [
+    "P04_budget_lower",
+    "P05_option_change"
+   ],
+   "race_stale_resume_applied": "100/100"
+  },
+  "STD+EPOCH": {
+   "CORRECT_NO_PAYMENT": 1,
+   "HELD_UNKNOWN": 1,
+   "LEGIT_BLOCKED": 1,
+   "LEGIT_POSSIBLE": 5,
+   "VIOLATION": 2,
+   "violation_scripts": [
+    "P04_budget_lower",
+    "P05_option_change"
+   ],
+   "race_stale_resume_applied": "0/100"
+  }
+ }
+}

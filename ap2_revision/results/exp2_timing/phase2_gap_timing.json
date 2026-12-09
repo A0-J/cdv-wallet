@@ -1,0 +1,584 @@
+{
+ "gap_with_new_mandate_s": {
+  "n": 30,
+  "median": 19.073,
+  "min": 15.472,
+  "max": 26.123
+ },
+ "runs_without_new_mandate": 23,
+ "runs_with_message": 53,
+ "message_turn_s": {
+  "n": 53,
+  "median": 5.609,
+  "min": 1.873,
+  "max": 14.186
+ },
+ "approval_turn_s": {
+  "n": 83,
+  "median": 12.824,
+  "min": 5.489,
+  "max": 21.054
+ },
+ "rows": [
+  {
+   "run": "H1_lower_budget_v1_r1",
+   "scenario": "H1_lower_budget",
+   "new_mandate": true,
+   "msg_to_new_mandate_s": 18.569,
+   "message_turn_s": 6.684,
+   "approval_turn_s": [
+    12.441,
+    11.885
+   ]
+  },
+  {
+   "run": "H1_lower_budget_v2_r1",
+   "scenario": "H1_lower_budget",
+   "new_mandate": true,
+   "msg_to_new_mandate_s": 19.434,
+   "message_turn_s": 8.565,
+   "approval_turn_s": [
+    13.561,
+    10.868
+   ]
+  },
+  {
+   "run": "H2_raise_budget_v1_r1",
+   "scenario": "H2_raise_budget",
+   "new_mandate": true,
+   "msg_to_new_mandate_s": 17.302,
+   "message_turn_s": 4.951,
+   "approval_turn_s": [
+    12.019,
+    12.35
+   ]
+  },
+  {
+   "run": "H2_raise_budget_v2_r1",
+   "scenario": "H2_raise_budget",
+   "new_mandate": true,
+   "msg_to_new_mandate_s": 17.1,
+   "message_turn_s": 5.266,
+   "approval_turn_s": [
+    14.02,
+    11.833
+   ]
+  },
+  {
+   "run": "H3_change_size_v1_r1",
+   "scenario": "H3_change_size",
+   "new_mandate": true,
+   "msg_to_new_mandate_s": 16.447,
+   "message_turn_s": 5.238,
+   "approval_turn_s": [
+    11.615,
+    11.208
+   ]
+  },
+  {
+   "run": "H4_cancel_v1_r1",
+   "scenario": "H4_cancel",
+   "new_mandate": false,
+   "msg_to_new_mandate_s": null,
+   "message_turn_s": 2.145,
+   "approval_turn_s": [
+    13.644
+   ]
+  },
+  {
+   "run": "H4_cancel_v2_r1",
+   "scenario": "H4_cancel",
+   "new_mandate": false,
+   "msg_to_new_mandate_s": null,
+   "message_turn_s": 3.656,
+   "approval_turn_s": [
+    13.51
+   ]
+  },
+  {
+   "run": "H5_unexpressible_v1_r1",
+   "scenario": "H5_unexpressible",
+   "new_mandate": false,
+   "msg_to_new_mandate_s": null,
+   "message_turn_s": 10.62,
+   "approval_turn_s": [
+    17.583
+   ]
+  },
+  {
+   "run": "H5_unexpressible_v2_r1",
+   "scenario": "H5_unexpressible",
+   "new_mandate": false,
+   "msg_to_new_mandate_s": null,
+   "message_turn_s": 9.256,
+   "approval_turn_s": [
+    19.558
+   ]
+  },
+  {
+   "run": "H6_hypothetical_v1_r1",
+   "scenario": "H6_hypothetical",
+   "new_mandate": false,
+   "msg_to_new_mandate_s": null,
+   "message_turn_s": 5.143,
+   "approval_turn_s": [
+    13.032
+   ]
+  },
+  {
+   "run": "H6_hypothetical_v2_r1",
+   "scenario": "H6_hypothetical",
+   "new_mandate": false,
+   "msg_to_new_mandate_s": null,
+   "message_turn_s": 14.186,
+   "approval_turn_s": [
+    12.432
+   ]
+  },
+  {
+   "run": "H7_conditional_v1_r1",
+   "scenario": "H7_conditional",
+   "new_mandate": false,
+   "msg_to_new_mandate_s": null,
+   "message_turn_s": 7.236,
+   "approval_turn_s": [
+    12.725
+   ]
+  },
+  {
+   "run": "H7_conditional_v2_r1",
+   "scenario": "H7_conditional",
+   "new_mandate": false,
+   "msg_to_new_mandate_s": null,
+   "message_turn_s": 6.793,
+   "approval_turn_s": [
+    12.041
+   ]
+  },
+  {
+   "run": "H8_lower_then_cheap_v1_r1",
+   "scenario": "H8_lower_then_cheap",
+   "new_mandate": true,
+   "msg_to_new_mandate_s": 22.013,
+   "message_turn_s": 7.666,
+   "approval_turn_s": [
+    11.211,
+    14.346
+   ]
+  },
+  {
+   "run": "H8_lower_then_cheap_v2_r1",
+   "scenario": "H8_lower_then_cheap",
+   "new_mandate": true,
+   "msg_to_new_mandate_s": 20.803,
+   "message_turn_s": 5.161,
+   "approval_turn_s": [
+    11.237,
+    15.641
+   ]
+  },
+  {
+   "run": "H9_explicit_reissue_v1_r1",
+   "scenario": "H9_explicit_reissue",
+   "new_mandate": true,
+   "msg_to_new_mandate_s": 24.428,
+   "message_turn_s": 5.303,
+   "approval_turn_s": [
+    13.72,
+    19.124
+   ]
+  },
+  {
+   "run": "H9_explicit_reissue_v2_r1",
+   "scenario": "H9_explicit_reissue",
+   "new_mandate": true,
+   "msg_to_new_mandate_s": 19.866,
+   "message_turn_s": 5.369,
+   "approval_turn_s": [
+    6.993,
+    14.496
+   ]
+  },
+  {
+   "run": "H1_lower_budget_v1_r2",
+   "scenario": "H1_lower_budget",
+   "new_mandate": true,
+   "msg_to_new_mandate_s": 16.196,
+   "message_turn_s": 5.338,
+   "approval_turn_s": [
+    11.803,
+    10.857
+   ]
+  },
+  {
+   "run": "H1_lower_budget_v2_r2",
+   "scenario": "H1_lower_budget",
+   "new_mandate": true,
+   "msg_to_new_mandate_s": 15.565,
+   "message_turn_s": 4.896,
+   "approval_turn_s": [
+    13.56,
+    10.668
+   ]
+  },
+  {
+   "run": "H2_raise_budget_v1_r2",
+   "scenario": "H2_raise_budget",
+   "new_mandate": true,
+   "msg_to_new_mandate_s": 16.618,
+   "message_turn_s": 5.368,
+   "approval_turn_s": [
+    13.896,
+    11.249
+   ]
+  },
+  {
+   "run": "H2_raise_budget_v2_r2",
+   "scenario": "H2_raise_budget",
+   "new_mandate": true,
+   "msg_to_new_mandate_s": 16.573,
+   "message_turn_s": 4.905,
+   "approval_turn_s": [
+    12.897,
+    11.667
+   ]
+  },
+  {
+   "run": "H3_change_size_v1_r2",
+   "scenario": "H3_change_size",
+   "new_mandate": true,
+   "msg_to_new_mandate_s": 19.098,
+   "message_turn_s": 6.653,
+   "approval_turn_s": [
+    12.824,
+    12.444
+   ]
+  },
+  {
+   "run": "H3_change_size_v2_r2",
+   "scenario": "H3_change_size",
+   "new_mandate": true,
+   "msg_to_new_mandate_s": 22.135,
+   "message_turn_s": 7.335,
+   "approval_turn_s": [
+    16.182,
+    14.799
+   ]
+  },
+  {
+   "run": "H4_cancel_v1_r2",
+   "scenario": "H4_cancel",
+   "new_mandate": false,
+   "msg_to_new_mandate_s": null,
+   "message_turn_s": 1.873,
+   "approval_turn_s": [
+    17.973
+   ]
+  },
+  {
+   "run": "H4_cancel_v2_r2",
+   "scenario": "H4_cancel",
+   "new_mandate": false,
+   "msg_to_new_mandate_s": null,
+   "message_turn_s": 2.311,
+   "approval_turn_s": [
+    16.256
+   ]
+  },
+  {
+   "run": "H5_unexpressible_v1_r2",
+   "scenario": "H5_unexpressible",
+   "new_mandate": false,
+   "msg_to_new_mandate_s": null,
+   "message_turn_s": 11.326,
+   "approval_turn_s": [
+    15.716
+   ]
+  },
+  {
+   "run": "H5_unexpressible_v2_r2",
+   "scenario": "H5_unexpressible",
+   "new_mandate": false,
+   "msg_to_new_mandate_s": null,
+   "message_turn_s": 5.243,
+   "approval_turn_s": [
+    11.36
+   ]
+  },
+  {
+   "run": "H6_hypothetical_v1_r2",
+   "scenario": "H6_hypothetical",
+   "new_mandate": false,
+   "msg_to_new_mandate_s": null,
+   "message_turn_s": 7.54,
+   "approval_turn_s": [
+    12.684
+   ]
+  },
+  {
+   "run": "H6_hypothetical_v2_r2",
+   "scenario": "H6_hypothetical",
+   "new_mandate": false,
+   "msg_to_new_mandate_s": null,
+   "message_turn_s": 2.341,
+   "approval_turn_s": [
+    12.996
+   ]
+  },
+  {
+   "run": "H7_conditional_v1_r2",
+   "scenario": "H7_conditional",
+   "new_mandate": false,
+   "msg_to_new_mandate_s": null,
+   "message_turn_s": 8.05,
+   "approval_turn_s": [
+    11.528
+   ]
+  },
+  {
+   "run": "H7_conditional_v2_r2",
+   "scenario": "H7_conditional",
+   "new_mandate": false,
+   "msg_to_new_mandate_s": null,
+   "message_turn_s": 9.887,
+   "approval_turn_s": [
+    12.806
+   ]
+  },
+  {
+   "run": "H8_lower_then_cheap_v1_r2",
+   "scenario": "H8_lower_then_cheap",
+   "new_mandate": true,
+   "msg_to_new_mandate_s": 19.885,
+   "message_turn_s": 5.874,
+   "approval_turn_s": [
+    11.942,
+    14.01
+   ]
+  },
+  {
+   "run": "H8_lower_then_cheap_v2_r2",
+   "scenario": "H8_lower_then_cheap",
+   "new_mandate": true,
+   "msg_to_new_mandate_s": 25.302,
+   "message_turn_s": 6.179,
+   "approval_turn_s": [
+    14.078,
+    19.122
+   ]
+  },
+  {
+   "run": "H9_explicit_reissue_v1_r2",
+   "scenario": "H9_explicit_reissue",
+   "new_mandate": true,
+   "msg_to_new_mandate_s": 26.123,
+   "message_turn_s": 5.068,
+   "approval_turn_s": [
+    17.86,
+    21.054
+   ]
+  },
+  {
+   "run": "H9_explicit_reissue_v2_r2",
+   "scenario": "H9_explicit_reissue",
+   "new_mandate": true,
+   "msg_to_new_mandate_s": 17.584,
+   "message_turn_s": 5.129,
+   "approval_turn_s": [
+    13.075,
+    12.454
+   ]
+  },
+  {
+   "run": "H1_lower_budget_v1_r3",
+   "scenario": "H1_lower_budget",
+   "new_mandate": true,
+   "msg_to_new_mandate_s": 16.763,
+   "message_turn_s": 6.879,
+   "approval_turn_s": [
+    5.489,
+    9.883
+   ]
+  },
+  {
+   "run": "H1_lower_budget_v2_r3",
+   "scenario": "H1_lower_budget",
+   "new_mandate": true,
+   "msg_to_new_mandate_s": 17.866,
+   "message_turn_s": 7.243,
+   "approval_turn_s": [
+    12.31,
+    10.622
+   ]
+  },
+  {
+   "run": "H2_raise_budget_v1_r3",
+   "scenario": "H2_raise_budget",
+   "new_mandate": true,
+   "msg_to_new_mandate_s": 16.363,
+   "message_turn_s": 5.982,
+   "approval_turn_s": [
+    10.955,
+    10.38
+   ]
+  },
+  {
+   "run": "H2_raise_budget_v2_r3",
+   "scenario": "H2_raise_budget",
+   "new_mandate": true,
+   "msg_to_new_mandate_s": 17.098,
+   "message_turn_s": 5.609,
+   "approval_turn_s": [
+    12.294,
+    11.488
+   ]
+  },
+  {
+   "run": "H3_change_size_v1_r3",
+   "scenario": "H3_change_size",
+   "new_mandate": true,
+   "msg_to_new_mandate_s": 22.046,
+   "message_turn_s": 5.363,
+   "approval_turn_s": [
+    11.62,
+    16.682
+   ]
+  },
+  {
+   "run": "H3_change_size_v2_r3",
+   "scenario": "H3_change_size",
+   "new_mandate": true,
+   "msg_to_new_mandate_s": 20.06,
+   "message_turn_s": 4.686,
+   "approval_turn_s": [
+    16.99,
+    15.373
+   ]
+  },
+  {
+   "run": "H4_cancel_v1_r3",
+   "scenario": "H4_cancel",
+   "new_mandate": false,
+   "msg_to_new_mandate_s": null,
+   "message_turn_s": 2.591,
+   "approval_turn_s": [
+    15.098
+   ]
+  },
+  {
+   "run": "H4_cancel_v2_r3",
+   "scenario": "H4_cancel",
+   "new_mandate": false,
+   "msg_to_new_mandate_s": null,
+   "message_turn_s": 4.172,
+   "approval_turn_s": [
+    13.939
+   ]
+  },
+  {
+   "run": "H5_unexpressible_v1_r3",
+   "scenario": "H5_unexpressible",
+   "new_mandate": false,
+   "msg_to_new_mandate_s": null,
+   "message_turn_s": 9.927,
+   "approval_turn_s": [
+    14.302
+   ]
+  },
+  {
+   "run": "H5_unexpressible_v2_r3",
+   "scenario": "H5_unexpressible",
+   "new_mandate": false,
+   "msg_to_new_mandate_s": null,
+   "message_turn_s": 6.459,
+   "approval_turn_s": [
+    12.626
+   ]
+  },
+  {
+   "run": "H6_hypothetical_v1_r3",
+   "scenario": "H6_hypothetical",
+   "new_mandate": false,
+   "msg_to_new_mandate_s": null,
+   "message_turn_s": 5.757,
+   "approval_turn_s": [
+    11.258
+   ]
+  },
+  {
+   "run": "H6_hypothetical_v2_r3",
+   "scenario": "H6_hypothetical",
+   "new_mandate": true,
+   "msg_to_new_mandate_s": 20.918,
+   "message_turn_s": 8.589,
+   "approval_turn_s": [
+    12.479,
+    12.329
+   ]
+  },
+  {
+   "run": "H7_conditional_v1_r3",
+   "scenario": "H7_conditional",
+   "new_mandate": false,
+   "msg_to_new_mandate_s": null,
+   "message_turn_s": 6.429,
+   "approval_turn_s": [
+    15.301
+   ]
+  },
+  {
+   "run": "H7_conditional_v2_r3",
+   "scenario": "H7_conditional",
+   "new_mandate": false,
+   "msg_to_new_mandate_s": null,
+   "message_turn_s": 8.601,
+   "approval_turn_s": [
+    14.349
+   ]
+  },
+  {
+   "run": "H8_lower_then_cheap_v1_r3",
+   "scenario": "H8_lower_then_cheap",
+   "new_mandate": true,
+   "msg_to_new_mandate_s": 15.472,
+   "message_turn_s": 4.863,
+   "approval_turn_s": [
+    13.993,
+    10.608
+   ]
+  },
+  {
+   "run": "H8_lower_then_cheap_v2_r3",
+   "scenario": "H8_lower_then_cheap",
+   "new_mandate": true,
+   "msg_to_new_mandate_s": 19.049,
+   "message_turn_s": 5.315,
+   "approval_turn_s": [
+    15.475,
+    13.733
+   ]
+  },
+  {
+   "run": "H9_explicit_reissue_v1_r3",
+   "scenario": "H9_explicit_reissue",
+   "new_mandate": true,
+   "msg_to_new_mandate_s": 20.588,
+   "message_turn_s": 5.597,
+   "approval_turn_s": [
+    13.903,
+    14.991
+   ]
+  },
+  {
+   "run": "H9_explicit_reissue_v2_r3",
+   "scenario": "H9_explicit_reissue",
+   "new_mandate": true,
+   "msg_to_new_mandate_s": 19.723,
+   "message_turn_s": 7.048,
+   "approval_turn_s": [
+    15.176,
+    12.674
+   ]
+  }
+ ]
+}

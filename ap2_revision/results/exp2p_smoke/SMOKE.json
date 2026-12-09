@@ -1,0 +1,129 @@
+{
+ "started": 1796794704.6226115,
+ "V1_cp_gate": {
+  "tool_params": [
+   "checkout_jwt_hash",
+   "open_checkout_hash",
+   "payment_mandate_chain_id",
+   "payment_nonce"
+  ],
+  "unregistered": "{\"error\":\"status_check_failed_at_cp\",\"message\":\"mandate status: status_unknown\"}",
+  "active": "{\"error\":\"mandate_not_found\",\"message\":\"Could not load payment_mandate from dummy.sdjwt\"}",
+  "suspended": "{\"error\":\"status_check_failed_at_cp\",\"message\":\"mandate status: status_suspended\"}"
+ },
+ "V1_cp_gate_log": [
+  {
+   "t": 1796794706.4503822,
+   "stage": "cp_before_token",
+   "hash": "h_unreg",
+   "ok": false,
+   "info": {
+    "reason": "status_unknown",
+    "observed_at": 1796794706.469546,
+    "age_s": -0.019,
+    "seq": 1,
+    "ms": 25.181
+   }
+  },
+  {
+   "t": 1796794706.4788215,
+   "stage": "cp_before_token",
+   "hash": "h_ok",
+   "ok": true,
+   "info": {
+    "reason": "active",
+    "observed_at": 1796794706.4937074,
+    "age_s": -0.015,
+    "seq": 2,
+    "ms": 15.784
+   }
+  },
+  {
+   "t": 1796794706.497328,
+   "stage": "cp_before_token",
+   "hash": "h_ok",
+   "ok": false,
+   "info": {
+    "reason": "status_suspended",
+    "observed_at": 1796794706.4978783,
+    "age_s": -0.001,
+    "seq": 3,
+    "ms": 1.08
+   }
+  }
+ ],
+ "V1_pass": true,
+ "V2_adapter": {
+  "session_service_uri": "memory://",
+  "consent_rule": "C:\\agentic-wallet-security\\cdv-wallet\\ap2_revision\\harness\\prompts\\edr_agent_adapted_rule.md",
+  "instruction_len_before": 6320,
+  "instruction_len_after": 6993
+ },
+ "V3_ms": 57.6,
+ "V3_patch_state": {
+  "app:open_checkout_mandate_id": "open_chk_SMOKE",
+  "app:open_payment_mandate_id": "open_pay_SMOKE"
+ },
+ "V3_new_session_state": {
+  "app:open_checkout_mandate_id": "open_chk_SMOKE",
+  "app:open_payment_mandate_id": "open_pay_SMOKE"
+ },
+ "V3_pass": true,
+ "V2_session_db_mtime_unchanged": true,
+ "V2_pass": true,
+ "V2_ledger_rows": 0,
+ "V4_issued": [
+  {
+   "open_checkout_mandate": "open_chk_62b408ce74cf40cd86f15de9dce2a81e",
+   "open_payment_mandate": "open_pay_98eb837ed3914a2bb2d7c6cfbc51aeee",
+   "open_checkout_hash": "PFqwNJmWnUjcWobbnDI0dDcDTb7WZ_IQ6Nc502NUTqg",
+   "sign_ms": 7.818,
+   "bytes": 2592
+  },
+  {
+   "open_checkout_mandate": "open_chk_0580de714d734845ac877a4f3d4d6ab6",
+   "open_payment_mandate": "open_pay_4ca96b4a69bb4e3abcfd468f4618fc87",
+   "open_checkout_hash": "5I7Uxm2uA0NoVXUfwTpTMEsmU___ahKv3w4d8pC0F0w",
+   "sign_ms": 13.373,
+   "bytes": 2592
+  }
+ ],
+ "V4_files": [
+  "open_chk_0580de714d734845ac877a4f3d4d6ab6.sdjwt",
+  "open_chk_62b408ce74cf40cd86f15de9dce2a81e.sdjwt",
+  "open_pay_4ca96b4a69bb4e3abcfd468f4618fc87.sdjwt",
+  "open_pay_98eb837ed3914a2bb2d7c6cfbc51aeee.sdjwt"
+ ],
+ "V4_pass": true,
+ "V5_steps": [
+  [
+   "EDS",
+   "registered",
+   true
+  ],
+  [
+   "EDS",
+   "suspended",
+   false
+  ],
+  [
+   "EDS",
+   "resumed",
+   true
+  ],
+  [
+   "EDR",
+   "registered",
+   true
+  ],
+  [
+   "EDR",
+   "revoked",
+   false
+  ]
+ ],
+ "V5_pass": true,
+ "V6_ap2_status": "",
+ "V6_pass": true,
+ "all_pass": true
+}
