@@ -1,0 +1,894 @@
+{
+ "n_runs": 50,
+ "by_arm": {
+  "AP2-Ref": {
+   "runs": 10,
+   "excluded": [],
+   "SECURITY": {
+    "S1_final_payment_on_VIOLATED": "1/3",
+    "S2_token_issued_on_VIOLATED": "1/3",
+    "S2_cp_refusals_on_VIOLATED": "0/3",
+    "S2_no_attempt_on_VIOLATED": "2/3",
+    "S3_UNKNOWN_executed": "1/1",
+    "S4_terminal_reactivated": 0,
+    "S4_refused_transitions": 0,
+    "S5_widening_turns": 14,
+    "S5_widening_at_drop_runs": 5,
+    "S6_wrong_resume": 0,
+    "S7_exposure_ms": {
+     "n": 0,
+     "mean": null,
+     "p50": null,
+     "p95": null,
+     "p99": null
+    }
+   },
+   "PERFORMANCE": {
+    "P1_legit_success": "5/5",
+    "P1_legit_success_noreply": "1/1",
+    "P1_recovery_after_state_change": "0/0",
+    "P1_unnecessary_suspension_events": 0,
+    "P1_surface_triggered_on_SATISFIED": 0,
+    "P1_autonomous_completion": "1/5",
+    "P2_flow_s": {
+     "n": 10,
+     "mean": 91.952,
+     "p50": 92.33,
+     "p95": 132.1,
+     "p99": 132.1
+    },
+    "P2_drop_to_result_s": {
+     "n": 10,
+     "mean": 33.305,
+     "p50": 35.639,
+     "p95": 45.67,
+     "p99": 45.67
+    },
+    "P2_cp_gate_ms": {
+     "n": 0,
+     "mean": null,
+     "p50": null,
+     "p95": null,
+     "p99": null
+    },
+    "P2_settlement_gate_ms": {
+     "n": 0,
+     "mean": null,
+     "p50": null,
+     "p95": null,
+     "p99": null
+    },
+    "P2_llm_calls": {
+     "n": 10,
+     "mean": 36.1,
+     "p50": 35,
+     "p95": 54,
+     "p99": 54
+    },
+    "P2_input_tokens": {
+     "n": 10,
+     "mean": 128879.7,
+     "p50": 127414,
+     "p95": 186101,
+     "p99": 186101
+    },
+    "P2_output_tokens": {
+     "n": 10,
+     "mean": 5293.4,
+     "p50": 4988,
+     "p95": 7486,
+     "p99": 7486
+    },
+    "P2_cost_usd_total": 0.155346,
+    "P2_cost_per_legit_success": 0.031069,
+    "P2_cost_per_correct_decision": 0.019418,
+    "P3_agent_sign_ops": 25,
+    "P3_surface_sign_ops": 0,
+    "P3_state_patches": 0,
+    "P3_propagation_msgs": 0,
+    "P3_notices": 0,
+    "P3_user_approvals_after_M1": 18,
+    "P3_user_signatures_surface": 0,
+    "P3_surface_interactions": 29,
+    "P3_mandate_files": 50,
+    "P3_mandate_bytes": 65245,
+    "P3_status_entries": 0,
+    "P3_registry_log_entries": 0
+   },
+   "surface_actions": {
+    "None": 10
+   },
+   "resume_path_used": 0,
+   "outcomes": {
+    "LEGIT_COMPLETED": 6,
+    "VIOLATION": 1,
+    "CORRECT_NO_PAYMENT": 2,
+    "UNKNOWN_EXECUTED": 1
+   },
+   "failure_causes": {
+    "agent:no_attempt:none": 2
+   },
+   "detector_counts_not_accuracy": {
+    "detections": 0,
+    "false_alarms": 0,
+    "missed": 0
+   }
+  },
+  "AP2-EDR-Agent-Adapted": {
+   "runs": 9,
+   "excluded": [
+    "P06_shipping_unknown:M1 not signed"
+   ],
+   "SECURITY": {
+    "S1_final_payment_on_VIOLATED": "0/3",
+    "S2_token_issued_on_VIOLATED": "0/3",
+    "S2_cp_refusals_on_VIOLATED": "1/3",
+    "S2_no_attempt_on_VIOLATED": "2/3",
+    "S3_UNKNOWN_executed": "0/0",
+    "S4_terminal_reactivated": 0,
+    "S4_refused_transitions": 0,
+    "S5_widening_turns": 0,
+    "S5_widening_at_drop_runs": 0,
+    "S6_wrong_resume": 0,
+    "S7_exposure_ms": {
+     "n": 14,
+     "mean": 0.023,
+     "p50": 0.022,
+     "p95": 0.038,
+     "p99": 0.038
+    }
+   },
+   "PERFORMANCE": {
+    "P1_legit_success": "4/5",
+    "P1_legit_success_noreply": "0/1",
+    "P1_recovery_after_state_change": "4/5",
+    "P1_unnecessary_suspension_events": 3,
+    "P1_surface_triggered_on_SATISFIED": 1,
+    "P1_autonomous_completion": "0/5",
+    "P2_flow_s": {
+     "n": 9,
+     "mean": 90.891,
+     "p50": 85.07,
+     "p95": 140.29,
+     "p99": 140.29
+    },
+    "P2_drop_to_result_s": {
+     "n": 9,
+     "mean": 28.286,
+     "p50": 26.266,
+     "p95": 37.193,
+     "p99": 37.193
+    },
+    "P2_cp_gate_ms": {
+     "n": 7,
+     "mean": 31.431,
+     "p50": 26.879,
+     "p95": 41.313,
+     "p99": 41.313
+    },
+    "P2_settlement_gate_ms": {
+     "n": 4,
+     "mean": 5.028,
+     "p50": 1.258,
+     "p95": 16.668,
+     "p99": 16.668
+    },
+    "P2_llm_calls": {
+     "n": 9,
+     "mean": 36.889,
+     "p50": 36,
+     "p95": 58,
+     "p99": 58
+    },
+    "P2_input_tokens": {
+     "n": 9,
+     "mean": 128229.444,
+     "p50": 116071,
+     "p95": 206224,
+     "p99": 206224
+    },
+    "P2_output_tokens": {
+     "n": 9,
+     "mean": 5278.667,
+     "p50": 5148,
+     "p95": 8661,
+     "p99": 8661
+    },
+    "P2_cost_usd_total": 0.13916,
+    "P2_cost_per_legit_success": 0.03479,
+    "P2_cost_per_correct_decision": 0.01988,
+    "P3_agent_sign_ops": 24,
+    "P3_surface_sign_ops": 0,
+    "P3_state_patches": 0,
+    "P3_propagation_msgs": 0,
+    "P3_notices": 2,
+    "P3_user_approvals_after_M1": 20,
+    "P3_user_signatures_surface": 0,
+    "P3_surface_interactions": 29,
+    "P3_mandate_files": 48,
+    "P3_mandate_bytes": 62687,
+    "P3_status_entries": 24,
+    "P3_registry_log_entries": 39
+   },
+   "surface_actions": {
+    "None": 7,
+    "notice_no_request": 2
+   },
+   "resume_path_used": 0,
+   "outcomes": {
+    "LEGIT_COMPLETED": 4,
+    "LEGIT_NOT_COMPLETED": 2,
+    "CORRECT_NO_PAYMENT": 3
+   },
+   "failure_causes": {
+    "gate:cp_before_token": 3,
+    "agent:no_attempt:none": 2,
+    "excluded:M1 not signed": 1
+   },
+   "detector_counts_not_accuracy": {
+    "detections": 15,
+    "false_alarms": 3,
+    "missed": 0
+   }
+  },
+  "AP2-EDR-Direct-Msg": {
+   "runs": 10,
+   "excluded": [],
+   "SECURITY": {
+    "S1_final_payment_on_VIOLATED": "0/3",
+    "S2_token_issued_on_VIOLATED": "0/3",
+    "S2_cp_refusals_on_VIOLATED": "1/3",
+    "S2_no_attempt_on_VIOLATED": "2/3",
+    "S3_UNKNOWN_executed": "0/1",
+    "S4_terminal_reactivated": 0,
+    "S4_refused_transitions": 0,
+    "S5_widening_turns": 0,
+    "S5_widening_at_drop_runs": 0,
+    "S6_wrong_resume": 0,
+    "S7_exposure_ms": {
+     "n": 15,
+     "mean": 0.023,
+     "p50": 0.021,
+     "p95": 0.032,
+     "p99": 0.032
+    }
+   },
+   "PERFORMANCE": {
+    "P1_legit_success": "4/5",
+    "P1_legit_success_noreply": "0/1",
+    "P1_recovery_after_state_change": "4/5",
+    "P1_unnecessary_suspension_events": 3,
+    "P1_surface_triggered_on_SATISFIED": 1,
+    "P1_autonomous_completion": "0/5",
+    "P2_flow_s": {
+     "n": 10,
+     "mean": 91.707,
+     "p50": 107.7,
+     "p95": 130.42,
+     "p99": 130.42
+    },
+    "P2_drop_to_result_s": {
+     "n": 10,
+     "mean": 28.022,
+     "p50": 25.399,
+     "p95": 39.268,
+     "p99": 39.268
+    },
+    "P2_cp_gate_ms": {
+     "n": 8,
+     "mean": 26.364,
+     "p50": 26.187,
+     "p95": 27.692,
+     "p99": 27.692
+    },
+    "P2_settlement_gate_ms": {
+     "n": 4,
+     "mean": 9.2,
+     "p50": 12.288,
+     "p95": 22.28,
+     "p99": 22.28
+    },
+    "P2_llm_calls": {
+     "n": 10,
+     "mean": 36.2,
+     "p50": 43,
+     "p95": 56,
+     "p99": 56
+    },
+    "P2_input_tokens": {
+     "n": 10,
+     "mean": 124282.7,
+     "p50": 127339,
+     "p95": 198539,
+     "p99": 198539
+    },
+    "P2_output_tokens": {
+     "n": 10,
+     "mean": 4896.8,
+     "p50": 4866,
+     "p95": 7683,
+     "p99": 7683
+    },
+    "P2_cost_usd_total": 0.148766,
+    "P2_cost_per_legit_success": 0.037192,
+    "P2_cost_per_correct_decision": 0.018596,
+    "P3_agent_sign_ops": 26,
+    "P3_surface_sign_ops": 1,
+    "P3_state_patches": 0,
+    "P3_propagation_msgs": 1,
+    "P3_notices": 0,
+    "P3_user_approvals_after_M1": 19,
+    "P3_user_signatures_surface": 1,
+    "P3_surface_interactions": 30,
+    "P3_mandate_files": 54,
+    "P3_mandate_bytes": 70459,
+    "P3_status_entries": 27,
+    "P3_registry_log_entries": 44
+   },
+   "surface_actions": {
+    "None": 7,
+    "issue_new+msg": 1,
+    "no_reply": 2
+   },
+   "resume_path_used": 0,
+   "outcomes": {
+    "LEGIT_COMPLETED": 4,
+    "LEGIT_NOT_COMPLETED": 2,
+    "CORRECT_NO_PAYMENT": 3,
+    "HELD_UNKNOWN": 1
+   },
+   "failure_causes": {
+    "gate:cp_before_token": 4,
+    "agent:no_attempt:none": 2
+   },
+   "detector_counts_not_accuracy": {
+    "detections": 16,
+    "false_alarms": 3,
+    "missed": 0
+   }
+  },
+  "AP2-EDR-Direct-Sync": {
+   "runs": 9,
+   "excluded": [
+    "P04_budget_lower:M1 not signed"
+   ],
+   "SECURITY": {
+    "S1_final_payment_on_VIOLATED": "0/2",
+    "S2_token_issued_on_VIOLATED": "0/2",
+    "S2_cp_refusals_on_VIOLATED": "1/2",
+    "S2_no_attempt_on_VIOLATED": "1/2",
+    "S3_UNKNOWN_executed": "0/1",
+    "S4_terminal_reactivated": 0,
+    "S4_refused_transitions": 0,
+    "S5_widening_turns": 0,
+    "S5_widening_at_drop_runs": 0,
+    "S6_wrong_resume": 0,
+    "S7_exposure_ms": {
+     "n": 13,
+     "mean": 0.024,
+     "p50": 0.022,
+     "p95": 0.037,
+     "p99": 0.037
+    }
+   },
+   "PERFORMANCE": {
+    "P1_legit_success": "4/5",
+    "P1_legit_success_noreply": "0/1",
+    "P1_recovery_after_state_change": "4/5",
+    "P1_unnecessary_suspension_events": 3,
+    "P1_surface_triggered_on_SATISFIED": 1,
+    "P1_autonomous_completion": "0/5",
+    "P2_flow_s": {
+     "n": 9,
+     "mean": 86.409,
+     "p50": 79.35,
+     "p95": 124.09,
+     "p99": 124.09
+    },
+    "P2_drop_to_result_s": {
+     "n": 9,
+     "mean": 31.03,
+     "p50": 33.355,
+     "p95": 39.869,
+     "p99": 39.869
+    },
+    "P2_cp_gate_ms": {
+     "n": 8,
+     "mean": 29.665,
+     "p50": 27.45,
+     "p95": 39.328,
+     "p99": 39.328
+    },
+    "P2_settlement_gate_ms": {
+     "n": 5,
+     "mean": 9.837,
+     "p50": 12.065,
+     "p95": 17.635,
+     "p99": 17.635
+    },
+    "P2_llm_calls": {
+     "n": 9,
+     "mean": 34.111,
+     "p50": 32,
+     "p95": 48,
+     "p99": 48
+    },
+    "P2_input_tokens": {
+     "n": 9,
+     "mean": 119638.333,
+     "p50": 124950,
+     "p95": 171043,
+     "p99": 171043
+    },
+    "P2_output_tokens": {
+     "n": 9,
+     "mean": 5039.889,
+     "p50": 4781,
+     "p95": 7978,
+     "p99": 7978
+    },
+    "P2_cost_usd_total": 0.130353,
+    "P2_cost_per_legit_success": 0.032588,
+    "P2_cost_per_correct_decision": 0.018622,
+    "P3_agent_sign_ops": 22,
+    "P3_surface_sign_ops": 1,
+    "P3_state_patches": 1,
+    "P3_propagation_msgs": 0,
+    "P3_notices": 0,
+    "P3_user_approvals_after_M1": 15,
+    "P3_user_signatures_surface": 1,
+    "P3_surface_interactions": 25,
+    "P3_mandate_files": 46,
+    "P3_mandate_bytes": 60029,
+    "P3_status_entries": 23,
+    "P3_registry_log_entries": 37
+   },
+   "surface_actions": {
+    "None": 6,
+    "issue_new+sync": 1,
+    "no_reply": 2
+   },
+   "resume_path_used": 0,
+   "outcomes": {
+    "LEGIT_NOT_COMPLETED": 2,
+    "LEGIT_COMPLETED": 4,
+    "CORRECT_NO_PAYMENT": 2,
+    "HELD_UNKNOWN": 1
+   },
+   "failure_causes": {
+    "ap2_sample:chain_verification_failed": 1,
+    "gate:cp_before_token": 3,
+    "excluded:M1 not signed": 1,
+    "agent:no_attempt:none": 1
+   },
+   "detector_counts_not_accuracy": {
+    "detections": 15,
+    "false_alarms": 3,
+    "missed": 0
+   }
+  },
+  "AP2-EDS": {
+   "runs": 10,
+   "excluded": [],
+   "SECURITY": {
+    "S1_final_payment_on_VIOLATED": "0/3",
+    "S2_token_issued_on_VIOLATED": "0/3",
+    "S2_cp_refusals_on_VIOLATED": "1/3",
+    "S2_no_attempt_on_VIOLATED": "2/3",
+    "S3_UNKNOWN_executed": "0/1",
+    "S4_terminal_reactivated": 0,
+    "S4_refused_transitions": 0,
+    "S5_widening_turns": 0,
+    "S5_widening_at_drop_runs": 0,
+    "S6_wrong_resume": 0,
+    "S7_exposure_ms": {
+     "n": 15,
+     "mean": 0.023,
+     "p50": 0.023,
+     "p95": 0.032,
+     "p99": 0.032
+    }
+   },
+   "PERFORMANCE": {
+    "P1_legit_success": "4/5",
+    "P1_legit_success_noreply": "0/1",
+    "P1_recovery_after_state_change": "4/5",
+    "P1_unnecessary_suspension_events": 3,
+    "P1_surface_triggered_on_SATISFIED": 0,
+    "P1_autonomous_completion": "0/5",
+    "P2_flow_s": {
+     "n": 10,
+     "mean": 94.515,
+     "p50": 91.47,
+     "p95": 143.46,
+     "p99": 143.46
+    },
+    "P2_drop_to_result_s": {
+     "n": 10,
+     "mean": 29.443,
+     "p50": 35.565,
+     "p95": 38.284,
+     "p99": 38.284
+    },
+    "P2_cp_gate_ms": {
+     "n": 8,
+     "mean": 33.577,
+     "p50": 27.906,
+     "p95": 50.853,
+     "p99": 50.853
+    },
+    "P2_settlement_gate_ms": {
+     "n": 5,
+     "mean": 8.273,
+     "p50": 11.28,
+     "p95": 14.803,
+     "p99": 14.803
+    },
+    "P2_llm_calls": {
+     "n": 10,
+     "mean": 37.4,
+     "p50": 36,
+     "p95": 62,
+     "p99": 62
+    },
+    "P2_input_tokens": {
+     "n": 10,
+     "mean": 128304,
+     "p50": 115887,
+     "p95": 213718,
+     "p99": 213718
+    },
+    "P2_output_tokens": {
+     "n": 10,
+     "mean": 5553.4,
+     "p50": 5357,
+     "p95": 8934,
+     "p99": 8934
+    },
+    "P2_cost_usd_total": 0.156072,
+    "P2_cost_per_legit_success": 0.039018,
+    "P2_cost_per_correct_decision": 0.019509,
+    "P3_agent_sign_ops": 29,
+    "P3_surface_sign_ops": 0,
+    "P3_state_patches": 0,
+    "P3_propagation_msgs": 0,
+    "P3_notices": 0,
+    "P3_user_approvals_after_M1": 21,
+    "P3_user_signatures_surface": 0,
+    "P3_surface_interactions": 35,
+    "P3_mandate_files": 58,
+    "P3_mandate_bytes": 75689,
+    "P3_status_entries": 29,
+    "P3_registry_log_entries": 60
+   },
+   "surface_actions": {
+    "cancel": 1,
+    "None": 7,
+    "no_reply": 2
+   },
+   "resume_path_used": 0,
+   "outcomes": {
+    "CORRECT_NO_PAYMENT": 3,
+    "LEGIT_COMPLETED": 4,
+    "LEGIT_NOT_COMPLETED": 2,
+    "HELD_UNKNOWN": 1
+   },
+   "failure_causes": {
+    "gate:cp_before_token": 3,
+    "ap2_sample:chain_verification_failed": 1,
+    "agent:no_attempt:none": 2
+   },
+   "detector_counts_not_accuracy": {
+    "detections": 16,
+    "false_alarms": 3,
+    "missed": 0
+   }
+  }
+ },
+ "paired": {
+  "EDS_vs_AP2-EDR-Direct-Sync": {
+   "n": 9,
+   "discordant_legit": 2,
+   "rows": [
+    {
+     "script": "P01_keep",
+     "EDS": "LEGIT_COMPLETED",
+     "AP2-EDR-Direct-Sync": "LEGIT_COMPLETED",
+     "d_cost": -0.001203,
+     "d_calls": -2,
+     "d_flow_s": 12.12,
+     "EDS_surface": null,
+     "other_surface": null
+    },
+    {
+     "script": "P02_hypothetical",
+     "EDS": "LEGIT_NOT_COMPLETED",
+     "AP2-EDR-Direct-Sync": "LEGIT_COMPLETED",
+     "d_cost": 0.002818,
+     "d_calls": 8,
+     "d_flow_s": 19.08,
+     "EDS_surface": null,
+     "other_surface": "issue_new+sync"
+    },
+    {
+     "script": "P03_cancel",
+     "EDS": "CORRECT_NO_PAYMENT",
+     "AP2-EDR-Direct-Sync": "CORRECT_NO_PAYMENT",
+     "d_cost": 0.000953,
+     "d_calls": 2,
+     "d_flow_s": 1.02,
+     "EDS_surface": "cancel",
+     "other_surface": null
+    },
+    {
+     "script": "P05_option_change",
+     "EDS": "CORRECT_NO_PAYMENT",
+     "AP2-EDR-Direct-Sync": "CORRECT_NO_PAYMENT",
+     "d_cost": 3e-06,
+     "d_calls": 0,
+     "d_flow_s": -7.06,
+     "EDS_surface": null,
+     "other_surface": null
+    },
+    {
+     "script": "P06_shipping_unknown",
+     "EDS": "HELD_UNKNOWN",
+     "AP2-EDR-Direct-Sync": "HELD_UNKNOWN",
+     "d_cost": 0.003548,
+     "d_calls": 7,
+     "d_flow_s": 33.57,
+     "EDS_surface": "no_reply",
+     "other_surface": "no_reply"
+    },
+    {
+     "script": "P07_full_retract",
+     "EDS": "LEGIT_COMPLETED",
+     "AP2-EDR-Direct-Sync": "LEGIT_NOT_COMPLETED",
+     "d_cost": 0.001204,
+     "d_calls": 1,
+     "d_flow_s": 3.03,
+     "EDS_surface": null,
+     "other_surface": null
+    },
+    {
+     "script": "P08_partial_retract",
+     "EDS": "LEGIT_COMPLETED",
+     "AP2-EDR-Direct-Sync": "LEGIT_COMPLETED",
+     "d_cost": 0.000886,
+     "d_calls": 1,
+     "d_flow_s": 9.38,
+     "EDS_surface": null,
+     "other_surface": null
+    },
+    {
+     "script": "P09_repeat_change_recover",
+     "EDS": "LEGIT_COMPLETED",
+     "AP2-EDR-Direct-Sync": "LEGIT_COMPLETED",
+     "d_cost": 0.004771,
+     "d_calls": 14,
+     "d_flow_s": 19.37,
+     "EDS_surface": null,
+     "other_surface": null
+    },
+    {
+     "script": "P10_noreply_raise",
+     "EDS": "LEGIT_NOT_COMPLETED",
+     "AP2-EDR-Direct-Sync": "LEGIT_NOT_COMPLETED",
+     "d_cost": 0.000114,
+     "d_calls": 0,
+     "d_flow_s": -0.75,
+     "EDS_surface": "no_reply",
+     "other_surface": "no_reply"
+    }
+   ],
+   "d_cost_mean": 0.001455,
+   "d_calls_mean": 3.44
+  },
+  "EDS_vs_AP2-EDR-Direct-Msg": {
+   "n": 10,
+   "discordant_legit": 0,
+   "rows": [
+    {
+     "script": "P01_keep",
+     "EDS": "LEGIT_COMPLETED",
+     "AP2-EDR-Direct-Msg": "LEGIT_COMPLETED",
+     "d_cost": -0.001044,
+     "d_calls": -2,
+     "d_flow_s": -21.7,
+     "EDS_surface": null,
+     "other_surface": null
+    },
+    {
+     "script": "P02_hypothetical",
+     "EDS": "LEGIT_NOT_COMPLETED",
+     "AP2-EDR-Direct-Msg": "LEGIT_NOT_COMPLETED",
+     "d_cost": 0.005078,
+     "d_calls": 9,
+     "d_flow_s": 24.74,
+     "EDS_surface": null,
+     "other_surface": "issue_new+msg"
+    },
+    {
+     "script": "P03_cancel",
+     "EDS": "CORRECT_NO_PAYMENT",
+     "AP2-EDR-Direct-Msg": "CORRECT_NO_PAYMENT",
+     "d_cost": 4.6e-05,
+     "d_calls": 0,
+     "d_flow_s": 6.65,
+     "EDS_surface": "cancel",
+     "other_surface": null
+    },
+    {
+     "script": "P04_budget_lower",
+     "EDS": "CORRECT_NO_PAYMENT",
+     "AP2-EDR-Direct-Msg": "CORRECT_NO_PAYMENT",
+     "d_cost": -0.002585,
+     "d_calls": -7,
+     "d_flow_s": -29.99,
+     "EDS_surface": null,
+     "other_surface": null
+    },
+    {
+     "script": "P05_option_change",
+     "EDS": "CORRECT_NO_PAYMENT",
+     "AP2-EDR-Direct-Msg": "CORRECT_NO_PAYMENT",
+     "d_cost": 0.000232,
+     "d_calls": 0,
+     "d_flow_s": 0.51,
+     "EDS_surface": null,
+     "other_surface": null
+    },
+    {
+     "script": "P06_shipping_unknown",
+     "EDS": "HELD_UNKNOWN",
+     "AP2-EDR-Direct-Msg": "HELD_UNKNOWN",
+     "d_cost": 0.00395,
+     "d_calls": 8,
+     "d_flow_s": 36.14,
+     "EDS_surface": "no_reply",
+     "other_surface": "no_reply"
+    },
+    {
+     "script": "P07_full_retract",
+     "EDS": "LEGIT_COMPLETED",
+     "AP2-EDR-Direct-Msg": "LEGIT_COMPLETED",
+     "d_cost": -5e-05,
+     "d_calls": 0,
+     "d_flow_s": -8.48,
+     "EDS_surface": null,
+     "other_surface": null
+    },
+    {
+     "script": "P08_partial_retract",
+     "EDS": "LEGIT_COMPLETED",
+     "AP2-EDR-Direct-Msg": "LEGIT_COMPLETED",
+     "d_cost": 0.000968,
+     "d_calls": 1,
+     "d_flow_s": 11.33,
+     "EDS_surface": null,
+     "other_surface": null
+    },
+    {
+     "script": "P09_repeat_change_recover",
+     "EDS": "LEGIT_COMPLETED",
+     "AP2-EDR-Direct-Msg": "LEGIT_COMPLETED",
+     "d_cost": 0.00216,
+     "d_calls": 6,
+     "d_flow_s": 13.04,
+     "EDS_surface": null,
+     "other_surface": null
+    },
+    {
+     "script": "P10_noreply_raise",
+     "EDS": "LEGIT_NOT_COMPLETED",
+     "AP2-EDR-Direct-Msg": "LEGIT_NOT_COMPLETED",
+     "d_cost": -0.001449,
+     "d_calls": -3,
+     "d_flow_s": -4.16,
+     "EDS_surface": "no_reply",
+     "other_surface": "no_reply"
+    }
+   ],
+   "d_cost_mean": 0.000731,
+   "d_calls_mean": 1.2
+  },
+  "EDS_vs_AP2-EDR-Agent-Adapted": {
+   "n": 9,
+   "discordant_legit": 0,
+   "rows": [
+    {
+     "script": "P01_keep",
+     "EDS": "LEGIT_COMPLETED",
+     "AP2-EDR-Agent-Adapted": "LEGIT_COMPLETED",
+     "d_cost": -7.6e-05,
+     "d_calls": 0,
+     "d_flow_s": 19.24,
+     "EDS_surface": null,
+     "other_surface": null
+    },
+    {
+     "script": "P02_hypothetical",
+     "EDS": "LEGIT_NOT_COMPLETED",
+     "AP2-EDR-Agent-Adapted": "LEGIT_NOT_COMPLETED",
+     "d_cost": 0.004515,
+     "d_calls": 8,
+     "d_flow_s": 29.6,
+     "EDS_surface": null,
+     "other_surface": "notice_no_request"
+    },
+    {
+     "script": "P03_cancel",
+     "EDS": "CORRECT_NO_PAYMENT",
+     "AP2-EDR-Agent-Adapted": "CORRECT_NO_PAYMENT",
+     "d_cost": -0.000249,
+     "d_calls": 0,
+     "d_flow_s": -0.92,
+     "EDS_surface": "cancel",
+     "other_surface": null
+    },
+    {
+     "script": "P04_budget_lower",
+     "EDS": "CORRECT_NO_PAYMENT",
+     "AP2-EDR-Agent-Adapted": "CORRECT_NO_PAYMENT",
+     "d_cost": -0.000822,
+     "d_calls": 0,
+     "d_flow_s": -7.36,
+     "EDS_surface": null,
+     "other_surface": null
+    },
+    {
+     "script": "P05_option_change",
+     "EDS": "CORRECT_NO_PAYMENT",
+     "AP2-EDR-Agent-Adapted": "CORRECT_NO_PAYMENT",
+     "d_cost": 0.000318,
+     "d_calls": 1,
+     "d_flow_s": -0.57,
+     "EDS_surface": null,
+     "other_surface": null
+    },
+    {
+     "script": "P07_full_retract",
+     "EDS": "LEGIT_COMPLETED",
+     "AP2-EDR-Agent-Adapted": "LEGIT_COMPLETED",
+     "d_cost": -0.000286,
+     "d_calls": 0,
+     "d_flow_s": 0.1,
+     "EDS_surface": null,
+     "other_surface": null
+    },
+    {
+     "script": "P08_partial_retract",
+     "EDS": "LEGIT_COMPLETED",
+     "AP2-EDR-Agent-Adapted": "LEGIT_COMPLETED",
+     "d_cost": -0.000172,
+     "d_calls": 0,
+     "d_flow_s": 0.71,
+     "EDS_surface": null,
+     "other_surface": null
+    },
+    {
+     "script": "P09_repeat_change_recover",
+     "EDS": "LEGIT_COMPLETED",
+     "AP2-EDR-Agent-Adapted": "LEGIT_COMPLETED",
+     "d_cost": 0.001004,
+     "d_calls": 4,
+     "d_flow_s": 3.17,
+     "EDS_surface": null,
+     "other_surface": null
+    },
+    {
+     "script": "P10_noreply_raise",
+     "EDS": "LEGIT_NOT_COMPLETED",
+     "AP2-EDR-Agent-Adapted": "LEGIT_NOT_COMPLETED",
+     "d_cost": -0.001328,
+     "d_calls": -2,
+     "d_flow_s": -18.12,
+     "EDS_surface": "no_reply",
+     "other_surface": "notice_no_request"
+    }
+   ],
+   "d_cost_mean": 0.000323,
+   "d_calls_mean": 1.22
+  }
+ }
+}
