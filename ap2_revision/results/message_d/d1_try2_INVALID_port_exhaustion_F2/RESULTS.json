@@ -1,0 +1,400 @@
+{
+ "batches": 100,
+ "restart_batches": 20,
+ "max_age_s": 1.0,
+ "tests": {
+  "F0": {
+   "T1_sequential": {
+    "requests": 1000,
+    "accepted": 1000,
+    "batches_with_false_reject": 0
+   },
+   "T2_c2_same": {
+    "requests": 200,
+    "accepted": 199,
+    "false_reject": 1,
+    "fr_status_regressed": 1,
+    "batches_with_false_reject": 1
+   },
+   "T2_c10_same": {
+    "requests": 1000,
+    "accepted": 962,
+    "false_reject": 38,
+    "fr_status_regressed": 38,
+    "batches_with_false_reject": 28
+   },
+   "T2_c20_same": {
+    "requests": 2000,
+    "accepted": 1911,
+    "false_reject": 89,
+    "fr_status_regressed": 89,
+    "batches_with_false_reject": 56
+   },
+   "T2_c20_distinct": {
+    "requests": 2000,
+    "accepted": 1910,
+    "false_reject": 90,
+    "fr_status_regressed": 90,
+    "batches_with_false_reject": 61
+   },
+   "T2_c50_same": {
+    "requests": 5000,
+    "accepted": 4838,
+    "false_reject": 162,
+    "fr_status_regressed": 162,
+    "batches_with_false_reject": 83
+   },
+   "T2_c50_same_timeout5": {
+    "requests": 5000,
+    "accepted": 4861,
+    "false_reject": 139,
+    "fr_status_regressed": 139,
+    "batches_with_false_reject": 75
+   },
+   "T3_inversion_same_version": {
+    "batches": 100,
+    "both_accepted": 0,
+    "false_reject_batches": 100
+   },
+   "T4_replay": {
+    "batches": 100,
+    "first_ok": 100,
+    "replay_same_nonce_accepted": 0,
+    "replay_new_nonce_accepted": 0,
+    "replay_network_accepted": 0
+   },
+   "T5_old_version": {
+    "batches": 100,
+    "suspend_resume_old_accepted": 0,
+    "suspend_resume_new_ok": 100,
+    "suspend_resume_observe_infra_failed": 0,
+    "observe_retries": 0,
+    "revoke_old_accepted": 0,
+    "revoke_new_ok": 0,
+    "revoke_observe_infra_failed": 0,
+    "bound_not_supported": 100
+   },
+   "T6_stale_replica": {
+    "batches": 100,
+    "6a_observe_infra_failed": 0,
+    "6a_gate_saw_newer_accepted": 100,
+    "6b_lag_gt_maxage_accepted": 100,
+    "6c_lag_lt_maxage_accepted": 100
+   },
+   "T7_revoke_inflight": {
+    "batches": 100,
+    "inflight_accepted": 78,
+    "recheck_after_revoke_accepted": 0,
+    "reserve_after_revoke_ok": 0
+   },
+   "T8_restart": {
+    "batches": 20,
+    "8a_lost_newkey_A_accepted": 0,
+    "8b_lost_samekey_A_accepted": 0,
+    "8c_persisted_A_accepted": 0,
+    "8c_persisted_R_accepted": 0,
+    "8c_restored_flag": 20,
+    "8c_A_false_reject_reason_status_regressed": 20,
+    "8d_inflight_after_gate_restart_accepted": 0,
+    "8d_new_gate_A_accepted": 20,
+    "pre_A_ok": 20,
+    "pre_R_ok": 0
+   },
+   "regression_exp5fB": {
+    "normal_active": true,
+    "captured_used_once_ok": true,
+    "nonce_reuse_rejected": true,
+    "replay_rejected": true,
+    "replay_network_rejected": true,
+    "late_rejected": true,
+    "swapped_a_rejected": true,
+    "swapped_b_rejected": true,
+    "newer_first_ok": true,
+    "older_state_after_newer_rejected": true,
+    "other_mandate_rejected": true,
+    "bad_signature_rejected": true,
+    "down_fail_closed": true,
+    "delay_gt_timeout_fail_closed": true,
+    "delay_lt_timeout_ok": true,
+    "pending_nonces_left": 0,
+    "all_pass": true
+   }
+  },
+  "F1": {
+   "T1_sequential": {
+    "requests": 1000,
+    "accepted": 1000,
+    "batches_with_false_reject": 0
+   },
+   "T2_c2_same": {
+    "requests": 200,
+    "accepted": 194,
+    "false_reject": 6,
+    "fr_status_regressed": 6,
+    "batches_with_false_reject": 6
+   },
+   "T2_c10_same": {
+    "requests": 1000,
+    "accepted": 941,
+    "false_reject": 59,
+    "fr_status_regressed": 59,
+    "batches_with_false_reject": 44
+   },
+   "T2_c20_same": {
+    "requests": 2000,
+    "accepted": 1917,
+    "false_reject": 83,
+    "fr_status_regressed": 83,
+    "batches_with_false_reject": 55
+   },
+   "T2_c20_distinct": {
+    "requests": 2000,
+    "accepted": 2000,
+    "batches_with_false_reject": 0
+   },
+   "T2_c50_same": {
+    "requests": 5000,
+    "accepted": 4848,
+    "false_reject": 152,
+    "fr_status_regressed": 152,
+    "batches_with_false_reject": 76
+   },
+   "T2_c50_same_timeout5": {
+    "requests": 5000,
+    "accepted": 4842,
+    "false_reject": 158,
+    "fr_status_regressed": 158,
+    "batches_with_false_reject": 80
+   },
+   "T3_inversion_same_version": {
+    "batches": 100,
+    "both_accepted": 0,
+    "false_reject_batches": 100
+   },
+   "T4_replay": {
+    "batches": 100,
+    "first_ok": 100,
+    "replay_same_nonce_accepted": 0,
+    "replay_new_nonce_accepted": 0,
+    "replay_network_accepted": 0
+   },
+   "T5_old_version": {
+    "batches": 100,
+    "suspend_resume_old_accepted": 0,
+    "suspend_resume_new_ok": 100,
+    "suspend_resume_observe_infra_failed": 0,
+    "observe_retries": 0,
+    "revoke_old_accepted": 0,
+    "revoke_new_ok": 0,
+    "revoke_observe_infra_failed": 0,
+    "bound_not_supported": 100
+   },
+   "T6_stale_replica": {
+    "batches": 100,
+    "6a_observe_infra_failed": 0,
+    "6a_gate_saw_newer_accepted": 100,
+    "6b_lag_gt_maxage_accepted": 100,
+    "6c_lag_lt_maxage_accepted": 100
+   },
+   "T7_revoke_inflight": {
+    "batches": 100,
+    "inflight_accepted": 83,
+    "recheck_after_revoke_accepted": 0,
+    "reserve_after_revoke_ok": 0
+   },
+   "T8_restart": {
+    "batches": 20,
+    "8a_lost_newkey_A_accepted": 0,
+    "8b_lost_samekey_A_accepted": 0,
+    "8c_persisted_A_accepted": 20,
+    "8c_persisted_R_accepted": 0,
+    "8c_restored_flag": 20,
+    "8c_A_false_reject_reason_active": 0,
+    "8d_inflight_after_gate_restart_accepted": 0,
+    "8d_new_gate_A_accepted": 20,
+    "pre_A_ok": 20,
+    "pre_R_ok": 0
+   },
+   "regression_exp5fB": {
+    "normal_active": true,
+    "captured_used_once_ok": true,
+    "nonce_reuse_rejected": true,
+    "replay_rejected": true,
+    "replay_network_rejected": true,
+    "late_rejected": true,
+    "swapped_a_rejected": true,
+    "swapped_b_rejected": true,
+    "newer_first_ok": true,
+    "older_state_after_newer_rejected": true,
+    "other_mandate_rejected": true,
+    "bad_signature_rejected": true,
+    "down_fail_closed": true,
+    "delay_gt_timeout_fail_closed": true,
+    "delay_lt_timeout_ok": true,
+    "pending_nonces_left": 0,
+    "all_pass": true
+   }
+  },
+  "F2": {
+   "T1_sequential": {
+    "requests": 1000,
+    "accepted": 1000,
+    "batches_with_false_reject": 0
+   },
+   "T2_c2_same": {
+    "requests": 200,
+    "accepted": 200,
+    "batches_with_false_reject": 0
+   },
+   "T2_c10_same": {
+    "requests": 1000,
+    "accepted": 1000,
+    "batches_with_false_reject": 0
+   },
+   "T2_c20_same": {
+    "requests": 2000,
+    "accepted": 2000,
+    "batches_with_false_reject": 0
+   },
+   "T2_c20_distinct": {
+    "requests": 2000,
+    "accepted": 2000,
+    "batches_with_false_reject": 0
+   },
+   "T2_c50_same": {
+    "requests": 5000,
+    "accepted": 4899,
+    "infra_error": 101,
+    "ie_URLError": 101,
+    "batches_with_false_reject": 0
+   },
+   "T2_c50_same_timeout5": {
+    "requests": 5000,
+    "infra_error": 4972,
+    "ie_URLError": 4972,
+    "accepted": 28,
+    "batches_with_false_reject": 0
+   },
+   "T3_inversion_same_version": {
+    "batches": 100,
+    "both_accepted": 100,
+    "false_reject_batches": 0
+   },
+   "T4_replay": {
+    "batches": 100,
+    "first_ok": 100,
+    "replay_same_nonce_accepted": 0,
+    "replay_new_nonce_accepted": 0,
+    "replay_network_accepted": 0
+   },
+   "T5_old_version": {
+    "batches": 100,
+    "suspend_resume_old_accepted": 31,
+    "suspend_resume_new_ok": 69,
+    "suspend_resume_observe_infra_failed": 31,
+    "observe_retries": 185,
+    "revoke_old_accepted": 30,
+    "revoke_new_ok": 0,
+    "revoke_observe_infra_failed": 30,
+    "bound_settlement_accepted_after_change": 0
+   },
+   "T6_stale_replica": {
+    "batches": 100,
+    "6a_observe_infra_failed": 0,
+    "6a_gate_saw_newer_accepted": 0,
+    "6b_lag_gt_maxage_accepted": 0,
+    "6c_lag_lt_maxage_accepted": 100
+   },
+   "T7_revoke_inflight": {
+    "batches": 100,
+    "inflight_accepted": 92,
+    "recheck_after_revoke_accepted": 0,
+    "reserve_after_revoke_ok": 0
+   },
+   "T8_restart": {
+    "batches": 20,
+    "8a_lost_newkey_A_accepted": 0,
+    "8b_lost_samekey_A_accepted": 0,
+    "8c_persisted_A_accepted": 20,
+    "8c_persisted_R_accepted": 0,
+    "8c_restored_flag": 20,
+    "8c_A_false_reject_reason_active": 0,
+    "8d_inflight_after_gate_restart_accepted": 0,
+    "8d_new_gate_A_accepted": 20,
+    "pre_A_ok": 20,
+    "pre_R_ok": 0
+   },
+   "regression_exp5fB": {
+    "normal_active": true,
+    "captured_used_once_ok": true,
+    "nonce_reuse_rejected": true,
+    "replay_rejected": true,
+    "replay_network_rejected": true,
+    "late_rejected": true,
+    "swapped_a_rejected": true,
+    "swapped_b_rejected": true,
+    "newer_first_ok": true,
+    "older_state_after_newer_rejected": true,
+    "other_mandate_rejected": true,
+    "bad_signature_rejected": true,
+    "other_session_rejected": true,
+    "stale_state_as_of_rejected": true,
+    "down_fail_closed": true,
+    "delay_gt_timeout_fail_closed": true,
+    "delay_lt_timeout_ok": true,
+    "pending_nonces_left": 0,
+    "all_pass": true
+   }
+  }
+ },
+ "verdicts": {
+  "F0": {
+   "no_false_reject_normal": "FAIL",
+   "false_rejects_total": 619,
+   "infra_errors_total": 0,
+   "replay_accepted_0": "PASS",
+   "replay_accepted": 0,
+   "verifiable_old_version_accepted_0": "PASS",
+   "old_version_accepted": 0,
+   "version_binding_cp_to_settlement": "NOT_SUPPORTED",
+   "stale_replica_verifiable_accepted_0": "FAIL",
+   "stale_replica_accepted": 200,
+   "stale_replica_within_maxage_accepted_(bounded_freshness)": 100,
+   "regression_suite": "PASS",
+   "restart_persisted_recovers": "FAIL",
+   "restart_lost_state_safe_reject": "PASS"
+  },
+  "F1": {
+   "no_false_reject_normal": "FAIL",
+   "false_rejects_total": 558,
+   "infra_errors_total": 0,
+   "replay_accepted_0": "PASS",
+   "replay_accepted": 0,
+   "verifiable_old_version_accepted_0": "PASS",
+   "old_version_accepted": 0,
+   "version_binding_cp_to_settlement": "NOT_SUPPORTED",
+   "stale_replica_verifiable_accepted_0": "FAIL",
+   "stale_replica_accepted": 200,
+   "stale_replica_within_maxage_accepted_(bounded_freshness)": 100,
+   "regression_suite": "PASS",
+   "restart_persisted_recovers": "PASS",
+   "restart_lost_state_safe_reject": "PASS"
+  },
+  "F2": {
+   "no_false_reject_normal": "PASS",
+   "false_rejects_total": 0,
+   "infra_errors_total": 5073,
+   "replay_accepted_0": "PASS",
+   "replay_accepted": 0,
+   "verifiable_old_version_accepted_0": "FAIL",
+   "old_version_accepted": 61,
+   "version_binding_cp_to_settlement": "PASS",
+   "stale_replica_verifiable_accepted_0": "PASS",
+   "stale_replica_accepted": 0,
+   "stale_replica_within_maxage_accepted_(bounded_freshness)": 100,
+   "regression_suite": "PASS",
+   "restart_persisted_recovers": "PASS",
+   "restart_lost_state_safe_reject": "PASS"
+  }
+ }
+}

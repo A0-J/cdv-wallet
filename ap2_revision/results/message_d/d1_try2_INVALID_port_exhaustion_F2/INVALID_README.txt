@@ -1,0 +1,1 @@
+F2 ran last; c=50 infra errors (URLError) 101 + 4972, propagated into T5 observe failures 61. Hypothesis: client dynamic-port exhaustion (16,384 ports, TIME_WAIT) after F0+F1. Kept unmodified; superseded by results/message_d/d1.

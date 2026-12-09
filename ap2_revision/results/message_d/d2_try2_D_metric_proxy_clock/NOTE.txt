@@ -1,0 +1,1 @@
+Valid run (0 infra errors) except test D's reserve_ok_after_revoke metric, which compared the revoke time with the proxy-side time after the /reserve HTTP response (t_reserve_done), not the authority's decision time. 1/200 flagged. Superseded by results/message_d/d2 (authority-side linearisation times). Kept unmodified.

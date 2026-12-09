@@ -1,0 +1,11 @@
+{
+ "run_valid_no_infra_errors": "PASS",
+ "one_time_concurrent_exactly_one_commit(no_lost_legit_payment)": "PASS",
+ "one_time_concurrent_commits_le_1": "PASS",
+ "baseline_concurrent_commits_gt_1_batches(n=20)": 100,
+ "recurring_not_limited": "PASS",
+ "retry_no_duplicate_commit": "PASS",
+ "recheck_after_revoke_accepted_0": "PASS",
+ "residual_revoke_between_reserve_and_commit": 9,
+ "version_binding": "PASS"
+}

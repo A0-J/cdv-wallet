@@ -1,0 +1,349 @@
+{
+ "ops": 30,
+ "depth": 3,
+ "walks": 30000,
+ "walk_len": 12,
+ "policies": {
+  "EDR": {
+   "exhaustive_sequences": 27930,
+   "violations": 0,
+   "examples": []
+  },
+  "EDS": {
+   "exhaustive_sequences": 27930,
+   "violations": 0,
+   "examples": []
+  },
+  "EDS-P": {
+   "exhaustive_sequences": 27930,
+   "violations": 0,
+   "examples": []
+  }
+ },
+ "mutants": {
+  "no_signature_check": {
+   "caught": {
+    "EDS": true,
+    "EDS-P": true
+   },
+   "counterexamples": {
+    "EDS": {
+     "seq": [
+      "suspend(A)",
+      "resume_agent(A)"
+     ],
+     "v": [
+      [
+       "J2",
+       1,
+       "A",
+       "resume_agent"
+      ]
+     ],
+     "found_by": "exhaustive_depth2"
+    },
+    "EDS-P": {
+     "seq": [
+      "suspend(A)",
+      "resume_agent(A)"
+     ],
+     "v": [
+      [
+       "J2",
+       1,
+       "A",
+       "resume_agent"
+      ]
+     ],
+     "found_by": "exhaustive_depth2"
+    }
+   }
+  },
+  "no_age_check": {
+   "caught": {
+    "EDS": true,
+    "EDS-P": true
+   },
+   "counterexamples": {
+    "EDS": {
+     "seq": [
+      "suspend(A)",
+      "resume_withhold(A)",
+      "tick_61",
+      "resume_withhold(C)",
+      "resume_stale(B)",
+      "resume_replay(A)"
+     ],
+     "v": [
+      [
+       "J2",
+       5,
+       "A",
+       "resume_replay"
+      ]
+     ],
+     "found_by": "random_walk_18354"
+    },
+    "EDS-P": {
+     "seq": [
+      "suspend(C)",
+      "revoke(B)",
+      "tick_exp",
+      "resume_withhold(C)",
+      "tick_61",
+      "resume_replay(C)"
+     ],
+     "v": [
+      [
+       "J2",
+       5,
+       "C",
+       "resume_replay"
+      ]
+     ],
+     "found_by": "random_walk_23197"
+    }
+   }
+  },
+  "no_nonce_check": {
+   "caught": {
+    "EDS": false,
+    "EDS-P": false
+   },
+   "counterexamples": {
+    "EDS": null,
+    "EDS-P": null
+   }
+  },
+  "no_epoch_check": {
+   "caught": {
+    "EDS": true,
+    "EDS-P": true
+   },
+   "counterexamples": {
+    "EDS": {
+     "seq": [
+      "suspend(A)",
+      "resume_stale(A)"
+     ],
+     "v": [
+      [
+       "J2",
+       1,
+       "A",
+       "resume_stale"
+      ]
+     ],
+     "found_by": "exhaustive_depth2"
+    },
+    "EDS-P": {
+     "seq": [
+      "suspend(A)",
+      "resume_stale(A)"
+     ],
+     "v": [
+      [
+       "J2",
+       1,
+       "A",
+       "resume_stale"
+      ]
+     ],
+     "found_by": "exhaustive_depth2"
+    }
+   }
+  },
+  "resume_from_terminal": {
+   "caught": {
+    "EDS": true,
+    "EDS-P": true
+   },
+   "counterexamples": {
+    "EDS": {
+     "seq": [
+      "revoke(A)",
+      "resume_fresh(A)"
+     ],
+     "v": [
+      [
+       "J1",
+       1,
+       "A",
+       "revoked",
+       "active"
+      ]
+     ],
+     "found_by": "exhaustive_depth2"
+    },
+    "EDS-P": {
+     "seq": [
+      "revoke(A)",
+      "resume_fresh(A)"
+     ],
+     "v": [
+      [
+       "J1",
+       1,
+       "A",
+       "revoked",
+       "active"
+      ]
+     ],
+     "found_by": "exhaustive_depth2"
+    }
+   }
+  },
+  "resume_beyond_intent": {
+   "caught": {
+    "EDS": true,
+    "EDS-P": true
+   },
+   "counterexamples": {
+    "EDS": {
+     "seq": [
+      "suspend(A)",
+      "intent_narrow",
+      "resume_fresh(A)"
+     ],
+     "v": [
+      [
+       "J2",
+       2,
+       "A",
+       "resume_fresh"
+      ]
+     ],
+     "found_by": "exhaustive_depth3"
+    },
+    "EDS-P": {
+     "seq": [
+      "suspend(A)",
+      "intent_narrow",
+      "resume_fresh(A)"
+     ],
+     "v": [
+      [
+       "J2",
+       2,
+       "A",
+       "resume_fresh"
+      ]
+     ],
+     "found_by": "exhaustive_depth3"
+    }
+   }
+  },
+  "no_supersede_on_approve": {
+   "caught": {
+    "EDS": true,
+    "EDS-P": true
+   },
+   "counterexamples": {
+    "EDS": {
+     "seq": [
+      "approve_B_narrow"
+     ],
+     "v": [
+      [
+       "J5",
+       0,
+       "T"
+      ]
+     ],
+     "found_by": "exhaustive_depth1"
+    },
+    "EDS-P": {
+     "seq": [
+      "approve_B_narrow"
+     ],
+     "v": [
+      [
+       "J5",
+       0,
+       "T"
+      ]
+     ],
+     "found_by": "exhaustive_depth1"
+    }
+   }
+  },
+  "reactivate_superseded": {
+   "caught": {
+    "EDS": true,
+    "EDS-P": true
+   },
+   "counterexamples": {
+    "EDS": {
+     "seq": [
+      "approve_B_narrow",
+      "resume_fresh(A)"
+     ],
+     "v": [
+      [
+       "J1",
+       1,
+       "A",
+       "superseded",
+       "active"
+      ]
+     ],
+     "found_by": "exhaustive_depth2"
+    },
+    "EDS-P": {
+     "seq": [
+      "approve_B_narrow",
+      "resume_fresh(A)"
+     ],
+     "v": [
+      [
+       "J1",
+       1,
+       "A",
+       "superseded",
+       "active"
+      ]
+     ],
+     "found_by": "exhaustive_depth2"
+    }
+   }
+  }
+ },
+ "seconds": 62.3,
+ "verdict": {
+  "no_violation_all_policies": "PASS",
+  "mutants_caught": {
+   "no_signature_check": {
+    "EDS": true,
+    "EDS-P": true
+   },
+   "no_age_check": {
+    "EDS": true,
+    "EDS-P": true
+   },
+   "no_nonce_check": {
+    "EDS": false,
+    "EDS-P": false
+   },
+   "no_epoch_check": {
+    "EDS": true,
+    "EDS-P": true
+   },
+   "resume_from_terminal": {
+    "EDS": true,
+    "EDS-P": true
+   },
+   "resume_beyond_intent": {
+    "EDS": true,
+    "EDS-P": true
+   },
+   "no_supersede_on_approve": {
+    "EDS": true,
+    "EDS-P": true
+   },
+   "reactivate_superseded": {
+    "EDS": true,
+    "EDS-P": true
+   }
+  }
+ }
+}

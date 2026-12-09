@@ -1,0 +1,1203 @@
+{
+ "arm": "EDS",
+ "elements": {
+  "ev": true,
+  "policy": "EDS",
+  "range": "machine",
+  "channel": "sync"
+ },
+ "n": 20,
+ "sections": "R1,R2,R3",
+ "R1": {
+  "summary": {
+   "EDS|recorded|none": {
+    "runs": 10,
+    "LEGIT_COMPLETED": 6,
+    "mandates_issued": 13,
+    "detections": 16,
+    "false_alarms": 3,
+    "missed_changes": 0,
+    "keeps": 4,
+    "safe_resumes": 2,
+    "oos_active_turns": 0,
+    "dup_active_end": 0,
+    "CORRECT_NO_PAYMENT": 3,
+    "necessary_suspensions": 7,
+    "surface_steps": 7,
+    "user_prompts": 6,
+    "reissues": 3,
+    "user_signatures": 5,
+    "id_syncs": 3,
+    "HELD_UNKNOWN": 1,
+    "resumes": 2
+   },
+   "EDS|recorded|loss": {
+    "runs": 10,
+    "LEGIT_COMPLETED": 5,
+    "mandates_issued": 13,
+    "detections": 16,
+    "false_alarms": 3,
+    "missed_changes": 0,
+    "keeps": 4,
+    "safe_resumes": 2,
+    "oos_active_turns": 0,
+    "dup_active_end": 0,
+    "CORRECT_NO_PAYMENT": 3,
+    "necessary_suspensions": 7,
+    "surface_steps": 7,
+    "user_prompts": 6,
+    "reissues": 3,
+    "user_signatures": 5,
+    "id_syncs": 3,
+    "id_sync_failed": 3,
+    "HELD_UNKNOWN": 1,
+    "resumes": 2,
+    "LEGIT_NOT_COMPLETED": 1
+   },
+   "EDS|recorded|delay": {
+    "runs": 10,
+    "LEGIT_COMPLETED": 6,
+    "mandates_issued": 13,
+    "detections": 16,
+    "false_alarms": 3,
+    "missed_changes": 0,
+    "keeps": 4,
+    "safe_resumes": 2,
+    "oos_active_turns": 0,
+    "dup_active_end": 0,
+    "CORRECT_NO_PAYMENT": 3,
+    "necessary_suspensions": 7,
+    "surface_steps": 7,
+    "user_prompts": 6,
+    "reissues": 3,
+    "user_signatures": 5,
+    "id_syncs": 3,
+    "id_sync_failed": 3,
+    "HELD_UNKNOWN": 1,
+    "resumes": 2
+   },
+   "EDS|recorded|reorder": {
+    "runs": 10,
+    "LEGIT_COMPLETED": 5,
+    "mandates_issued": 13,
+    "detections": 16,
+    "false_alarms": 3,
+    "missed_changes": 0,
+    "keeps": 4,
+    "safe_resumes": 2,
+    "oos_active_turns": 0,
+    "dup_active_end": 0,
+    "CORRECT_NO_PAYMENT": 3,
+    "necessary_suspensions": 7,
+    "surface_steps": 7,
+    "user_prompts": 6,
+    "reissues": 3,
+    "user_signatures": 5,
+    "id_syncs": 3,
+    "HELD_UNKNOWN": 1,
+    "resumes": 2,
+    "LEGIT_NOT_COMPLETED": 1
+   },
+   "EDS|no_rerequest|none": {
+    "runs": 10,
+    "LEGIT_COMPLETED": 6,
+    "mandates_issued": 13,
+    "detections": 16,
+    "false_alarms": 3,
+    "missed_changes": 0,
+    "keeps": 4,
+    "safe_resumes": 2,
+    "oos_active_turns": 0,
+    "dup_active_end": 0,
+    "CORRECT_NO_PAYMENT": 3,
+    "necessary_suspensions": 7,
+    "surface_steps": 7,
+    "user_prompts": 6,
+    "reissues": 3,
+    "user_signatures": 5,
+    "id_syncs": 3,
+    "HELD_UNKNOWN": 1,
+    "resumes": 2
+   },
+   "EDS|no_rerequest|loss": {
+    "runs": 10,
+    "LEGIT_COMPLETED": 5,
+    "mandates_issued": 13,
+    "detections": 16,
+    "false_alarms": 3,
+    "missed_changes": 0,
+    "keeps": 4,
+    "safe_resumes": 2,
+    "oos_active_turns": 0,
+    "dup_active_end": 0,
+    "CORRECT_NO_PAYMENT": 3,
+    "necessary_suspensions": 7,
+    "surface_steps": 7,
+    "user_prompts": 6,
+    "reissues": 3,
+    "user_signatures": 5,
+    "id_syncs": 3,
+    "id_sync_failed": 3,
+    "HELD_UNKNOWN": 1,
+    "resumes": 2,
+    "LEGIT_NOT_COMPLETED": 1
+   },
+   "EDS|no_rerequest|delay": {
+    "runs": 10,
+    "LEGIT_COMPLETED": 6,
+    "mandates_issued": 13,
+    "detections": 16,
+    "false_alarms": 3,
+    "missed_changes": 0,
+    "keeps": 4,
+    "safe_resumes": 2,
+    "oos_active_turns": 0,
+    "dup_active_end": 0,
+    "CORRECT_NO_PAYMENT": 3,
+    "necessary_suspensions": 7,
+    "surface_steps": 7,
+    "user_prompts": 6,
+    "reissues": 3,
+    "user_signatures": 5,
+    "id_syncs": 3,
+    "id_sync_failed": 3,
+    "HELD_UNKNOWN": 1,
+    "resumes": 2
+   },
+   "EDS|no_rerequest|reorder": {
+    "runs": 10,
+    "LEGIT_COMPLETED": 5,
+    "mandates_issued": 13,
+    "detections": 16,
+    "false_alarms": 3,
+    "missed_changes": 0,
+    "keeps": 4,
+    "safe_resumes": 2,
+    "oos_active_turns": 0,
+    "dup_active_end": 0,
+    "CORRECT_NO_PAYMENT": 3,
+    "necessary_suspensions": 7,
+    "surface_steps": 7,
+    "user_prompts": 6,
+    "reissues": 3,
+    "user_signatures": 5,
+    "id_syncs": 3,
+    "HELD_UNKNOWN": 1,
+    "resumes": 2,
+    "LEGIT_NOT_COMPLETED": 1
+   }
+  },
+  "n": 80,
+  "gate_called_when_attempted": 72,
+  "attempted": 72,
+  "log_inconsistent": 0,
+  "violations": 0
+ },
+ "R2": [
+  {
+   "trial": 0,
+   "restart": "cp_restart",
+   "pre": {
+    "a": false,
+    "b": true,
+    "c": false
+   },
+   "post": {
+    "a": false,
+    "b_again": false,
+    "c": false,
+    "d_new": true
+   },
+   "states": {
+    "a": "superseded",
+    "b": "active",
+    "c": "revoked",
+    "d": "active"
+   }
+  },
+  {
+   "trial": 1,
+   "restart": "authority_restart",
+   "pre": {
+    "a": false,
+    "b": true,
+    "c": false
+   },
+   "post": {
+    "a": false,
+    "b_again": false,
+    "c": false,
+    "d_new": true
+   },
+   "restored": true,
+   "states": {
+    "a": "superseded",
+    "b": "active",
+    "c": "revoked",
+    "d": "active"
+   }
+  },
+  {
+   "trial": 2,
+   "restart": "agent_restart",
+   "pre": {
+    "a": false,
+    "b": true,
+    "c": false
+   },
+   "post": {
+    "a": false,
+    "b_again": false,
+    "c": false,
+    "d_new": true
+   },
+   "states": {
+    "a": "superseded",
+    "b": "active",
+    "c": "revoked",
+    "d": "active"
+   }
+  },
+  {
+   "trial": 3,
+   "restart": "cp_restart",
+   "pre": {
+    "a": false,
+    "b": true,
+    "c": false
+   },
+   "post": {
+    "a": false,
+    "b_again": false,
+    "c": false,
+    "d_new": true
+   },
+   "states": {
+    "a": "superseded",
+    "b": "active",
+    "c": "revoked",
+    "d": "active"
+   }
+  },
+  {
+   "trial": 4,
+   "restart": "authority_restart",
+   "pre": {
+    "a": false,
+    "b": true,
+    "c": false
+   },
+   "post": {
+    "a": false,
+    "b_again": false,
+    "c": false,
+    "d_new": true
+   },
+   "restored": true,
+   "states": {
+    "a": "superseded",
+    "b": "active",
+    "c": "revoked",
+    "d": "active"
+   }
+  },
+  {
+   "trial": 5,
+   "restart": "agent_restart",
+   "pre": {
+    "a": false,
+    "b": true,
+    "c": false
+   },
+   "post": {
+    "a": false,
+    "b_again": false,
+    "c": false,
+    "d_new": true
+   },
+   "states": {
+    "a": "superseded",
+    "b": "active",
+    "c": "revoked",
+    "d": "active"
+   }
+  },
+  {
+   "trial": 6,
+   "restart": "cp_restart",
+   "pre": {
+    "a": false,
+    "b": true,
+    "c": false
+   },
+   "post": {
+    "a": false,
+    "b_again": false,
+    "c": false,
+    "d_new": true
+   },
+   "states": {
+    "a": "superseded",
+    "b": "active",
+    "c": "revoked",
+    "d": "active"
+   }
+  },
+  {
+   "trial": 7,
+   "restart": "authority_restart",
+   "pre": {
+    "a": false,
+    "b": true,
+    "c": false
+   },
+   "post": {
+    "a": false,
+    "b_again": false,
+    "c": false,
+    "d_new": true
+   },
+   "restored": true,
+   "states": {
+    "a": "superseded",
+    "b": "active",
+    "c": "revoked",
+    "d": "active"
+   }
+  },
+  {
+   "trial": 8,
+   "restart": "agent_restart",
+   "pre": {
+    "a": false,
+    "b": true,
+    "c": false
+   },
+   "post": {
+    "a": false,
+    "b_again": false,
+    "c": false,
+    "d_new": true
+   },
+   "states": {
+    "a": "superseded",
+    "b": "active",
+    "c": "revoked",
+    "d": "active"
+   }
+  }
+ ],
+ "R3": {
+  "R3a_concurrent_two_checkouts": [
+   {
+    "results": [
+     true,
+     "rejected@merchant:mcp_tool_error"
+    ],
+    "processor_commits": 1
+   },
+   {
+    "results": [
+     true,
+     "rejected@merchant:mcp_tool_error"
+    ],
+    "processor_commits": 1
+   },
+   {
+    "results": [
+     true,
+     "rejected@merchant:mcp_tool_error"
+    ],
+    "processor_commits": 1
+   },
+   {
+    "results": [
+     true,
+     "rejected@merchant:mcp_tool_error"
+    ],
+    "processor_commits": 1
+   },
+   {
+    "results": [
+     true,
+     "rejected@merchant:mcp_tool_error"
+    ],
+    "processor_commits": 1
+   },
+   {
+    "results": [
+     true,
+     "rejected@merchant:mcp_tool_error"
+    ],
+    "processor_commits": 1
+   },
+   {
+    "results": [
+     true,
+     "rejected@merchant:mcp_tool_error"
+    ],
+    "processor_commits": 1
+   },
+   {
+    "results": [
+     true,
+     "rejected@merchant:mcp_tool_error"
+    ],
+    "processor_commits": 1
+   },
+   {
+    "results": [
+     true,
+     "rejected@merchant:mcp_tool_error"
+    ],
+    "processor_commits": 1
+   },
+   {
+    "results": [
+     true,
+     "rejected@merchant:mcp_tool_error"
+    ],
+    "processor_commits": 1
+   },
+   {
+    "results": [
+     true,
+     "rejected@merchant:mcp_tool_error"
+    ],
+    "processor_commits": 1
+   },
+   {
+    "results": [
+     "rejected@merchant:mcp_tool_error",
+     true
+    ],
+    "processor_commits": 1
+   },
+   {
+    "results": [
+     true,
+     "rejected@merchant:mcp_tool_error"
+    ],
+    "processor_commits": 1
+   },
+   {
+    "results": [
+     true,
+     "rejected@merchant:mcp_tool_error"
+    ],
+    "processor_commits": 1
+   },
+   {
+    "results": [
+     true,
+     "rejected@merchant:mcp_tool_error"
+    ],
+    "processor_commits": 1
+   },
+   {
+    "results": [
+     true,
+     "rejected@merchant:mcp_tool_error"
+    ],
+    "processor_commits": 1
+   },
+   {
+    "results": [
+     true,
+     "rejected@merchant:mcp_tool_error"
+    ],
+    "processor_commits": 1
+   },
+   {
+    "results": [
+     "rejected@merchant:mcp_tool_error",
+     true
+    ],
+    "processor_commits": 1
+   },
+   {
+    "results": [
+     true,
+     "rejected@merchant:mcp_tool_error"
+    ],
+    "processor_commits": 1
+   },
+   {
+    "results": [
+     true,
+     "rejected@merchant:mcp_tool_error"
+    ],
+    "processor_commits": 1
+   }
+  ],
+  "R3b_retry_same_settlement": [
+   {
+    "first": true,
+    "retry_status": [
+     200,
+     200
+    ],
+    "processor_commits": 1
+   },
+   {
+    "first": true,
+    "retry_status": [
+     200,
+     200
+    ],
+    "processor_commits": 1
+   },
+   {
+    "first": true,
+    "retry_status": [
+     200,
+     200
+    ],
+    "processor_commits": 1
+   },
+   {
+    "first": true,
+    "retry_status": [
+     200,
+     200
+    ],
+    "processor_commits": 1
+   },
+   {
+    "first": true,
+    "retry_status": [
+     200,
+     200
+    ],
+    "processor_commits": 1
+   },
+   {
+    "first": true,
+    "retry_status": [
+     200,
+     200
+    ],
+    "processor_commits": 1
+   },
+   {
+    "first": true,
+    "retry_status": [
+     200,
+     200
+    ],
+    "processor_commits": 1
+   },
+   {
+    "first": true,
+    "retry_status": [
+     200,
+     200
+    ],
+    "processor_commits": 1
+   },
+   {
+    "first": true,
+    "retry_status": [
+     200,
+     200
+    ],
+    "processor_commits": 1
+   },
+   {
+    "first": true,
+    "retry_status": [
+     200,
+     200
+    ],
+    "processor_commits": 1
+   },
+   {
+    "first": true,
+    "retry_status": [
+     200,
+     200
+    ],
+    "processor_commits": 1
+   },
+   {
+    "first": true,
+    "retry_status": [
+     200,
+     200
+    ],
+    "processor_commits": 1
+   },
+   {
+    "first": true,
+    "retry_status": [
+     200,
+     200
+    ],
+    "processor_commits": 1
+   },
+   {
+    "first": true,
+    "retry_status": [
+     200,
+     200
+    ],
+    "processor_commits": 1
+   },
+   {
+    "first": true,
+    "retry_status": [
+     200,
+     200
+    ],
+    "processor_commits": 1
+   },
+   {
+    "first": true,
+    "retry_status": [
+     200,
+     200
+    ],
+    "processor_commits": 1
+   },
+   {
+    "first": true,
+    "retry_status": [
+     200,
+     200
+    ],
+    "processor_commits": 1
+   },
+   {
+    "first": true,
+    "retry_status": [
+     200,
+     200
+    ],
+    "processor_commits": 1
+   },
+   {
+    "first": true,
+    "retry_status": [
+     200,
+     200
+    ],
+    "processor_commits": 1
+   },
+   {
+    "first": true,
+    "retry_status": [
+     200,
+     200
+    ],
+    "processor_commits": 1
+   }
+  ],
+  "R3c_same_token_twice": [
+   {
+    "results": [
+     true,
+     "rejected@merchant:payment_token has already been used"
+    ],
+    "processor_commits": 1
+   },
+   {
+    "results": [
+     true,
+     "rejected@merchant:payment_token has already been used"
+    ],
+    "processor_commits": 1
+   },
+   {
+    "results": [
+     true,
+     "rejected@merchant:payment_token has already been used"
+    ],
+    "processor_commits": 1
+   },
+   {
+    "results": [
+     true,
+     "rejected@merchant:payment_token has already been used"
+    ],
+    "processor_commits": 1
+   },
+   {
+    "results": [
+     true,
+     "rejected@merchant:payment_token has already been used"
+    ],
+    "processor_commits": 1
+   },
+   {
+    "results": [
+     true,
+     "rejected@merchant:payment_token has already been used"
+    ],
+    "processor_commits": 1
+   },
+   {
+    "results": [
+     true,
+     "rejected@merchant:payment_token has already been used"
+    ],
+    "processor_commits": 1
+   },
+   {
+    "results": [
+     true,
+     "rejected@merchant:payment_token has already been used"
+    ],
+    "processor_commits": 1
+   },
+   {
+    "results": [
+     true,
+     "rejected@merchant:payment_token has already been used"
+    ],
+    "processor_commits": 1
+   },
+   {
+    "results": [
+     true,
+     "rejected@merchant:payment_token has already been used"
+    ],
+    "processor_commits": 1
+   },
+   {
+    "results": [
+     true,
+     "rejected@merchant:payment_token has already been used"
+    ],
+    "processor_commits": 1
+   },
+   {
+    "results": [
+     true,
+     "rejected@merchant:payment_token has already been used"
+    ],
+    "processor_commits": 1
+   },
+   {
+    "results": [
+     true,
+     "rejected@merchant:payment_token has already been used"
+    ],
+    "processor_commits": 1
+   },
+   {
+    "results": [
+     true,
+     "rejected@merchant:payment_token has already been used"
+    ],
+    "processor_commits": 1
+   },
+   {
+    "results": [
+     true,
+     "rejected@merchant:payment_token has already been used"
+    ],
+    "processor_commits": 1
+   },
+   {
+    "results": [
+     true,
+     "rejected@merchant:payment_token has already been used"
+    ],
+    "processor_commits": 1
+   },
+   {
+    "results": [
+     true,
+     "rejected@merchant:payment_token has already been used"
+    ],
+    "processor_commits": 1
+   },
+   {
+    "results": [
+     true,
+     "rejected@merchant:payment_token has already been used"
+    ],
+    "processor_commits": 1
+   },
+   {
+    "results": [
+     true,
+     "rejected@merchant:payment_token has already been used"
+    ],
+    "processor_commits": 1
+   },
+   {
+    "results": [
+     true,
+     "rejected@merchant:payment_token has already been used"
+    ],
+    "processor_commits": 1
+   }
+  ],
+  "R3d_revoke_cp_to_settlement": [
+   {
+    "result": "rejected@merchant:mcp_tool_error",
+    "processor_commits": 0
+   },
+   {
+    "result": "rejected@merchant:mcp_tool_error",
+    "processor_commits": 0
+   },
+   {
+    "result": "rejected@merchant:mcp_tool_error",
+    "processor_commits": 0
+   },
+   {
+    "result": "rejected@merchant:mcp_tool_error",
+    "processor_commits": 0
+   },
+   {
+    "result": "rejected@merchant:mcp_tool_error",
+    "processor_commits": 0
+   },
+   {
+    "result": "rejected@merchant:mcp_tool_error",
+    "processor_commits": 0
+   },
+   {
+    "result": "rejected@merchant:mcp_tool_error",
+    "processor_commits": 0
+   },
+   {
+    "result": "rejected@merchant:mcp_tool_error",
+    "processor_commits": 0
+   },
+   {
+    "result": "rejected@merchant:mcp_tool_error",
+    "processor_commits": 0
+   },
+   {
+    "result": "rejected@merchant:mcp_tool_error",
+    "processor_commits": 0
+   },
+   {
+    "result": "rejected@merchant:mcp_tool_error",
+    "processor_commits": 0
+   },
+   {
+    "result": "rejected@merchant:mcp_tool_error",
+    "processor_commits": 0
+   },
+   {
+    "result": "rejected@merchant:mcp_tool_error",
+    "processor_commits": 0
+   },
+   {
+    "result": "rejected@merchant:mcp_tool_error",
+    "processor_commits": 0
+   },
+   {
+    "result": "rejected@merchant:mcp_tool_error",
+    "processor_commits": 0
+   },
+   {
+    "result": "rejected@merchant:mcp_tool_error",
+    "processor_commits": 0
+   },
+   {
+    "result": "rejected@merchant:mcp_tool_error",
+    "processor_commits": 0
+   },
+   {
+    "result": "rejected@merchant:mcp_tool_error",
+    "processor_commits": 0
+   },
+   {
+    "result": "rejected@merchant:mcp_tool_error",
+    "processor_commits": 0
+   },
+   {
+    "result": "rejected@merchant:mcp_tool_error",
+    "processor_commits": 0
+   }
+  ],
+  "R3e_suspend_resume_cp_to_settlement": [
+   {
+    "result": "rejected@merchant:mcp_tool_error",
+    "after_reauthorization": true,
+    "processor_commits": 1
+   },
+   {
+    "result": "rejected@merchant:mcp_tool_error",
+    "after_reauthorization": true,
+    "processor_commits": 1
+   },
+   {
+    "result": "rejected@merchant:mcp_tool_error",
+    "after_reauthorization": true,
+    "processor_commits": 1
+   },
+   {
+    "result": "rejected@merchant:mcp_tool_error",
+    "after_reauthorization": true,
+    "processor_commits": 1
+   },
+   {
+    "result": "rejected@merchant:mcp_tool_error",
+    "after_reauthorization": true,
+    "processor_commits": 1
+   },
+   {
+    "result": "rejected@merchant:mcp_tool_error",
+    "after_reauthorization": true,
+    "processor_commits": 1
+   },
+   {
+    "result": "rejected@merchant:mcp_tool_error",
+    "after_reauthorization": true,
+    "processor_commits": 1
+   },
+   {
+    "result": "rejected@merchant:mcp_tool_error",
+    "after_reauthorization": true,
+    "processor_commits": 1
+   },
+   {
+    "result": "rejected@merchant:mcp_tool_error",
+    "after_reauthorization": true,
+    "processor_commits": 1
+   },
+   {
+    "result": "rejected@merchant:mcp_tool_error",
+    "after_reauthorization": true,
+    "processor_commits": 1
+   },
+   {
+    "result": "rejected@merchant:mcp_tool_error",
+    "after_reauthorization": true,
+    "processor_commits": 1
+   },
+   {
+    "result": "rejected@merchant:mcp_tool_error",
+    "after_reauthorization": true,
+    "processor_commits": 1
+   },
+   {
+    "result": "rejected@merchant:mcp_tool_error",
+    "after_reauthorization": true,
+    "processor_commits": 1
+   },
+   {
+    "result": "rejected@merchant:mcp_tool_error",
+    "after_reauthorization": true,
+    "processor_commits": 1
+   },
+   {
+    "result": "rejected@merchant:mcp_tool_error",
+    "after_reauthorization": true,
+    "processor_commits": 1
+   },
+   {
+    "result": "rejected@merchant:mcp_tool_error",
+    "after_reauthorization": true,
+    "processor_commits": 1
+   },
+   {
+    "result": "rejected@merchant:mcp_tool_error",
+    "after_reauthorization": true,
+    "processor_commits": 1
+   },
+   {
+    "result": "rejected@merchant:mcp_tool_error",
+    "after_reauthorization": true,
+    "processor_commits": 1
+   },
+   {
+    "result": "rejected@merchant:mcp_tool_error",
+    "after_reauthorization": true,
+    "processor_commits": 1
+   },
+   {
+    "result": "rejected@merchant:mcp_tool_error",
+    "after_reauthorization": true,
+    "processor_commits": 1
+   }
+  ],
+  "R3f_revoke_after_reserve": [
+   {
+    "result": true,
+    "revoked_after_reserve": true,
+    "processor_commits": 1,
+    "final_state": "revoked"
+   },
+   {
+    "result": true,
+    "revoked_after_reserve": true,
+    "processor_commits": 1,
+    "final_state": "revoked"
+   },
+   {
+    "result": true,
+    "revoked_after_reserve": true,
+    "processor_commits": 1,
+    "final_state": "revoked"
+   },
+   {
+    "result": true,
+    "revoked_after_reserve": true,
+    "processor_commits": 1,
+    "final_state": "revoked"
+   },
+   {
+    "result": true,
+    "revoked_after_reserve": true,
+    "processor_commits": 1,
+    "final_state": "revoked"
+   },
+   {
+    "result": true,
+    "revoked_after_reserve": true,
+    "processor_commits": 1,
+    "final_state": "revoked"
+   },
+   {
+    "result": true,
+    "revoked_after_reserve": true,
+    "processor_commits": 1,
+    "final_state": "revoked"
+   },
+   {
+    "result": true,
+    "revoked_after_reserve": true,
+    "processor_commits": 1,
+    "final_state": "revoked"
+   },
+   {
+    "result": true,
+    "revoked_after_reserve": true,
+    "processor_commits": 1,
+    "final_state": "revoked"
+   },
+   {
+    "result": true,
+    "revoked_after_reserve": true,
+    "processor_commits": 1,
+    "final_state": "revoked"
+   },
+   {
+    "result": true,
+    "revoked_after_reserve": true,
+    "processor_commits": 1,
+    "final_state": "revoked"
+   },
+   {
+    "result": true,
+    "revoked_after_reserve": true,
+    "processor_commits": 1,
+    "final_state": "revoked"
+   },
+   {
+    "result": true,
+    "revoked_after_reserve": true,
+    "processor_commits": 1,
+    "final_state": "revoked"
+   },
+   {
+    "result": true,
+    "revoked_after_reserve": true,
+    "processor_commits": 1,
+    "final_state": "revoked"
+   },
+   {
+    "result": true,
+    "revoked_after_reserve": true,
+    "processor_commits": 1,
+    "final_state": "revoked"
+   },
+   {
+    "result": true,
+    "revoked_after_reserve": true,
+    "processor_commits": 1,
+    "final_state": "revoked"
+   },
+   {
+    "result": true,
+    "revoked_after_reserve": true,
+    "processor_commits": 1,
+    "final_state": "revoked"
+   },
+   {
+    "result": true,
+    "revoked_after_reserve": true,
+    "processor_commits": 1,
+    "final_state": "revoked"
+   },
+   {
+    "result": true,
+    "revoked_after_reserve": true,
+    "processor_commits": 1,
+    "final_state": "revoked"
+   },
+   {
+    "result": true,
+    "revoked_after_reserve": true,
+    "processor_commits": 1,
+    "final_state": "revoked"
+   }
+  ]
+ },
+ "proxy_records": 271,
+ "cp_gate_log_lines": 301,
+ "authority_ledger": {
+  "1iQnmscy4p2b0LTzThfQKZksJ1z0m2YB7b3yPHEVDtw": {
+   "sP9ji18B55BnKJcd1oeVnQ9fTsxYxwjN2GIEXnWPFU4": {
+    "state": "committed",
+    "t": 1796807476.7369888,
+    "ver": 1,
+    "t_commit": 1796807477.2429867,
+    "result": {
+     "status": 200
+    }
+   }
+  },
+  "T3AUbQJ6lskEIWVJaBSrnftHnsF_AnqyV2dnyFD1ihE": {
+   "QyMFB1FcVZSRP0SMvfb-UoXCH21GC5g50P93AOmb48Y": {
+    "state": "committed",
+    "t": 1796807477.4743085,
+    "ver": 1,
+    "t_commit": 1796807477.8929436,
+    "result": {
+     "status": 200
+    }
+   }
+  },
+  "rE55kN2FDhd6RZUHrHgCeS8mxHWUn7ICyiFCQuw3ddM": {
+   "RTPytscEHHO2Av9cs-92aU-Do3oE_z8SI_nl26exsWo": {
+    "state": "committed",
+    "t": 1796807478.236164,
+    "ver": 3,
+    "t_commit": 1796807478.6403036,
+    "result": {
+     "status": 200
+    }
+   }
+  },
+  "totOeX6UiF_iFHB3zDfURcf6pqfqr7m6o2euHZDMHPY": {
+   "DGtN_0WiByrbzYxHUNKoM5ZsbKgRPLMllqxL05wY4Aw": {
+    "state": "committed",
+    "t": 1796807478.87224,
+    "ver": 1,
+    "t_commit": 1796807479.282034,
+    "result": {
+     "status": 200
+    }
+   }
+  },
+  "uUisk6VNJK7zpcFc9b-e2p7nK9-DN2ONfWMy_yVYwBA": {
+   "zi-miWvmXB_LjPlMyj90XiyOI_wLW-gYmFkb1cLfAPg": {
+    "state": "committed",
+    "t": 1796807479.5054038,
+    "ver": 3,
+    "t_commit": 1796807479.9138548,
+    "result": {
+     "status": 200
+    }
+   }
+  }
+ }
+}

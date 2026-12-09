@@ -1,0 +1,64 @@
+{
+ "created": "2026-12-09T18:15:51",
+ "args": {
+  "arms": "['AP2-Ref', 'Adapted', 'EDR-Msg', 'EDR-Sync', 'STD-Strong', 'EDS', 'EDS-P']",
+  "n": "20",
+  "n_restart": "9",
+  "sections": "R1,R2,R3",
+  "modes": "recorded,no_rerequest",
+  "out": "C:\\agentic-wallet-security\\cdv-wallet\\ap2_revision\\results\\message_d\\d5"
+ },
+ "ap2_commit": "e1ea56db72a6385bce3e5c1112b3a56ce60acb43",
+ "ap2_dirty": "",
+ "runs": [
+  {
+   "arm": "AP2-Ref",
+   "rc": 0,
+   "sections": "R1,R2,R3",
+   "stdout_tail": "{\"arm\": \"AP2-Ref\", \"done\": true}\n",
+   "stderr_tail": ""
+  },
+  {
+   "arm": "Adapted",
+   "rc": 0,
+   "sections": "R2,R3",
+   "stdout_tail": "{\"arm\": \"Adapted\", \"done\": true}\n",
+   "stderr_tail": ""
+  },
+  {
+   "arm": "EDR-Msg",
+   "rc": 0,
+   "sections": "R2,R3",
+   "stdout_tail": "{\"arm\": \"EDR-Msg\", \"done\": true}\n",
+   "stderr_tail": ""
+  },
+  {
+   "arm": "EDR-Sync",
+   "rc": 0,
+   "sections": "R1,R2,R3",
+   "stdout_tail": "{\"arm\": \"EDR-Sync\", \"done\": true}\n",
+   "stderr_tail": ""
+  },
+  {
+   "arm": "STD-Strong",
+   "rc": 0,
+   "sections": "R1,R2,R3",
+   "stdout_tail": "{\"arm\": \"STD-Strong\", \"done\": true}\n",
+   "stderr_tail": ""
+  },
+  {
+   "arm": "EDS",
+   "rc": 0,
+   "sections": "R1,R2,R3",
+   "stdout_tail": "{\"arm\": \"EDS\", \"done\": true}\n",
+   "stderr_tail": ""
+  },
+  {
+   "arm": "EDS-P",
+   "rc": 0,
+   "sections": "R1,R2,R3",
+   "stdout_tail": "{\"arm\": \"EDS-P\", \"done\": true}\n",
+   "stderr_tail": ""
+  }
+ ]
+}

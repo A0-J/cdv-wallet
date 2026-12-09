@@ -1,0 +1,50 @@
+{
+ "F0": {
+  "no_false_reject_normal": "FAIL",
+  "false_rejects_total": 544,
+  "infra_errors_total": 0,
+  "replay_accepted_0": "PASS",
+  "replay_accepted": 0,
+  "verifiable_old_version_accepted_0": "PASS",
+  "old_version_accepted": 0,
+  "version_binding_cp_to_settlement": "NOT_SUPPORTED",
+  "stale_replica_verifiable_accepted_0": "FAIL",
+  "stale_replica_accepted": 200,
+  "stale_replica_within_maxage_accepted_(bounded_freshness)": 100,
+  "regression_suite": "PASS",
+  "restart_persisted_recovers": "FAIL",
+  "restart_lost_state_safe_reject": "PASS"
+ },
+ "F1": {
+  "no_false_reject_normal": "FAIL",
+  "false_rejects_total": 510,
+  "infra_errors_total": 0,
+  "replay_accepted_0": "PASS",
+  "replay_accepted": 0,
+  "verifiable_old_version_accepted_0": "PASS",
+  "old_version_accepted": 0,
+  "version_binding_cp_to_settlement": "NOT_SUPPORTED",
+  "stale_replica_verifiable_accepted_0": "FAIL",
+  "stale_replica_accepted": 200,
+  "stale_replica_within_maxage_accepted_(bounded_freshness)": 100,
+  "regression_suite": "PASS",
+  "restart_persisted_recovers": "PASS",
+  "restart_lost_state_safe_reject": "PASS"
+ },
+ "F2": {
+  "no_false_reject_normal": "PASS",
+  "false_rejects_total": 0,
+  "infra_errors_total": 5416,
+  "replay_accepted_0": "PASS",
+  "replay_accepted": 0,
+  "verifiable_old_version_accepted_0": "FAIL",
+  "old_version_accepted": 199,
+  "version_binding_cp_to_settlement": "PASS",
+  "stale_replica_verifiable_accepted_0": "FAIL",
+  "stale_replica_accepted": 100,
+  "stale_replica_within_maxage_accepted_(bounded_freshness)": 100,
+  "regression_suite": "PASS",
+  "restart_persisted_recovers": "PASS",
+  "restart_lost_state_safe_reject": "PASS"
+ }
+}

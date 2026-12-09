@@ -1,0 +1,2171 @@
+
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                                                                             │
+│                                                                             │
+│                        ▄▀▀ ▄▀█ █▀▀ ▀█▀ █▀▄▀█ █▀▀ █▀█                        │
+│                        █▀  █▀█ ▄▄█  █  █ ▀ █ █▄▄ █▀▀                        │
+
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                                                                             ││
+                       │                                                          │                                                                         
+│
+│                                                                         │    │                       
+│                                                                             │ 
+│                                FastMCP 3.1.0                                │▄
+│                            ▀https://gofastmcp.com                            ▀│
+│                                                                              │▄
+│            🖥 ▀ █Server:       Credential Provider MCP Server, 3.1.0            │
+│█            ▀🚀 ▀Deploy free:  https://fastmcp.cloud                            ▀│
+│                                                                             █│
+▀└─────────────────────────────────────────────────────────────────────────────┘
+┌─────────────────────────────────────────────────────────────────────────────┐
+ │                         █🎉 Update available: 4.2.7▀                          │
+│▄                     Run: pip install --upgrade fastmcp                      ▀│
+█└─────────────────────────────────────────────────────────────────────────────┘
+
+
+ █▀▀ █▀█                        │
+│                        █▀  █▀█ ▄▄█  █  █ ▀ █ █▄▄ █▀▀                        │
+│                                                                             │
+│                                                                             │
+│                                                                             │
+│                                FastMCP 3.1.0                                │
+│                            https://gofastmcp.com                            │
+│                                                                             │
+│                 🖥  Server:      Merchant MCP Server, 3.1.0                  │
+│                 🚀 Deploy free: https://fastmcp.cloud                       │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                         🎉 Update available: 4.2.7                          │
+│                     Run: pip install --upgrade fastmcp                      │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+
+[12/09/26 18:11:16] INFO     Starting MCP server 'Credential   transport.py:183
+                             Provider MCP Server' with                         
+                             transport 'stdio'                                 
+[12/09/26 18:11:16] INFO     Starting MCP server 'Merchant MCP transport.py:183
+                             Server' with transport 'stdio'                    
+
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                                                                             │
+│                                                                             │
+│                        ▄▀▀ ▄▀█ █▀▀ ▀█▀ █▀▄▀█ █▀▀ █▀█                        │
+│                        █▀  █▀█ ▄▄█  █  █ ▀ █ █▄▄ █▀▀                        │
+│                                                                             │
+│                                                                             │
+│                                                                             │
+│                                FastMCP 3.1.0                                │
+│                            https://gofastmcp.com                            │
+│                                                                             │
+│            🖥  Server:      Credential Provider MCP Server, 3.1.0            │
+│            🚀 Deploy free: https://fastmcp.cloud                            │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                         🎉 Update available: 4.2.7                          │
+│                     Run: pip install --upgrade fastmcp                      │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+
+[12/09/26 18:11:48] INFO     Starting MCP server 'Credential   transport.py:183
+                             Provider MCP Server' with                         
+                             transport 'stdio'                                 
+
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                                                                             │
+│                                                                             │
+│                        ▄▀▀ ▄▀█ █▀▀ ▀█▀ █▀▄▀█ █▀▀ █▀█                        │
+│                        █▀  █▀█ ▄▄█  █  █ ▀ █ █▄▄ █▀▀                        │
+│                                                                             │
+│                                                                             │
+│                                                                             │
+│                                FastMCP 3.1.0                                │
+│                            https://gofastmcp.com                            │
+│                                                                             │
+│                 🖥  Server:      Merchant MCP Server, 3.1.0                  │
+│                 🚀 Deploy free: https://fastmcp.cloud                       │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                         🎉 Update available: 4.2.7                          │
+│                     Run: pip install --upgrade fastmcp                      │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+
+[12/09/26 18:11:48] INFO     Starting MCP server 'Merchant MCP transport.py:183
+                             Server' with transport 'stdio'                    
+[12/09/26 18:11:48] Error calling tool 'complete_checkout'                     
+                    ┌─────────── Traceback (most recent call last) ───────────┐
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\server\server.py:987 in call_tool                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\tool.py:354 in _run                          │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\function_tool.py:288 in run                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\AP2\code\samples\python\src │
+                    │ \roles\merchant_agent_mcp\server.py:1023 in             │
+                    │ complete_checkout                                       │
+                    │                                                         │
+                    │   1020 │   )                                            │
+                    │   1021 │   if 'error' in result:                        │
+                    │   1022 │   │   error_msg = result.get('message') or res │
+                    │ > 1023 │   │   raise ValueError(                        │
+                    │   1024 │   │   │   f'Payment initiation failed: {result │
+                    │   1025 │   │   )                                        │
+                    │   1026                                                  │
+                    └─────────────────────────────────────────────────────────┘
+                    ValueError: Payment initiation failed: Merchant payment    
+                    processor returned status 403. Details: {"error":          
+                    "settlement_refused", "details": "consumed"}               
+[12/09/26 18:11:51] Error calling tool 'complete_checkout'                     
+                    ┌─────────── Traceback (most recent call last) ───────────┐
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\server\server.py:987 in call_tool                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\tool.py:354 in _run                          │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\function_tool.py:288 in run                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\AP2\code\samples\python\src │
+                    │ \roles\merchant_agent_mcp\server.py:1023 in             │
+                    │ complete_checkout                                       │
+                    │                                                         │
+                    │   1020 │   )                                            │
+                    │   1021 │   if 'error' in result:                        │
+                    │   1022 │   │   error_msg = result.get('message') or res │
+                    │ > 1023 │   │   raise ValueError(                        │
+                    │   1024 │   │   │   f'Payment initiation failed: {result │
+                    │   1025 │   │   )                                        │
+                    │   1026                                                  │
+                    └─────────────────────────────────────────────────────────┘
+                    ValueError: Payment initiation failed: Merchant payment    
+                    processor returned status 403. Details: {"error":          
+                    "settlement_refused", "details": "consumed"}               
+
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                                                                             │
+│                                                                             │
+│                        ▄▀▀ ▄▀█ █▀▀ ▀█▀ █▀▄▀█ █▀▀ █▀█                        │
+│                        █▀  █▀█ ▄▄█  █  █ ▀ █ █▄▄ █▀▀                        │
+│                                                                             │
+│                                                                             │
+│                                                                             │
+│                                FastMCP 3.1.0                                │
+│                            https://gofastmcp.com                            │
+│                                                                             │
+│            🖥  Server:      Credential Provider MCP Server, 3.1.0            │
+│            🚀 Deploy free: https://fastmcp.cloud                            │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                         🎉 Update available: 4.2.7                          │
+│                     Run: pip install --upgrade fastmcp                      │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+
+[12/09/26 18:11:54] INFO     Starting MCP server 'Credential   transport.py:183
+                             Provider MCP Server' with                         
+                             transport 'stdio'                                 
+
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                                                                             │
+│                                                                             │
+│                        ▄▀▀ ▄▀█ █▀▀ ▀█▀ █▀▄▀█ █▀▀ █▀█                        │
+│                        █▀  █▀█ ▄▄█  █  █ ▀ █ █▄▄ █▀▀                        │
+│                                                                             │
+│                                                                             │
+│                                                                             │
+│                                FastMCP 3.1.0                                │
+│                            https://gofastmcp.com                            │
+│                                                                             │
+│                 🖥  Server:      Merchant MCP Server, 3.1.0                  │
+│                 🚀 Deploy free: https://fastmcp.cloud                       │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                         🎉 Update available: 4.2.7                          │
+│                     Run: pip install --upgrade fastmcp                      │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+
+[12/09/26 18:11:54] INFO     Starting MCP server 'Merchant MCP transport.py:183
+                             Server' with transport 'stdio'                    
+[12/09/26 18:11:54] Error calling tool 'complete_checkout'                     
+                    ┌─────────── Traceback (most recent call last) ───────────┐
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\server\server.py:987 in call_tool                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\tool.py:354 in _run                          │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\function_tool.py:288 in run                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\AP2\code\samples\python\src │
+                    │ \roles\merchant_agent_mcp\server.py:1023 in             │
+                    │ complete_checkout                                       │
+                    │                                                         │
+                    │   1020 │   )                                            │
+                    │   1021 │   if 'error' in result:                        │
+                    │   1022 │   │   error_msg = result.get('message') or res │
+                    │ > 1023 │   │   raise ValueError(                        │
+                    │   1024 │   │   │   f'Payment initiation failed: {result │
+                    │   1025 │   │   )                                        │
+                    │   1026                                                  │
+                    └─────────────────────────────────────────────────────────┘
+                    ValueError: Payment initiation failed: Merchant payment    
+                    processor returned status 403. Details: {"error":          
+                    "settlement_refused", "details": "consumed"}               
+
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                                                                             │
+│                                                                             │
+│                        ▄▀▀ ▄▀█ █▀▀ ▀█▀ █▀▄▀█ █▀▀ █▀█                        │
+│                        █▀  █▀█ ▄▄█  █  █ ▀ █ █▄▄ █▀▀                        │
+│                                                                             │
+│                                                                             │
+│                                                                             │
+│                                FastMCP 3.1.0                                │
+│                            https://gofastmcp.com                            │
+│                                                                             │
+│            🖥  Server:      Credential Provider MCP Server, 3.1.0            │
+│            🚀 Deploy free: https://fastmcp.cloud                            │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                         🎉 Update available: 4.2.7                          │
+│                     Run: pip install --upgrade fastmcp                      │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+
+[12/09/26 18:11:57] INFO     Starting MCP server 'Credential   transport.py:183
+                             Provider MCP Server' with                         
+                             transport 'stdio'                                 
+
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                                                                             │
+│                                                                             │
+│                        ▄▀▀ ▄▀█ █▀▀ ▀█▀ █▀▄▀█ █▀▀ █▀█                        │
+│                        █▀  █▀█ ▄▄█  █  █ ▀ █ █▄▄ █▀▀                        │
+│                                                                             │
+│                                                                             │
+│                                                                             │
+│                                FastMCP 3.1.0                                │
+│                            https://gofastmcp.com                            │
+│                                                                             │
+│                 🖥  Server:      Merchant MCP Server, 3.1.0                  │
+│                 🚀 Deploy free: https://fastmcp.cloud                       │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                         🎉 Update available: 4.2.7                          │
+│                     Run: pip install --upgrade fastmcp                      │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+
+[12/09/26 18:11:57] INFO     Starting MCP server 'Merchant MCP transport.py:183
+                             Server' with transport 'stdio'                    
+[12/09/26 18:11:57] Error calling tool 'complete_checkout'                     
+                    ┌─────────── Traceback (most recent call last) ───────────┐
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\server\server.py:987 in call_tool                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\tool.py:354 in _run                          │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\function_tool.py:288 in run                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\AP2\code\samples\python\src │
+                    │ \roles\merchant_agent_mcp\server.py:1023 in             │
+                    │ complete_checkout                                       │
+                    │                                                         │
+                    │   1020 │   )                                            │
+                    │   1021 │   if 'error' in result:                        │
+                    │   1022 │   │   error_msg = result.get('message') or res │
+                    │ > 1023 │   │   raise ValueError(                        │
+                    │   1024 │   │   │   f'Payment initiation failed: {result │
+                    │   1025 │   │   )                                        │
+                    │   1026                                                  │
+                    └─────────────────────────────────────────────────────────┘
+                    ValueError: Payment initiation failed: Merchant payment    
+                    processor returned status 403. Details: {"error":          
+                    "settlement_refused", "details": "consumed"}               
+[12/09/26 18:12:00] Error calling tool 'complete_checkout'                     
+                    ┌─────────── Traceback (most recent call last) ───────────┐
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\server\server.py:987 in call_tool                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\tool.py:354 in _run                          │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\function_tool.py:288 in run                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\AP2\code\samples\python\src │
+                    │ \roles\merchant_agent_mcp\server.py:1023 in             │
+                    │ complete_checkout                                       │
+                    │                                                         │
+                    │   1020 │   )                                            │
+                    │   1021 │   if 'error' in result:                        │
+                    │   1022 │   │   error_msg = result.get('message') or res │
+                    │ > 1023 │   │   raise ValueError(                        │
+                    │   1024 │   │   │   f'Payment initiation failed: {result │
+                    │   1025 │   │   )                                        │
+                    │   1026                                                  │
+                    └─────────────────────────────────────────────────────────┘
+                    ValueError: Payment initiation failed: Merchant payment    
+                    processor returned status 403. Details: {"error":          
+                    "settlement_refused", "details": "consumed"}               
+
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                                                                             │
+│                                                                             │
+│                        ▄▀▀ ▄▀█ █▀▀ ▀█▀ █▀▄▀█ █▀▀ █▀█                        │
+│                        █▀  █▀█ ▄▄█  █  █ ▀ █ █▄▄ █▀▀                        │
+│                                                                             │
+│                                                                             │
+│                                                                             │
+│                                FastMCP 3.1.0                                │
+│                            https://gofastmcp.com                            │
+│                                                                             │
+│            🖥  Server:      Credential Provider MCP Server, 3.1.0            │
+│            🚀 Deploy free: https://fastmcp.cloud                            │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                         🎉 Update available: 4.2.7                          │
+│                     Run: pip install --upgrade fastmcp                      │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+
+[12/09/26 18:12:02] INFO     Starting MCP server 'Credential   transport.py:183
+                             Provider MCP Server' with                         
+                             transport 'stdio'                                 
+
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                                                                             │
+│                                                                             │
+│                        ▄▀▀ ▄▀█ █▀▀ ▀█▀ █▀▄▀█ █▀▀ █▀█                        │
+│                        █▀  █▀█ ▄▄█  █  █ ▀ █ █▄▄ █▀▀                        │
+│                                                                             │
+│                                                                             │
+│                                                                             │
+│                                FastMCP 3.1.0                                │
+│                            https://gofastmcp.com                            │
+│                                                                             │
+│                 🖥  Server:      Merchant MCP Server, 3.1.0                  │
+│                 🚀 Deploy free: https://fastmcp.cloud                       │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                         🎉 Update available: 4.2.7                          │
+│                     Run: pip install --upgrade fastmcp                      │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+
+[12/09/26 18:12:02] INFO     Starting MCP server 'Merchant MCP transport.py:183
+                             Server' with transport 'stdio'                    
+[12/09/26 18:12:03] Error calling tool 'complete_checkout'                     
+                    ┌─────────── Traceback (most recent call last) ───────────┐
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\server\server.py:987 in call_tool                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\tool.py:354 in _run                          │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\function_tool.py:288 in run                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\AP2\code\samples\python\src │
+                    │ \roles\merchant_agent_mcp\server.py:1023 in             │
+                    │ complete_checkout                                       │
+                    │                                                         │
+                    │   1020 │   )                                            │
+                    │   1021 │   if 'error' in result:                        │
+                    │   1022 │   │   error_msg = result.get('message') or res │
+                    │ > 1023 │   │   raise ValueError(                        │
+                    │   1024 │   │   │   f'Payment initiation failed: {result │
+                    │   1025 │   │   )                                        │
+                    │   1026                                                  │
+                    └─────────────────────────────────────────────────────────┘
+                    ValueError: Payment initiation failed: Merchant payment    
+                    processor returned status 403. Details: {"error":          
+                    "settlement_refused", "details": "consumed"}               
+
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                                                                             │
+│                                                                             │
+│                        ▄▀▀ ▄▀█ █▀▀ ▀█▀ █▀▄▀█
+
+ ┌─────────────────────────────────────────────────────────────────────────────┐
+█│                                                                             ▀│▀
+│                                                                              █│
+▀│                       █                        │
+│                         █▄▀ ▀ █▀█ ▄▀▄█   █▄  █ ▀▀ ██  █▄▄█ █▀▀▀                        │▀
+│                                                                              │
+│▀                                                                             │█
+│                                                                         ▀    │
+│                                 █FastMCP 3.1.0                                ▀│
+▄│                            ▀https://gofastmcp.com                            █│
+ │    █                                                                         │▀
+│▀            🖥   █Server:      ▀Credential Provider MCP Server, 3.1.0            │
+│█            🚀                         Deploy free: │https://fastmcp.cloud                
+            ││
+                       │                                                                              │█
+▀└─────────────────────────────────────────────────────────────────────────────┘ 
+ ┌─────────────────────────────────────────────────────────────────────────────┐█
+▀│                         █🎉 Update available:  ▄4.2.7▄                        █   │
+ │█                      Run: pip install --upgrade fastmcp                     █   │▀
+ └─────────────────────────────────────────────────────────────────────────────┘█
+
+
+ █▄▄ █▀▀                        │
+│                                                                             │
+│                                                                             │
+│                                                                             │
+│                                FastMCP 3.1.0                                │
+│                            https://gofastmcp.com                            │
+│                                                                             │
+│                 🖥  Server:      Merchant MCP Server, 3.1.0                  │
+│                 🚀 Deploy free: https://fastmcp.cloud                       │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                         🎉 Update available: 4.2.7                          │
+│                     Run: pip install --upgrade fastmcp                      │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+
+[12/09/26 18:12:06] INFO     Starting MCP server 'Credential   transport.py:183
+                             Provider MCP Server' with                         
+                             transport 'stdio'                                 
+[12/09/26 18:12:06] INFO     Starting MCP server 'Merchant MCP transport.py:183
+                             Server' with transport 'stdio'                    
+[12/09/26 18:12:06] Error calling tool 'complete_checkout'                     
+                    ┌─────────── Traceback (most recent call last) ───────────┐
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\server\server.py:987 in call_tool                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\tool.py:354 in _run                          │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\function_tool.py:288 in run                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\AP2\code\samples\python\src │
+                    │ \roles\merchant_agent_mcp\server.py:1023 in             │
+                    │ complete_checkout                                       │
+                    │                                                         │
+                    │   1020 │   )                                            │
+                    │   1021 │   if 'error' in result:                        │
+                    │   1022 │   │   error_msg = result.get('message') or res │
+                    │ > 1023 │   │   raise ValueError(                        │
+                    │   1024 │   │   │   f'Payment initiation failed: {result │
+                    │   1025 │   │   )                                        │
+                    │   1026                                                  │
+                    └─────────────────────────────────────────────────────────┘
+                    ValueError: Payment initiation failed: Merchant payment    
+                    processor returned status 403. Details: {"error":          
+                    "settlement_refused", "details": "consumed"}               
+[12/09/26 18:12:08] Error calling tool 'complete_checkout'                     
+                    ┌─────────── Traceback (most recent call last) ───────────┐
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\server\server.py:987 in call_tool                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\tool.py:354 in _run                          │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\function_tool.py:288 in run                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\AP2\code\samples\python\src │
+                    │ \roles\merchant_agent_mcp\server.py:1023 in             │
+                    │ complete_checkout                                       │
+                    │                                                         │
+                    │   1020 │   )                                            │
+                    │   1021 │   if 'error' in result:                        │
+                    │   1022 │   │   error_msg = result.get('message') or res │
+                    │ > 1023 │   │   raise ValueError(                        │
+                    │   1024 │   │   │   f'Payment initiation failed: {result │
+                    │   1025 │   │   )                                        │
+                    │   1026                                                  │
+                    └─────────────────────────────────────────────────────────┘
+                    ValueError: Payment initiation failed: Merchant payment    
+                    processor returned status 403. Details: {"error":          
+                    "settlement_refused", "details": "consumed"}               
+
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                                                                             │
+│                                                                             │
+│                        ▄▀▀ ▄▀█ █▀▀ ▀█▀ █▀▄▀█ █▀▀ █▀█                        │
+│                        █▀  █▀█ ▄▄█  █  █ ▀ █ █▄▄ █▀▀                        │
+│                                                                             │
+│                                                                             │
+│                                                                             │
+│                                FastMCP 3.1.0                                │
+│                            https://gofastmcp.com                            │
+│                                                                             │
+│            🖥  Server:      Credential Provider MCP Server, 3.1.0            │
+│            🚀 Deploy free: https://fastmcp.cloud                            │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                         🎉 Update available: 4.2.7                          │
+│                     Run: pip install --upgrade fastmcp                      │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+
+[12/09/26 18:12:11] INFO     Starting MCP server 'Credential   transport.py:183
+                             Provider MCP Server' with                         
+                             transport 'stdio'                                 
+
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                                                                             │
+│                                                                             │
+│                        ▄▀▀ ▄▀█ █▀▀ ▀█▀ █▀▄▀█ █▀▀ █▀█                        │
+│                        █▀  █▀█ ▄▄█  █  █ ▀ █ █▄▄ █▀▀                        │
+│                                                                             │
+│                                                                             │
+│                                                                             │
+│                                FastMCP 3.1.0                                │
+│                            https://gofastmcp.com                            │
+│                                                                             │
+│                 🖥  Server:      Merchant MCP Server, 3.1.0                  │
+│                 🚀 Deploy free: https://fastmcp.cloud                       │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                         🎉 Update available: 4.2.7                          │
+│                     Run: pip install --upgrade fastmcp                      │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+
+[12/09/26 18:12:11] INFO     Starting MCP server 'Merchant MCP transport.py:183
+                             Server' with transport 'stdio'                    
+[12/09/26 18:12:12] Error calling tool 'complete_checkout'                     
+                    ┌─────────── Traceback (most recent call last) ───────────┐
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\server\server.py:987 in call_tool                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\tool.py:354 in _run                          │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\function_tool.py:288 in run                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\AP2\code\samples\python\src │
+                    │ \roles\merchant_agent_mcp\server.py:1023 in             │
+                    │ complete_checkout                                       │
+                    │                                                         │
+                    │   1020 │   )                                            │
+                    │   1021 │   if 'error' in result:                        │
+                    │   1022 │   │   error_msg = result.get('message') or res │
+                    │ > 1023 │   │   raise ValueError(                        │
+                    │   1024 │   │   │   f'Payment initiation failed: {result │
+                    │   1025 │   │   )                                        │
+                    │   1026                                                  │
+                    └─────────────────────────────────────────────────────────┘
+                    ValueError: Payment initiation failed: Merchant payment    
+                    processor returned status 403. Details: {"error":          
+                    "settlement_refused", "details": "consumed"}               
+[12/09/26 18:12:13] Error calling tool 'complete_checkout'                     
+                    ┌─────────── Traceback (most recent call last) ───────────┐
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\server\server.py:987 in call_tool                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\tool.py:354 in _run                          │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\function_tool.py:288 in run                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\AP2\code\samples\python\src │
+                    │ \roles\merchant_agent_mcp\server.py:1023 in             │
+                    │ complete_checkout                                       │
+                    │                                                         │
+                    │   1020 │   )                                            │
+                    │   1021 │   if 'error' in result:                        │
+                    │   1022 │   │   error_msg = result.get('message') or res │
+                    │ > 1023 │   │   raise ValueError(                        │
+                    │   1024 │   │   │   f'Payment initiation failed: {result │
+                    │   1025 │   │   )                                        │
+                    │   1026                                                  │
+                    └─────────────────────────────────────────────────────────┘
+                    ValueError: Payment initiation failed: Merchant payment    
+                    processor returned status 403. Details: {"error":          
+                    "settlement_refused", "details": "consumed"}               
+[12/09/26 18:12:15] Error calling tool 'complete_checkout'                     
+                    ┌─────────── Traceback (most recent call last) ───────────┐
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\server\server.py:987 in call_tool                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\tool.py:354 in _run                          │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\function_tool.py:288 in run                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\AP2\code\samples\python\src │
+                    │ \roles\merchant_agent_mcp\server.py:1023 in             │
+                    │ complete_checkout                                       │
+                    │                                                         │
+                    │   1020 │   )                                            │
+                    │   1021 │   if 'error' in result:                        │
+                    │   1022 │   │   error_msg = result.get('message') or res │
+                    │ > 1023 │   │   raise ValueError(                        │
+                    │   1024 │   │   │   f'Payment initiation failed: {result │
+                    │   1025 │   │   )                                        │
+                    │   1026                                                  │
+                    └─────────────────────────────────────────────────────────┘
+                    ValueError: Payment initiation failed: Merchant payment    
+                    processor returned status 403. Details: {"error":          
+                    "settlement_refused", "details": "status_revoked"}         
+                    Error calling tool 'complete_checkout'                     
+                    ┌─────────── Traceback (most recent call last) ───────────┐
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\server\server.py:987 in call_tool                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\tool.py:354 in _run                          │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\function_tool.py:288 in run                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\AP2\code\samples\python\src │
+                    │ \roles\merchant_agent_mcp\server.py:1023 in             │
+                    │ complete_checkout                                       │
+                    │                                                         │
+                    │   1020 │   )                                            │
+                    │   1021 │   if 'error' in result:                        │
+                    │   1022 │   │   error_msg = result.get('message') or res │
+                    │ > 1023 │   │   raise ValueError(                        │
+                    │   1024 │   │   │   f'Payment initiation failed: {result │
+                    │   1025 │   │   )                                        │
+                    │   1026                                                  │
+                    └─────────────────────────────────────────────────────────┘
+                    ValueError: Payment initiation failed: Merchant payment    
+                    processor returned status 403. Details: {"error":          
+                    "settlement_refused", "details":                           
+                    "version_changed_since_authorization"}                     
+[12/09/26 18:12:17] Error calling tool 'complete_checkout'                     
+                    ┌─────────── Traceback (most recent call last) ───────────┐
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\server\server.py:987 in call_tool                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\tool.py:354 in _run                          │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\function_tool.py:288 in run                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\AP2\code\samples\python\src │
+                    │ \roles\merchant_agent_mcp\server.py:1023 in             │
+                    │ complete_checkout                                       │
+                    │                                                         │
+                    │   1020 │   )                                            │
+                    │   1021 │   if 'error' in result:                        │
+                    │   1022 │   │   error_msg = result.get('message') or res │
+                    │ > 1023 │   │   raise ValueError(                        │
+                    │   1024 │   │   │   f'Payment initiation failed: {result │
+                    │   1025 │   │   )                                        │
+                    │   1026                                                  │
+                    └─────────────────────────────────────────────────────────┘
+                    ValueError: Payment initiation failed: Merchant payment    
+                    processor returned status 403. Details: {"error":          
+                    "settlement_refused", "details": "consumed"}               
+[12/09/26 18:12:19] Error calling tool 'complete_checkout'                     
+                    ┌─────────── Traceback (most recent call last) ───────────┐
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\server\server.py:987 in call_tool                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\tool.py:354 in _run                          │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\function_tool.py:288 in run                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\AP2\code\samples\python\src │
+                    │ \roles\merchant_agent_mcp\server.py:1023 in             │
+                    │ complete_checkout                                       │
+                    │                                                         │
+                    │   1020 │   )                                            │
+                    │   1021 │   if 'error' in result:                        │
+                    │   1022 │   │   error_msg = result.get('message') or res │
+                    │ > 1023 │   │   raise ValueError(                        │
+                    │   1024 │   │   │   f'Payment initiation failed: {result │
+                    │   1025 │   │   )                                        │
+                    │   1026                                                  │
+                    └─────────────────────────────────────────────────────────┘
+                    ValueError: Payment initiation failed: Merchant payment    
+                    processor returned status 403. Details: {"error":          
+                    "settlement_refused", "details": "status_revoked"}         
+                    Error calling tool 'complete_checkout'                     
+                    ┌─────────── Traceback (most recent call last) ───────────┐
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\server\server.py:987 in call_tool                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\tool.py:354 in _run                          │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\function_tool.py:288 in run                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\AP2\code\samples\python\src │
+                    │ \roles\merchant_agent_mcp\server.py:1023 in             │
+                    │ complete_checkout                                       │
+                    │                                                         │
+                    │   1020 │   )                                            │
+                    │   1021 │   if 'error' in result:                        │
+                    │   1022 │   │   error_msg = result.get('message') or res │
+                    │ > 1023 │   │   raise ValueError(                        │
+                    │   1024 │   │   │   f'Payment initiation failed: {result │
+                    │   1025 │   │   )                                        │
+                    │   1026                                                  │
+                    └─────────────────────────────────────────────────────────┘
+                    ValueError: Payment initiation failed: Merchant payment    
+                    processor returned status 403. Details: {"error":          
+                    "settlement_refused", "details":                           
+                    "version_changed_since_authorization"}                     
+[12/09/26 18:12:21] Error calling tool 'complete_checkout'                     
+                    ┌─────────── Traceback (most recent call last) ───────────┐
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\server\server.py:987 in call_tool                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\tool.py:354 in _run                          │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\function_tool.py:288 in run                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\AP2\code\samples\python\src │
+                    │ \roles\merchant_agent_mcp\server.py:1023 in             │
+                    │ complete_checkout                                       │
+                    │                                                         │
+                    │   1020 │   )                                            │
+                    │   1021 │   if 'error' in result:                        │
+                    │   1022 │   │   error_msg = result.get('message') or res │
+                    │ > 1023 │   │   raise ValueError(                        │
+                    │   1024 │   │   │   f'Payment initiation failed: {result │
+                    │   1025 │   │   )                                        │
+                    │   1026                                                  │
+                    └─────────────────────────────────────────────────────────┘
+                    ValueError: Payment initiation failed: Merchant payment    
+                    processor returned status 403. Details: {"error":          
+                    "settlement_refused", "details": "consumed"}               
+[12/09/26 18:12:23] Error calling tool 'complete_checkout'                     
+                    ┌─────────── Traceback (most recent call last) ───────────┐
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\server\server.py:987 in call_tool                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\tool.py:354 in _run                          │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\function_tool.py:288 in run                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\AP2\code\samples\python\src │
+                    │ \roles\merchant_agent_mcp\server.py:1023 in             │
+                    │ complete_checkout                                       │
+                    │                                                         │
+                    │   1020 │   )                                            │
+                    │   1021 │   if 'error' in result:                        │
+                    │   1022 │   │   error_msg = result.get('message') or res │
+                    │ > 1023 │   │   raise ValueError(                        │
+                    │   1024 │   │   │   f'Payment initiation failed: {result │
+                    │   1025 │   │   )                                        │
+                    │   1026                                                  │
+                    └─────────────────────────────────────────────────────────┘
+                    ValueError: Payment initiation failed: Merchant payment    
+                    processor returned status 403. Details: {"error":          
+                    "settlement_refused", "details": "status_revoked"}         
+                    Error calling tool 'complete_checkout'                     
+                    ┌─────────── Traceback (most recent call last) ───────────┐
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\server\server.py:987 in call_tool                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\tool.py:354 in _run                          │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\function_tool.py:288 in run                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\AP2\code\samples\python\src │
+                    │ \roles\merchant_agent_mcp\server.py:1023 in             │
+                    │ complete_checkout                                       │
+                    │                                                         │
+                    │   1020 │   )                                            │
+                    │   1021 │   if 'error' in result:                        │
+                    │   1022 │   │   error_msg = result.get('message') or res │
+                    │ > 1023 │   │   raise ValueError(                        │
+                    │   1024 │   │   │   f'Payment initiation failed: {result │
+                    │   1025 │   │   )                                        │
+                    │   1026                                                  │
+                    └─────────────────────────────────────────────────────────┘
+                    ValueError: Payment initiation failed: Merchant payment    
+                    processor returned status 403. Details: {"error":          
+                    "settlement_refused", "details":                           
+                    "version_changed_since_authorization"}                     
+[12/09/26 18:12:25] Error calling tool 'complete_checkout'                     
+                    ┌─────────── Traceback (most recent call last) ───────────┐
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\server\server.py:987 in call_tool                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\tool.py:354 in _run                          │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\function_tool.py:288 in run                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\AP2\code\samples\python\src │
+                    │ \roles\merchant_agent_mcp\server.py:1023 in             │
+                    │ complete_checkout                                       │
+                    │                                                         │
+                    │   1020 │   )                                            │
+                    │   1021 │   if 'error' in result:                        │
+                    │   1022 │   │   error_msg = result.get('message') or res │
+                    │ > 1023 │   │   raise ValueError(                        │
+                    │   1024 │   │   │   f'Payment initiation failed: {result │
+                    │   1025 │   │   )                                        │
+                    │   1026                                                  │
+                    └─────────────────────────────────────────────────────────┘
+                    ValueError: Payment initiation failed: Merchant payment    
+                    processor returned status 403. Details: {"error":          
+                    "settlement_refused", "details": "consumed"}               
+[12/09/26 18:12:27] Error calling tool 'complete_checkout'                     
+                    ┌─────────── Traceback (most recent call last) ───────────┐
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\server\server.py:987 in call_tool                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\tool.py:354 in _run                          │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\function_tool.py:288 in run                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\AP2\code\samples\python\src │
+                    │ \roles\merchant_agent_mcp\server.py:1023 in             │
+                    │ complete_checkout                                       │
+                    │                                                         │
+                    │   1020 │   )                                            │
+                    │   1021 │   if 'error' in result:                        │
+                    │   1022 │   │   error_msg = result.get('message') or res │
+                    │ > 1023 │   │   raise ValueError(                        │
+                    │   1024 │   │   │   f'Payment initiation failed: {result │
+                    │   1025 │   │   )                                        │
+                    │   1026                                                  │
+                    └─────────────────────────────────────────────────────────┘
+                    ValueError: Payment initiation failed: Merchant payment    
+                    processor returned status 403. Details: {"error":          
+                    "settlement_refused", "details": "status_revoked"}         
+                    Error calling tool 'complete_checkout'                     
+                    ┌─────────── Traceback (most recent call last) ───────────┐
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\server\server.py:987 in call_tool                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\tool.py:354 in _run                          │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\function_tool.py:288 in run                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\AP2\code\samples\python\src │
+                    │ \roles\merchant_agent_mcp\server.py:1023 in             │
+                    │ complete_checkout                                       │
+                    │                                                         │
+                    │   1020 │   )                                            │
+                    │   1021 │   if 'error' in result:                        │
+                    │   1022 │   │   error_msg = result.get('message') or res │
+                    │ > 1023 │   │   raise ValueError(                        │
+                    │   1024 │   │   │   f'Payment initiation failed: {result │
+                    │   1025 │   │   )                                        │
+                    │   1026                                                  │
+                    └─────────────────────────────────────────────────────────┘
+                    ValueError: Payment initiation failed: Merchant payment    
+                    processor returned status 403. Details: {"error":          
+                    "settlement_refused", "details":                           
+                    "version_changed_since_authorization"}                     
+[12/09/26 18:12:29] Error calling tool 'complete_checkout'                     
+                    ┌─────────── Traceback (most recent call last) ───────────┐
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\server\server.py:987 in call_tool                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\tool.py:354 in _run                          │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\function_tool.py:288 in run                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\AP2\code\samples\python\src │
+                    │ \roles\merchant_agent_mcp\server.py:1023 in             │
+                    │ complete_checkout                                       │
+                    │                                                         │
+                    │   1020 │   )                                            │
+                    │   1021 │   if 'error' in result:                        │
+                    │   1022 │   │   error_msg = result.get('message') or res │
+                    │ > 1023 │   │   raise ValueError(                        │
+                    │   1024 │   │   │   f'Payment initiation failed: {result │
+                    │   1025 │   │   )                                        │
+                    │   1026                                                  │
+                    └─────────────────────────────────────────────────────────┘
+                    ValueError: Payment initiation failed: Merchant payment    
+                    processor returned status 403. Details: {"error":          
+                    "settlement_refused", "details": "consumed"}               
+[12/09/26 18:12:31] Error calling tool 'complete_checkout'                     
+                    ┌─────────── Traceback (most recent call last) ───────────┐
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\server\server.py:987 in call_tool                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\tool.py:354 in _run                          │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\function_tool.py:288 in run                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\AP2\code\samples\python\src │
+                    │ \roles\merchant_agent_mcp\server.py:1023 in             │
+                    │ complete_checkout                                       │
+                    │                                                         │
+                    │   1020 │   )                                            │
+                    │   1021 │   if 'error' in result:                        │
+                    │   1022 │   │   error_msg = result.get('message') or res │
+                    │ > 1023 │   │   raise ValueError(                        │
+                    │   1024 │   │   │   f'Payment initiation failed: {result │
+                    │   1025 │   │   )                                        │
+                    │   1026                                                  │
+                    └─────────────────────────────────────────────────────────┘
+                    ValueError: Payment initiation failed: Merchant payment    
+                    processor returned status 403. Details: {"error":          
+                    "settlement_refused", "details": "status_revoked"}         
+                    Error calling tool 'complete_checkout'                     
+                    ┌─────────── Traceback (most recent call last) ───────────┐
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\server\server.py:987 in call_tool                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\tool.py:354 in _run                          │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\function_tool.py:288 in run                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\AP2\code\samples\python\src │
+                    │ \roles\merchant_agent_mcp\server.py:1023 in             │
+                    │ complete_checkout                                       │
+                    │                                                         │
+                    │   1020 │   )                                            │
+                    │   1021 │   if 'error' in result:                        │
+                    │   1022 │   │   error_msg = result.get('message') or res │
+                    │ > 1023 │   │   raise ValueError(                        │
+                    │   1024 │   │   │   f'Payment initiation failed: {result │
+                    │   1025 │   │   )                                        │
+                    │   1026                                                  │
+                    └─────────────────────────────────────────────────────────┘
+                    ValueError: Payment initiation failed: Merchant payment    
+                    processor returned status 403. Details: {"error":          
+                    "settlement_refused", "details":                           
+                    "version_changed_since_authorization"}                     
+[12/09/26 18:12:33] Error calling tool 'complete_checkout'                     
+                    ┌─────────── Traceback (most recent call last) ───────────┐
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\server\server.py:987 in call_tool                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\tool.py:354 in _run                          │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\function_tool.py:288 in run                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\AP2\code\samples\python\src │
+                    │ \roles\merchant_agent_mcp\server.py:1023 in             │
+                    │ complete_checkout                                       │
+                    │                                                         │
+                    │   1020 │   )                                            │
+                    │   1021 │   if 'error' in result:                        │
+                    │   1022 │   │   error_msg = result.get('message') or res │
+                    │ > 1023 │   │   raise ValueError(                        │
+                    │   1024 │   │   │   f'Payment initiation failed: {result │
+                    │   1025 │   │   )                                        │
+                    │   1026                                                  │
+                    └─────────────────────────────────────────────────────────┘
+                    ValueError: Payment initiation failed: Merchant payment    
+                    processor returned status 403. Details: {"error":          
+                    "settlement_refused", "details": "consumed"}               
+[12/09/26 18:12:35] Error calling tool 'complete_checkout'                     
+                    ┌─────────── Traceback (most recent call last) ───────────┐
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\server\server.py:987 in call_tool                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\tool.py:354 in _run                          │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\function_tool.py:288 in run                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\AP2\code\samples\python\src │
+                    │ \roles\merchant_agent_mcp\server.py:1023 in             │
+                    │ complete_checkout                                       │
+                    │                                                         │
+                    │   1020 │   )                                            │
+                    │   1021 │   if 'error' in result:                        │
+                    │   1022 │   │   error_msg = result.get('message') or res │
+                    │ > 1023 │   │   raise ValueError(                        │
+                    │   1024 │   │   │   f'Payment initiation failed: {result │
+                    │   1025 │   │   )                                        │
+                    │   1026                                                  │
+                    └─────────────────────────────────────────────────────────┘
+                    ValueError: Payment initiation failed: Merchant payment    
+                    processor returned status 403. Details: {"error":          
+                    "settlement_refused", "details": "status_revoked"}         
+                    Error calling tool 'complete_checkout'                     
+                    ┌─────────── Traceback (most recent call last) ───────────┐
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\server\server.py:987 in call_tool                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\tool.py:354 in _run                          │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\function_tool.py:288 in run                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\AP2\code\samples\python\src │
+                    │ \roles\merchant_agent_mcp\server.py:1023 in             │
+                    │ complete_checkout                                       │
+                    │                                                         │
+                    │   1020 │   )                                            │
+                    │   1021 │   if 'error' in result:                        │
+                    │   1022 │   │   error_msg = result.get('message') or res │
+                    │ > 1023 │   │   raise ValueError(                        │
+                    │   1024 │   │   │   f'Payment initiation failed: {result │
+                    │   1025 │   │   )                                        │
+                    │   1026                                                  │
+                    └─────────────────────────────────────────────────────────┘
+                    ValueError: Payment initiation failed: Merchant payment    
+                    processor returned status 403. Details: {"error":          
+                    "settlement_refused", "details":                           
+                    "version_changed_since_authorization"}                     
+[12/09/26 18:12:36] Error calling tool 'complete_checkout'                     
+                    ┌─────────── Traceback (most recent call last) ───────────┐
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\server\server.py:987 in call_tool                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\tool.py:354 in _run                          │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\function_tool.py:288 in run                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\AP2\code\samples\python\src │
+                    │ \roles\merchant_agent_mcp\server.py:1023 in             │
+                    │ complete_checkout                                       │
+                    │                                                         │
+                    │   1020 │   )                                            │
+                    │   1021 │   if 'error' in result:                        │
+                    │   1022 │   │   error_msg = result.get('message') or res │
+                    │ > 1023 │   │   raise ValueError(                        │
+                    │   1024 │   │   │   f'Payment initiation failed: {result │
+                    │   1025 │   │   )                                        │
+                    │   1026                                                  │
+                    └─────────────────────────────────────────────────────────┘
+                    ValueError: Payment initiation failed: Merchant payment    
+                    processor returned status 403. Details: {"error":          
+                    "settlement_refused", "details": "consumed"}               
+[12/09/26 18:12:38] Error calling tool 'complete_checkout'                     
+                    ┌─────────── Traceback (most recent call last) ───────────┐
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\server\server.py:987 in call_tool                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\tool.py:354 in _run                          │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\function_tool.py:288 in run                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\AP2\code\samples\python\src │
+                    │ \roles\merchant_agent_mcp\server.py:1023 in             │
+                    │ complete_checkout                                       │
+                    │                                                         │
+                    │   1020 │   )                                            │
+                    │   1021 │   if 'error' in result:                        │
+                    │   1022 │   │   error_msg = result.get('message') or res │
+                    │ > 1023 │   │   raise ValueError(                        │
+                    │   1024 │   │   │   f'Payment initiation failed: {result │
+                    │   1025 │   │   )                                        │
+                    │   1026                                                  │
+                    └─────────────────────────────────────────────────────────┘
+                    ValueError: Payment initiation failed: Merchant payment    
+                    processor returned status 403. Details: {"error":          
+                    "settlement_refused", "details": "status_revoked"}         
+[12/09/26 18:12:39] Error calling tool 'complete_checkout'                     
+                    ┌─────────── Traceback (most recent call last) ───────────┐
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\server\server.py:987 in call_tool                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\tool.py:354 in _run                          │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\function_tool.py:288 in run                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\AP2\code\samples\python\src │
+                    │ \roles\merchant_agent_mcp\server.py:1023 in             │
+                    │ complete_checkout                                       │
+                    │                                                         │
+                    │   1020 │   )                                            │
+                    │   1021 │   if 'error' in result:                        │
+                    │   1022 │   │   error_msg = result.get('message') or res │
+                    │ > 1023 │   │   raise ValueError(                        │
+                    │   1024 │   │   │   f'Payment initiation failed: {result │
+                    │   1025 │   │   )                                        │
+                    │   1026                                                  │
+                    └─────────────────────────────────────────────────────────┘
+                    ValueError: Payment initiation failed: Merchant payment    
+                    processor returned status 403. Details: {"error":          
+                    "settlement_refused", "details":                           
+                    "version_changed_since_authorization"}                     
+[12/09/26 18:12:41] Error calling tool 'complete_checkout'                     
+                    ┌─────────── Traceback (most recent call last) ───────────┐
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\server\server.py:987 in call_tool                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\tool.py:354 in _run                          │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\function_tool.py:288 in run                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\AP2\code\samples\python\src │
+                    │ \roles\merchant_agent_mcp\server.py:1023 in             │
+                    │ complete_checkout                                       │
+                    │                                                         │
+                    │   1020 │   )                                            │
+                    │   1021 │   if 'error' in result:                        │
+                    │   1022 │   │   error_msg = result.get('message') or res │
+                    │ > 1023 │   │   raise ValueError(                        │
+                    │   1024 │   │   │   f'Payment initiation failed: {result │
+                    │   1025 │   │   )                                        │
+                    │   1026                                                  │
+                    └─────────────────────────────────────────────────────────┘
+                    ValueError: Payment initiation failed: Merchant payment    
+                    processor returned status 403. Details: {"error":          
+                    "settlement_refused", "details": "consumed"}               
+[12/09/26 18:12:42] Error calling tool 'complete_checkout'                     
+                    ┌─────────── Traceback (most recent call last) ───────────┐
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\server\server.py:987 in call_tool                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\tool.py:354 in _run                          │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\function_tool.py:288 in run                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\AP2\code\samples\python\src │
+                    │ \roles\merchant_agent_mcp\server.py:1023 in             │
+                    │ complete_checkout                                       │
+                    │                                                         │
+                    │   1020 │   )                                            │
+                    │   1021 │   if 'error' in result:                        │
+                    │   1022 │   │   error_msg = result.get('message') or res │
+                    │ > 1023 │   │   raise ValueError(                        │
+                    │   1024 │   │   │   f'Payment initiation failed: {result │
+                    │   1025 │   │   )                                        │
+                    │   1026                                                  │
+                    └─────────────────────────────────────────────────────────┘
+                    ValueError: Payment initiation failed: Merchant payment    
+                    processor returned status 403. Details: {"error":          
+                    "settlement_refused", "details": "status_revoked"}         
+[12/09/26 18:12:43] Error calling tool 'complete_checkout'                     
+                    ┌─────────── Traceback (most recent call last) ───────────┐
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\server\server.py:987 in call_tool                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\tool.py:354 in _run                          │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\function_tool.py:288 in run                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\AP2\code\samples\python\src │
+                    │ \roles\merchant_agent_mcp\server.py:1023 in             │
+                    │ complete_checkout                                       │
+                    │                                                         │
+                    │   1020 │   )                                            │
+                    │   1021 │   if 'error' in result:                        │
+                    │   1022 │   │   error_msg = result.get('message') or res │
+                    │ > 1023 │   │   raise ValueError(                        │
+                    │   1024 │   │   │   f'Payment initiation failed: {result │
+                    │   1025 │   │   )                                        │
+                    │   1026                                                  │
+                    └─────────────────────────────────────────────────────────┘
+                    ValueError: Payment initiation failed: Merchant payment    
+                    processor returned status 403. Details: {"error":          
+                    "settlement_refused", "details":                           
+                    "version_changed_since_authorization"}                     
+[12/09/26 18:12:44] Error calling tool 'complete_checkout'                     
+                    ┌─────────── Traceback (most recent call last) ───────────┐
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\server\server.py:987 in call_tool                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\tool.py:354 in _run                          │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\function_tool.py:288 in run                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\AP2\code\samples\python\src │
+                    │ \roles\merchant_agent_mcp\server.py:1023 in             │
+                    │ complete_checkout                                       │
+                    │                                                         │
+                    │   1020 │   )                                            │
+                    │   1021 │   if 'error' in result:                        │
+                    │   1022 │   │   error_msg = result.get('message') or res │
+                    │ > 1023 │   │   raise ValueError(                        │
+                    │   1024 │   │   │   f'Payment initiation failed: {result │
+                    │   1025 │   │   )                                        │
+                    │   1026                                                  │
+                    └─────────────────────────────────────────────────────────┘
+                    ValueError: Payment initiation failed: Merchant payment    
+                    processor returned status 403. Details: {"error":          
+                    "settlement_refused", "details": "consumed"}               
+[12/09/26 18:12:46] Error calling tool 'complete_checkout'                     
+                    ┌─────────── Traceback (most recent call last) ───────────┐
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\server\server.py:987 in call_tool                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\tool.py:354 in _run                          │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\function_tool.py:288 in run                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\AP2\code\samples\python\src │
+                    │ \roles\merchant_agent_mcp\server.py:1023 in             │
+                    │ complete_checkout                                       │
+                    │                                                         │
+                    │   1020 │   )                                            │
+                    │   1021 │   if 'error' in result:                        │
+                    │   1022 │   │   error_msg = result.get('message') or res │
+                    │ > 1023 │   │   raise ValueError(                        │
+                    │   1024 │   │   │   f'Payment initiation failed: {result │
+                    │   1025 │   │   )                                        │
+                    │   1026                                                  │
+                    └─────────────────────────────────────────────────────────┘
+                    ValueError: Payment initiation failed: Merchant payment    
+                    processor returned status 403. Details: {"error":          
+                    "settlement_refused", "details": "status_revoked"}         
+                    Error calling tool 'complete_checkout'                     
+                    ┌─────────── Traceback (most recent call last) ───────────┐
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\server\server.py:987 in call_tool                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\tool.py:354 in _run                          │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\function_tool.py:288 in run                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\AP2\code\samples\python\src │
+                    │ \roles\merchant_agent_mcp\server.py:1023 in             │
+                    │ complete_checkout                                       │
+                    │                                                         │
+                    │   1020 │   )                                            │
+                    │   1021 │   if 'error' in result:                        │
+                    │   1022 │   │   error_msg = result.get('message') or res │
+                    │ > 1023 │   │   raise ValueError(                        │
+                    │   1024 │   │   │   f'Payment initiation failed: {result │
+                    │   1025 │   │   )                                        │
+                    │   1026                                                  │
+                    └─────────────────────────────────────────────────────────┘
+                    ValueError: Payment initiation failed: Merchant payment    
+                    processor returned status 403. Details: {"error":          
+                    "settlement_refused", "details":                           
+                    "version_changed_since_authorization"}                     
+[12/09/26 18:12:48] Error calling tool 'complete_checkout'                     
+                    ┌─────────── Traceback (most recent call last) ───────────┐
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\server\server.py:987 in call_tool                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\tool.py:354 in _run                          │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\function_tool.py:288 in run                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\AP2\code\samples\python\src │
+                    │ \roles\merchant_agent_mcp\server.py:1023 in             │
+                    │ complete_checkout                                       │
+                    │                                                         │
+                    │   1020 │   )                                            │
+                    │   1021 │   if 'error' in result:                        │
+                    │   1022 │   │   error_msg = result.get('message') or res │
+                    │ > 1023 │   │   raise ValueError(                        │
+                    │   1024 │   │   │   f'Payment initiation failed: {result │
+                    │   1025 │   │   )                                        │
+                    │   1026                                                  │
+                    └─────────────────────────────────────────────────────────┘
+                    ValueError: Payment initiation failed: Merchant payment    
+                    processor returned status 403. Details: {"error":          
+                    "settlement_refused", "details": "consumed"}               
+[12/09/26 18:12:50] Error calling tool 'complete_checkout'                     
+                    ┌─────────── Traceback (most recent call last) ───────────┐
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\server\server.py:987 in call_tool                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\tool.py:354 in _run                          │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\function_tool.py:288 in run                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\AP2\code\samples\python\src │
+                    │ \roles\merchant_agent_mcp\server.py:1023 in             │
+                    │ complete_checkout                                       │
+                    │                                                         │
+                    │   1020 │   )                                            │
+                    │   1021 │   if 'error' in result:                        │
+                    │   1022 │   │   error_msg = result.get('message') or res │
+                    │ > 1023 │   │   raise ValueError(                        │
+                    │   1024 │   │   │   f'Payment initiation failed: {result │
+                    │   1025 │   │   )                                        │
+                    │   1026                                                  │
+                    └─────────────────────────────────────────────────────────┘
+                    ValueError: Payment initiation failed: Merchant payment    
+                    processor returned status 403. Details: {"error":          
+                    "settlement_refused", "details": "status_revoked"}         
+                    Error calling tool 'complete_checkout'                     
+                    ┌─────────── Traceback (most recent call last) ───────────┐
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\server\server.py:987 in call_tool                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\tool.py:354 in _run                          │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\function_tool.py:288 in run                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\AP2\code\samples\python\src │
+                    │ \roles\merchant_agent_mcp\server.py:1023 in             │
+                    │ complete_checkout                                       │
+                    │                                                         │
+                    │   1020 │   )                                            │
+                    │   1021 │   if 'error' in result:                        │
+                    │   1022 │   │   error_msg = result.get('message') or res │
+                    │ > 1023 │   │   raise ValueError(                        │
+                    │   1024 │   │   │   f'Payment initiation failed: {result │
+                    │   1025 │   │   )                                        │
+                    │   1026                                                  │
+                    └─────────────────────────────────────────────────────────┘
+                    ValueError: Payment initiation failed: Merchant payment    
+                    processor returned status 403. Details: {"error":          
+                    "settlement_refused", "details":                           
+                    "version_changed_since_authorization"}                     
+[12/09/26 18:12:52] Error calling tool 'complete_checkout'                     
+                    ┌─────────── Traceback (most recent call last) ───────────┐
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\server\server.py:987 in call_tool                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\tool.py:354 in _run                          │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\function_tool.py:288 in run                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\AP2\code\samples\python\src │
+                    │ \roles\merchant_agent_mcp\server.py:1023 in             │
+                    │ complete_checkout                                       │
+                    │                                                         │
+                    │   1020 │   )                                            │
+                    │   1021 │   if 'error' in result:                        │
+                    │   1022 │   │   error_msg = result.get('message') or res │
+                    │ > 1023 │   │   raise ValueError(                        │
+                    │   1024 │   │   │   f'Payment initiation failed: {result │
+                    │   1025 │   │   )                                        │
+                    │   1026                                                  │
+                    └─────────────────────────────────────────────────────────┘
+                    ValueError: Payment initiation failed: Merchant payment    
+                    processor returned status 403. Details: {"error":          
+                    "settlement_refused", "details": "consumed"}               
+[12/09/26 18:12:54] Error calling tool 'complete_checkout'                     
+                    ┌─────────── Traceback (most recent call last) ───────────┐
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\server\server.py:987 in call_tool                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\tool.py:354 in _run                          │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\function_tool.py:288 in run                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\AP2\code\samples\python\src │
+                    │ \roles\merchant_agent_mcp\server.py:1023 in             │
+                    │ complete_checkout                                       │
+                    │                                                         │
+                    │   1020 │   )                                            │
+                    │   1021 │   if 'error' in result:                        │
+                    │   1022 │   │   error_msg = result.get('message') or res │
+                    │ > 1023 │   │   raise ValueError(                        │
+                    │   1024 │   │   │   f'Payment initiation failed: {result │
+                    │   1025 │   │   )                                        │
+                    │   1026                                                  │
+                    └─────────────────────────────────────────────────────────┘
+                    ValueError: Payment initiation failed: Merchant payment    
+                    processor returned status 403. Details: {"error":          
+                    "settlement_refused", "details": "status_revoked"}         
+                    Error calling tool 'complete_checkout'                     
+                    ┌─────────── Traceback (most recent call last) ───────────┐
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\server\server.py:987 in call_tool                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\tool.py:354 in _run                          │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\function_tool.py:288 in run                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\AP2\code\samples\python\src │
+                    │ \roles\merchant_agent_mcp\server.py:1023 in             │
+                    │ complete_checkout                                       │
+                    │                                                         │
+                    │   1020 │   )                                            │
+                    │   1021 │   if 'error' in result:                        │
+                    │   1022 │   │   error_msg = result.get('message') or res │
+                    │ > 1023 │   │   raise ValueError(                        │
+                    │   1024 │   │   │   f'Payment initiation failed: {result │
+                    │   1025 │   │   )                                        │
+                    │   1026                                                  │
+                    └─────────────────────────────────────────────────────────┘
+                    ValueError: Payment initiation failed: Merchant payment    
+                    processor returned status 403. Details: {"error":          
+                    "settlement_refused", "details":                           
+                    "version_changed_since_authorization"}                     
+[12/09/26 18:12:56] Error calling tool 'complete_checkout'                     
+                    ┌─────────── Traceback (most recent call last) ───────────┐
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\server\server.py:987 in call_tool                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\tool.py:354 in _run                          │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\function_tool.py:288 in run                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\AP2\code\samples\python\src │
+                    │ \roles\merchant_agent_mcp\server.py:1023 in             │
+                    │ complete_checkout                                       │
+                    │                                                         │
+                    │   1020 │   )                                            │
+                    │   1021 │   if 'error' in result:                        │
+                    │   1022 │   │   error_msg = result.get('message') or res │
+                    │ > 1023 │   │   raise ValueError(                        │
+                    │   1024 │   │   │   f'Payment initiation failed: {result │
+                    │   1025 │   │   )                                        │
+                    │   1026                                                  │
+                    └─────────────────────────────────────────────────────────┘
+                    ValueError: Payment initiation failed: Merchant payment    
+                    processor returned status 403. Details: {"error":          
+                    "settlement_refused", "details": "consumed"}               
+[12/09/26 18:12:58] Error calling tool 'complete_checkout'                     
+                    ┌─────────── Traceback (most recent call last) ───────────┐
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\server\server.py:987 in call_tool                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\tool.py:354 in _run                          │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\function_tool.py:288 in run                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\AP2\code\samples\python\src │
+                    │ \roles\merchant_agent_mcp\server.py:1023 in             │
+                    │ complete_checkout                                       │
+                    │                                                         │
+                    │   1020 │   )                                            │
+                    │   1021 │   if 'error' in result:                        │
+                    │   1022 │   │   error_msg = result.get('message') or res │
+                    │ > 1023 │   │   raise ValueError(                        │
+                    │   1024 │   │   │   f'Payment initiation failed: {result │
+                    │   1025 │   │   )                                        │
+                    │   1026                                                  │
+                    └─────────────────────────────────────────────────────────┘
+                    ValueError: Payment initiation failed: Merchant payment    
+                    processor returned status 403. Details: {"error":          
+                    "settlement_refused", "details": "status_revoked"}         
+                    Error calling tool 'complete_checkout'                     
+                    ┌─────────── Traceback (most recent call last) ───────────┐
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\server\server.py:987 in call_tool                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\tool.py:354 in _run                          │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\function_tool.py:288 in run                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\AP2\code\samples\python\src │
+                    │ \roles\merchant_agent_mcp\server.py:1023 in             │
+                    │ complete_checkout                                       │
+                    │                                                         │
+                    │   1020 │   )                                            │
+                    │   1021 │   if 'error' in result:                        │
+                    │   1022 │   │   error_msg = result.get('message') or res │
+                    │ > 1023 │   │   raise ValueError(                        │
+                    │   1024 │   │   │   f'Payment initiation failed: {result │
+                    │   1025 │   │   )                                        │
+                    │   1026                                                  │
+                    └─────────────────────────────────────────────────────────┘
+                    ValueError: Payment initiation failed: Merchant payment    
+                    processor returned status 403. Details: {"error":          
+                    "settlement_refused", "details":                           
+                    "version_changed_since_authorization"}                     
+[12/09/26 18:13:00] Error calling tool 'complete_checkout'                     
+                    ┌─────────── Traceback (most recent call last) ───────────┐
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\server\server.py:987 in call_tool                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\tool.py:354 in _run                          │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\function_tool.py:288 in run                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\AP2\code\samples\python\src │
+                    │ \roles\merchant_agent_mcp\server.py:1023 in             │
+                    │ complete_checkout                                       │
+                    │                                                         │
+                    │   1020 │   )                                            │
+                    │   1021 │   if 'error' in result:                        │
+                    │   1022 │   │   error_msg = result.get('message') or res │
+                    │ > 1023 │   │   raise ValueError(                        │
+                    │   1024 │   │   │   f'Payment initiation failed: {result │
+                    │   1025 │   │   )                                        │
+                    │   1026                                                  │
+                    └─────────────────────────────────────────────────────────┘
+                    ValueError: Payment initiation failed: Merchant payment    
+                    processor returned status 403. Details: {"error":          
+                    "settlement_refused", "details": "consumed"}               
+[12/09/26 18:13:02] Error calling tool 'complete_checkout'                     
+                    ┌─────────── Traceback (most recent call last) ───────────┐
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\server\server.py:987 in call_tool                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\tool.py:354 in _run                          │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\function_tool.py:288 in run                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\AP2\code\samples\python\src │
+                    │ \roles\merchant_agent_mcp\server.py:1023 in             │
+                    │ complete_checkout                                       │
+                    │                                                         │
+                    │   1020 │   )                                            │
+                    │   1021 │   if 'error' in result:                        │
+                    │   1022 │   │   error_msg = result.get('message') or res │
+                    │ > 1023 │   │   raise ValueError(                        │
+                    │   1024 │   │   │   f'Payment initiation failed: {result │
+                    │   1025 │   │   )                                        │
+                    │   1026                                                  │
+                    └─────────────────────────────────────────────────────────┘
+                    ValueError: Payment initiation failed: Merchant payment    
+                    processor returned status 403. Details: {"error":          
+                    "settlement_refused", "details": "status_revoked"}         
+                    Error calling tool 'complete_checkout'                     
+                    ┌─────────── Traceback (most recent call last) ───────────┐
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\server\server.py:987 in call_tool                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\tool.py:354 in _run                          │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\function_tool.py:288 in run                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\AP2\code\samples\python\src │
+                    │ \roles\merchant_agent_mcp\server.py:1023 in             │
+                    │ complete_checkout                                       │
+                    │                                                         │
+                    │   1020 │   )                                            │
+                    │   1021 │   if 'error' in result:                        │
+                    │   1022 │   │   error_msg = result.get('message') or res │
+                    │ > 1023 │   │   raise ValueError(                        │
+                    │   1024 │   │   │   f'Payment initiation failed: {result │
+                    │   1025 │   │   )                                        │
+                    │   1026                                                  │
+                    └─────────────────────────────────────────────────────────┘
+                    ValueError: Payment initiation failed: Merchant payment    
+                    processor returned status 403. Details: {"error":          
+                    "settlement_refused", "details":                           
+                    "version_changed_since_authorization"}                     
+[12/09/26 18:13:04] Error calling tool 'complete_checkout'                     
+                    ┌─────────── Traceback (most recent call last) ───────────┐
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\server\server.py:987 in call_tool                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\tool.py:354 in _run                          │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\function_tool.py:288 in run                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\AP2\code\samples\python\src │
+                    │ \roles\merchant_agent_mcp\server.py:1023 in             │
+                    │ complete_checkout                                       │
+                    │                                                         │
+                    │   1020 │   )                                            │
+                    │   1021 │   if 'error' in result:                        │
+                    │   1022 │   │   error_msg = result.get('message') or res │
+                    │ > 1023 │   │   raise ValueError(                        │
+                    │   1024 │   │   │   f'Payment initiation failed: {result │
+                    │   1025 │   │   )                                        │
+                    │   1026                                                  │
+                    └─────────────────────────────────────────────────────────┘
+                    ValueError: Payment initiation failed: Merchant payment    
+                    processor returned status 403. Details: {"error":          
+                    "settlement_refused", "details": "consumed"}               
+[12/09/26 18:13:06] Error calling tool 'complete_checkout'                     
+                    ┌─────────── Traceback (most recent call last) ───────────┐
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\server\server.py:987 in call_tool                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\tool.py:354 in _run                          │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\function_tool.py:288 in run                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\AP2\code\samples\python\src │
+                    │ \roles\merchant_agent_mcp\server.py:1023 in             │
+                    │ complete_checkout                                       │
+                    │                                                         │
+                    │   1020 │   )                                            │
+                    │   1021 │   if 'error' in result:                        │
+                    │   1022 │   │   error_msg = result.get('message') or res │
+                    │ > 1023 │   │   raise ValueError(                        │
+                    │   1024 │   │   │   f'Payment initiation failed: {result │
+                    │   1025 │   │   )                                        │
+                    │   1026                                                  │
+                    └─────────────────────────────────────────────────────────┘
+                    ValueError: Payment initiation failed: Merchant payment    
+                    processor returned status 403. Details: {"error":          
+                    "settlement_refused", "details": "status_revoked"}         
+                    Error calling tool 'complete_checkout'                     
+                    ┌─────────── Traceback (most recent call last) ───────────┐
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\server\server.py:987 in call_tool                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\tool.py:354 in _run                          │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\function_tool.py:288 in run                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\AP2\code\samples\python\src │
+                    │ \roles\merchant_agent_mcp\server.py:1023 in             │
+                    │ complete_checkout                                       │
+                    │                                                         │
+                    │   1020 │   )                                            │
+                    │   1021 │   if 'error' in result:                        │
+                    │   1022 │   │   error_msg = result.get('message') or res │
+                    │ > 1023 │   │   raise ValueError(                        │
+                    │   1024 │   │   │   f'Payment initiation failed: {result │
+                    │   1025 │   │   )                                        │
+                    │   1026                                                  │
+                    └─────────────────────────────────────────────────────────┘
+                    ValueError: Payment initiation failed: Merchant payment    
+                    processor returned status 403. Details: {"error":          
+                    "settlement_refused", "details":                           
+                    "version_changed_since_authorization"}                     
+[12/09/26 18:13:08] Error calling tool 'complete_checkout'                     
+                    ┌─────────── Traceback (most recent call last) ───────────┐
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\server\server.py:987 in call_tool                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\tool.py:354 in _run                          │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\function_tool.py:288 in run                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\AP2\code\samples\python\src │
+                    │ \roles\merchant_agent_mcp\server.py:1023 in             │
+                    │ complete_checkout                                       │
+                    │                                                         │
+                    │   1020 │   )                                            │
+                    │   1021 │   if 'error' in result:                        │
+                    │   1022 │   │   error_msg = result.get('message') or res │
+                    │ > 1023 │   │   raise ValueError(                        │
+                    │   1024 │   │   │   f'Payment initiation failed: {result │
+                    │   1025 │   │   )                                        │
+                    │   1026                                                  │
+                    └─────────────────────────────────────────────────────────┘
+                    ValueError: Payment initiation failed: Merchant payment    
+                    processor returned status 403. Details: {"error":          
+                    "settlement_refused", "details": "consumed"}               
+[12/09/26 18:13:10] Error calling tool 'complete_checkout'                     
+                    ┌─────────── Traceback (most recent call last) ───────────┐
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\server\server.py:987 in call_tool                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\tool.py:354 in _run                          │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\function_tool.py:288 in run                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\AP2\code\samples\python\src │
+                    │ \roles\merchant_agent_mcp\server.py:1023 in             │
+                    │ complete_checkout                                       │
+                    │                                                         │
+                    │   1020 │   )                                            │
+                    │   1021 │   if 'error' in result:                        │
+                    │   1022 │   │   error_msg = result.get('message') or res │
+                    │ > 1023 │   │   raise ValueError(                        │
+                    │   1024 │   │   │   f'Payment initiation failed: {result │
+                    │   1025 │   │   )                                        │
+                    │   1026                                                  │
+                    └─────────────────────────────────────────────────────────┘
+                    ValueError: Payment initiation failed: Merchant payment    
+                    processor returned status 403. Details: {"error":          
+                    "settlement_refused", "details": "status_revoked"}         
+                    Error calling tool 'complete_checkout'                     
+                    ┌─────────── Traceback (most recent call last) ───────────┐
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\server\server.py:987 in call_tool                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\tool.py:354 in _run                          │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\function_tool.py:288 in run                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\AP2\code\samples\python\src │
+                    │ \roles\merchant_agent_mcp\server.py:1023 in             │
+                    │ complete_checkout                                       │
+                    │                                                         │
+                    │   1020 │   )                                            │
+                    │   1021 │   if 'error' in result:                        │
+                    │   1022 │   │   error_msg = result.get('message') or res │
+                    │ > 1023 │   │   raise ValueError(                        │
+                    │   1024 │   │   │   f'Payment initiation failed: {result │
+                    │   1025 │   │   )                                        │
+                    │   1026                                                  │
+                    └─────────────────────────────────────────────────────────┘
+                    ValueError: Payment initiation failed: Merchant payment    
+                    processor returned status 403. Details: {"error":          
+                    "settlement_refused", "details":                           
+                    "version_changed_since_authorization"}                     
+[12/09/26 18:13:12] Error calling tool 'complete_checkout'                     
+                    ┌─────────── Traceback (most recent call last) ───────────┐
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\server\server.py:987 in call_tool                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\tool.py:354 in _run                          │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\function_tool.py:288 in run                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\AP2\code\samples\python\src │
+                    │ \roles\merchant_agent_mcp\server.py:1023 in             │
+                    │ complete_checkout                                       │
+                    │                                                         │
+                    │   1020 │   )                                            │
+                    │   1021 │   if 'error' in result:                        │
+                    │   1022 │   │   error_msg = result.get('message') or res │
+                    │ > 1023 │   │   raise ValueError(                        │
+                    │   1024 │   │   │   f'Payment initiation failed: {result │
+                    │   1025 │   │   )                                        │
+                    │   1026                                                  │
+                    └─────────────────────────────────────────────────────────┘
+                    ValueError: Payment initiation failed: Merchant payment    
+                    processor returned status 403. Details: {"error":          
+                    "settlement_refused", "details": "consumed"}               
+[12/09/26 18:13:14] Error calling tool 'complete_checkout'                     
+                    ┌─────────── Traceback (most recent call last) ───────────┐
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\server\server.py:987 in call_tool                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\tool.py:354 in _run                          │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\function_tool.py:288 in run                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\AP2\code\samples\python\src │
+                    │ \roles\merchant_agent_mcp\server.py:1023 in             │
+                    │ complete_checkout                                       │
+                    │                                                         │
+                    │   1020 │   )                                            │
+                    │   1021 │   if 'error' in result:                        │
+                    │   1022 │   │   error_msg = result.get('message') or res │
+                    │ > 1023 │   │   raise ValueError(                        │
+                    │   1024 │   │   │   f'Payment initiation failed: {result │
+                    │   1025 │   │   )                                        │
+                    │   1026                                                  │
+                    └─────────────────────────────────────────────────────────┘
+                    ValueError: Payment initiation failed: Merchant payment    
+                    processor returned status 403. Details: {"error":          
+                    "settlement_refused", "details": "status_revoked"}         
+                    Error calling tool 'complete_checkout'                     
+                    ┌─────────── Traceback (most recent call last) ───────────┐
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\server\server.py:987 in call_tool                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\tool.py:354 in _run                          │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\function_tool.py:288 in run                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\AP2\code\samples\python\src │
+                    │ \roles\merchant_agent_mcp\server.py:1023 in             │
+                    │ complete_checkout                                       │
+                    │                                                         │
+                    │   1020 │   )                                            │
+                    │   1021 │   if 'error' in result:                        │
+                    │   1022 │   │   error_msg = result.get('message') or res │
+                    │ > 1023 │   │   raise ValueError(                        │
+                    │   1024 │   │   │   f'Payment initiation failed: {result │
+                    │   1025 │   │   )                                        │
+                    │   1026                                                  │
+                    └─────────────────────────────────────────────────────────┘
+                    ValueError: Payment initiation failed: Merchant payment    
+                    processor returned status 403. Details: {"error":          
+                    "settlement_refused", "details":                           
+                    "version_changed_since_authorization"}                     
+[12/09/26 18:13:16] Error calling tool 'complete_checkout'                     
+                    ┌─────────── Traceback (most recent call last) ───────────┐
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\server\server.py:987 in call_tool                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\tool.py:354 in _run                          │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\function_tool.py:288 in run                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\AP2\code\samples\python\src │
+                    │ \roles\merchant_agent_mcp\server.py:1023 in             │
+                    │ complete_checkout                                       │
+                    │                                                         │
+                    │   1020 │   )                                            │
+                    │   1021 │   if 'error' in result:                        │
+                    │   1022 │   │   error_msg = result.get('message') or res │
+                    │ > 1023 │   │   raise ValueError(                        │
+                    │   1024 │   │   │   f'Payment initiation failed: {result │
+                    │   1025 │   │   )                                        │
+                    │   1026                                                  │
+                    └─────────────────────────────────────────────────────────┘
+                    ValueError: Payment initiation failed: Merchant payment    
+                    processor returned status 403. Details: {"error":          
+                    "settlement_refused", "details": "consumed"}               
+[12/09/26 18:13:18] Error calling tool 'complete_checkout'                     
+                    ┌─────────── Traceback (most recent call last) ───────────┐
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\server\server.py:987 in call_tool                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\tool.py:354 in _run                          │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\function_tool.py:288 in run                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\AP2\code\samples\python\src │
+                    │ \roles\merchant_agent_mcp\server.py:1023 in             │
+                    │ complete_checkout                                       │
+                    │                                                         │
+                    │   1020 │   )                                            │
+                    │   1021 │   if 'error' in result:                        │
+                    │   1022 │   │   error_msg = result.get('message') or res │
+                    │ > 1023 │   │   raise ValueError(                        │
+                    │   1024 │   │   │   f'Payment initiation failed: {result │
+                    │   1025 │   │   )                                        │
+                    │   1026                                                  │
+                    └─────────────────────────────────────────────────────────┘
+                    ValueError: Payment initiation failed: Merchant payment    
+                    processor returned status 403. Details: {"error":          
+                    "settlement_refused", "details": "status_revoked"}         
+                    Error calling tool 'complete_checkout'                     
+                    ┌─────────── Traceback (most recent call last) ───────────┐
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\server\server.py:987 in call_tool                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\tool.py:354 in _run                          │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\function_tool.py:288 in run                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\AP2\code\samples\python\src │
+                    │ \roles\merchant_agent_mcp\server.py:1023 in             │
+                    │ complete_checkout                                       │
+                    │                                                         │
+                    │   1020 │   )                                            │
+                    │   1021 │   if 'error' in result:                        │
+                    │   1022 │   │   error_msg = result.get('message') or res │
+                    │ > 1023 │   │   raise ValueError(                        │
+                    │   1024 │   │   │   f'Payment initiation failed: {result │
+                    │   1025 │   │   )                                        │
+                    │   1026                                                  │
+                    └─────────────────────────────────────────────────────────┘
+                    ValueError: Payment initiation failed: Merchant payment    
+                    processor returned status 403. Details: {"error":          
+                    "settlement_refused", "details":                           
+                    "version_changed_since_authorization"}                     
+[12/09/26 18:13:20] Error calling tool 'complete_checkout'                     
+                    ┌─────────── Traceback (most recent call last) ───────────┐
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\server\server.py:987 in call_tool                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\tool.py:354 in _run                          │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\function_tool.py:288 in run                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\AP2\code\samples\python\src │
+                    │ \roles\merchant_agent_mcp\server.py:1023 in             │
+                    │ complete_checkout                                       │
+                    │                                                         │
+                    │   1020 │   )                                            │
+                    │   1021 │   if 'error' in result:                        │
+                    │   1022 │   │   error_msg = result.get('message') or res │
+                    │ > 1023 │   │   raise ValueError(                        │
+                    │   1024 │   │   │   f'Payment initiation failed: {result │
+                    │   1025 │   │   )                                        │
+                    │   1026                                                  │
+                    └─────────────────────────────────────────────────────────┘
+                    ValueError: Payment initiation failed: Merchant payment    
+                    processor returned status 403. Details: {"error":          
+                    "settlement_refused", "details": "consumed"}               
+[12/09/26 18:13:22] Error calling tool 'complete_checkout'                     
+                    ┌─────────── Traceback (most recent call last) ───────────┐
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\server\server.py:987 in call_tool                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\tool.py:354 in _run                          │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\function_tool.py:288 in run                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\AP2\code\samples\python\src │
+                    │ \roles\merchant_agent_mcp\server.py:1023 in             │
+                    │ complete_checkout                                       │
+                    │                                                         │
+                    │   1020 │   )                                            │
+                    │   1021 │   if 'error' in result:                        │
+                    │   1022 │   │   error_msg = result.get('message') or res │
+                    │ > 1023 │   │   raise ValueError(                        │
+                    │   1024 │   │   │   f'Payment initiation failed: {result │
+                    │   1025 │   │   )                                        │
+                    │   1026                                                  │
+                    └─────────────────────────────────────────────────────────┘
+                    ValueError: Payment initiation failed: Merchant payment    
+                    processor returned status 403. Details: {"error":          
+                    "settlement_refused", "details": "status_revoked"}         
+                    Error calling tool 'complete_checkout'                     
+                    ┌─────────── Traceback (most recent call last) ───────────┐
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\server\server.py:987 in call_tool                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\tool.py:354 in _run                          │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\function_tool.py:288 in run                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\AP2\code\samples\python\src │
+                    │ \roles\merchant_agent_mcp\server.py:1023 in             │
+                    │ complete_checkout                                       │
+                    │                                                         │
+                    │   1020 │   )                                            │
+                    │   1021 │   if 'error' in result:                        │
+                    │   1022 │   │   error_msg = result.get('message') or res │
+                    │ > 1023 │   │   raise ValueError(                        │
+                    │   1024 │   │   │   f'Payment initiation failed: {result │
+                    │   1025 │   │   )                                        │
+                    │   1026                                                  │
+                    └─────────────────────────────────────────────────────────┘
+                    ValueError: Payment initiation failed: Merchant payment    
+                    processor returned status 403. Details: {"error":          
+                    "settlement_refused", "details":                           
+                    "version_changed_since_authorization"}                     
+[12/09/26 18:13:24] Error calling tool 'complete_checkout'                     
+                    ┌─────────── Traceback (most recent call last) ───────────┐
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\server\server.py:987 in call_tool                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\tool.py:354 in _run                          │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\function_tool.py:288 in run                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\AP2\code\samples\python\src │
+                    │ \roles\merchant_agent_mcp\server.py:1023 in             │
+                    │ complete_checkout                                       │
+                    │                                                         │
+                    │   1020 │   )                                            │
+                    │   1021 │   if 'error' in result:                        │
+                    │   1022 │   │   error_msg = result.get('message') or res │
+                    │ > 1023 │   │   raise ValueError(                        │
+                    │   1024 │   │   │   f'Payment initiation failed: {result │
+                    │   1025 │   │   )                                        │
+                    │   1026                                                  │
+                    └─────────────────────────────────────────────────────────┘
+                    ValueError: Payment initiation failed: Merchant payment    
+                    processor returned status 403. Details: {"error":          
+                    "settlement_refused", "details": "consumed"}               
+[12/09/26 18:13:26] Error calling tool 'complete_checkout'                     
+                    ┌─────────── Traceback (most recent call last) ───────────┐
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\server\server.py:987 in call_tool                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\tool.py:354 in _run                          │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\function_tool.py:288 in run                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\AP2\code\samples\python\src │
+                    │ \roles\merchant_agent_mcp\server.py:1023 in             │
+                    │ complete_checkout                                       │
+                    │                                                         │
+                    │   1020 │   )                                            │
+                    │   1021 │   if 'error' in result:                        │
+                    │   1022 │   │   error_msg = result.get('message') or res │
+                    │ > 1023 │   │   raise ValueError(                        │
+                    │   1024 │   │   │   f'Payment initiation failed: {result │
+                    │   1025 │   │   )                                        │
+                    │   1026                                                  │
+                    └─────────────────────────────────────────────────────────┘
+                    ValueError: Payment initiation failed: Merchant payment    
+                    processor returned status 403. Details: {"error":          
+                    "settlement_refused", "details": "status_revoked"}         
+                    Error calling tool 'complete_checkout'                     
+                    ┌─────────── Traceback (most recent call last) ───────────┐
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\server\server.py:987 in call_tool                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\tool.py:354 in _run                          │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\function_tool.py:288 in run                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\AP2\code\samples\python\src │
+                    │ \roles\merchant_agent_mcp\server.py:1023 in             │
+                    │ complete_checkout                                       │
+                    │                                                         │
+                    │   1020 │   )                                            │
+                    │   1021 │   if 'error' in result:                        │
+                    │   1022 │   │   error_msg = result.get('message') or res │
+                    │ > 1023 │   │   raise ValueError(                        │
+                    │   1024 │   │   │   f'Payment initiation failed: {result │
+                    │   1025 │   │   )                                        │
+                    │   1026                                                  │
+                    └─────────────────────────────────────────────────────────┘
+                    ValueError: Payment initiation failed: Merchant payment    
+                    processor returned status 403. Details: {"error":          
+                    "settlement_refused", "details":                           
+                    "version_changed_since_authorization"}                     
+[12/09/26 18:13:27] Error calling tool 'complete_checkout'                     
+                    ┌─────────── Traceback (most recent call last) ───────────┐
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\server\server.py:987 in call_tool                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\tool.py:354 in _run                          │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\function_tool.py:288 in run                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\AP2\code\samples\python\src │
+                    │ \roles\merchant_agent_mcp\server.py:1023 in             │
+                    │ complete_checkout                                       │
+                    │                                                         │
+                    │   1020 │   )                                            │
+                    │   1021 │   if 'error' in result:                        │
+                    │   1022 │   │   error_msg = result.get('message') or res │
+                    │ > 1023 │   │   raise ValueError(                        │
+                    │   1024 │   │   │   f'Payment initiation failed: {result │
+                    │   1025 │   │   )                                        │
+                    │   1026                                                  │
+                    └─────────────────────────────────────────────────────────┘
+                    ValueError: Payment initiation failed: Merchant payment    
+                    processor returned status 403. Details: {"error":          
+                    "settlement_refused", "details": "consumed"}               
+[12/09/26 18:13:29] Error calling tool 'complete_checkout'                     
+                    ┌─────────── Traceback (most recent call last) ───────────┐
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\server\server.py:987 in call_tool                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\tool.py:354 in _run                          │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\function_tool.py:288 in run                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\AP2\code\samples\python\src │
+                    │ \roles\merchant_agent_mcp\server.py:1023 in             │
+                    │ complete_checkout                                       │
+                    │                                                         │
+                    │   1020 │   )                                            │
+                    │   1021 │   if 'error' in result:                        │
+                    │   1022 │   │   error_msg = result.get('message') or res │
+                    │ > 1023 │   │   raise ValueError(                        │
+                    │   1024 │   │   │   f'Payment initiation failed: {result │
+                    │   1025 │   │   )                                        │
+                    │   1026                                                  │
+                    └─────────────────────────────────────────────────────────┘
+                    ValueError: Payment initiation failed: Merchant payment    
+                    processor returned status 403. Details: {"error":          
+                    "settlement_refused", "details": "status_revoked"}         
+[12/09/26 18:13:30] Error calling tool 'complete_checkout'                     
+                    ┌─────────── Traceback (most recent call last) ───────────┐
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\server\server.py:987 in call_tool                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\tool.py:354 in _run                          │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\.venv\Lib\site-packages\fas │
+                    │ tmcp\tools\function_tool.py:288 in run                  │
+                    │                                                         │
+                    │ C:\ct\external\ap2_upstream\AP2\code\samples\python\src │
+                    │ \roles\merchant_agent_mcp\server.py:1023 in             │
+                    │ complete_checkout                                       │
+                    │                                                         │
+                    │   1020 │   )                                            │
+                    │   1021 │   if 'error' in result:                        │
+                    │   1022 │   │   error_msg = result.get('message') or res │
+                    │ > 1023 │   │   raise ValueError(                        │
+                    │   1024 │   │   │   f'Payment initiation failed: {result │
+                    │   1025 │   │   )                                        │
+                    │   1026                                                  │
+                    └─────────────────────────────────────────────────────────┘
+                    ValueError: Payment initiation failed: Merchant payment    
+                    processor returned status 403. Details: {"error":          
+                    "settlement_refused", "details":                           
+                    "version_changed_since_authorization"}                     

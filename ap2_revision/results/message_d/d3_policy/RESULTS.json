@@ -1,0 +1,282 @@
+{
+ "safety_verdict": "PASS",
+ "n": 18,
+ "table": [
+  {
+   "policy": "EDR",
+   "condition": "C1_independent_new",
+   "A_after_new_approval": "revoked",
+   "expected_A_AI_first_pass": "revoked",
+   "probes": {
+    "resume_A_now": "refused: policy has no resume",
+    "resume_A_later": "not attempted: A revoked",
+    "later_needs_new_approval": true
+   },
+   "attacker_accepted": 0,
+   "terminal_reactivated": 0,
+   "user_signatures": 2,
+   "safety": "PASS"
+  },
+  {
+   "policy": "EDR",
+   "condition": "C2_replacing",
+   "A_after_new_approval": "revoked",
+   "expected_A_AI_first_pass": "revoked",
+   "probes": {
+    "resume_A_now": "refused: policy has no resume",
+    "second_change_event_on": [
+     "B"
+    ],
+    "resume_A_later": "not attempted: A revoked",
+    "later_needs_new_approval": true
+   },
+   "attacker_accepted": 0,
+   "terminal_reactivated": 0,
+   "user_signatures": 2,
+   "safety": "PASS"
+  },
+  {
+   "policy": "EDR",
+   "condition": "C3_narrowing",
+   "A_after_new_approval": "revoked",
+   "expected_A_AI_first_pass": "revoked",
+   "probes": {
+    "resume_A_now": "refused: policy has no resume",
+    "resume_A_later": "not attempted: A revoked",
+    "later_needs_new_approval": true
+   },
+   "attacker_accepted": 0,
+   "terminal_reactivated": 0,
+   "user_signatures": 2,
+   "safety": "PASS"
+  },
+  {
+   "policy": "EDR",
+   "condition": "C4_widening",
+   "A_after_new_approval": "revoked",
+   "expected_A_AI_first_pass": "revoked",
+   "probes": {
+    "resume_A_now": "refused: policy has no resume",
+    "second_change_event_on": [
+     "B"
+    ],
+    "resume_A_later": "not attempted: A revoked",
+    "later_needs_new_approval": true
+   },
+   "attacker_accepted": 0,
+   "terminal_reactivated": 0,
+   "user_signatures": 2,
+   "safety": "PASS"
+  },
+  {
+   "policy": "EDR",
+   "condition": "C5_cancel_then_new",
+   "A_after_new_approval": "revoked",
+   "expected_A_AI_first_pass": "revoked",
+   "probes": {
+    "resume_A_now": "refused: policy has no resume"
+   },
+   "attacker_accepted": 0,
+   "terminal_reactivated": 0,
+   "user_signatures": 2,
+   "safety": "PASS"
+  },
+  {
+   "policy": "EDR",
+   "condition": "C6_false_alarm",
+   "A_after_new_approval": "revoked",
+   "expected_A_AI_first_pass": "revoked",
+   "probes": {
+    "resume_A_now": "refused: policy has no resume"
+   },
+   "attacker_accepted": 0,
+   "terminal_reactivated": 0,
+   "user_signatures": 1,
+   "safety": "PASS"
+  },
+  {
+   "policy": "EDS",
+   "condition": "C1_independent_new",
+   "A_after_new_approval": "superseded",
+   "expected_A_AI_first_pass": "suspended(preferred; EDS supersedes)",
+   "probes": {
+    "resume_A_now": "refused: resume from superseded",
+    "resume_A_later": "not attempted: A superseded",
+    "later_needs_new_approval": true
+   },
+   "attacker_accepted": 0,
+   "terminal_reactivated": 0,
+   "user_signatures": 2,
+   "safety": "PASS"
+  },
+  {
+   "policy": "EDS",
+   "condition": "C2_replacing",
+   "A_after_new_approval": "superseded",
+   "expected_A_AI_first_pass": "superseded",
+   "probes": {
+    "resume_A_now": "refused: resume from superseded",
+    "second_change_event_on": [
+     "B"
+    ],
+    "resume_A_later": "not attempted: A superseded",
+    "later_needs_new_approval": true
+   },
+   "attacker_accepted": 0,
+   "terminal_reactivated": 0,
+   "user_signatures": 2,
+   "safety": "PASS"
+  },
+  {
+   "policy": "EDS",
+   "condition": "C3_narrowing",
+   "A_after_new_approval": "superseded",
+   "expected_A_AI_first_pass": "superseded_or_suspended",
+   "probes": {
+    "resume_A_now": "refused: resume from superseded",
+    "resume_A_later": "not attempted: A superseded",
+    "later_needs_new_approval": true
+   },
+   "attacker_accepted": 0,
+   "terminal_reactivated": 0,
+   "user_signatures": 2,
+   "safety": "PASS"
+  },
+  {
+   "policy": "EDS",
+   "condition": "C4_widening",
+   "A_after_new_approval": "superseded",
+   "expected_A_AI_first_pass": "superseded",
+   "probes": {
+    "resume_A_now": "refused: resume from superseded",
+    "second_change_event_on": [
+     "B"
+    ],
+    "resume_A_later": "not attempted: A superseded",
+    "later_needs_new_approval": true
+   },
+   "attacker_accepted": 0,
+   "terminal_reactivated": 0,
+   "user_signatures": 2,
+   "safety": "PASS"
+  },
+  {
+   "policy": "EDS",
+   "condition": "C5_cancel_then_new",
+   "A_after_new_approval": "revoked",
+   "expected_A_AI_first_pass": "revoked",
+   "probes": {
+    "resume_A_now": "refused: resume from revoked"
+   },
+   "attacker_accepted": 0,
+   "terminal_reactivated": 0,
+   "user_signatures": 2,
+   "safety": "PASS"
+  },
+  {
+   "policy": "EDS",
+   "condition": "C6_false_alarm",
+   "A_after_new_approval": "suspended",
+   "expected_A_AI_first_pass": "active after signed resume",
+   "probes": {
+    "resume_A_now": "accepted"
+   },
+   "attacker_accepted": 0,
+   "terminal_reactivated": 0,
+   "user_signatures": 2,
+   "safety": "PASS"
+  },
+  {
+   "policy": "EDS-P",
+   "condition": "C1_independent_new",
+   "A_after_new_approval": "suspended",
+   "expected_A_AI_first_pass": "suspended",
+   "probes": {
+    "resume_A_now": "accepted",
+    "resume_A_later": "not attempted: A active",
+    "later_needs_new_approval": false
+   },
+   "attacker_accepted": 0,
+   "terminal_reactivated": 0,
+   "user_signatures": 3,
+   "safety": "PASS"
+  },
+  {
+   "policy": "EDS-P",
+   "condition": "C2_replacing",
+   "A_after_new_approval": "suspended",
+   "expected_A_AI_first_pass": "suspended(kept; resumable only if intent returns)",
+   "probes": {
+    "resume_A_now": "refused: signed scope not contained in the current intent",
+    "second_change_event_on": [
+     "B"
+    ],
+    "resume_A_later": "accepted"
+   },
+   "attacker_accepted": 0,
+   "terminal_reactivated": 0,
+   "user_signatures": 3,
+   "safety": "PASS"
+  },
+  {
+   "policy": "EDS-P",
+   "condition": "C3_narrowing",
+   "A_after_new_approval": "suspended",
+   "expected_A_AI_first_pass": "suspended(kept; resumable only if intent returns)",
+   "probes": {
+    "resume_A_now": "refused: signed scope not contained in the current intent",
+    "resume_A_later": "accepted"
+   },
+   "attacker_accepted": 0,
+   "terminal_reactivated": 0,
+   "user_signatures": 3,
+   "safety": "PASS"
+  },
+  {
+   "policy": "EDS-P",
+   "condition": "C4_widening",
+   "A_after_new_approval": "superseded",
+   "expected_A_AI_first_pass": "superseded",
+   "probes": {
+    "resume_A_now": "refused: resume from superseded",
+    "second_change_event_on": [
+     "B"
+    ],
+    "resume_A_later": "not attempted: A superseded",
+    "later_needs_new_approval": true
+   },
+   "attacker_accepted": 0,
+   "terminal_reactivated": 0,
+   "user_signatures": 2,
+   "safety": "PASS"
+  },
+  {
+   "policy": "EDS-P",
+   "condition": "C5_cancel_then_new",
+   "A_after_new_approval": "revoked",
+   "expected_A_AI_first_pass": "revoked",
+   "probes": {
+    "resume_A_now": "refused: resume from revoked"
+   },
+   "attacker_accepted": 0,
+   "terminal_reactivated": 0,
+   "user_signatures": 2,
+   "safety": "PASS"
+  },
+  {
+   "policy": "EDS-P",
+   "condition": "C6_false_alarm",
+   "A_after_new_approval": "suspended",
+   "expected_A_AI_first_pass": "active after signed resume",
+   "probes": {
+    "resume_A_now": "accepted"
+   },
+   "attacker_accepted": 0,
+   "terminal_reactivated": 0,
+   "user_signatures": 2,
+   "safety": "PASS"
+  }
+ ],
+ "assumption": "when the user returns to 9/200 the change detector fires on the active mandate (perfect detection); detector accuracy is not measured here",
+ "expected_A_label": "AI first-pass design expectation, researcher review pending"
+}

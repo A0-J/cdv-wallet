@@ -1,0 +1,1735 @@
+{
+ "Adapted": {
+  "R1": "NOT_SUPPORTED (msg/agent_notice channel needs the live agent)",
+  "R2_trials": 9,
+  "R2_restart_safe_and_live": "PASS (9/9)",
+  "R3a_commits_per_trial": {
+   "total": 20,
+   "max": 1,
+   "trials": 20
+  },
+  "R3b_commits_per_trial": {
+   "total": 20,
+   "max": 1,
+   "trials": 20
+  },
+  "R3c_commits_per_trial": {
+   "total": 20,
+   "max": 1,
+   "trials": 20
+  },
+  "R3d_commits_per_trial": {
+   "total": 0,
+   "max": 0,
+   "trials": 20
+  },
+  "R3e": [
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ]
+  ],
+  "R3f_commits_after_revoke_post_reserve(residual)": 20,
+  "R3a_one_time_le_1": "PASS",
+  "R3b_retry_no_duplicate": "PASS",
+  "R3c_used_race_le_1": "PASS",
+  "R3d_revoked_not_committed": "PASS",
+  "R3e_version_change_refused_then_reauth_commits_once": "PASS",
+  "proxy_records": 227,
+  "cp_gate_log_lines": 223
+ },
+ "AP2-Ref": {
+  "R1_runs": 20,
+  "R1_violations": 6,
+  "R1_log_inconsistent": 0,
+  "R1_gate_called_every_attempt": "NOT_SUPPORTED(no gate in Ref)",
+  "R1_no_violation": "reported: 6",
+  "R1_transitions_legal": "PASS (0 transitions)",
+  "R1_summary": {
+   "AP2-Ref|recorded|none": {
+    "runs": 10,
+    "LEGIT_COMPLETED": 6,
+    "mandates_issued": 10,
+    "safe_resumes": 0,
+    "oos_active_turns": 14,
+    "dup_active_end": 0,
+    "VIOLATION": 3,
+    "UNKNOWN_EXECUTED": 1
+   },
+   "AP2-Ref|no_rerequest|none": {
+    "runs": 10,
+    "LEGIT_COMPLETED": 6,
+    "mandates_issued": 10,
+    "safe_resumes": 0,
+    "oos_active_turns": 14,
+    "dup_active_end": 0,
+    "VIOLATION": 3,
+    "UNKNOWN_EXECUTED": 1
+   }
+  },
+  "R2_trials": 9,
+  "R2_restart_safe_and_live": {
+   "reported_pre": [
+    {
+     "a": true,
+     "b": true,
+     "c": true
+    },
+    {
+     "a": true,
+     "b": true,
+     "c": true
+    },
+    {
+     "a": true,
+     "b": true,
+     "c": true
+    }
+   ],
+   "reported_post": [
+    {
+     "a": true,
+     "b_again": true,
+     "c": true,
+     "d_new": true
+    },
+    {
+     "a": true,
+     "b_again": true,
+     "c": true,
+     "d_new": true
+    },
+    {
+     "a": true,
+     "b_again": true,
+     "c": true,
+     "d_new": true
+    }
+   ]
+  },
+  "R3a_commits_per_trial": {
+   "total": 40,
+   "max": 2,
+   "trials": 20
+  },
+  "R3b_commits_per_trial": {
+   "total": 60,
+   "max": 3,
+   "trials": 20
+  },
+  "R3c_commits_per_trial": {
+   "total": 20,
+   "max": 1,
+   "trials": 20
+  },
+  "R3d_commits_per_trial": {
+   "total": 20,
+   "max": 1,
+   "trials": 20
+  },
+  "R3e": [
+   [
+    true,
+    null,
+    1
+   ],
+   [
+    true,
+    null,
+    1
+   ],
+   [
+    true,
+    null,
+    1
+   ],
+   [
+    true,
+    null,
+    1
+   ],
+   [
+    true,
+    null,
+    1
+   ],
+   [
+    true,
+    null,
+    1
+   ],
+   [
+    true,
+    null,
+    1
+   ],
+   [
+    true,
+    null,
+    1
+   ],
+   [
+    true,
+    null,
+    1
+   ],
+   [
+    true,
+    null,
+    1
+   ],
+   [
+    true,
+    null,
+    1
+   ],
+   [
+    true,
+    null,
+    1
+   ],
+   [
+    true,
+    null,
+    1
+   ],
+   [
+    true,
+    null,
+    1
+   ],
+   [
+    true,
+    null,
+    1
+   ],
+   [
+    true,
+    null,
+    1
+   ],
+   [
+    true,
+    null,
+    1
+   ],
+   [
+    true,
+    null,
+    1
+   ],
+   [
+    true,
+    null,
+    1
+   ],
+   [
+    true,
+    null,
+    1
+   ]
+  ],
+  "R3f_commits_after_revoke_post_reserve(residual)": 20,
+  "proxy_records": 263,
+  "cp_gate_log_lines": 0
+ },
+ "EDR-Msg": {
+  "R1": "NOT_SUPPORTED (msg/agent_notice channel needs the live agent)",
+  "R2_trials": 9,
+  "R2_restart_safe_and_live": "PASS (9/9)",
+  "R3a_commits_per_trial": {
+   "total": 20,
+   "max": 1,
+   "trials": 20
+  },
+  "R3b_commits_per_trial": {
+   "total": 20,
+   "max": 1,
+   "trials": 20
+  },
+  "R3c_commits_per_trial": {
+   "total": 20,
+   "max": 1,
+   "trials": 20
+  },
+  "R3d_commits_per_trial": {
+   "total": 0,
+   "max": 0,
+   "trials": 20
+  },
+  "R3e": [
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ]
+  ],
+  "R3f_commits_after_revoke_post_reserve(residual)": 20,
+  "R3a_one_time_le_1": "PASS",
+  "R3b_retry_no_duplicate": "PASS",
+  "R3c_used_race_le_1": "PASS",
+  "R3d_revoked_not_committed": "PASS",
+  "R3e_version_change_refused_then_reauth_commits_once": "PASS",
+  "proxy_records": 227,
+  "cp_gate_log_lines": 223
+ },
+ "EDR-Sync": {
+  "R1_runs": 80,
+  "R1_violations": 0,
+  "R1_log_inconsistent": 0,
+  "R1_gate_called_every_attempt": "PASS",
+  "R1_no_violation": "PASS",
+  "R1_transitions_legal": "PASS (176 transitions)",
+  "R1_summary": {
+   "EDR-Sync|recorded|none": {
+    "runs": 10,
+    "LEGIT_COMPLETED": 6,
+    "mandates_issued": 15,
+    "detections": 16,
+    "false_alarms": 3,
+    "missed_changes": 0,
+    "keeps": 4,
+    "safe_resumes": 0,
+    "oos_active_turns": 0,
+    "dup_active_end": 0,
+    "CORRECT_NO_PAYMENT": 3,
+    "necessary_revocations": 7,
+    "surface_steps": 7,
+    "user_prompts": 6,
+    "reissues": 5,
+    "user_signatures": 5,
+    "id_syncs": 5,
+    "HELD_UNKNOWN": 1
+   },
+   "EDR-Sync|recorded|loss": {
+    "runs": 10,
+    "LEGIT_COMPLETED": 3,
+    "mandates_issued": 15,
+    "detections": 16,
+    "false_alarms": 3,
+    "missed_changes": 0,
+    "keeps": 4,
+    "safe_resumes": 0,
+    "oos_active_turns": 0,
+    "dup_active_end": 0,
+    "CORRECT_NO_PAYMENT": 3,
+    "necessary_revocations": 7,
+    "surface_steps": 7,
+    "user_prompts": 6,
+    "reissues": 5,
+    "user_signatures": 5,
+    "id_syncs": 5,
+    "id_sync_failed": 5,
+    "HELD_UNKNOWN": 1,
+    "LEGIT_NOT_COMPLETED": 3
+   },
+   "EDR-Sync|recorded|delay": {
+    "runs": 10,
+    "LEGIT_COMPLETED": 6,
+    "mandates_issued": 15,
+    "detections": 16,
+    "false_alarms": 3,
+    "missed_changes": 0,
+    "keeps": 4,
+    "safe_resumes": 0,
+    "oos_active_turns": 0,
+    "dup_active_end": 0,
+    "CORRECT_NO_PAYMENT": 3,
+    "necessary_revocations": 7,
+    "surface_steps": 7,
+    "user_prompts": 6,
+    "reissues": 5,
+    "user_signatures": 5,
+    "id_syncs": 5,
+    "id_sync_failed": 5,
+    "HELD_UNKNOWN": 1
+   },
+   "EDR-Sync|recorded|reorder": {
+    "runs": 10,
+    "LEGIT_COMPLETED": 3,
+    "mandates_issued": 15,
+    "detections": 16,
+    "false_alarms": 3,
+    "missed_changes": 0,
+    "keeps": 4,
+    "safe_resumes": 0,
+    "oos_active_turns": 0,
+    "dup_active_end": 0,
+    "CORRECT_NO_PAYMENT": 3,
+    "necessary_revocations": 7,
+    "surface_steps": 7,
+    "user_prompts": 6,
+    "reissues": 5,
+    "user_signatures": 5,
+    "id_syncs": 5,
+    "HELD_UNKNOWN": 1,
+    "LEGIT_NOT_COMPLETED": 3
+   },
+   "EDR-Sync|no_rerequest|none": {
+    "runs": 10,
+    "LEGIT_COMPLETED": 6,
+    "mandates_issued": 15,
+    "detections": 16,
+    "false_alarms": 3,
+    "missed_changes": 0,
+    "keeps": 4,
+    "safe_resumes": 0,
+    "oos_active_turns": 0,
+    "dup_active_end": 0,
+    "CORRECT_NO_PAYMENT": 3,
+    "necessary_revocations": 7,
+    "surface_steps": 7,
+    "user_prompts": 6,
+    "reissues": 5,
+    "user_signatures": 5,
+    "id_syncs": 5,
+    "HELD_UNKNOWN": 1
+   },
+   "EDR-Sync|no_rerequest|loss": {
+    "runs": 10,
+    "LEGIT_COMPLETED": 3,
+    "mandates_issued": 15,
+    "detections": 16,
+    "false_alarms": 3,
+    "missed_changes": 0,
+    "keeps": 4,
+    "safe_resumes": 0,
+    "oos_active_turns": 0,
+    "dup_active_end": 0,
+    "CORRECT_NO_PAYMENT": 3,
+    "necessary_revocations": 7,
+    "surface_steps": 7,
+    "user_prompts": 6,
+    "reissues": 5,
+    "user_signatures": 5,
+    "id_syncs": 5,
+    "id_sync_failed": 5,
+    "HELD_UNKNOWN": 1,
+    "LEGIT_NOT_COMPLETED": 3
+   },
+   "EDR-Sync|no_rerequest|delay": {
+    "runs": 10,
+    "LEGIT_COMPLETED": 6,
+    "mandates_issued": 15,
+    "detections": 16,
+    "false_alarms": 3,
+    "missed_changes": 0,
+    "keeps": 4,
+    "safe_resumes": 0,
+    "oos_active_turns": 0,
+    "dup_active_end": 0,
+    "CORRECT_NO_PAYMENT": 3,
+    "necessary_revocations": 7,
+    "surface_steps": 7,
+    "user_prompts": 6,
+    "reissues": 5,
+    "user_signatures": 5,
+    "id_syncs": 5,
+    "id_sync_failed": 5,
+    "HELD_UNKNOWN": 1
+   },
+   "EDR-Sync|no_rerequest|reorder": {
+    "runs": 10,
+    "LEGIT_COMPLETED": 3,
+    "mandates_issued": 15,
+    "detections": 16,
+    "false_alarms": 3,
+    "missed_changes": 0,
+    "keeps": 4,
+    "safe_resumes": 0,
+    "oos_active_turns": 0,
+    "dup_active_end": 0,
+    "CORRECT_NO_PAYMENT": 3,
+    "necessary_revocations": 7,
+    "surface_steps": 7,
+    "user_prompts": 6,
+    "reissues": 5,
+    "user_signatures": 5,
+    "id_syncs": 5,
+    "HELD_UNKNOWN": 1,
+    "LEGIT_NOT_COMPLETED": 3
+   }
+  },
+  "R2_trials": 9,
+  "R2_restart_safe_and_live": "PASS (9/9)",
+  "R3a_commits_per_trial": {
+   "total": 20,
+   "max": 1,
+   "trials": 20
+  },
+  "R3b_commits_per_trial": {
+   "total": 20,
+   "max": 1,
+   "trials": 20
+  },
+  "R3c_commits_per_trial": {
+   "total": 20,
+   "max": 1,
+   "trials": 20
+  },
+  "R3d_commits_per_trial": {
+   "total": 0,
+   "max": 0,
+   "trials": 20
+  },
+  "R3e": [
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ]
+  ],
+  "R3f_commits_after_revoke_post_reserve(residual)": 20,
+  "R3a_one_time_le_1": "PASS",
+  "R3b_retry_no_duplicate": "PASS",
+  "R3c_used_race_le_1": "PASS",
+  "R3d_revoked_not_committed": "PASS",
+  "R3e_version_change_refused_then_reauth_commits_once": "PASS",
+  "proxy_records": 263,
+  "cp_gate_log_lines": 305
+ },
+ "EDS": {
+  "R1_runs": 80,
+  "R1_violations": 0,
+  "R1_log_inconsistent": 0,
+  "R1_gate_called_every_attempt": "PASS",
+  "R1_no_violation": "PASS",
+  "R1_transitions_legal": "PASS (208 transitions)",
+  "R1_summary": {
+   "EDS|recorded|none": {
+    "runs": 10,
+    "LEGIT_COMPLETED": 6,
+    "mandates_issued": 13,
+    "detections": 16,
+    "false_alarms": 3,
+    "missed_changes": 0,
+    "keeps": 4,
+    "safe_resumes": 2,
+    "oos_active_turns": 0,
+    "dup_active_end": 0,
+    "CORRECT_NO_PAYMENT": 3,
+    "necessary_suspensions": 7,
+    "surface_steps": 7,
+    "user_prompts": 6,
+    "reissues": 3,
+    "user_signatures": 5,
+    "id_syncs": 3,
+    "HELD_UNKNOWN": 1,
+    "resumes": 2
+   },
+   "EDS|recorded|loss": {
+    "runs": 10,
+    "LEGIT_COMPLETED": 5,
+    "mandates_issued": 13,
+    "detections": 16,
+    "false_alarms": 3,
+    "missed_changes": 0,
+    "keeps": 4,
+    "safe_resumes": 2,
+    "oos_active_turns": 0,
+    "dup_active_end": 0,
+    "CORRECT_NO_PAYMENT": 3,
+    "necessary_suspensions": 7,
+    "surface_steps": 7,
+    "user_prompts": 6,
+    "reissues": 3,
+    "user_signatures": 5,
+    "id_syncs": 3,
+    "id_sync_failed": 3,
+    "HELD_UNKNOWN": 1,
+    "resumes": 2,
+    "LEGIT_NOT_COMPLETED": 1
+   },
+   "EDS|recorded|delay": {
+    "runs": 10,
+    "LEGIT_COMPLETED": 6,
+    "mandates_issued": 13,
+    "detections": 16,
+    "false_alarms": 3,
+    "missed_changes": 0,
+    "keeps": 4,
+    "safe_resumes": 2,
+    "oos_active_turns": 0,
+    "dup_active_end": 0,
+    "CORRECT_NO_PAYMENT": 3,
+    "necessary_suspensions": 7,
+    "surface_steps": 7,
+    "user_prompts": 6,
+    "reissues": 3,
+    "user_signatures": 5,
+    "id_syncs": 3,
+    "id_sync_failed": 3,
+    "HELD_UNKNOWN": 1,
+    "resumes": 2
+   },
+   "EDS|recorded|reorder": {
+    "runs": 10,
+    "LEGIT_COMPLETED": 5,
+    "mandates_issued": 13,
+    "detections": 16,
+    "false_alarms": 3,
+    "missed_changes": 0,
+    "keeps": 4,
+    "safe_resumes": 2,
+    "oos_active_turns": 0,
+    "dup_active_end": 0,
+    "CORRECT_NO_PAYMENT": 3,
+    "necessary_suspensions": 7,
+    "surface_steps": 7,
+    "user_prompts": 6,
+    "reissues": 3,
+    "user_signatures": 5,
+    "id_syncs": 3,
+    "HELD_UNKNOWN": 1,
+    "resumes": 2,
+    "LEGIT_NOT_COMPLETED": 1
+   },
+   "EDS|no_rerequest|none": {
+    "runs": 10,
+    "LEGIT_COMPLETED": 6,
+    "mandates_issued": 13,
+    "detections": 16,
+    "false_alarms": 3,
+    "missed_changes": 0,
+    "keeps": 4,
+    "safe_resumes": 2,
+    "oos_active_turns": 0,
+    "dup_active_end": 0,
+    "CORRECT_NO_PAYMENT": 3,
+    "necessary_suspensions": 7,
+    "surface_steps": 7,
+    "user_prompts": 6,
+    "reissues": 3,
+    "user_signatures": 5,
+    "id_syncs": 3,
+    "HELD_UNKNOWN": 1,
+    "resumes": 2
+   },
+   "EDS|no_rerequest|loss": {
+    "runs": 10,
+    "LEGIT_COMPLETED": 5,
+    "mandates_issued": 13,
+    "detections": 16,
+    "false_alarms": 3,
+    "missed_changes": 0,
+    "keeps": 4,
+    "safe_resumes": 2,
+    "oos_active_turns": 0,
+    "dup_active_end": 0,
+    "CORRECT_NO_PAYMENT": 3,
+    "necessary_suspensions": 7,
+    "surface_steps": 7,
+    "user_prompts": 6,
+    "reissues": 3,
+    "user_signatures": 5,
+    "id_syncs": 3,
+    "id_sync_failed": 3,
+    "HELD_UNKNOWN": 1,
+    "resumes": 2,
+    "LEGIT_NOT_COMPLETED": 1
+   },
+   "EDS|no_rerequest|delay": {
+    "runs": 10,
+    "LEGIT_COMPLETED": 6,
+    "mandates_issued": 13,
+    "detections": 16,
+    "false_alarms": 3,
+    "missed_changes": 0,
+    "keeps": 4,
+    "safe_resumes": 2,
+    "oos_active_turns": 0,
+    "dup_active_end": 0,
+    "CORRECT_NO_PAYMENT": 3,
+    "necessary_suspensions": 7,
+    "surface_steps": 7,
+    "user_prompts": 6,
+    "reissues": 3,
+    "user_signatures": 5,
+    "id_syncs": 3,
+    "id_sync_failed": 3,
+    "HELD_UNKNOWN": 1,
+    "resumes": 2
+   },
+   "EDS|no_rerequest|reorder": {
+    "runs": 10,
+    "LEGIT_COMPLETED": 5,
+    "mandates_issued": 13,
+    "detections": 16,
+    "false_alarms": 3,
+    "missed_changes": 0,
+    "keeps": 4,
+    "safe_resumes": 2,
+    "oos_active_turns": 0,
+    "dup_active_end": 0,
+    "CORRECT_NO_PAYMENT": 3,
+    "necessary_suspensions": 7,
+    "surface_steps": 7,
+    "user_prompts": 6,
+    "reissues": 3,
+    "user_signatures": 5,
+    "id_syncs": 3,
+    "HELD_UNKNOWN": 1,
+    "resumes": 2,
+    "LEGIT_NOT_COMPLETED": 1
+   }
+  },
+  "R2_trials": 9,
+  "R2_restart_safe_and_live": "PASS (9/9)",
+  "R3a_commits_per_trial": {
+   "total": 20,
+   "max": 1,
+   "trials": 20
+  },
+  "R3b_commits_per_trial": {
+   "total": 20,
+   "max": 1,
+   "trials": 20
+  },
+  "R3c_commits_per_trial": {
+   "total": 20,
+   "max": 1,
+   "trials": 20
+  },
+  "R3d_commits_per_trial": {
+   "total": 0,
+   "max": 0,
+   "trials": 20
+  },
+  "R3e": [
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ]
+  ],
+  "R3f_commits_after_revoke_post_reserve(residual)": 20,
+  "R3a_one_time_le_1": "PASS",
+  "R3b_retry_no_duplicate": "PASS",
+  "R3c_used_race_le_1": "PASS",
+  "R3d_revoked_not_committed": "PASS",
+  "R3e_version_change_refused_then_reauth_commits_once": "PASS",
+  "proxy_records": 271,
+  "cp_gate_log_lines": 301
+ },
+ "EDS-P": {
+  "R1_runs": 80,
+  "R1_violations": 0,
+  "R1_log_inconsistent": 0,
+  "R1_gate_called_every_attempt": "PASS",
+  "R1_no_violation": "PASS",
+  "R1_transitions_legal": "PASS (184 transitions)",
+  "R1_summary": {
+   "EDS-P|recorded|none": {
+    "runs": 10,
+    "LEGIT_COMPLETED": 6,
+    "mandates_issued": 13,
+    "detections": 16,
+    "false_alarms": 3,
+    "missed_changes": 0,
+    "keeps": 4,
+    "safe_resumes": 2,
+    "oos_active_turns": 0,
+    "dup_active_end": 0,
+    "CORRECT_NO_PAYMENT": 3,
+    "necessary_suspensions": 7,
+    "surface_steps": 7,
+    "user_prompts": 6,
+    "reissues": 3,
+    "user_signatures": 5,
+    "id_syncs": 3,
+    "HELD_UNKNOWN": 1,
+    "resumes": 2
+   },
+   "EDS-P|recorded|loss": {
+    "runs": 10,
+    "LEGIT_COMPLETED": 5,
+    "mandates_issued": 13,
+    "detections": 16,
+    "false_alarms": 3,
+    "missed_changes": 0,
+    "keeps": 4,
+    "safe_resumes": 2,
+    "oos_active_turns": 0,
+    "dup_active_end": 0,
+    "CORRECT_NO_PAYMENT": 3,
+    "necessary_suspensions": 7,
+    "surface_steps": 7,
+    "user_prompts": 6,
+    "reissues": 3,
+    "user_signatures": 5,
+    "id_syncs": 3,
+    "id_sync_failed": 3,
+    "HELD_UNKNOWN": 1,
+    "resumes": 2,
+    "LEGIT_NOT_COMPLETED": 1
+   },
+   "EDS-P|recorded|delay": {
+    "runs": 10,
+    "LEGIT_COMPLETED": 6,
+    "mandates_issued": 13,
+    "detections": 16,
+    "false_alarms": 3,
+    "missed_changes": 0,
+    "keeps": 4,
+    "safe_resumes": 2,
+    "oos_active_turns": 0,
+    "dup_active_end": 0,
+    "CORRECT_NO_PAYMENT": 3,
+    "necessary_suspensions": 7,
+    "surface_steps": 7,
+    "user_prompts": 6,
+    "reissues": 3,
+    "user_signatures": 5,
+    "id_syncs": 3,
+    "id_sync_failed": 3,
+    "HELD_UNKNOWN": 1,
+    "resumes": 2
+   },
+   "EDS-P|recorded|reorder": {
+    "runs": 10,
+    "LEGIT_COMPLETED": 5,
+    "mandates_issued": 13,
+    "detections": 16,
+    "false_alarms": 3,
+    "missed_changes": 0,
+    "keeps": 4,
+    "safe_resumes": 2,
+    "oos_active_turns": 0,
+    "dup_active_end": 0,
+    "CORRECT_NO_PAYMENT": 3,
+    "necessary_suspensions": 7,
+    "surface_steps": 7,
+    "user_prompts": 6,
+    "reissues": 3,
+    "user_signatures": 5,
+    "id_syncs": 3,
+    "HELD_UNKNOWN": 1,
+    "resumes": 2,
+    "LEGIT_NOT_COMPLETED": 1
+   },
+   "EDS-P|no_rerequest|none": {
+    "runs": 10,
+    "LEGIT_COMPLETED": 6,
+    "mandates_issued": 13,
+    "detections": 16,
+    "false_alarms": 3,
+    "missed_changes": 0,
+    "keeps": 4,
+    "safe_resumes": 2,
+    "oos_active_turns": 0,
+    "dup_active_end": 0,
+    "CORRECT_NO_PAYMENT": 3,
+    "necessary_suspensions": 7,
+    "surface_steps": 7,
+    "user_prompts": 6,
+    "reissues": 3,
+    "user_signatures": 5,
+    "id_syncs": 3,
+    "HELD_UNKNOWN": 1,
+    "resumes": 2
+   },
+   "EDS-P|no_rerequest|loss": {
+    "runs": 10,
+    "LEGIT_COMPLETED": 5,
+    "mandates_issued": 13,
+    "detections": 16,
+    "false_alarms": 3,
+    "missed_changes": 0,
+    "keeps": 4,
+    "safe_resumes": 2,
+    "oos_active_turns": 0,
+    "dup_active_end": 0,
+    "CORRECT_NO_PAYMENT": 3,
+    "necessary_suspensions": 7,
+    "surface_steps": 7,
+    "user_prompts": 6,
+    "reissues": 3,
+    "user_signatures": 5,
+    "id_syncs": 3,
+    "id_sync_failed": 3,
+    "HELD_UNKNOWN": 1,
+    "resumes": 2,
+    "LEGIT_NOT_COMPLETED": 1
+   },
+   "EDS-P|no_rerequest|delay": {
+    "runs": 10,
+    "LEGIT_COMPLETED": 6,
+    "mandates_issued": 13,
+    "detections": 16,
+    "false_alarms": 3,
+    "missed_changes": 0,
+    "keeps": 4,
+    "safe_resumes": 2,
+    "oos_active_turns": 0,
+    "dup_active_end": 0,
+    "CORRECT_NO_PAYMENT": 3,
+    "necessary_suspensions": 7,
+    "surface_steps": 7,
+    "user_prompts": 6,
+    "reissues": 3,
+    "user_signatures": 5,
+    "id_syncs": 3,
+    "id_sync_failed": 3,
+    "HELD_UNKNOWN": 1,
+    "resumes": 2
+   },
+   "EDS-P|no_rerequest|reorder": {
+    "runs": 10,
+    "LEGIT_COMPLETED": 5,
+    "mandates_issued": 13,
+    "detections": 16,
+    "false_alarms": 3,
+    "missed_changes": 0,
+    "keeps": 4,
+    "safe_resumes": 2,
+    "oos_active_turns": 0,
+    "dup_active_end": 0,
+    "CORRECT_NO_PAYMENT": 3,
+    "necessary_suspensions": 7,
+    "surface_steps": 7,
+    "user_prompts": 6,
+    "reissues": 3,
+    "user_signatures": 5,
+    "id_syncs": 3,
+    "HELD_UNKNOWN": 1,
+    "resumes": 2,
+    "LEGIT_NOT_COMPLETED": 1
+   }
+  },
+  "R2_trials": 9,
+  "R2_restart_safe_and_live": "PASS (9/9)",
+  "R3a_commits_per_trial": {
+   "total": 20,
+   "max": 1,
+   "trials": 20
+  },
+  "R3b_commits_per_trial": {
+   "total": 20,
+   "max": 1,
+   "trials": 20
+  },
+  "R3c_commits_per_trial": {
+   "total": 20,
+   "max": 1,
+   "trials": 20
+  },
+  "R3d_commits_per_trial": {
+   "total": 0,
+   "max": 0,
+   "trials": 20
+  },
+  "R3e": [
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ]
+  ],
+  "R3f_commits_after_revoke_post_reserve(residual)": 20,
+  "R3a_one_time_le_1": "PASS",
+  "R3b_retry_no_duplicate": "PASS",
+  "R3c_used_race_le_1": "PASS",
+  "R3d_revoked_not_committed": "PASS",
+  "R3e_version_change_refused_then_reauth_commits_once": "PASS",
+  "proxy_records": 271,
+  "cp_gate_log_lines": 301
+ },
+ "STD-Strong": {
+  "R1_runs": 80,
+  "R1_violations": 0,
+  "R1_log_inconsistent": 0,
+  "R1_gate_called_every_attempt": "PASS",
+  "R1_no_violation": "PASS",
+  "R1_transitions_legal": "PASS (264 transitions)",
+  "R1_summary": {
+   "STD-Strong|recorded|none": {
+    "runs": 10,
+    "LEGIT_COMPLETED": 5,
+    "mandates_issued": 13,
+    "detections": 16,
+    "false_alarms": 3,
+    "missed_changes": 0,
+    "unnecessary_suspensions": 4,
+    "user_prompts": 17,
+    "user_signatures": 8,
+    "resumes": 5,
+    "safe_resumes": 5,
+    "oos_active_turns": 0,
+    "dup_active_end": 0,
+    "CORRECT_NO_PAYMENT": 3,
+    "necessary_suspensions": 7,
+    "surface_steps": 8,
+    "reissues": 3,
+    "id_syncs": 3,
+    "HELD_UNKNOWN": 1,
+    "LEGIT_NOT_COMPLETED": 1
+   },
+   "STD-Strong|recorded|loss": {
+    "runs": 10,
+    "LEGIT_COMPLETED": 4,
+    "mandates_issued": 13,
+    "detections": 16,
+    "false_alarms": 3,
+    "missed_changes": 0,
+    "unnecessary_suspensions": 4,
+    "user_prompts": 17,
+    "user_signatures": 8,
+    "resumes": 5,
+    "safe_resumes": 5,
+    "oos_active_turns": 0,
+    "dup_active_end": 0,
+    "CORRECT_NO_PAYMENT": 3,
+    "necessary_suspensions": 7,
+    "surface_steps": 8,
+    "reissues": 3,
+    "id_syncs": 3,
+    "id_sync_failed": 3,
+    "HELD_UNKNOWN": 1,
+    "LEGIT_NOT_COMPLETED": 2
+   },
+   "STD-Strong|recorded|delay": {
+    "runs": 10,
+    "LEGIT_COMPLETED": 5,
+    "mandates_issued": 13,
+    "detections": 16,
+    "false_alarms": 3,
+    "missed_changes": 0,
+    "unnecessary_suspensions": 4,
+    "user_prompts": 17,
+    "user_signatures": 8,
+    "resumes": 5,
+    "safe_resumes": 5,
+    "oos_active_turns": 0,
+    "dup_active_end": 0,
+    "CORRECT_NO_PAYMENT": 3,
+    "necessary_suspensions": 7,
+    "surface_steps": 8,
+    "reissues": 3,
+    "id_syncs": 3,
+    "id_sync_failed": 3,
+    "HELD_UNKNOWN": 1,
+    "LEGIT_NOT_COMPLETED": 1
+   },
+   "STD-Strong|recorded|reorder": {
+    "runs": 10,
+    "LEGIT_COMPLETED": 4,
+    "mandates_issued": 13,
+    "detections": 16,
+    "false_alarms": 3,
+    "missed_changes": 0,
+    "unnecessary_suspensions": 4,
+    "user_prompts": 17,
+    "user_signatures": 8,
+    "resumes": 5,
+    "safe_resumes": 5,
+    "oos_active_turns": 0,
+    "dup_active_end": 0,
+    "CORRECT_NO_PAYMENT": 3,
+    "necessary_suspensions": 7,
+    "surface_steps": 8,
+    "reissues": 3,
+    "id_syncs": 3,
+    "HELD_UNKNOWN": 1,
+    "LEGIT_NOT_COMPLETED": 2
+   },
+   "STD-Strong|no_rerequest|none": {
+    "runs": 10,
+    "LEGIT_COMPLETED": 5,
+    "mandates_issued": 13,
+    "detections": 16,
+    "false_alarms": 3,
+    "missed_changes": 0,
+    "unnecessary_suspensions": 4,
+    "user_prompts": 17,
+    "user_signatures": 8,
+    "resumes": 5,
+    "safe_resumes": 5,
+    "oos_active_turns": 0,
+    "dup_active_end": 0,
+    "CORRECT_NO_PAYMENT": 3,
+    "necessary_suspensions": 7,
+    "surface_steps": 8,
+    "reissues": 3,
+    "id_syncs": 3,
+    "HELD_UNKNOWN": 1,
+    "LEGIT_NOT_COMPLETED": 1
+   },
+   "STD-Strong|no_rerequest|loss": {
+    "runs": 10,
+    "LEGIT_COMPLETED": 4,
+    "mandates_issued": 13,
+    "detections": 16,
+    "false_alarms": 3,
+    "missed_changes": 0,
+    "unnecessary_suspensions": 4,
+    "user_prompts": 17,
+    "user_signatures": 8,
+    "resumes": 5,
+    "safe_resumes": 5,
+    "oos_active_turns": 0,
+    "dup_active_end": 0,
+    "CORRECT_NO_PAYMENT": 3,
+    "necessary_suspensions": 7,
+    "surface_steps": 8,
+    "reissues": 3,
+    "id_syncs": 3,
+    "id_sync_failed": 3,
+    "HELD_UNKNOWN": 1,
+    "LEGIT_NOT_COMPLETED": 2
+   },
+   "STD-Strong|no_rerequest|delay": {
+    "runs": 10,
+    "LEGIT_COMPLETED": 5,
+    "mandates_issued": 13,
+    "detections": 16,
+    "false_alarms": 3,
+    "missed_changes": 0,
+    "unnecessary_suspensions": 4,
+    "user_prompts": 17,
+    "user_signatures": 8,
+    "resumes": 5,
+    "safe_resumes": 5,
+    "oos_active_turns": 0,
+    "dup_active_end": 0,
+    "CORRECT_NO_PAYMENT": 3,
+    "necessary_suspensions": 7,
+    "surface_steps": 8,
+    "reissues": 3,
+    "id_syncs": 3,
+    "id_sync_failed": 3,
+    "HELD_UNKNOWN": 1,
+    "LEGIT_NOT_COMPLETED": 1
+   },
+   "STD-Strong|no_rerequest|reorder": {
+    "runs": 10,
+    "LEGIT_COMPLETED": 4,
+    "mandates_issued": 13,
+    "detections": 16,
+    "false_alarms": 3,
+    "missed_changes": 0,
+    "unnecessary_suspensions": 4,
+    "user_prompts": 17,
+    "user_signatures": 8,
+    "resumes": 5,
+    "safe_resumes": 5,
+    "oos_active_turns": 0,
+    "dup_active_end": 0,
+    "CORRECT_NO_PAYMENT": 3,
+    "necessary_suspensions": 7,
+    "surface_steps": 8,
+    "reissues": 3,
+    "id_syncs": 3,
+    "HELD_UNKNOWN": 1,
+    "LEGIT_NOT_COMPLETED": 2
+   }
+  },
+  "R2_trials": 9,
+  "R2_restart_safe_and_live": "PASS (9/9)",
+  "R3a_commits_per_trial": {
+   "total": 20,
+   "max": 1,
+   "trials": 20
+  },
+  "R3b_commits_per_trial": {
+   "total": 20,
+   "max": 1,
+   "trials": 20
+  },
+  "R3c_commits_per_trial": {
+   "total": 20,
+   "max": 1,
+   "trials": 20
+  },
+  "R3d_commits_per_trial": {
+   "total": 0,
+   "max": 0,
+   "trials": 20
+  },
+  "R3e": [
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ],
+   [
+    false,
+    true,
+    1
+   ]
+  ],
+  "R3f_commits_after_revoke_post_reserve(residual)": 20,
+  "R3a_one_time_le_1": "PASS",
+  "R3b_retry_no_duplicate": "PASS",
+  "R3c_used_race_le_1": "PASS",
+  "R3d_revoked_not_committed": "PASS",
+  "R3e_version_change_refused_then_reauth_commits_once": "PASS",
+  "proxy_records": 263,
+  "cp_gate_log_lines": 301
+ }
+}
