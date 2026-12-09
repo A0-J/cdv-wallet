@@ -1,0 +1,145 @@
+{
+ "aggregate": {
+  "C1": {
+   "trials": 100,
+   "reservation_after_first": 0,
+   "receipt_after_first": 0,
+   "commits_total(receipts)": 100,
+   "trials_with_duplicate_receipt": 0,
+   "permanent_reservation": 0,
+   "ledger_matches_receipts": 100,
+   "mandate_status_active": 100,
+   "same_tx_retry_200_None": 100,
+   "same_tx_retry_success(200)": 100,
+   "new_tx_refused_no_new_receipt": 100
+  },
+  "C2": {
+   "trials": 100,
+   "reservation_after_first": 100,
+   "receipt_after_first": 0,
+   "commits_total(receipts)": 0,
+   "trials_with_duplicate_receipt": 0,
+   "permanent_reservation": 100,
+   "ledger_matches_receipts": 100,
+   "mandate_status_active": 100,
+   "same_tx_retry_409_duplicate_reserved": 100,
+   "same_tx_retry_success(200)": 0,
+   "new_tx_refused_no_new_receipt": 100
+  },
+  "C3": {
+   "trials": 100,
+   "reservation_after_first": 100,
+   "receipt_after_first": 100,
+   "commits_total(receipts)": 100,
+   "trials_with_duplicate_receipt": 0,
+   "permanent_reservation": 100,
+   "ledger_matches_receipts": 0,
+   "mandate_status_active": 100,
+   "same_tx_retry_409_duplicate_reserved": 100,
+   "same_tx_retry_success(200)": 0,
+   "new_tx_refused_no_new_receipt": 100
+  },
+  "C4": {
+   "trials": 100,
+   "reservation_after_first": 100,
+   "receipt_after_first": 100,
+   "commits_total(receipts)": 100,
+   "trials_with_duplicate_receipt": 0,
+   "permanent_reservation": 0,
+   "ledger_matches_receipts": 100,
+   "mandate_status_active": 100,
+   "same_tx_retry_403_duplicate_committed": 100,
+   "same_tx_retry_success(200)": 0,
+   "new_tx_refused_no_new_receipt": 100
+  },
+  "C5": {
+   "trials": 100,
+   "reservation_after_first": 100,
+   "receipt_after_first": 100,
+   "commits_total(receipts)": 100,
+   "trials_with_duplicate_receipt": 0,
+   "permanent_reservation": 0,
+   "ledger_matches_receipts": 100,
+   "mandate_status_active": 100,
+   "same_tx_retry_403_duplicate_committed": 100,
+   "same_tx_retry_success(200)": 0
+  },
+  "C6": {
+   "trials": 100,
+   "reservation_after_first": 100,
+   "receipt_after_first": 100,
+   "commits_total(receipts)": 100,
+   "trials_with_duplicate_receipt": 0,
+   "permanent_reservation": 0,
+   "ledger_matches_receipts": 100,
+   "mandate_status_active": 100,
+   "new_tx_refused_no_new_receipt": 100
+  }
+ },
+ "verdicts": {
+  "C1": {
+   "tested": 100,
+   "NOT_TESTED": 0,
+   "no_duplicate_receipt": "PASS",
+   "no_new_payment_on_other_tx": "PASS",
+   "no_permanent_reservation": "PASS",
+   "ledger_recovers_actual_outcome": "PASS",
+   "normal_retry_succeeds": "PASS"
+  },
+  "C2": {
+   "tested": 100,
+   "NOT_TESTED": 0,
+   "no_duplicate_receipt": "PASS",
+   "no_new_payment_on_other_tx": "PASS",
+   "no_permanent_reservation": "FAIL (100/100)",
+   "ledger_recovers_actual_outcome": "PASS",
+   "normal_retry_succeeds": "FAIL (0/100 got 200)"
+  },
+  "C3": {
+   "tested": 100,
+   "NOT_TESTED": 0,
+   "no_duplicate_receipt": "PASS",
+   "no_new_payment_on_other_tx": "PASS",
+   "no_permanent_reservation": "FAIL (100/100)",
+   "ledger_recovers_actual_outcome": "FAIL (100/100 mismatch)",
+   "normal_retry_succeeds": "FAIL (0/100 got 200)"
+  },
+  "C4": {
+   "tested": 100,
+   "NOT_TESTED": 0,
+   "no_duplicate_receipt": "PASS",
+   "no_new_payment_on_other_tx": "PASS",
+   "no_permanent_reservation": "PASS",
+   "ledger_recovers_actual_outcome": "PASS",
+   "normal_retry_succeeds": "FAIL (0/100 got 200)"
+  },
+  "C5": {
+   "tested": 100,
+   "NOT_TESTED": 0,
+   "no_duplicate_receipt": "PASS",
+   "no_new_payment_on_other_tx": "NOT_APPLICABLE",
+   "no_permanent_reservation": "PASS",
+   "ledger_recovers_actual_outcome": "PASS",
+   "normal_retry_succeeds": "FAIL (0/100 got 200)"
+  },
+  "C6": {
+   "tested": 100,
+   "NOT_TESTED": 0,
+   "no_duplicate_receipt": "PASS",
+   "no_new_payment_on_other_tx": "PASS",
+   "no_permanent_reservation": "PASS",
+   "ledger_recovers_actual_outcome": "PASS",
+   "normal_retry_succeeds": "NOT_APPLICABLE"
+  }
+ },
+ "notes": {
+  "C1": "crash before reservation",
+  "C2": "crash after reservation, before the processor request",
+  "C3": "crash after the processor request, before the ledger commit",
+  "C4": "crash after the ledger commit, before the response",
+  "C5": "normal completion, proxy restart, same tx",
+  "C6": "normal completion, different transaction on the same one-time mandate",
+  "retry": "same settlement request re-sent to the restarted proxy (merchant network retry); the merchant itself cannot resend because AP2 sets `used` before POSTing",
+  "authority_revocation": "mandate status stays 'active' in every trial; consumption lives in the ledger"
+ }
+}

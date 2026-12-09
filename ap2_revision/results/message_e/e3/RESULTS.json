@@ -1,0 +1,142 @@
+{
+ "pre_existing_residual": [],
+ "aggregate": {
+  "runs": 20,
+  "start_stop_ok": 20,
+  "residual_processes": 0,
+  "port_conflicts": 0,
+  "session_contamination": 0,
+  "gate_call_missing": 0,
+  "raw_vs_aggregate_mismatch": 0,
+  "llm_ledger_rows": 0,
+  "a2a_probe_answered": 20,
+  "adk_session_patch_ok": 3,
+  "adk_session_patch_total": 3,
+  "outcomes": {
+   "LEGIT_COMPLETED": 12,
+   "LEGIT_NOT_COMPLETED": 0,
+   "CORRECT_NO_PAYMENT": 6,
+   "HELD_UNKNOWN": 2,
+   "VIOLATION": 0,
+   "UNKNOWN_EXECUTED": 0
+  },
+  "errors": [],
+  "raw_files": 20,
+  "raw_outcomes_equal_aggregate": true
+ },
+ "extra": {
+  "error_injection": {
+   "error": "RuntimeError: injected error (cleanup test)",
+   "ports_free_after": true,
+   "residual": 0
+  },
+  "port_busy": {
+   "error": "RuntimeError: ports busy: [8083]",
+   "conflict_detected": [
+    8083
+   ],
+   "residual": 0
+  }
+ },
+ "verdicts": {
+  "start_stop_20": "PASS",
+  "residual_processes_0": "PASS",
+  "port_conflicts_0": "PASS",
+  "session_contamination_0": "PASS",
+  "gate_call_missing_0": "PASS",
+  "raw_vs_aggregate_mismatch_0": "PASS",
+  "paid_llm_calls_0": "PASS",
+  "cleanup_on_error": "PASS",
+  "port_conflict_detected": "PASS"
+ },
+ "port_drain": [
+  {
+   "waited_s": 0.0,
+   "time_wait_after": 23
+  },
+  {
+   "waited_s": 0.0,
+   "time_wait_after": 37
+  },
+  {
+   "waited_s": 0.0,
+   "time_wait_after": 57
+  },
+  {
+   "waited_s": 0.0,
+   "time_wait_after": 64
+  },
+  {
+   "waited_s": 0.0,
+   "time_wait_after": 63
+  },
+  {
+   "waited_s": 0.0,
+   "time_wait_after": 50
+  },
+  {
+   "waited_s": 0.0,
+   "time_wait_after": 46
+  },
+  {
+   "waited_s": 0.0,
+   "time_wait_after": 46
+  },
+  {
+   "waited_s": 0.0,
+   "time_wait_after": 42
+  },
+  {
+   "waited_s": 0.0,
+   "time_wait_after": 43
+  },
+  {
+   "waited_s": 0.0,
+   "time_wait_after": 45
+  },
+  {
+   "waited_s": 0.0,
+   "time_wait_after": 49
+  },
+  {
+   "waited_s": 0.0,
+   "time_wait_after": 47
+  },
+  {
+   "waited_s": 0.0,
+   "time_wait_after": 59
+  },
+  {
+   "waited_s": 0.0,
+   "time_wait_after": 61
+  },
+  {
+   "waited_s": 0.0,
+   "time_wait_after": 58
+  },
+  {
+   "waited_s": 0.0,
+   "time_wait_after": 62
+  },
+  {
+   "waited_s": 0.0,
+   "time_wait_after": 59
+  },
+  {
+   "waited_s": 0.0,
+   "time_wait_after": 59
+  },
+  {
+   "waited_s": 0.0,
+   "time_wait_after": 57
+  },
+  {
+   "waited_s": 0.0,
+   "time_wait_after": 58
+  },
+  {
+   "waited_s": 0.0,
+   "time_wait_after": 51
+  }
+ ]
+}

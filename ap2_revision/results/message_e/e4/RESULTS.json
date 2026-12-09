@@ -1,0 +1,107 @@
+{
+ "source": "results/message_d/d5 (recorded mode; U2; same as no_rerequest under U2)",
+ "differences_EDR-Sync_vs_EDS": [
+  {
+   "fault": "loss",
+   "script": "P07_full_retract",
+   "EDR-Sync": "LEGIT_NOT_COMPLETED",
+   "EDS": "LEGIT_COMPLETED",
+   "EDS_resumed_no_new_id": true,
+   "EDR_new_id_sync_failed": true,
+   "EDR_cp_rejected_old_id": [
+    "status_revoked"
+   ],
+   "EDS_cp": [
+    [
+     "initial",
+     true
+    ]
+   ],
+   "causal_chain_shown_in_logs": true
+  },
+  {
+   "fault": "loss",
+   "script": "P09_repeat_change_recover",
+   "EDR-Sync": "LEGIT_NOT_COMPLETED",
+   "EDS": "LEGIT_COMPLETED",
+   "EDS_resumed_no_new_id": true,
+   "EDR_new_id_sync_failed": true,
+   "EDR_cp_rejected_old_id": [
+    "status_revoked"
+   ],
+   "EDS_cp": [
+    [
+     "initial",
+     true
+    ]
+   ],
+   "causal_chain_shown_in_logs": true
+  },
+  {
+   "fault": "reorder",
+   "script": "P07_full_retract",
+   "EDR-Sync": "LEGIT_NOT_COMPLETED",
+   "EDS": "LEGIT_COMPLETED",
+   "EDS_resumed_no_new_id": true,
+   "EDR_new_id_sync_failed": true,
+   "EDR_cp_rejected_old_id": [
+    "status_revoked"
+   ],
+   "EDS_cp": [
+    [
+     "initial",
+     true
+    ]
+   ],
+   "causal_chain_shown_in_logs": true
+  },
+  {
+   "fault": "reorder",
+   "script": "P09_repeat_change_recover",
+   "EDR-Sync": "LEGIT_NOT_COMPLETED",
+   "EDS": "LEGIT_COMPLETED",
+   "EDS_resumed_no_new_id": true,
+   "EDR_new_id_sync_failed": true,
+   "EDR_cp_rejected_old_id": [
+    "status_revoked"
+   ],
+   "EDS_cp": [
+    [
+     "initial",
+     true
+    ]
+   ],
+   "causal_chain_shown_in_logs": true
+  }
+ ],
+ "EDS_lost_completions": [
+  {
+   "fault": "loss",
+   "script": "P08_partial_retract",
+   "id_replaced": true,
+   "resumed": false,
+   "cp": [
+    [
+     "initial",
+     false,
+     "status_superseded"
+    ]
+   ]
+  },
+  {
+   "fault": "reorder",
+   "script": "P08_partial_retract",
+   "id_replaced": true,
+   "resumed": false,
+   "cp": [
+    [
+     "initial",
+     false,
+     "status_superseded"
+    ]
+   ]
+  }
+ ],
+ "verdict": "SHOWN_IN_LOGS",
+ "scope_note": "deterministic replay of 10 dev scripts with recorded agent requests; harness-injected sync faults; not live-agent behaviour and not a general advantage claim"
+}

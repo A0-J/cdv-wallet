@@ -13,6 +13,7 @@ AP2-Ref: no hook, proxy pass-through.
 Dev scripts only (P01-P10 from exp2p_driver). S29-S36 are not used until the researcher provides them.
 Live mode refuses to start unless --approved-plan-sha256 equals the sha256 of the plan file given by --plan
 AND the environment variable EXP_LIVE_APPROVED=1 is set (both by the researcher). Status in message D: NOT_TESTED.
+Message E3: process orchestration lives in live_run.py (LiveRun); tested with a deterministic agent ($0).
 Usage: python exp2v4_driver.py --print-arm-table
 """
 from __future__ import annotations
@@ -115,6 +116,8 @@ class LiveA2ATransport:
 
     def propagate(self, channel, h):
         chk, pay = self.run.mandates[h]["chk"], self.run.mandates[h]["pay"]
+        if getattr(self, "fault", "none") == "loss":       # harness-injected sync loss (same as the replays)
+            return False
         if channel == "sync":                       # ADK session PATCH (structured state update) + client ids
             sid = str(uuid.uuid4())
             base = f"http://127.0.0.1:{AGENT_PORT}/apps/shopping_agent/users/exp_surface/sessions/{sid}"
@@ -184,7 +187,7 @@ def main():
         return
     if a.live:
         guard_live(a)
-        raise SystemExit("live orchestration (LiveRun) is intentionally not wired in message D; see LIVE_PILOT_PLAN.md")
+        raise SystemExit("use md_e5 pilot runner with live_run.LiveRun(agent='llm') after approval")
     ap.print_help()
 
 

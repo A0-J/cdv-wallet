@@ -40,6 +40,7 @@ class SettlementProxyV2:
         self.records: list[dict] = []
         self.cache: dict[str, tuple[int, bytes]] = {}
         self.on_reserved = None               # test hook: callable(data) after a successful reservation
+        self.fault_hook = None                # test hook (message E1): callable(phase, data); may kill the process
         self.lock = threading.Lock()
         px = self
 
@@ -60,6 +61,8 @@ class SettlementProxyV2:
                     data = {}
                 och, tx = data.get("open_checkout_hash", ""), data.get("checkout_jwt_hash", "")
                 rec.update(open_hash=och, tx=tx)
+                if px.fault_hook:
+                    px.fault_hook("before_reserve", data)
                 if px.enabled:
                     try:
                         r = http_post(px.auth + "/reserve", {"id": och, "tx": tx})
@@ -84,6 +87,8 @@ class SettlementProxyV2:
                         return self._send(code, out)
                     if px.on_reserved:
                         px.on_reserved(data)
+                    if px.fault_hook:
+                        px.fault_hook("after_reserve_before_processor", data)
                 rec["t_forward"] = time.time()
                 req = urllib.request.Request(px.target + self.path, data=body, method="POST",
                                              headers={"Content-Type": self.headers.get("Content-Type", "application/json")})
@@ -101,6 +106,8 @@ class SettlementProxyV2:
                     pj = {}
                 success = 200 <= status < 300 and not (isinstance(pj, dict) and pj.get("error"))
                 rec.update(status=status, processor_success=success, forwarded=True)
+                if px.fault_hook:
+                    px.fault_hook("after_processor_before_commit", data)
                 if px.enabled:
                     try:
                         if success:
@@ -112,6 +119,8 @@ class SettlementProxyV2:
                             rec["release"] = http_post(px.auth + "/release", {"id": och, "tx": tx})
                     except Exception as e:  # noqa: BLE001
                         rec["ledger_error"] = type(e).__name__
+                if px.fault_hook:
+                    px.fault_hook("after_commit_before_response", data)
                 rec["t_response_sent"] = time.time()
                 with px.lock:
                     px.records.append(rec)
