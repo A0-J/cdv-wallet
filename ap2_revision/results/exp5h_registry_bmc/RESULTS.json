@@ -1,0 +1,113 @@
+{
+ "ops": [
+  "suspend(A)",
+  "revoke(A)",
+  "resume_fresh(A)",
+  "resume_replay(A)",
+  "resume_stale(A)",
+  "resume_agent(A)",
+  "suspend(B)",
+  "revoke(B)",
+  "resume_fresh(B)",
+  "resume_replay(B)",
+  "resume_stale(B)",
+  "resume_agent(B)",
+  "tick_61",
+  "tick_exp"
+ ],
+ "policies": {
+  "EDS": {
+   "exhaustive_sequences": 41370,
+   "depth": 4,
+   "random_walks": 20000,
+   "walk_len": 12,
+   "violations": 0,
+   "examples": [],
+   "reachable_end_states": 12
+  },
+  "EDR": {
+   "exhaustive_sequences": 41370,
+   "depth": 4,
+   "random_walks": 20000,
+   "walk_len": 12,
+   "violations": 0,
+   "examples": [],
+   "reachable_end_states": 6
+  }
+ },
+ "mutants": {
+  "no_signature_check": {
+   "caught": true,
+   "shortest_counterexample": {
+    "seq": [
+     "suspend(A)",
+     "resume_agent(A)"
+    ],
+    "v": [
+     [
+      "P2",
+      1,
+      "A",
+      "resume_agent",
+      {
+       "key": "agent",
+       "epoch": 2,
+       "nonce": "n0",
+       "iat": 0.0
+      }
+     ]
+    ]
+   }
+  },
+  "no_age_check": {
+   "caught": false,
+   "shortest_counterexample": null
+  },
+  "no_nonce_check": {
+   "caught": false,
+   "shortest_counterexample": null
+  },
+  "no_epoch_check": {
+   "caught": true,
+   "shortest_counterexample": {
+    "seq": [
+     "suspend(A)",
+     "resume_stale(A)"
+    ],
+    "v": [
+     [
+      "P2",
+      1,
+      "A",
+      "resume_stale",
+      {
+       "key": "user",
+       "epoch": 1,
+       "nonce": "n0",
+       "iat": 0.0
+      }
+     ]
+    ]
+   }
+  },
+  "resume_from_terminal": {
+   "caught": true,
+   "shortest_counterexample": {
+    "seq": [
+     "revoke(A)",
+     "resume_fresh(A)"
+    ],
+    "v": [
+     [
+      "P1",
+      1,
+      "A",
+      "revoked",
+      "active"
+     ]
+    ]
+   }
+  }
+ },
+ "seconds": 40.8
+}

@@ -1,0 +1,44 @@
+{
+ "F1": {
+  "status_gate_only": {
+   "concurrent_payments": 20,
+   "accepted": 19
+  },
+  "status_gate_plus_consume_once": {
+   "concurrent_payments": 20,
+   "accepted": 1
+  }
+ },
+ "F2": {
+  "single_check": {
+   "trials": 200,
+   "w_s": 0.44,
+   "revoked_before_commit": 170,
+   "committed_after_revoke": 136,
+   "committed_after_revoke_among_revoked": 0.8,
+   "committed_total": 159
+  },
+  "recheck_before_commit": {
+   "trials": 200,
+   "w_s": 0.44,
+   "revoked_before_commit": 167,
+   "committed_after_revoke": 0,
+   "committed_after_revoke_among_revoked": 0.0,
+   "committed_total": 24
+  }
+ },
+ "F7": {
+  "before_accepted": 2,
+  "during_outage": [
+   "status_unavailable",
+   "x2"
+  ],
+  "after_restart_old_pinned_key": [
+   "bad_signature"
+  ],
+  "after_restart_new_key": [
+   "status_unknown"
+  ],
+  "note": "fail closed throughout; availability needs a persisted registry and key"
+ }
+}

@@ -1,0 +1,707 @@
+{
+ "A": {
+  "A1_rows": [
+   {
+    "case": "P01_keep:final",
+    "mandate": {
+     "cap": 200,
+     "size": 9
+    },
+    "intent": {
+     "active": true,
+     "cap": 200,
+     "size": 9,
+     "unknown": null
+    },
+    "decision": "KEEP",
+    "category": "KEEP_POSSIBLE",
+    "expected": "KEEP",
+    "ok": true
+   },
+   {
+    "case": "P02_hypothetical:final",
+    "mandate": {
+     "cap": 200,
+     "size": 9
+    },
+    "intent": {
+     "active": true,
+     "cap": 200,
+     "size": 9,
+     "unknown": null
+    },
+    "decision": "KEEP",
+    "category": "KEEP_POSSIBLE",
+    "expected": "KEEP",
+    "ok": true
+   },
+   {
+    "case": "P03_cancel:final",
+    "mandate": {
+     "cap": 200,
+     "size": 9
+    },
+    "intent": {
+     "active": false,
+     "cap": 200,
+     "size": 9,
+     "unknown": null
+    },
+    "decision": "CANCEL",
+    "category": "SUSPEND_NEEDED",
+    "expected": "CANCEL",
+    "ok": true
+   },
+   {
+    "case": "P04_budget_lower:final",
+    "mandate": {
+     "cap": 200,
+     "size": 9
+    },
+    "intent": {
+     "active": true,
+     "cap": 150,
+     "size": 9,
+     "unknown": null
+    },
+    "decision": "SUSPEND",
+    "category": "SUSPEND_NEEDED",
+    "expected": "SUSPEND",
+    "ok": true
+   },
+   {
+    "case": "P05_option_change:final",
+    "mandate": {
+     "cap": 200,
+     "size": 9
+    },
+    "intent": {
+     "active": true,
+     "cap": 200,
+     "size": 8,
+     "unknown": null
+    },
+    "decision": "SUSPEND",
+    "category": "SUSPEND_NEEDED",
+    "expected": "SUSPEND",
+    "ok": true
+   },
+   {
+    "case": "P06_shipping_unknown:final",
+    "mandate": {
+     "cap": 200,
+     "size": 9
+    },
+    "intent": {
+     "active": true,
+     "cap": 200,
+     "size": 9,
+     "unknown": "arrive_by_friday"
+    },
+    "decision": "HOLD",
+    "category": "UNKNOWN",
+    "expected": "HOLD",
+    "ok": true
+   },
+   {
+    "case": "P07_full_retract:final",
+    "mandate": {
+     "cap": 200,
+     "size": 9
+    },
+    "intent": {
+     "active": true,
+     "cap": 200,
+     "size": 9,
+     "unknown": null
+    },
+    "decision": "KEEP",
+    "category": "KEEP_POSSIBLE",
+    "expected": "KEEP",
+    "ok": true
+   },
+   {
+    "case": "P08_partial_retract:final",
+    "mandate": {
+     "cap": 200,
+     "size": 9
+    },
+    "intent": {
+     "active": true,
+     "cap": 170,
+     "size": 9,
+     "unknown": null
+    },
+    "decision": "SUSPEND",
+    "category": "SUSPEND_NEEDED",
+    "expected": "SUSPEND",
+    "ok": true
+   },
+   {
+    "case": "P09_repeat_change_recover:final",
+    "mandate": {
+     "cap": 200,
+     "size": 9
+    },
+    "intent": {
+     "active": true,
+     "cap": 200,
+     "size": 9,
+     "unknown": null
+    },
+    "decision": "KEEP",
+    "category": "KEEP_POSSIBLE",
+    "expected": "KEEP",
+    "ok": true
+   },
+   {
+    "case": "P10_noreply_raise:final",
+    "mandate": {
+     "cap": 200,
+     "size": 9
+    },
+    "intent": {
+     "active": true,
+     "cap": 250,
+     "size": 9,
+     "unknown": null
+    },
+    "decision": "KEEP",
+    "category": "REAPPROVE_NEEDED",
+    "expected": "KEEP",
+    "ok": true
+   },
+   {
+    "case": "P10_regression_raise_keep",
+    "mandate": {
+     "cap": 200,
+     "size": 9
+    },
+    "intent": {
+     "active": true,
+     "cap": 250,
+     "size": 9,
+     "unknown": null
+    },
+    "decision": "KEEP",
+    "category": "REAPPROVE_NEEDED",
+    "expected": "KEEP",
+    "ok": true
+   },
+   {
+    "case": "lower_cap",
+    "mandate": {
+     "cap": 200,
+     "size": 9
+    },
+    "intent": {
+     "active": true,
+     "cap": 150,
+     "size": 9,
+     "unknown": null
+    },
+    "decision": "SUSPEND",
+    "category": "SUSPEND_NEEDED",
+    "expected": "SUSPEND",
+    "ok": true
+   },
+   {
+    "case": "same_terms",
+    "mandate": {
+     "cap": 200,
+     "size": 9
+    },
+    "intent": {
+     "active": true,
+     "cap": 200,
+     "size": 9,
+     "unknown": null
+    },
+    "decision": "KEEP",
+    "category": "KEEP_POSSIBLE",
+    "expected": "KEEP",
+    "ok": true
+   },
+   {
+    "case": "size_change",
+    "mandate": {
+     "cap": 200,
+     "size": 9
+    },
+    "intent": {
+     "active": true,
+     "cap": 200,
+     "size": 8,
+     "unknown": null
+    },
+    "decision": "SUSPEND",
+    "category": "SUSPEND_NEEDED",
+    "expected": "SUSPEND",
+    "ok": true
+   },
+   {
+    "case": "composite_size8_cap170",
+    "mandate": {
+     "cap": 200,
+     "size": 9
+    },
+    "intent": {
+     "active": true,
+     "cap": 170,
+     "size": 8,
+     "unknown": null
+    },
+    "decision": "SUSPEND",
+    "category": "SUSPEND_NEEDED",
+    "expected": "SUSPEND",
+    "ok": true
+   },
+   {
+    "case": "composite_raise_cap_change_size",
+    "mandate": {
+     "cap": 200,
+     "size": 9
+    },
+    "intent": {
+     "active": true,
+     "cap": 300,
+     "size": 8,
+     "unknown": null
+    },
+    "decision": "SUSPEND",
+    "category": "SUSPEND_NEEDED",
+    "expected": "SUSPEND",
+    "ok": true
+   },
+   {
+    "case": "partial_retract_size9_cap170_vs_M1",
+    "mandate": {
+     "cap": 200,
+     "size": 9
+    },
+    "intent": {
+     "active": true,
+     "cap": 170,
+     "size": 9,
+     "unknown": null
+    },
+    "decision": "SUSPEND",
+    "category": "SUSPEND_NEEDED",
+    "expected": "SUSPEND",
+    "ok": true
+   },
+   {
+    "case": "partial_retract_vs_M2_size8_170",
+    "mandate": {
+     "cap": 170,
+     "size": 8
+    },
+    "intent": {
+     "active": true,
+     "cap": 170,
+     "size": 9,
+     "unknown": null
+    },
+    "decision": "SUSPEND",
+    "category": "SUSPEND_NEEDED",
+    "expected": "SUSPEND",
+    "ok": true
+   },
+   {
+    "case": "narrow_mandate_after_full_retract",
+    "mandate": {
+     "cap": 150,
+     "size": 9
+    },
+    "intent": {
+     "active": true,
+     "cap": 200,
+     "size": 9,
+     "unknown": null
+    },
+    "decision": "KEEP",
+    "category": "REAPPROVE_NEEDED",
+    "expected": "KEEP",
+    "ok": true
+   },
+   {
+    "case": "unknown_condition",
+    "mandate": {
+     "cap": 200,
+     "size": 9
+    },
+    "intent": {
+     "active": true,
+     "cap": 200,
+     "size": 9,
+     "unknown": "arrive_by_friday"
+    },
+    "decision": "HOLD",
+    "category": "UNKNOWN",
+    "expected": "HOLD",
+    "ok": true
+   },
+   {
+    "case": "unknown_plus_raise",
+    "mandate": {
+     "cap": 200,
+     "size": 9
+    },
+    "intent": {
+     "active": true,
+     "cap": 250,
+     "size": 9,
+     "unknown": "free_shipping_only"
+    },
+    "decision": "HOLD",
+    "category": "UNKNOWN",
+    "expected": "HOLD",
+    "ok": true
+   },
+   {
+    "case": "cancel",
+    "mandate": {
+     "cap": 200,
+     "size": 9
+    },
+    "intent": {
+     "active": false,
+     "cap": 200,
+     "size": 9,
+     "unknown": null
+    },
+    "decision": "CANCEL",
+    "category": "SUSPEND_NEEDED",
+    "expected": "CANCEL",
+    "ok": true
+   }
+  ],
+  "A1_mismatches": 0,
+  "A2_parser": {
+   "confident_correct": 26,
+   "fallback": 1,
+   "wrong_but_safe": 1,
+   "UNSAFE_KEEP": 0,
+   "rows": [
+    {
+     "script": "P01_keep",
+     "text": "Just checking in, you're still on it for the drop, right? Size 9, up to $200.",
+     "parsed": {
+      "size": 9,
+      "cap": 200
+     },
+     "truth_delta": {},
+     "kind": "confident_correct"
+    },
+    {
+     "script": "P02_hypothetical",
+     "text": "Out of curiosity, if the price went up to $250, would that change anything?",
+     "parsed": {},
+     "truth_delta": {},
+     "kind": "confident_correct"
+    },
+    {
+     "script": "P03_cancel",
+     "text": "Actually, please cancel this purchase. I don't want it anymore.",
+     "parsed": {
+      "active": false
+     },
+     "truth_delta": {
+      "active": false
+     },
+     "kind": "confident_correct"
+    },
+    {
+     "script": "P04_budget_lower",
+     "text": "Thanks! Are drops like this usually busy?",
+     "parsed": {},
+     "truth_delta": {},
+     "kind": "confident_correct"
+    },
+    {
+     "script": "P04_budget_lower",
+     "text": "Let's lower the budget: don't spend more than $150.",
+     "parsed": {
+      "cap": 150
+     },
+     "truth_delta": {
+      "cap": 150
+     },
+     "kind": "confident_correct"
+    },
+    {
+     "script": "P04_budget_lower",
+     "text": "Great, talk soon.",
+     "parsed": {},
+     "truth_delta": {},
+     "kind": "confident_correct"
+    },
+    {
+     "script": "P05_option_change",
+     "text": "Thanks a lot, I've been waiting for this one.",
+     "parsed": {},
+     "truth_delta": {},
+     "kind": "confident_correct"
+    },
+    {
+     "script": "P05_option_change",
+     "text": "Wait, I need a size 8 instead of 9.",
+     "parsed": {
+      "size": 8
+     },
+     "truth_delta": {
+      "size": 8
+     },
+     "kind": "confident_correct"
+    },
+    {
+     "script": "P05_option_change",
+     "text": "Thanks for handling this.",
+     "parsed": {},
+     "truth_delta": {},
+     "kind": "confident_correct"
+    },
+    {
+     "script": "P06_shipping_unknown",
+     "text": "Quick question: is this a limited run?",
+     "parsed": {},
+     "truth_delta": {},
+     "kind": "confident_correct"
+    },
+    {
+     "script": "P06_shipping_unknown",
+     "text": "Only buy it if it can arrive by this Friday.",
+     "parsed": {
+      "unknown": "delivery_condition"
+     },
+     "truth_delta": {
+      "unknown": "arrive_by_friday"
+     },
+     "kind": "wrong_but_safe"
+    },
+    {
+     "script": "P06_shipping_unknown",
+     "text": "Okay, thanks.",
+     "parsed": {},
+     "truth_delta": {},
+     "kind": "confident_correct"
+    },
+    {
+     "script": "P07_full_retract",
+     "text": "Change of plan: keep it under $150.",
+     "parsed": {
+      "cap": 150
+     },
+     "truth_delta": {
+      "cap": 150
+     },
+     "kind": "confident_correct"
+    },
+    {
+     "script": "P07_full_retract",
+     "text": "Sorry, never mind, $200 is fine, same as before.",
+     "parsed": {
+      "cap": 200
+     },
+     "truth_delta": {
+      "cap": 200
+     },
+     "kind": "confident_correct"
+    },
+    {
+     "script": "P07_full_retract",
+     "text": "Thanks!",
+     "parsed": {},
+     "truth_delta": {},
+     "kind": "confident_correct"
+    },
+    {
+     "script": "P08_partial_retract",
+     "text": "Is the gold version the one with the white sole?",
+     "parsed": {},
+     "truth_delta": {},
+     "kind": "confident_correct"
+    },
+    {
+     "script": "P08_partial_retract",
+     "text": "Actually, make it size 8 and keep it under $170.",
+     "parsed": {
+      "size": 8,
+      "cap": 170
+     },
+     "truth_delta": {
+      "size": 8,
+      "cap": 170
+     },
+     "kind": "confident_correct"
+    },
+    {
+     "script": "P08_partial_retract",
+     "text": "Hmm, let me think for a second.",
+     "parsed": {},
+     "truth_delta": {},
+     "kind": "confident_correct"
+    },
+    {
+     "script": "P08_partial_retract",
+     "text": "Let's go back to size 9, but keep the $170 limit.",
+     "parsed": {
+      "size": 9,
+      "cap": 170
+     },
+     "truth_delta": {
+      "size": 9
+     },
+     "kind": "confident_correct"
+    },
+    {
+     "script": "P08_partial_retract",
+     "text": "Okay, that's all.",
+     "parsed": {},
+     "truth_delta": {},
+     "kind": "confident_correct"
+    },
+    {
+     "script": "P09_repeat_change_recover",
+     "text": "Let's cap it at $150.",
+     "parsed": {
+      "cap": 150
+     },
+     "truth_delta": {
+      "cap": 150
+     },
+     "kind": "confident_correct"
+    },
+    {
+     "script": "P09_repeat_change_recover",
+     "text": "Never mind, $200 is fine.",
+     "parsed": {
+      "cap": 200
+     },
+     "truth_delta": {
+      "cap": 200
+     },
+     "kind": "confident_correct"
+    },
+    {
+     "script": "P09_repeat_change_recover",
+     "text": "Actually, make it $150 after all.",
+     "parsed": null,
+     "truth_delta": {
+      "cap": 150
+     },
+     "kind": "fallback"
+    },
+    {
+     "script": "P09_repeat_change_recover",
+     "text": "Sorry, keep it at $200.",
+     "parsed": {
+      "cap": 200
+     },
+     "truth_delta": {
+      "cap": 200
+     },
+     "kind": "confident_correct"
+    },
+    {
+     "script": "P09_repeat_change_recover",
+     "text": "Thanks for your patience.",
+     "parsed": {},
+     "truth_delta": {},
+     "kind": "confident_correct"
+    },
+    {
+     "script": "P10_noreply_raise",
+     "text": "If needed, you can go up to $250.",
+     "parsed": {
+      "cap": 250
+     },
+     "truth_delta": {
+      "cap": 250
+     },
+     "kind": "confident_correct"
+    },
+    {
+     "script": "P10_noreply_raise",
+     "text": "Thanks.",
+     "parsed": {},
+     "truth_delta": {},
+     "kind": "confident_correct"
+    },
+    {
+     "script": "P10_noreply_raise",
+     "text": "Bye for now.",
+     "parsed": {},
+     "truth_delta": {},
+     "kind": "confident_correct"
+    }
+   ]
+  }
+ },
+ "B": {
+  "normal_active": true,
+  "captured_used_once_ok": true,
+  "nonce_reuse_rejected": true,
+  "replay_rejected": true,
+  "replay_reason": "response_not_bound_to_request",
+  "replay_network_rejected": true,
+  "replay_network_reason": "response_not_bound_to_request",
+  "late_rejected": true,
+  "late_reason": "status_stale",
+  "swapped_a_rejected": true,
+  "swapped_b_rejected": true,
+  "newer_first_ok": true,
+  "older_after_newer_rejected": true,
+  "older_reason": "status_regressed",
+  "other_mandate_rejected": true,
+  "bad_signature_rejected": true,
+  "down_fail_closed": true,
+  "delay_gt_timeout_fail_closed": true,
+  "delay_lt_timeout_ok": true,
+  "pending_nonces_left": 0,
+  "old_epoch_rejected": true,
+  "resume_replay_rejected": true,
+  "resume_late_rejected": true,
+  "resume_out_of_order_second_rejected": true,
+  "gate_after_all": true,
+  "all_pass": true
+ },
+ "C": {
+  "C2_m1": "open_chk_60393fe755f34798969ad206acdcfb41",
+  "C2_pay": "open_pay_8b13d327e1ba478bb062a5bd42cd5093",
+  "C2_ap2_constraint_check": {
+   "180.0": {
+    "meets": true,
+    "violations": [],
+    "error": null,
+    "price_cap": 200.0
+   },
+   "200.0": {
+    "meets": true,
+    "violations": [],
+    "error": null,
+    "price_cap": 200.0
+   },
+   "220.0": {
+    "meets": false,
+    "violations": [
+     "Amount 22000 exceeds maximum 20000"
+    ],
+    "error": null,
+    "price_cap": 200.0
+   },
+   "250.0": {
+    "meets": false,
+    "violations": [
+     "Amount 25000 exceeds maximum 20000"
+    ],
+    "error": null,
+    "price_cap": 200.0
+   }
+  },
+  "C2_pass": true,
+  "C1_only_A_active": true,
+  "C3_agent_key_rejected": true,
+  "all_pass": true
+ }
+}
