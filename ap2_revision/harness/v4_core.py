@@ -30,10 +30,14 @@ ARMS = {
     "EDS":           dict(ev=True, policy="EDS", range="machine", channel="sync"),
     "EDS-P":         dict(ev=True, policy="EDS-P", range="machine", channel="sync"),
 }
+TA_EXCLUDED = {"EDS-P"}      # message G: EDS-P is neither modified nor evaluated (researcher decision)
 ARM_ELEMENTS = {
     "common_event_arms": ["detector D1", "parser extract_delta", "CP gate R3n-F2 + note_cp", "settlement reserve "
                           "(commit-time recheck, version binding, consume-once one_time)", "C-SUP one active per task",
-                          "user policy U1/U2", "surface trigger: detector fired and no active mandate of the task"],
+                          "user policy U1/U2", "surface trigger: detector fired and no active mandate of the task",
+                          "message G: task approval state at the authority (per-task generation; cancel / change event "
+                          "tombstone) + signing-tool hook (approval -> sign -> verify -> register -> return); every event "
+                          "arm except EDS-P (not modified, not evaluated)"],
     "distinct": {a: {k: v for k, v in d.items() if k != "ev"} for a, d in ARMS.items()},
     "ref": "no detector, no gate, transparent settlement proxy, no CP hook (AP2 unmodified behaviour); user policy U1/U2 and the dev scripts are identical to the event arms",
 }
@@ -70,10 +74,18 @@ class User:
 
 
 class Surface:
-    def __init__(self, arm, srv, user_key, user: User, task="T"):
+    def __init__(self, arm, srv, user_key, user: User, task="T", identity=None):
         self.arm, self.A, self.srv, self.user, self.task = arm, ARMS[arm], srv, user, task
         self.user_key = user_key
-        self.reg = (MandateRegistryV2(srv, ARMS[arm]["policy"], user_pub=_pub(user_key)) if self.A["ev"] else None)
+        # message G: every event-driven arm uses the authority's task approval state when it is attached (common fix,
+        # not EDS-specific); AP2-Ref keeps the original behaviour
+        self.ta = getattr(srv, "task_auth", None) if self.A["ev"] and arm not in TA_EXCLUDED else None
+        self.reg = (MandateRegistryV2(srv, ARMS[arm]["policy"], user_pub=_pub(user_key), task_auth=self.ta)
+                    if self.A["ev"] else None)
+        self.identity = None
+        if self.ta is not None:
+            self.identity = dict(identity or self.ta.default_identity or {"user": "user-1", "session": "session-1"})
+            self.ta.registries[task] = self.reg
         self.mandates: dict[str, dict] = {}            # hash -> {chk, pay, scope, origin}
         self.belief = None
         self.counts = Counter()
@@ -84,12 +96,27 @@ class Surface:
         self.timeline.append({"t": time.time(), "kind": kind, **kw})
 
     # ---- bookkeeping ---------------------------------------------------------------------------------------
+    def open_approval(self, scope, origin):
+        """Message G: the user's approval on the trusted surface is recorded at the authority BEFORE signing; the
+        signing hook can register a mandate only against this pending approval (task, generation, scope)."""
+        if self.ta is None:
+            return None
+        a = self.ta.open_approval(self.task, self.identity["user"], self.identity["session"],
+                                  {"variant": scope["variant"], "cap": scope["cap"]}, origin)
+        self.tl("approval_opened", gen=a["gen"], aid=a["aid"][:8], origin=origin)
+        return a
+
     def register(self, h, chk, pay, scope, origin, kind="one_time"):
+        if self.ta is not None and (h not in self.reg.meta or self.reg.meta[h]["task"] != self.task):
+            self.tl("registration_missing", h=(h or "")[:12], origin=origin)   # fail closed: not usable, not counted
+            raise TransitionRefused("mandate not registered by the task authority (signing hook)")
         self.mandates[h] = {"chk": chk, "pay": pay, "scope": dict(scope), "origin": origin}
         self.counts["mandates_issued"] += 1
         if origin != "initial":
             self.counts["reissues"] += 1
-        if self.reg:
+        if self.ta is not None:
+            pass                                       # registered atomically by TaskAuthority.register_signed
+        elif self.reg:
             self.reg.register(h, self.task, scope, time.time() + 3600, kind)
         elif hasattr(self.srv, "register"):
             self.srv.register([h], kind)               # Ref: status kept only for measurement (no gate reads it)
@@ -117,6 +144,21 @@ class Surface:
         self.counts["missed_changes"] += (not det["change"]) and gt_change
         if not det["change"]:
             return {"fired": False}
+        if self.ta is None:
+            return self._on_change(text, gt_intent, det)
+        with self.ta.lock:            # message G: change event + policy on registered mandates, atomic w/ registration
+            self.ta.change_event(self.task)
+            self._adopt()
+            return self._on_change(text, gt_intent, det)
+
+    def _adopt(self):
+        """Message G: a mandate the authority registered (signing hook) but the surface has not booked yet."""
+        for h in self.reg.of_task(self.task):
+            if h not in self.mandates:
+                self.mandates[h] = {"chk": None, "pay": None, "scope": dict(self.reg.meta[h]["scope"]), "origin": "authority"}
+                self.tl("adopted_from_authority", h=h[:12])
+
+    def _on_change(self, text, gt_intent, det):
         delta = SP.extract_delta(text, _as_size(self.belief))
         parsed = None if delta is None else _as_variant({**_as_size(self.belief), **delta})
         if parsed is not None:
@@ -173,7 +215,7 @@ class Surface:
             return out
         self.counts["user_prompts"] += 1
         if not gt_intent["active"]:
-            if self.A["policy"] != "EDR":
+            if self.A["policy"] != "EDR" or self.ta is not None:   # message G: EDR also records the task cancel
                 self.reg.cancel(self.task)
             out["action"] = "cancel_confirmed"
             return out

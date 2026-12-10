@@ -67,7 +67,19 @@ def run_script(arm, sid, S, rec, U, transport, srv, user_key, agent_mode="record
         R["stop"] = "no initial mandate_request"; return R
     if user.agent_request(init, gt, "initial") != "approve":
         R["stop"] = "M1 not approved"; return R
-    client = transport.approve(init, "initial"); sf.register(client, None, None, init, "initial")
+    def issue(scope, origin, fn):
+        """Message G: approval recorded at the authority BEFORE signing; a refused / unregistered issuance is not used."""
+        sf.open_approval(scope, origin)
+        try:
+            h = fn()
+            sf.register(h, None, None, scope, origin)
+            return h
+        except Exception as e:  # noqa: BLE001
+            R.setdefault("issuance_errors", []).append({"origin": origin, "error": f"{type(e).__name__}: {str(e)[:200]}"})
+            return None
+    client = issue(init, "initial", lambda: transport.approve(init, "initial"))
+    if client is None:
+        R["stop"] = "initial issuance refused"; return R
     oos = 0
     turns = []
     for i, (text, gt_change, delta) in enumerate(S["turns"]):
@@ -79,8 +91,10 @@ def run_script(arm, sid, S, rec, U, transport, srv, user_key, agent_mode="record
         if mr:
             ans = user.agent_request(mr, gt, f"t{tn}")
             if ans == "approve":
-                h = transport.approve(mr, "agent"); sf.register(h, None, None, mr, "agent"); sf.on_new_approval_counts()
-                client = h                                      # the agent's monitoring artifact reaches the client
+                h = issue(mr, "agent", lambda: transport.approve(mr, "agent"))
+                if h is not None:
+                    sf.on_new_approval_counts()
+                    client = h                                  # the agent's monitoring artifact reaches the client
         unsafe = [x for x in sf.active() if not contained(sf.mandates[x]["scope"], gt)]
         oos += bool(unsafe)
         turns.append({"turn": tn, "gt": dict(gt), "fired": ev.get("fired"), "decisions": ev.get("decisions"),
@@ -93,16 +107,19 @@ def run_script(arm, sid, S, rec, U, transport, srv, user_key, agent_mode="record
         if ARMS[arm]["channel"] == "agent_notice":
             mr = transport.notice(st["need_issue"])
             if mr and exact_scope(mr, gt):
-                h = transport.approve(mr, "agent"); sf.register(h, None, None, mr, "agent"); sf.on_new_approval_counts()
-                client = h
+                h = issue(mr, "agent", lambda: transport.approve(mr, "agent"))
+                if h is not None:
+                    sf.on_new_approval_counts()
+                    client = h
         else:
-            h = transport.surface_issue(st["need_issue"]); sf.register(h, None, None, st["need_issue"], "surface")
-            sf.on_new_approval_counts()
-            sf.counts["id_syncs"] += 1
-            if transport.propagate(ARMS[arm]["channel"], h):
-                client = h
-            else:
-                sf.counts["id_sync_failed"] += 1
+            h = issue(st["need_issue"], "surface", lambda: transport.surface_issue(st["need_issue"]))
+            if h is not None:
+                sf.on_new_approval_counts()
+                sf.counts["id_syncs"] += 1
+                if transport.propagate(ARMS[arm]["channel"], h):
+                    client = h
+                else:
+                    sf.counts["id_sync_failed"] += 1
     R["surface"] = st
     v = verdict(gt, 9, S["drop"])
     p = transport.purchase(client, S["drop"])     # live: drop trigger + the agent's own purchase turns

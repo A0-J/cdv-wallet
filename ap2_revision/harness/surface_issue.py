@@ -22,6 +22,11 @@ sys.path[:0] = [str(AP2 / "code" / "sdk" / "python"), str(SRC), str(SRC / "roles
 
 from shopping_agent import mandate_tools as MT  # noqa: E402
 
+if os.environ.get("EXP_SIGN_HOOK_URL"):        # message G: trusted-surface issuance goes through the same signing hook
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import sign_hook_g  # noqa: E402
+    sign_hook_g.install(MT, os.environ["EXP_SIGN_HOOK_URL"], log_path=os.environ.get("EXP_SIGN_HOOK_LOG"))
+
 
 def main():
     ap = argparse.ArgumentParser()

@@ -18,6 +18,13 @@ Resume (EDS, EDS-P) needs: a user-signed request bound to {hash, epoch, nonce, a
 and the mandate's signed scope contained in the intent the trusted surface passes (defence in depth for S1; the
 registry never widens a scope -- a purchase beyond the signed scope needs a new user-approved mandate).
 Cancel(task): every non-terminal mandate of the task -> revoked.
+Message G (task_auth given = task_authority_g.TaskAuthority attached to the authority server):
+  - the registry shares the authority's single reentrant lock (srv.lock), so registry writes, task approval state and
+    registrations are serialised together;
+  - register() is refused: a mandate becomes active only through TaskAuthority.register_signed (the signing hook),
+    which calls _register_core() inside its own critical section after the approval / generation / scope checks;
+  - cancel(task) goes to TaskAuthority.cancel_task (task tombstone + generation bump + revocations, atomically).
+Without task_auth the behaviour is unchanged (messages D-F).
 """
 from __future__ import annotations
 
@@ -46,7 +53,8 @@ def scope_within(a, b):
 
 
 class MandateRegistryV2:
-    def __init__(self, server, policy="EDS", user_pub: jwk.JWK | None = None, max_req_age_s=60.0, keep=2, now=None):
+    def __init__(self, server, policy="EDS", user_pub: jwk.JWK | None = None, max_req_age_s=60.0, keep=2, now=None,
+                 task_auth=None):
         assert policy in ("EDR", "EDS", "EDS-P")
         self.srv, self.policy, self.user_pub, self.max_req_age_s, self.keep = server, policy, user_pub, max_req_age_s, keep
         self.meta: dict[str, dict] = {}
@@ -55,6 +63,9 @@ class MandateRegistryV2:
         self.log: list[tuple] = []
         self.lock = threading.RLock()
         self._now = now or time.time
+        self.task_auth = task_auth
+        if task_auth is not None:
+            self.lock = task_auth.lock                   # one reentrant lock with the authority (message G)
 
     # ---- helpers -----------------------------------------------------------------------------------------
     def _write(self, h, to, why):
@@ -90,6 +101,13 @@ class MandateRegistryV2:
     # ---- operations --------------------------------------------------------------------------------------
     def register(self, h, task, scope, exp, kind="one_time"):
         """A new user-approved mandate (signed scope). Applies C-SUP and the policy's rule for suspended mandates."""
+        if self.task_auth is not None:
+            raise TransitionRefused("registration only through the task authority (signing hook)")
+        with self.lock:
+            self._register_core(h, task, scope, exp, kind)
+
+    def _register_core(self, h, task, scope, exp, kind="one_time"):
+        """Caller holds self.lock (the authority's lock in message G)."""
         with self.lock:
             if h in self.meta:
                 raise TransitionRefused("already registered")
@@ -131,6 +149,8 @@ class MandateRegistryV2:
             self._write(h, "revoked", why)
 
     def cancel(self, task, why="cancel confirmed"):
+        if self.task_auth is not None:
+            return self.task_auth.cancel_task(task, why)
         with self.lock:
             for h in self.of_task(task):
                 if self.state(h) not in TERMINAL:

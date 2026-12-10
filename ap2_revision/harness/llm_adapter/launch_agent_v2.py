@@ -6,6 +6,8 @@ Same as launch_agent.py (model route, BudgetedLiteLlm ledger and cap), plus:
   2. Optional consent-prompt rule for AP2-EDR-Agent-Adapted: if EXP_CONSENT_RULE_FILE is set, its text is appended to
      the consent agent's instruction after the sample module is imported (the prompt file on disk is not changed).
      The instruction length before/after is written to EXP_ADAPTER_LOG.
+  3. Message G: if EXP_SIGN_HOOK_URL is set, the signing hook (harness/sign_hook_g.py) wraps the sample's
+     mandate_tools.assemble_and_sign_mandates before the server starts (identity from EXP_WALLET_*; AP2 unchanged).
 """
 from __future__ import annotations
 
@@ -41,6 +43,12 @@ if __name__ == "__main__":
         before = len(SA.consent_agent.instruction)
         SA.consent_agent.instruction = SA.consent_agent.instruction + "\n\n" + Path(rule_file).read_text(encoding="utf-8")
         info.update(consent_rule=rule_file, instruction_len_before=before, instruction_len_after=len(SA.consent_agent.instruction))
+    if os.environ.get("EXP_SIGN_HOOK_URL"):
+        sys.path.insert(0, str(Path(__file__).resolve().parent.parent))      # harness dir
+        import shopping_agent.mandate_tools as MT  # noqa: PLC0415  (same module object the agent module imports)
+        import sign_hook_g  # noqa: PLC0415
+        sign_hook_g.install(MT, os.environ["EXP_SIGN_HOOK_URL"], log_path=os.environ.get("EXP_SIGN_HOOK_LOG"))
+        info.update(sign_hook=True, sign_hook_identity=sign_hook_g.env_identity(), sign_hook_pid=os.getpid())
     if os.environ.get("EXP_ADAPTER_LOG"):
         Path(os.environ["EXP_ADAPTER_LOG"]).write_text(json.dumps(info), encoding="utf-8")
     sys.argv = ["run_server.py"]

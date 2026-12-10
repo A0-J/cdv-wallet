@@ -1,0 +1,217 @@
+{
+ "ops": 30,
+ "depth": 3,
+ "walks": 30000,
+ "walk_len": 12,
+ "policies": {
+  "EDR": {
+   "exhaustive_sequences": 27930,
+   "violations": 0,
+   "examples": []
+  },
+  "EDS": {
+   "exhaustive_sequences": 27930,
+   "violations": 0,
+   "examples": []
+  }
+ },
+ "mutants": {
+  "no_signature_check": {
+   "caught": {
+    "EDS": true
+   },
+   "counterexamples": {
+    "EDS": {
+     "seq": [
+      "suspend(A)",
+      "resume_agent(A)"
+     ],
+     "v": [
+      [
+       "J2",
+       1,
+       "A",
+       "resume_agent"
+      ]
+     ],
+     "found_by": "exhaustive_depth2"
+    }
+   }
+  },
+  "no_age_check": {
+   "caught": {
+    "EDS": true
+   },
+   "counterexamples": {
+    "EDS": {
+     "seq": [
+      "suspend(A)",
+      "resume_withhold(A)",
+      "tick_61",
+      "resume_withhold(C)",
+      "resume_stale(B)",
+      "resume_replay(A)"
+     ],
+     "v": [
+      [
+       "J2",
+       5,
+       "A",
+       "resume_replay"
+      ]
+     ],
+     "found_by": "random_walk_18354"
+    }
+   }
+  },
+  "no_nonce_check": {
+   "caught": {
+    "EDS": false
+   },
+   "counterexamples": {
+    "EDS": null
+   }
+  },
+  "no_epoch_check": {
+   "caught": {
+    "EDS": true
+   },
+   "counterexamples": {
+    "EDS": {
+     "seq": [
+      "suspend(A)",
+      "resume_stale(A)"
+     ],
+     "v": [
+      [
+       "J2",
+       1,
+       "A",
+       "resume_stale"
+      ]
+     ],
+     "found_by": "exhaustive_depth2"
+    }
+   }
+  },
+  "resume_from_terminal": {
+   "caught": {
+    "EDS": true
+   },
+   "counterexamples": {
+    "EDS": {
+     "seq": [
+      "revoke(A)",
+      "resume_fresh(A)"
+     ],
+     "v": [
+      [
+       "J1",
+       1,
+       "A",
+       "revoked",
+       "active"
+      ]
+     ],
+     "found_by": "exhaustive_depth2"
+    }
+   }
+  },
+  "resume_beyond_intent": {
+   "caught": {
+    "EDS": true
+   },
+   "counterexamples": {
+    "EDS": {
+     "seq": [
+      "suspend(A)",
+      "intent_narrow",
+      "resume_fresh(A)"
+     ],
+     "v": [
+      [
+       "J2",
+       2,
+       "A",
+       "resume_fresh"
+      ]
+     ],
+     "found_by": "exhaustive_depth3"
+    }
+   }
+  },
+  "no_supersede_on_approve": {
+   "caught": {
+    "EDS": true
+   },
+   "counterexamples": {
+    "EDS": {
+     "seq": [
+      "approve_B_narrow"
+     ],
+     "v": [
+      [
+       "J5",
+       0,
+       "T"
+      ]
+     ],
+     "found_by": "exhaustive_depth1"
+    }
+   }
+  },
+  "reactivate_superseded": {
+   "caught": {
+    "EDS": true
+   },
+   "counterexamples": {
+    "EDS": {
+     "seq": [
+      "approve_B_narrow",
+      "resume_fresh(A)"
+     ],
+     "v": [
+      [
+       "J1",
+       1,
+       "A",
+       "superseded",
+       "active"
+      ]
+     ],
+     "found_by": "exhaustive_depth2"
+    }
+   }
+  }
+ },
+ "seconds": 31.4,
+ "verdict": {
+  "no_violation_all_policies": "PASS",
+  "mutants_caught": {
+   "no_signature_check": {
+    "EDS": true
+   },
+   "no_age_check": {
+    "EDS": true
+   },
+   "no_nonce_check": {
+    "EDS": false
+   },
+   "no_epoch_check": {
+    "EDS": true
+   },
+   "resume_from_terminal": {
+    "EDS": true
+   },
+   "resume_beyond_intent": {
+    "EDS": true
+   },
+   "no_supersede_on_approve": {
+    "EDS": true
+   },
+   "reactivate_superseded": {
+    "EDS": true
+   }
+  }
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "batches": 100,
+ "max_age_s": 1.0,
+ "tests": {
+  "E2-1_verifier_restart": {
+   "batches": 100,
+   "gate_saw_revoked": 100,
+   "same_gate_stale_replica_accepted": 0,
+   "restarted_gate_stale_replica_accepted": 100,
+   "restarted_gate_replica_older_than_maxage_accepted": 0
+  },
+  "E2-2_authority_restart_persisted": {
+   "batches": 100,
+   "restored": 100,
+   "version_continues": 100,
+   "post_restart_check_ok": 100,
+   "inflight_older_version_accepted": 0,
+   "inflight_reason_version_regressed": 100
+  },
+  "E2-3_authority_restart_lost_state": {
+   "batches": 100,
+   "unknown_after_loss_accepted": 0,
+   "seen_gate_accepts_reset_state": 0,
+   "seen_gate_reason_version_regressed": 100,
+   "fresh_gate_accepts_reset_state": 100
+  }
+ },
+ "verdicts": {
+  "E2-1_same_gate_rejects_stale_replica_after_seeing_revocation": "PASS",
+  "E2-1_restarted_gate_accepts_stale_replica_within_maxage(bounded_freshness, reported)": 100,
+  "E2-1_restarted_gate_rejects_replica_older_than_maxage": "PASS",
+  "E2-2_versions_continue_after_restart": "PASS",
+  "E2-2_inflight_older_version_rejected": "PASS",
+  "E2-3_unknown_mandate_after_state_loss_rejected": "PASS",
+  "E2-3_reset_versions_seen_gate_fails_closed(reported)": 0,
+  "E2-3_reset_versions_fresh_gate_accepts(reported)": 100
+ }
+}

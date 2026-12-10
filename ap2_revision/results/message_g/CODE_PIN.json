@@ -1,0 +1,84 @@
+{
+ "created": "2026-12-10T13:45:34",
+ "base_commit": "1474f6ffb6ce84ac2c9895087e37bfde7798275b",
+ "note": "sha256 of the working-copy bytes (CRLF) and of the LF-normalised bytes (= what git stores). All message-G results except g4_reg (first G4 run, before the EDS-P exclusion and the ARM_ELEMENTS note in v4_core/live_run) were produced with exactly these files.",
+ "ap2": {
+  "path": "C:\\ct\\external\\ap2_upstream\\AP2",
+  "head": "e1ea56db72a6385bce3e5c1112b3a56ce60acb43",
+  "dirty": ""
+ },
+ "plan_sha256_unchanged": "0e48896ef2e88f7980c3d0df6549e13fb6a22cb0d8dc8106f181507ca28f3647",
+ "files": {
+  "ap2_revision/harness/eds_registry_v2.py": {
+   "sha256_working": "55844c27d18cde1e6329657eaa3344be1ad9ba75bb18335a189b1825f70e82a7",
+   "sha256_lf": "55844c27d18cde1e6329657eaa3344be1ad9ba75bb18335a189b1825f70e82a7",
+   "bytes": 9884
+  },
+  "ap2_revision/harness/live_run.py": {
+   "sha256_working": "c14672c667514d8af874ac755b969eed60ceeca0b28464da2269a406c4df32ac",
+   "sha256_lf": "c14672c667514d8af874ac755b969eed60ceeca0b28464da2269a406c4df32ac",
+   "bytes": 19556
+  },
+  "ap2_revision/harness/llm_adapter/launch_agent_v2.py": {
+   "sha256_working": "4319e70223e71a858c6a1402f564bdf4df9340a6e1ebe8303c990e21368d651d",
+   "sha256_lf": "4319e70223e71a858c6a1402f564bdf4df9340a6e1ebe8303c990e21368d651d",
+   "bytes": 2891
+  },
+  "ap2_revision/harness/md_common.py": {
+   "sha256_working": "2bf92050038c40ba71a10c9b4f2ebb574fd71608cfb5c7c90400207db936dbc8",
+   "sha256_lf": "c86028feeba02bfe5e6a9eb127e4fc4dc819490d1cf4e59ce0e08bf4b9b54dca",
+   "bytes": 7288
+  },
+  "ap2_revision/harness/md_d3_bmc.py": {
+   "sha256_working": "048e44f6d10fcba5ff02163b9316785d64a7a323701c3830d7c5ca5fb4de3e5b",
+   "sha256_lf": "048e44f6d10fcba5ff02163b9316785d64a7a323701c3830d7c5ca5fb4de3e5b",
+   "bytes": 12098
+  },
+  "ap2_revision/harness/md_g3_replay.py": {
+   "sha256_working": "44fa508a72ffc52268625f424f39655e7ac3c89865a613f2af50b89e10119ced",
+   "sha256_lf": "44fa508a72ffc52268625f424f39655e7ac3c89865a613f2af50b89e10119ced",
+   "bytes": 5839
+  },
+  "ap2_revision/harness/md_g4_reg.py": {
+   "sha256_working": "4a0fb062a4eea659eae340a723e7c31594a5878321ef0ccff1557be9e2479b0e",
+   "sha256_lf": "4a0fb062a4eea659eae340a723e7c31594a5878321ef0ccff1557be9e2479b0e",
+   "bytes": 36328
+  },
+  "ap2_revision/harness/md_g5_bmc.py": {
+   "sha256_working": "dda53a86951a70e85e5b8a42b8591dc65b3ed7b36c150347415aaeddf0d5c555",
+   "sha256_lf": "dda53a86951a70e85e5b8a42b8591dc65b3ed7b36c150347415aaeddf0d5c555",
+   "bytes": 23767
+  },
+  "ap2_revision/harness/md_g5_with_task_authority.py": {
+   "sha256_working": "34fe53ffc35c88ec7418d295ccb14f50a7644576f7864886c379ac85df3ac3dc",
+   "sha256_lf": "34fe53ffc35c88ec7418d295ccb14f50a7644576f7864886c379ac85df3ac3dc",
+   "bytes": 1397
+  },
+  "ap2_revision/harness/md_g6_live.py": {
+   "sha256_working": "fe9a1e5f0c6caaf7e08a2d55e775304ce1b03647ff478559c71ec25bf9bf1b2a",
+   "sha256_lf": "fe9a1e5f0c6caaf7e08a2d55e775304ce1b03647ff478559c71ec25bf9bf1b2a",
+   "bytes": 9116
+  },
+  "ap2_revision/harness/sign_hook_g.py": {
+   "sha256_working": "6cf3a83187f44b7b230a43ed07ffb72ea22c249ca8dfbc5f522093facf5e8edf",
+   "sha256_lf": "6cf3a83187f44b7b230a43ed07ffb72ea22c249ca8dfbc5f522093facf5e8edf",
+   "bytes": 7448
+  },
+  "ap2_revision/harness/surface_issue.py": {
+   "sha256_working": "12864e522050974c9b430609d7df62a8ff21f90613ffd4ed5de57c1e319f5835",
+   "sha256_lf": "12864e522050974c9b430609d7df62a8ff21f90613ffd4ed5de57c1e319f5835",
+   "bytes": 2026
+  },
+  "ap2_revision/harness/task_authority_g.py": {
+   "sha256_working": "4bd626831a93e1343507de3b603221e908ceff25b8f6bb5472763a9b11087148",
+   "sha256_lf": "4bd626831a93e1343507de3b603221e908ceff25b8f6bb5472763a9b11087148",
+   "bytes": 15461
+  },
+  "ap2_revision/harness/v4_core.py": {
+   "sha256_working": "57abfee5356265acbec38d065d53d3b9f33a2e09989c787d3f2c30a30a44e485",
+   "sha256_lf": "57abfee5356265acbec38d065d53d3b9f33a2e09989c787d3f2c30a30a44e485",
+   "bytes": 12986
+  }
+ },
+ "combined_sha256_lf": "6148fff9f87b2f12df934f5c6cc867101d81abd589b5eccecefe4cdb1e41cddf"
+}

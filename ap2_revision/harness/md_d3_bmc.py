@@ -188,12 +188,14 @@ def main():
     ap.add_argument("--walk-len", type=int, default=12)
     ap.add_argument("--seed", type=int, default=20261209)
     ap.add_argument("--out", default=str(HERE.parent / "results" / "message_d" / "d3_bmc"))
+    ap.add_argument("--policies", default="EDR,EDS,EDS-P")   # message G: rerun without EDS-P (not evaluated)
     a = ap.parse_args()
     out = Path(a.out); out.mkdir(parents=True, exist_ok=False)
     global MUTANT
     t0 = time.time()
     res = {"ops": len(OPS), "depth": a.depth, "walks": a.walks, "walk_len": a.walk_len, "policies": {}, "mutants": {}}
-    for pol in ("EDR", "EDS", "EDS-P"):
+    pols = a.policies.split(",")
+    for pol in pols:
         n, viols = 0, []
         for k in range(1, a.depth + 1):
             for seq in itertools.product(OPS, repeat=k):
@@ -211,7 +213,7 @@ def main():
               "resume_beyond_intent", "no_supersede_on_approve", "reactivate_superseded"):
         MUTANT = m
         found = {}
-        for pol in ("EDS", "EDS-P"):
+        for pol in [p for p in ("EDS", "EDS-P") if p in pols]:
             first, how = None, None
             for k in range(1, min(a.depth, 3) + 1):            # exhaustive, shortest first
                 for seq in itertools.product(OPS, repeat=k):

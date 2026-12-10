@@ -1,0 +1,166 @@
+{
+ "batches": 100,
+ "trials": 200,
+ "w_s": 0.44,
+ "proc_s": 0.02,
+ "tests": {
+  "A_v2_consume_once_n2": {
+   "batches": 100,
+   "commits_per_batch": {
+    "1": 100
+   },
+   "batches_over_1": 0,
+   "batches_0": 0
+  },
+  "A_v2_consume_once_n10": {
+   "batches": 100,
+   "commits_per_batch": {
+    "1": 100
+   },
+   "batches_over_1": 0,
+   "batches_0": 0
+  },
+  "A_v2_consume_once_n20": {
+   "batches": 100,
+   "commits_per_batch": {
+    "1": 100
+   },
+   "batches_over_1": 0,
+   "batches_0": 0
+  },
+  "A_v2_consume_once_n50": {
+   "batches": 100,
+   "commits_per_batch": {
+    "1": 100
+   },
+   "batches_over_1": 0,
+   "batches_0": 0
+  },
+  "A_baseline_status_recheck_only_n2": {
+   "batches": 100,
+   "commits_per_batch": {
+    "2": 100
+   },
+   "batches_over_1": 100,
+   "batches_0": 0
+  },
+  "A_baseline_status_recheck_only_n10": {
+   "batches": 100,
+   "commits_per_batch": {
+    "10": 100
+   },
+   "batches_over_1": 100,
+   "batches_0": 0
+  },
+  "A_baseline_status_recheck_only_n20": {
+   "batches": 100,
+   "commits_per_batch": {
+    "20": 100
+   },
+   "batches_over_1": 100,
+   "batches_0": 0
+  },
+  "A_baseline_status_recheck_only_n50": {
+   "batches": 100,
+   "commits_per_batch": {
+    "50": 100
+   },
+   "batches_over_1": 100,
+   "batches_0": 0
+  },
+  "B_recurring_n20": {
+   "batches": 100,
+   "commits_per_batch": {
+    "20": 100
+   }
+  },
+  "C_retry": {
+   "batches": 100,
+   "c1_commits_eq_1": 100,
+   "c1_second_same_response": 100,
+   "c2_commits_eq_1": 100,
+   "c3_first_failed": 100,
+   "c3_retry_committed_once": 100,
+   "c4_new_tx_after_commit_rejected": 100
+  },
+  "D_cp_check_only": {
+   "trials": 200,
+   "commit_after_revoke": 178,
+   "reserve_ok_after_revoke": 0,
+   "reserve_ok_after_revoke_proxy_clock(measurement_only)": 0,
+   "revoke_between_reserve_and_commit": 0,
+   "committed_total": 197,
+   "cp_rejected": 3,
+   "revoked_trials": 200
+  },
+  "D_v2_reserve_before_commit": {
+   "trials": 200,
+   "commit_after_revoke": 7,
+   "reserve_ok_after_revoke": 0,
+   "reserve_ok_after_revoke_proxy_clock(measurement_only)": 1,
+   "revoke_between_reserve_and_commit": 7,
+   "committed_total": 22,
+   "cp_rejected": 3,
+   "revoked_trials": 200
+  },
+  "E_version_binding": {
+   "batches": 100,
+   "rejected_version_changed": 100,
+   "committed": 0
+  }
+ },
+ "port_drain": [
+  {
+   "waited_s": 0.0,
+   "time_wait_after": 22
+  },
+  {
+   "waited_s": 0.0,
+   "time_wait_after": 629
+  },
+  {
+   "waited_s": 0.0,
+   "time_wait_after": 2850
+  },
+  {
+   "waited_s": 121.6,
+   "time_wait_after": 18
+  },
+  {
+   "waited_s": 122.2,
+   "time_wait_after": 34
+  },
+  {
+   "waited_s": 0.0,
+   "time_wait_after": 646
+  },
+  {
+   "waited_s": 116.0,
+   "time_wait_after": 2884
+  },
+  {
+   "waited_s": 304.1,
+   "time_wait_after": 6640
+  },
+  {
+   "waited_s": 301.6,
+   "time_wait_after": 4716
+  },
+  {
+   "waited_s": 122.0,
+   "time_wait_after": 41
+  }
+ ],
+ "infra_errors": 0,
+ "verdicts": {
+  "run_valid_no_infra_errors": "PASS",
+  "one_time_concurrent_exactly_one_commit(no_lost_legit_payment)": "PASS",
+  "one_time_concurrent_commits_le_1": "PASS",
+  "baseline_concurrent_commits_gt_1_batches(n=20)": 100,
+  "recurring_not_limited": "PASS",
+  "retry_no_duplicate_commit": "PASS",
+  "recheck_after_revoke_accepted_0": "PASS",
+  "residual_revoke_between_reserve_and_commit": 7,
+  "version_binding": "PASS"
+ }
+}

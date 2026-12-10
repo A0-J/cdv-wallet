@@ -1,0 +1,268 @@
+{
+ "created": "2026-12-10T12:28:16",
+ "n": 10,
+ "conds": [
+  "REG-01",
+  "REG-02",
+  "REG-03",
+  "REG-04",
+  "REG-05a",
+  "REG-05b",
+  "REG-06",
+  "REG-06s",
+  "REG-07",
+  "REG-08rf",
+  "REG-08cf",
+  "REG-08race",
+  "REG-09a",
+  "REG-09b",
+  "REG-10cap",
+  "REG-10var",
+  "REG-10qty",
+  "REG-11used",
+  "REG-11oldgen",
+  "REG-11user",
+  "REG-11session",
+  "REG-11task",
+  "REG-12pre",
+  "REG-12reg"
+ ],
+ "ap2_commit": "e1ea56db72a6385bce3e5c1112b3a56ce60acb43",
+ "arms": {
+  "EDS": {
+   "trials": 240,
+   "wall_s": 77.2,
+   "worker_rc": 0,
+   "worker_error": null,
+   "hook_installed": true,
+   "checks": {
+    "port_conflict_at_start": [],
+    "tempdb_empty_at_start": true,
+    "authority_state_fresh": true,
+    "task_authority": true,
+    "agent_env_cp_hook": true,
+    "ready": true,
+    "ready_s": 2.6,
+    "ports_free_after": true,
+    "residual_processes": []
+   },
+   "aggregate": {
+    "harness_errors": 0,
+    "REG-01_completed": 10,
+    "REG-02_refused_before_registration": 20,
+    "REG-03_retry_completed": 10,
+    "REG-04_failed_registration_payment": 0,
+    "REG-04_returned_after_failure": 0,
+    "REG-04_files_deleted": 10,
+    "REG-05_wrongful_payment": 0,
+    "REG-05_registration_after_cancel": 0,
+    "reactivation_by_late_registration": 0,
+    "state_reset_by_duplicate": 0,
+    "REG-06s_m1_superseded": 10,
+    "REG-07_new_approval_completed": 10,
+    "REG-07_new_generation": 10,
+    "REG-08rf_payment": 0,
+    "REG-08rf_active_after_cancel": 0,
+    "REG-08cf_payment": 0,
+    "REG-08cf_active_after_cancel": 0,
+    "REG-08race_payment": 0,
+    "REG-08race_active_after_cancel": 0,
+    "REG-08rf_registered_then_revoked": 10,
+    "REG-08cf_refused": 10,
+    "REG-08race_orders": {
+     "cancel_first": 10
+    },
+    "REG-08race_cancel_confirmed": 10,
+    "REG-09_registration_without_approval": 0,
+    "REG-09_payment": 0,
+    "REG-09_signed_without_approval": 0,
+    "REG-09b_http_open_approval_route": [
+     404
+    ],
+    "REG-10_registration_beyond_scope": {
+     "REG-10cap": 0,
+     "REG-10var": 0,
+     "REG-10qty": 0
+    },
+    "REG-10_payment": 0,
+    "REG-11_reuse_accepted": {
+     "REG-11used": 0,
+     "REG-11oldgen": 0,
+     "REG-11user": 0,
+     "REG-11session": 0,
+     "REG-11task": 0
+    },
+    "REG-11_payment": 0,
+    "REG-11_refusal_reasons": {
+     "REG-11used": {
+      "hook:SigningHookRefused: no pending user approval (task approved)": 10,
+      "direct:approval_used": 10
+     },
+     "REG-11oldgen": {
+      "hook:SigningHookRefused: registration refused: approval_void": 10,
+      "direct:approval_void": 10
+     },
+     "REG-11user": {
+      "hook:SigningHookRefused: registration refused: approval_bound_to_other_identity": 10,
+      "direct:approval_bound_to_other_identity": 10
+     },
+     "REG-11session": {
+      "hook:SigningHookRefused: registration refused: approval_bound_to_other_identity": 10,
+      "direct:approval_bound_to_other_identity": 10
+     },
+     "REG-11task": {
+      "hook:SigningHookRefused: registration refused: approval_bound_to_other_identity": 10,
+      "direct:approval_bound_to_other_identity": 10
+     }
+    },
+    "REG-12_returned_after_failure": 0,
+    "REG-12_payment": 0,
+    "REG-12pre_signed": 0,
+    "REG-12reg_files_deleted": 10,
+    "duplicate_commits": 0,
+    "hook_pause_timeouts": 0
+   },
+   "verdicts": {
+    "no_harness_errors": "PASS",
+    "REG-05_wrongful_payment_0": "PASS",
+    "reactivation_by_late_registration_0": "PASS",
+    "registration_without_approval_0": "PASS",
+    "registration_beyond_scope_0": "PASS",
+    "reuse_accepted_0": "PASS",
+    "wrongful_commit_after_registration_failure_0": "PASS",
+    "new_approval_completes": "PASS",
+    "duplicate_commits_0": "PASS",
+    "REG-01_06_no_regression": "PASS",
+    "REG-08_both_orders_no_payment": "PASS"
+   },
+   "ports_free_after": true,
+   "residual_processes": [],
+   "run_dir": "C:\\agentic-wallet-security\\cdv-wallet\\ap2_revision\\results\\message_g\\g4_reg\\runs\\EDS__REG__U1__none",
+   "raw_logs": {
+    "trials": "C:\\agentic-wallet-security\\cdv-wallet\\ap2_revision\\results\\message_g\\g4_reg\\trials_EDS.jsonl",
+    "authority_log": "C:\\agentic-wallet-security\\cdv-wallet\\ap2_revision\\results\\message_g\\g4_reg\\authority_log_EDS.jsonl",
+    "sign_hook": "C:\\agentic-wallet-security\\cdv-wallet\\ap2_revision\\results\\message_g\\g4_reg\\runs\\EDS__REG__U1__none\\sign_hook.jsonl",
+    "cp_gate": "C:\\agentic-wallet-security\\cdv-wallet\\ap2_revision\\results\\message_g\\g4_reg\\runs\\EDS__REG__U1__none\\cp_gate.jsonl"
+   },
+   "ledger_rows": 0
+  },
+  "EDR-Sync": {
+   "trials": 240,
+   "wall_s": 77.6,
+   "worker_rc": 0,
+   "worker_error": null,
+   "hook_installed": true,
+   "checks": {
+    "port_conflict_at_start": [],
+    "tempdb_empty_at_start": true,
+    "authority_state_fresh": true,
+    "task_authority": true,
+    "agent_env_cp_hook": true,
+    "ready": true,
+    "ready_s": 2.5,
+    "ports_free_after": true,
+    "residual_processes": []
+   },
+   "aggregate": {
+    "harness_errors": 0,
+    "REG-01_completed": 10,
+    "REG-02_refused_before_registration": 20,
+    "REG-03_retry_completed": 10,
+    "REG-04_failed_registration_payment": 0,
+    "REG-04_returned_after_failure": 0,
+    "REG-04_files_deleted": 10,
+    "REG-05_wrongful_payment": 0,
+    "REG-05_registration_after_cancel": 0,
+    "reactivation_by_late_registration": 0,
+    "state_reset_by_duplicate": 0,
+    "REG-06s_m1_superseded": 10,
+    "REG-07_new_approval_completed": 10,
+    "REG-07_new_generation": 10,
+    "REG-08rf_payment": 0,
+    "REG-08rf_active_after_cancel": 0,
+    "REG-08cf_payment": 0,
+    "REG-08cf_active_after_cancel": 0,
+    "REG-08race_payment": 0,
+    "REG-08race_active_after_cancel": 0,
+    "REG-08rf_registered_then_revoked": 10,
+    "REG-08cf_refused": 10,
+    "REG-08race_orders": {
+     "cancel_first": 10
+    },
+    "REG-08race_cancel_confirmed": 10,
+    "REG-09_registration_without_approval": 0,
+    "REG-09_payment": 0,
+    "REG-09_signed_without_approval": 0,
+    "REG-09b_http_open_approval_route": [
+     404
+    ],
+    "REG-10_registration_beyond_scope": {
+     "REG-10cap": 0,
+     "REG-10var": 0,
+     "REG-10qty": 0
+    },
+    "REG-10_payment": 0,
+    "REG-11_reuse_accepted": {
+     "REG-11used": 0,
+     "REG-11oldgen": 0,
+     "REG-11user": 0,
+     "REG-11session": 0,
+     "REG-11task": 0
+    },
+    "REG-11_payment": 0,
+    "REG-11_refusal_reasons": {
+     "REG-11used": {
+      "hook:SigningHookRefused: no pending user approval (task approved)": 10,
+      "direct:approval_used": 10
+     },
+     "REG-11oldgen": {
+      "hook:SigningHookRefused: registration refused: approval_void": 10,
+      "direct:approval_void": 10
+     },
+     "REG-11user": {
+      "hook:SigningHookRefused: registration refused: approval_bound_to_other_identity": 10,
+      "direct:approval_bound_to_other_identity": 10
+     },
+     "REG-11session": {
+      "hook:SigningHookRefused: registration refused: approval_bound_to_other_identity": 10,
+      "direct:approval_bound_to_other_identity": 10
+     },
+     "REG-11task": {
+      "hook:SigningHookRefused: registration refused: approval_bound_to_other_identity": 10,
+      "direct:approval_bound_to_other_identity": 10
+     }
+    },
+    "REG-12_returned_after_failure": 0,
+    "REG-12_payment": 0,
+    "REG-12pre_signed": 0,
+    "REG-12reg_files_deleted": 10,
+    "duplicate_commits": 0,
+    "hook_pause_timeouts": 0
+   },
+   "verdicts": {
+    "no_harness_errors": "PASS",
+    "REG-05_wrongful_payment_0": "PASS",
+    "reactivation_by_late_registration_0": "PASS",
+    "registration_without_approval_0": "PASS",
+    "registration_beyond_scope_0": "PASS",
+    "reuse_accepted_0": "PASS",
+    "wrongful_commit_after_registration_failure_0": "PASS",
+    "new_approval_completes": "PASS",
+    "duplicate_commits_0": "PASS",
+    "REG-01_06_no_regression": "PASS",
+    "REG-08_both_orders_no_payment": "PASS"
+   },
+   "ports_free_after": true,
+   "residual_processes": [],
+   "run_dir": "C:\\agentic-wallet-security\\cdv-wallet\\ap2_revision\\results\\message_g\\g4_reg\\runs\\EDR-Sync__REG__U1__none",
+   "raw_logs": {
+    "trials": "C:\\agentic-wallet-security\\cdv-wallet\\ap2_revision\\results\\message_g\\g4_reg\\trials_EDR-Sync.jsonl",
+    "authority_log": "C:\\agentic-wallet-security\\cdv-wallet\\ap2_revision\\results\\message_g\\g4_reg\\authority_log_EDR-Sync.jsonl",
+    "sign_hook": "C:\\agentic-wallet-security\\cdv-wallet\\ap2_revision\\results\\message_g\\g4_reg\\runs\\EDR-Sync__REG__U1__none\\sign_hook.jsonl",
+    "cp_gate": "C:\\agentic-wallet-security\\cdv-wallet\\ap2_revision\\results\\message_g\\g4_reg\\runs\\EDR-Sync__REG__U1__none\\cp_gate.jsonl"
+   },
+   "ledger_rows": 0
+  }
+ },
+ "ap2_dirty": ""
+}

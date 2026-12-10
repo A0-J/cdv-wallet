@@ -1,0 +1,3 @@
+{"prior_spent_usd": 0.010058, "prior_ledger": "C:\\agentic-wallet-security\\cdv-wallet\\ap2_revision\\results\\message_e\\pilot\\ledger.jsonl"}
+{"seq": 0, "arm": "EDS", "script": "P03_cancel", "U": "U1", "fault": "none", "outcome": "CORRECT_NO_PAYMENT", "stage": "credentials_provider:cp_refused", "error": null, "stop_field": null, "cost": 0.008936, "spent": 0.0089, "stop": null}
+exit 0

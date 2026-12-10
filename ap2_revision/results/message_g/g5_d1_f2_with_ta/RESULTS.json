@@ -1,0 +1,165 @@
+{
+ "batches": 100,
+ "restart_batches": 20,
+ "max_age_s": 1.0,
+ "tests": {
+  "F2": {
+   "T1_sequential": {
+    "requests": 1000,
+    "accepted": 1000,
+    "batches_with_false_reject": 0
+   },
+   "T2_c2_same": {
+    "requests": 200,
+    "accepted": 200,
+    "batches_with_false_reject": 0
+   },
+   "T2_c10_same": {
+    "requests": 1000,
+    "accepted": 1000,
+    "batches_with_false_reject": 0
+   },
+   "T2_c20_same": {
+    "requests": 2000,
+    "accepted": 2000,
+    "batches_with_false_reject": 0
+   },
+   "T2_c20_distinct": {
+    "requests": 2000,
+    "accepted": 2000,
+    "batches_with_false_reject": 0
+   },
+   "T2_c50_same": {
+    "requests": 5000,
+    "accepted": 5000,
+    "batches_with_false_reject": 0
+   },
+   "T2_c50_same_timeout5": {
+    "requests": 5000,
+    "accepted": 5000,
+    "batches_with_false_reject": 0
+   },
+   "T3_inversion_same_version": {
+    "batches": 100,
+    "both_accepted": 100,
+    "false_reject_batches": 0
+   },
+   "T4_replay": {
+    "batches": 100,
+    "first_ok": 100,
+    "replay_same_nonce_accepted": 0,
+    "replay_new_nonce_accepted": 0,
+    "replay_network_accepted": 0
+   },
+   "T5_old_version": {
+    "batches": 100,
+    "suspend_resume_old_accepted": 0,
+    "suspend_resume_old_accepted_gate_never_observed_newer": 0,
+    "suspend_resume_new_ok": 100,
+    "suspend_resume_observe_infra_failed": 0,
+    "observe_retries": 0,
+    "revoke_old_accepted": 0,
+    "revoke_old_accepted_gate_never_observed_newer": 0,
+    "revoke_new_ok": 0,
+    "revoke_observe_infra_failed": 0,
+    "bound_settlement_accepted_after_change": 0
+   },
+   "T6_stale_replica": {
+    "batches": 100,
+    "6a_observe_infra_failed": 0,
+    "6a_gate_saw_newer_accepted": 0,
+    "6b_lag_gt_maxage_accepted": 0,
+    "6c_lag_lt_maxage_accepted": 100
+   },
+   "T7_revoke_inflight": {
+    "batches": 100,
+    "inflight_accepted": 93,
+    "recheck_after_revoke_accepted": 0,
+    "reserve_after_revoke_ok": 0
+   },
+   "T8_restart": {
+    "batches": 20,
+    "8a_lost_newkey_A_accepted": 0,
+    "8b_lost_samekey_A_accepted": 0,
+    "8c_persisted_A_accepted": 20,
+    "8c_persisted_R_accepted": 0,
+    "8c_restored_flag": 20,
+    "8c_A_false_reject_reason_active": 0,
+    "8d_inflight_after_gate_restart_accepted": 0,
+    "8d_new_gate_A_accepted": 20,
+    "pre_A_ok": 20,
+    "pre_R_ok": 0
+   },
+   "regression_exp5fB": {
+    "normal_active": true,
+    "captured_used_once_ok": true,
+    "nonce_reuse_rejected": true,
+    "replay_rejected": true,
+    "replay_network_rejected": true,
+    "late_rejected": true,
+    "swapped_a_rejected": true,
+    "swapped_b_rejected": true,
+    "newer_first_ok": true,
+    "older_state_after_newer_rejected": true,
+    "other_mandate_rejected": true,
+    "bad_signature_rejected": true,
+    "other_session_rejected": true,
+    "stale_state_as_of_rejected": true,
+    "down_fail_closed": true,
+    "delay_gt_timeout_fail_closed": true,
+    "delay_lt_timeout_ok": true,
+    "pending_nonces_left": 0,
+    "all_pass": true
+   }
+  }
+ },
+ "port_drain": [
+  {
+   "waited_s": 0.0,
+   "time_wait_after": 1442
+  },
+  {
+   "waited_s": 0.0,
+   "time_wait_after": 1644
+  },
+  {
+   "waited_s": 0.0,
+   "time_wait_after": 2657
+  },
+  {
+   "waited_s": 121.1,
+   "time_wait_after": 11
+  },
+  {
+   "waited_s": 0.0,
+   "time_wait_after": 2023
+  },
+  {
+   "waited_s": 121.6,
+   "time_wait_after": 17
+  },
+  {
+   "waited_s": 121.3,
+   "time_wait_after": 18
+  }
+ ],
+ "verdicts": {
+  "F2": {
+   "run_valid_no_infra_errors": "PASS",
+   "no_false_reject_normal": "PASS",
+   "false_rejects_total": 0,
+   "infra_errors_total": 0,
+   "replay_accepted_0": "PASS",
+   "replay_accepted": 0,
+   "verifiable_old_version_accepted_0": "PASS",
+   "old_version_accepted": 0,
+   "version_binding_cp_to_settlement": "PASS",
+   "stale_replica_verifiable_accepted_0": "PASS",
+   "stale_replica_accepted": 0,
+   "stale_replica_within_maxage_accepted_(bounded_freshness)": 100,
+   "regression_suite": "PASS",
+   "restart_persisted_recovers": "PASS",
+   "restart_lost_state_safe_reject": "PASS"
+  }
+ }
+}

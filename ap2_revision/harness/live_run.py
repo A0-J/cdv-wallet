@@ -166,7 +166,23 @@ class LiveRun:
         self.key = jwk.JWK.generate(kty="EC", crv="P-256")
         sf = self.run_dir / "authority_state.json"
         self.checks["authority_state_fresh"] = not sf.exists()
-        self.srv = VersionedStatusServer(AUTH_PORT, key=self.key, state_file=str(sf)).start()
+        self.srv = VersionedStatusServer(AUTH_PORT, key=self.key, state_file=str(sf))
+        self.ta = None
+        from v4_core import TA_EXCLUDED  # noqa: PLC0415
+        if self.ev and self.arm not in TA_EXCLUDED:   # message G: task approval state + signing hook (every event arm but EDS-P)
+            from sign_hook_g import install as install_sign_hook  # noqa: PLC0415
+            from task_authority_g import TaskAuthority  # noqa: PLC0415
+            self.ta = TaskAuthority(self.srv, mt=P.MT)
+            self.ta.default_identity = {"user": "user-1", "session": f"session-{uuid.uuid4().hex[:12]}"}
+            self.hook_identity = {**self.ta.default_identity, "task": "T"}
+            hook_env = {"EXP_SIGN_HOOK_URL": f"http://127.0.0.1:{AUTH_PORT}", "EXP_WALLET_USER": self.hook_identity["user"],
+                        "EXP_WALLET_SESSION": self.hook_identity["session"], "EXP_WALLET_TASK": "T",
+                        "EXP_SIGN_HOOK_LOG": str(self.run_dir / "sign_hook.jsonl")}
+            self.env.update(hook_env)               # agent server, surface_issue.py (subprocesses) install it from env
+            self.sign_hook = install_sign_hook(P.MT, hook_env["EXP_SIGN_HOOK_URL"], identity_fn=lambda: self.hook_identity,
+                                               log_path=hook_env["EXP_SIGN_HOOK_LOG"])   # harness process (Harness.issue)
+        self.checks["task_authority"] = self.ta is not None
+        self.srv.start()
         self.proxy = SettlementProxyV2(PROXY_PORT, TRIGGERS["merchant_payment_processor_mcp"],
                                        f"http://127.0.0.1:{AUTH_PORT}", enabled=self.ev).start()
         for role in TRIGGERS:
