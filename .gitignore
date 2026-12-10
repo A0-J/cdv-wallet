@@ -13,3 +13,6 @@ ap2_revision/results/**/runs/
 ap2_revision/results/**/temp-db/
 ap2_revision/results/**/logs/
 ap2_revision/results/exp2p_smoke/run/
+
+# message E: E1 raw event log stays local (researcher decision 2026-12-10); sha256 in LIVE_PILOT_FIRST_RUN_REPORT.md
+ap2_revision/results/message_e/e1/events.jsonl

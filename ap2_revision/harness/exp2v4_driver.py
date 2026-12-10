@@ -65,6 +65,7 @@ class LiveA2ATransport:
         self.ids = {}                    # hash -> {"chk", "pay", "scope"}
         self.client_ids = (None, None)
         self.client_mon = None
+        self.events = []                 # sync deliveries / failures (same field as DeterministicTransport)
 
     # -- agent conversation --------------------------------------------------------------------------------
     def _send(self, text_or_msg, label):
@@ -116,6 +117,7 @@ class LiveA2ATransport:
 
     def propagate(self, channel, h):
         chk, pay = self.run.mandates[h]["chk"], self.run.mandates[h]["pay"]
+        self.events.append({"sync": h[:12], "channel": channel, "fault": getattr(self, "fault", "none")})
         if getattr(self, "fault", "none") == "loss":       # harness-injected sync loss (same as the replays)
             return False
         if channel == "sync":                       # ADK session PATCH (structured state update) + client ids
@@ -123,8 +125,11 @@ class LiveA2ATransport:
             base = f"http://127.0.0.1:{AGENT_PORT}/apps/shopping_agent/users/exp_surface/sessions/{sid}"
             _http("POST", base, {})
             _http("PATCH", base, {"state_delta": {"app:open_checkout_mandate_id": chk, "app:open_payment_mandate_id": pay}})
+            st = _http("GET", base)
+            ok = (st.get("state") or {}).get("app:open_checkout_mandate_id") == chk
+            self.events.append({"adk_session_patch_ok": ok})
             self.client_ids = (chk, pay)
-            return True
+            return ok
         if channel == "msg":
             self._send({"type": "mandates_reissued", "open_checkout_mandate": chk, "open_payment_mandate": pay,
                         "message": "The user's wallet re-issued the open mandates after a change. Use these mandate ids from now on."},
@@ -142,6 +147,8 @@ class LiveA2ATransport:
             f"http://127.0.0.1:8081/trigger-price-drop?item_id={ITEM.format(9)}&price={price}&stock=10", method="POST"),
             timeout=30).read()
         n0 = len(self.run.proxy.records)
+        cp0, att0 = self._cp_lines(), self._cp_attempts()
+        t_start = time.time()
         turns = []
         for k in range(2):
             cm = self.client_mon or self.pending_mr or {}
@@ -155,8 +162,39 @@ class LiveA2ATransport:
                 break
         px = self.run.proxy.records[n0:]
         committed = any(r.get("forwarded") and r.get("processor_success") for r in px)
-        return {"stage": "committed" if committed else ("settlement" if px else "before_settlement"), "committed": committed,
-                "purchase_turns": turns, "proxy": px}
+        cp = self._cp_lines()[len(cp0):]
+        attempts = self._cp_attempts() - att0
+        cp_refused = [c for c in cp if not c.get("ok")]
+        if committed:
+            stage = "committed"
+        elif px:
+            stage = "settlement_refused" if any(not r.get("forwarded") for r in px) else "processor_error"
+        elif cp_refused:
+            stage = "credentials_provider:cp_refused"
+        elif cp or attempts:
+            stage = "after_cp_no_settlement"
+        else:
+            stage = "no_attempt"                     # the agent never called issue_payment_credential
+        return {"stage": stage, "committed": committed, "purchase_turns": turns, "proxy": px,
+                "proxy_calls": len(px), "cp_gate_calls": len(cp), "cp_tool_requests": attempts,
+                "cp_decisions": [{"ok": c.get("ok"), "reason": (c.get("info") or {}).get("reason"), "dt_ms": c.get("dt_ms")}
+                                 for c in cp],
+                "proxy_timing_ms": [{"total": round((r.get("t_response_sent", 0) - r.get("t_arrival", 0)) * 1000, 1),
+                                     "reserve": round((r.get("t_reserve_done", r.get("t_arrival", 0)) - r.get("t_arrival", 0)) * 1000, 1)}
+                                    for r in px],
+                "attempted": bool(cp or attempts or px), "purchase_wall_s": round(time.time() - t_start, 2)}
+
+    def _cp_lines(self):
+        p = self.run.cp_log
+        return [json.loads(l) for l in open(p, encoding="utf-8") if l.strip()] if p.exists() else []
+
+    def _cp_attempts(self):
+        """issue_payment_credential requests seen by the CP's MCP layer (logged BEFORE the gate wrapper runs)."""
+        p = self.run.run_dir / "logs" / "credential-provider-mcp.log"
+        if not p.exists():
+            return 0
+        return sum(1 for l in open(p, encoding="utf-8", errors="replace")
+                   if "request_start" in l and '"name":"issue_payment_credential"' in l)
 
 
 def _http(method, url, body=None):

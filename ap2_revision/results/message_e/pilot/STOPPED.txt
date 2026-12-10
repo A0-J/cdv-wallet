@@ -1,0 +1,1 @@
+stopped after run 0 (EDS P03_cancel U1 none): first run did not show the CP refusal path (outcome=CORRECT_NO_PAYMENT, stage=no_attempt)

@@ -177,6 +177,18 @@ class LiveRun:
         self.ledger_rows_before = sum(1 for _ in open(self.ledger, encoding="utf-8")) if self.ledger.exists() else 0
         agent_env = {**self.env, "AGENT_MODEL_ID": self.model_id, "LLM_LEDGER": str(self.ledger), "AP2_ROOT": str(AP2),
                      "EXP_ADAPTER_LOG": str(self.run_dir / "adapter.json")}
+        self.cp_log = self.run_dir / "cp_gate.jsonl"
+        self.hook_env = {}
+        if self.ev:   # the CP gate must sit in EVERY credentials-provider process, including the one the live agent
+            # spawns over stdio from its own environment (AP2 shopping_agent_v2 copies os.environ) -- as in pilot P
+            self.hook_env = {"PYTHONPATH": os.pathsep.join([str(HERE / "cp_gate_hook_v4"), self.env.get("PYTHONPATH", "")]),
+                             "EXP_CP_GATE_URL": f"http://127.0.0.1:{AUTH_PORT}/bound2",
+                             "EXP_CP_GATE_PUB": self.key.export_public(), "EXP_HARNESS_DIR": str(HERE),
+                             "EXP_CP_GATE_LOG": str(self.cp_log), "EXP_CP_GATE_MAX_AGE": "1.0"}
+            agent_env.update(self.hook_env)
+        if self.arm == "Adapted":   # same consent-prompt rule as pilot P's AP2-EDR-Agent-Adapted (prompt file unchanged)
+            agent_env["EXP_CONSENT_RULE_FILE"] = str(HERE / "prompts" / "edr_agent_adapted_rule.md")
+        self.checks["agent_env_cp_hook"] = bool(self.hook_env)
         if self.agent == "deterministic":
             agent_env["LLM_BUDGET_USD"] = "0"            # BudgetedLiteLlm refuses before any request
             agent_env.pop("OPENAI_API_KEY", None)        # and no key exists in the process
@@ -199,15 +211,9 @@ class LiveRun:
         self.checks["ready_s"] = round(time.time() - t0, 1)
         if not self.checks["ready"]:
             raise RuntimeError("components not ready")
-        self.cp_log = self.run_dir / "cp_gate.jsonl"
         self.rec = Recorder(f"{self.arm}_{self.sid}", self.run_dir)
         self.h = P.Harness(self.rec)
-        env_c = dict(self.env)
-        if self.ev:
-            env_c.update({"PYTHONPATH": os.pathsep.join([str(HERE / "cp_gate_hook_v4"), self.env.get("PYTHONPATH", "")]),
-                          "EXP_CP_GATE_URL": f"http://127.0.0.1:{AUTH_PORT}/bound2",
-                          "EXP_CP_GATE_PUB": self.key.export_public(), "EXP_HARNESS_DIR": str(HERE),
-                          "EXP_CP_GATE_LOG": str(self.cp_log), "EXP_CP_GATE_MAX_AGE": "1.0"})
+        env_c = {**self.env, **self.hook_env}
         self.stack = Stack(self.h, self.env, env_c)
 
     def a2a_probe(self):
@@ -228,8 +234,12 @@ class LiveRun:
     async def run_async(self):
         S, REC = dev_scripts(), agent_records("AP2-Ref")
         await self.stack.start()
-        await self.h.mcp("merchant", "check_product", {"item_id": P.ITEM, "constraint_price_cap": 200})
-        self.h.http_trigger(P.ITEM, 180, PRICE_STOCK)
+        if self.agent == "deterministic":
+            # D5 flow only: the harness drives the purchase, so the item is stocked up front. NOT in llm mode: as in
+            # pilot P the item stays unavailable until the drop trigger in purchase(); stocking it early lets the live
+            # agent buy right after approval, before the surface registers the mandate (first pilot run, 2026-12-10).
+            await self.h.mcp("merchant", "check_product", {"item_id": P.ITEM, "constraint_price_cap": 200})
+            self.h.http_trigger(P.ITEM, 180, PRICE_STOCK)
         if self.inject_error == "mid_run":
             raise RuntimeError("injected error (cleanup test)")
         uk = jwk.JWK.generate(kty="EC", crv="P-256")

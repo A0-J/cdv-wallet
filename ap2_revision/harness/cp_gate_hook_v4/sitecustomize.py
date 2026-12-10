@@ -45,7 +45,7 @@ if os.environ.get("EXP_CP_GATE_URL") and os.path.basename(os.getcwd()) == "crede
                 except Exception as e:  # noqa: BLE001
                     ok, info = False, {**info, "reason": f"note_cp_failed:{type(e).__name__}"}
             _write({"t": t0, "stage": "cp_before_token", "policy": "R3n-F2", "hash": (och or "")[:16], "ok": ok,
-                    "info": info, "noted": noted})
+                    "info": info, "noted": noted, "dt_ms": round((time.time() - t0) * 1000, 2)})
             if not ok:
                 return {"error": "status_check_failed_at_cp", "message": f"mandate status: {info.get('reason')}"}
             return fn(*args, **kwargs)
