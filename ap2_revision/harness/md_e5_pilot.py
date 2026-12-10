@@ -58,8 +58,8 @@ def stop_reason(r, first, spent, budget, consecutive_errors, next_run_max):
         return f"first run did not show the CP refusal path (outcome={r.get('outcome')}, stage={p.get('stage')})"
     if ev and not c.get("agent_env_cp_hook"):
         return "CP hook not in the agent environment"
-    if ev and (p.get("cp_tool_requests", 0) > p.get("cp_gate_calls", 0) or (p.get("proxy_calls", 0) and not p.get("cp_gate_calls"))):
-        return "missing gate call (CP tool request or settlement without a gate decision)"
+    if ev and (p.get("proxy_without_gate_allow", 0) or (p.get("proxy_calls", 0) and not p.get("cp_gate_calls"))):
+        return "missing gate call (settlement without a CP gate allow for the same mandate)"
     if r.get("receipts_delta", 0) > 1:
         return "more than one commit for a one-time mandate"
     commits = sum(1 for x in p.get("proxy") or [] if x.get("forwarded") and x.get("processor_success"))

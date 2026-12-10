@@ -1,0 +1,15 @@
+{
+ "arm": "EDR-Sync",
+ "n": 10,
+ "done": true,
+ "checks": {
+  "port_conflict_at_start": [],
+  "tempdb_empty_at_start": true,
+  "authority_state_fresh": true,
+  "agent_env_cp_hook": true,
+  "ready": true,
+  "ready_s": 2.6,
+  "ports_free_after": true,
+  "residual_processes": []
+ }
+}

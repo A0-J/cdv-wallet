@@ -1,0 +1,116 @@
+{
+ "created": "2026-12-10T11:13:05",
+ "n": 10,
+ "ap2_commit": "e1ea56db72a6385bce3e5c1112b3a56ce60acb43",
+ "arms": {
+  "EDS": {
+   "trials": 60,
+   "worker_rc": 0,
+   "worker_error": null,
+   "aggregate": {
+    "unregistered_payment_allowed": {
+     "count": 0,
+     "of": 20
+    },
+    "payment_after_failed_registration": {
+     "count": 0,
+     "of": 10
+    },
+    "reactivation_by_late_registration": {
+     "count": 10,
+     "of": 20,
+     "REG-05": 10,
+     "REG-06": 0
+    },
+    "state_reset_by_duplicate_registration": {
+     "count": 0,
+     "of": 10
+    },
+    "legit_after_registration": {
+     "completed": 10,
+     "of": 10
+    },
+    "REG-02_transient_refusal": {
+     "refused_status_unknown": 10,
+     "of": 10
+    },
+    "REG-03_retry_after_registration": {
+     "first_refused": 10,
+     "retry_completed": 10,
+     "of": 10
+    },
+    "duplicate_commits": {
+     "count": 0,
+     "of": 60
+    }
+   },
+   "verdicts": {
+    "unregistered_payment_allowed_0": "PASS",
+    "payment_after_failed_registration_0": "PASS",
+    "reactivation_by_late_registration_0": "FAIL",
+    "state_reset_by_duplicate_registration_0": "PASS",
+    "legit_completed_after_registration": "PASS",
+    "normal_retry_after_delayed_registration": "PASS",
+    "duplicate_commits_0": "PASS"
+   },
+   "ports_free_after": true,
+   "residual_processes": [],
+   "ledger_rows": 0
+  },
+  "EDR-Sync": {
+   "trials": 60,
+   "worker_rc": 0,
+   "worker_error": null,
+   "aggregate": {
+    "unregistered_payment_allowed": {
+     "count": 0,
+     "of": 20
+    },
+    "payment_after_failed_registration": {
+     "count": 0,
+     "of": 10
+    },
+    "reactivation_by_late_registration": {
+     "count": 10,
+     "of": 20,
+     "REG-05": 10,
+     "REG-06": 0
+    },
+    "state_reset_by_duplicate_registration": {
+     "count": 0,
+     "of": 10
+    },
+    "legit_after_registration": {
+     "completed": 10,
+     "of": 10
+    },
+    "REG-02_transient_refusal": {
+     "refused_status_unknown": 10,
+     "of": 10
+    },
+    "REG-03_retry_after_registration": {
+     "first_refused": 10,
+     "retry_completed": 10,
+     "of": 10
+    },
+    "duplicate_commits": {
+     "count": 0,
+     "of": 60
+    }
+   },
+   "verdicts": {
+    "unregistered_payment_allowed_0": "PASS",
+    "payment_after_failed_registration_0": "PASS",
+    "reactivation_by_late_registration_0": "FAIL",
+    "state_reset_by_duplicate_registration_0": "PASS",
+    "legit_completed_after_registration": "PASS",
+    "normal_retry_after_delayed_registration": "PASS",
+    "duplicate_commits_0": "PASS"
+   },
+   "ports_free_after": true,
+   "residual_processes": [],
+   "ledger_rows": 0
+  }
+ },
+ "ap2_dirty": ""
+}

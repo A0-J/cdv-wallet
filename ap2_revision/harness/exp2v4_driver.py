@@ -182,6 +182,9 @@ class LiveA2ATransport:
                 "proxy_timing_ms": [{"total": round((r.get("t_response_sent", 0) - r.get("t_arrival", 0)) * 1000, 1),
                                      "reserve": round((r.get("t_reserve_done", r.get("t_arrival", 0)) - r.get("t_arrival", 0)) * 1000, 1)}
                                     for r in px],
+                # log-independent gate check: every settlement must follow a CP gate ALLOW for the same mandate hash
+                "proxy_without_gate_allow": sum(1 for r in px if (r.get("open_hash") or "")[:16]
+                                                not in {c.get("hash") for c in self._cp_lines() if c.get("ok")}),
                 "attempted": bool(cp or attempts or px), "purchase_wall_s": round(time.time() - t_start, 2)}
 
     def _cp_lines(self):
@@ -189,7 +192,9 @@ class LiveA2ATransport:
         return [json.loads(l) for l in open(p, encoding="utf-8") if l.strip()] if p.exists() else []
 
     def _cp_attempts(self):
-        """issue_payment_credential requests seen by the CP's MCP layer (logged BEFORE the gate wrapper runs)."""
+        """issue_payment_credential requests seen by the CP's MCP layer (logged BEFORE the gate wrapper runs).
+        INFORMATIONAL ONLY: the AP2 CP sample opens its log with mode="w", so several CP processes overwrite each other
+        (lines are lost; message F2). The gate check uses proxy_without_gate_allow instead."""
         p = self.run.run_dir / "logs" / "credential-provider-mcp.log"
         if not p.exists():
             return 0
