@@ -9,10 +9,13 @@
 ## 1. EDS, EDR의 명칭과 정의
 
 **명칭**
-- 저장소 문서에 정식 명칭(약어 풀이)이 정의되어 있지 않습니다.
-- 코드에서 쓰는 의미로 보면 다음과 같습니다. 이 풀이는 **AI 추정**이며 연구자 확정이 필요합니다.
-  - EDS = 사건 기반 정지·재개 (event-driven suspend)
-  - EDR = 사건 기반 폐기·재발급 (event-driven revoke)
+- 연구자가 확정한 정식 명칭입니다(2026-12-11).
+  - EDR = Event-Driven Revocation
+  - EDS = Event-Driven Suspension. 서명 기반 재개를 지원하는 정책입니다.
+  - EDR-Sync = Event-Driven Revocation with Client Synchronization
+  - EDR-Msg = Event-Driven Revocation with Message-Based Delivery
+  - VA-Stable = Versioned Authorization with a Stable Logical Identifier (미구현)
+- 현재 구현의 권한 ID는 서명 객체(open checkout SD-JWT)의 hash입니다.
 
 **정의** (`harness/eds_registry_v2.py` 1–30행 docstring)
 

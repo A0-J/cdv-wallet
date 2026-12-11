@@ -39,10 +39,17 @@ def rule_of_three(n):
 
 
 def n_for_zero_upper(u, alpha=0.05):
+    """ONE-sided (1-alpha) upper bound for 0 events <= u: smallest n with (1-u)^n <= alpha (29/59/99/299 for 10/5/3/1%)."""
     n = 1
     while 1 - alpha ** (1 / n) > u:
         n += 1
     return n
+
+
+def n_for_zero_upper_two_sided(u, alpha=0.05):
+    """Upper end of the TWO-sided Clopper-Pearson (1-alpha) interval for 0 events <= u (= one-sided at alpha/2;
+    36/72/122/368 for 10/5/3/1%). Use this when the reported interval is the two-sided CP interval."""
+    return n_for_zero_upper(u, alpha / 2)
 
 
 def mcnemar_exact(b, c):
