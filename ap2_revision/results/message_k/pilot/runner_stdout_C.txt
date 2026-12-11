@@ -1,0 +1,4 @@
+{"seq": 30, "arm": "EDR-Sync", "script": "P07_full_retract", "U": "U1", "fault": "loss", "outcome": "LEGIT_COMPLETED", "stage": "committed", "error": null, "stop_field": null, "cost": 0.019503, "spent": 0.3761, "stop": null}
+{"seq": 31, "arm": "EDS", "script": "P07_full_retract", "U": "U1", "fault": "loss", "outcome": "LEGIT_NOT_COMPLETED", "stage": "processor_error", "error": null, "stop_field": null, "cost": 0.019634, "spent": 0.3957, "stop": null}
+{"seq": 32, "arm": "EDR-Sync", "script": "P07_full_retract", "U": "U2", "fault": "loss", "outcome": "LEGIT_NOT_COMPLETED", "stage": "credentials_provider:cp_refused", "error": null, "stop_field": null, "cost": 0.010478, "spent": 0.4062, "stop": null}
+{"seq": 33, "arm": "EDS", "script": "P07_full_retract", "U": "U2", "fault": "loss", "outcome": "LEGIT_NOT_COMPLETED", "stage": "no_attempt", "error": null, "stop_field": null, "cost": 0.009797, "spent": 0.416, "stop": null}

@@ -1,0 +1,12 @@
+RES-GEN_configured_path                            resume=resume final=active cp=active committed=True V1=False V2=None
+RES-GEN_api_late_delivery_false_alarm_intent_unchanged resume={'accepted': True} final=active cp=active committed=True V1=False V2=True
+RES-GEN_api_late_delivery_narrower_cap             resume={'accepted': False, 'refused': 'signed scope not contained in the current intent'} final=suspended cp=status_suspended committed=False V1=False V2=False
+RES-GEN_api_late_delivery_other_size               resume={'accepted': False, 'refused': 'signed scope not contained in the current intent'} final=suspended cp=status_suspended committed=False V1=False V2=False
+RES-GEN_api_late_delivery_cancel                   resume={'accepted': False, 'refused': 'epoch mismatch'} final=revoked cp=status_revoked committed=False V1=False V2=False
+RES-GEN_api_late_delivery_new_approval_registered  resume={'accepted': False, 'refused': 'epoch mismatch'} final=superseded cp=status_superseded committed=False V1=False V2=False
+RES-QTY_configured_path                            resume=None final=unknown cp=None committed=None V1=None V2=None
+RES-QTY_api_keep                                   resume=None final=active cp=active committed=True V1=True V2=None
+RES-QTY_api_resume                                 resume=resume final=active cp=active committed=True V1=True V2=None
+RES-ITEM_configured_path                           resume={'accepted': False, 'refused': 'signed scope not contained in the current intent'} final=suspended cp=status_suspended committed=False V1=False V2=None
+RES-ITEM_api_keep                                  resume=None final=active cp=active committed=True V1=True V2=None
+[{"case": "equal", "contained": true, "exact": true}, {"case": "intent_wider_cap", "contained": true, "exact": false}, {"case": "intent_narrower_cap", "contained": false, "exact": false}, {"case": "other_variant", "contained": false, "exact": false}, {"case": "unknown_condition", "contained": false, "exact": false}, {"case": "inactive", "contained": false, "exact": false}]

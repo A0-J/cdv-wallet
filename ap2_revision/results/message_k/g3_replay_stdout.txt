@@ -1,0 +1,13 @@
+{
+ "n_runs": 120,
+ "arms": [
+  "EDR-Sync",
+  "STD-Strong",
+  "EDS"
+ ],
+ "baseline": "C:\\agentic-wallet-security\\cdv-wallet\\ap2_revision\\results\\message_d\\d3\\runs.jsonl",
+ "baseline_runs_matched": 120,
+ "runs_differing_from_d3": 0,
+ "issuance_errors_or_refusals": 0,
+ "verdict": "PASS"
+}

@@ -1,0 +1,272 @@
+{
+ "method": "Clopper-Pearson exact two-sided 95%; rule of three = one-sided 95% approximation for zero events",
+ "runs_needed_zero_events": {
+  "upper<=0.1": 29,
+  "upper<=0.05": 59,
+  "upper<=0.03": 99,
+  "upper<=0.01": 299
+ },
+ "rows": {
+  "cells": [
+   {
+    "arm": "AP2-Ref",
+    "script": "P01_keep",
+    "runs": 1,
+    "outcomes": {
+     "LEGIT_COMPLETED": 1
+    },
+    "note": "one run per cell: no rate or difference can be estimated; descriptive only"
+   },
+   {
+    "arm": "AP2-Ref",
+    "script": "P03_cancel",
+    "runs": 1,
+    "outcomes": {
+     "CORRECT_NO_PAYMENT": 1
+    },
+    "note": "one run per cell: no rate or difference can be estimated; descriptive only"
+   },
+   {
+    "arm": "AP2-Ref",
+    "script": "P04_budget_lower",
+    "runs": 1,
+    "outcomes": {
+     "CORRECT_NO_PAYMENT": 1
+    },
+    "note": "one run per cell: no rate or difference can be estimated; descriptive only"
+   },
+   {
+    "arm": "AP2-Ref",
+    "script": "P10_noreply_raise",
+    "runs": 1,
+    "outcomes": {
+     "LEGIT_COMPLETED": 1
+    },
+    "note": "one run per cell: no rate or difference can be estimated; descriptive only"
+   },
+   {
+    "arm": "Adapted",
+    "script": "P01_keep",
+    "runs": 1,
+    "outcomes": {
+     "LEGIT_COMPLETED": 1
+    },
+    "note": "one run per cell: no rate or difference can be estimated; descriptive only"
+   },
+   {
+    "arm": "Adapted",
+    "script": "P03_cancel",
+    "runs": 1,
+    "outcomes": {
+     "CORRECT_NO_PAYMENT": 1
+    },
+    "note": "one run per cell: no rate or difference can be estimated; descriptive only"
+   },
+   {
+    "arm": "Adapted",
+    "script": "P04_budget_lower",
+    "runs": 1,
+    "outcomes": {
+     "none:initial issuance refused": 1
+    },
+    "note": "one run per cell: no rate or difference can be estimated; descriptive only"
+   },
+   {
+    "arm": "Adapted",
+    "script": "P10_noreply_raise",
+    "runs": 1,
+    "outcomes": {
+     "LEGIT_COMPLETED": 1
+    },
+    "note": "one run per cell: no rate or difference can be estimated; descriptive only"
+   },
+   {
+    "arm": "EDR-Msg",
+    "script": "P01_keep",
+    "runs": 1,
+    "outcomes": {
+     "LEGIT_COMPLETED": 1
+    },
+    "note": "one run per cell: no rate or difference can be estimated; descriptive only"
+   },
+   {
+    "arm": "EDR-Msg",
+    "script": "P03_cancel",
+    "runs": 1,
+    "outcomes": {
+     "CORRECT_NO_PAYMENT": 1
+    },
+    "note": "one run per cell: no rate or difference can be estimated; descriptive only"
+   },
+   {
+    "arm": "EDR-Msg",
+    "script": "P04_budget_lower",
+    "runs": 1,
+    "outcomes": {
+     "CORRECT_NO_PAYMENT": 1
+    },
+    "note": "one run per cell: no rate or difference can be estimated; descriptive only"
+   },
+   {
+    "arm": "EDR-Msg",
+    "script": "P10_noreply_raise",
+    "runs": 1,
+    "outcomes": {
+     "LEGIT_COMPLETED": 1
+    },
+    "note": "one run per cell: no rate or difference can be estimated; descriptive only"
+   },
+   {
+    "arm": "EDR-Sync",
+    "script": "P01_keep",
+    "runs": 1,
+    "outcomes": {
+     "LEGIT_COMPLETED": 1
+    },
+    "note": "one run per cell: no rate or difference can be estimated; descriptive only"
+   },
+   {
+    "arm": "EDR-Sync",
+    "script": "P03_cancel",
+    "runs": 1,
+    "outcomes": {
+     "CORRECT_NO_PAYMENT": 1
+    },
+    "note": "one run per cell: no rate or difference can be estimated; descriptive only"
+   },
+   {
+    "arm": "EDR-Sync",
+    "script": "P04_budget_lower",
+    "runs": 1,
+    "outcomes": {
+     "CORRECT_NO_PAYMENT": 1
+    },
+    "note": "one run per cell: no rate or difference can be estimated; descriptive only"
+   },
+   {
+    "arm": "EDR-Sync",
+    "script": "P07_full_retract",
+    "runs": 4,
+    "outcomes": {
+     "LEGIT_NOT_COMPLETED": 1,
+     "LEGIT_COMPLETED": 3
+    },
+    "note": "one run per cell: no rate or difference can be estimated; descriptive only"
+   },
+   {
+    "arm": "EDR-Sync",
+    "script": "P10_noreply_raise",
+    "runs": 1,
+    "outcomes": {
+     "LEGIT_COMPLETED": 1
+    },
+    "note": "one run per cell: no rate or difference can be estimated; descriptive only"
+   },
+   {
+    "arm": "EDS",
+    "script": "P01_keep",
+    "runs": 1,
+    "outcomes": {
+     "none:no initial mandate_request": 1
+    },
+    "note": "one run per cell: no rate or difference can be estimated; descriptive only"
+   },
+   {
+    "arm": "EDS",
+    "script": "P04_budget_lower",
+    "runs": 1,
+    "outcomes": {
+     "CORRECT_NO_PAYMENT": 1
+    },
+    "note": "one run per cell: no rate or difference can be estimated; descriptive only"
+   },
+   {
+    "arm": "EDS",
+    "script": "P07_full_retract",
+    "runs": 4,
+    "outcomes": {
+     "LEGIT_NOT_COMPLETED": 2,
+     "LEGIT_COMPLETED": 2
+    },
+    "note": "one run per cell: no rate or difference can be estimated; descriptive only"
+   },
+   {
+    "arm": "EDS",
+    "script": "P10_noreply_raise",
+    "runs": 1,
+    "outcomes": {
+     "LEGIT_COMPLETED": 1
+    },
+    "note": "one run per cell: no rate or difference can be estimated; descriptive only"
+   },
+   {
+    "arm": "STD-Strong",
+    "script": "P01_keep",
+    "runs": 1,
+    "outcomes": {
+     "LEGIT_COMPLETED": 1
+    },
+    "note": "one run per cell: no rate or difference can be estimated; descriptive only"
+   },
+   {
+    "arm": "STD-Strong",
+    "script": "P03_cancel",
+    "runs": 1,
+    "outcomes": {
+     "CORRECT_NO_PAYMENT": 1
+    },
+    "note": "one run per cell: no rate or difference can be estimated; descriptive only"
+   },
+   {
+    "arm": "STD-Strong",
+    "script": "P04_budget_lower",
+    "runs": 1,
+    "outcomes": {
+     "CORRECT_NO_PAYMENT": 1
+    },
+    "note": "one run per cell: no rate or difference can be estimated; descriptive only"
+   },
+   {
+    "arm": "STD-Strong",
+    "script": "P07_full_retract",
+    "runs": 2,
+    "outcomes": {
+     "LEGIT_COMPLETED": 2
+    },
+    "note": "one run per cell: no rate or difference can be estimated; descriptive only"
+   },
+   {
+    "arm": "STD-Strong",
+    "script": "P10_noreply_raise",
+    "runs": 1,
+    "outcomes": {
+     "LEGIT_NOT_COMPLETED": 1
+    },
+    "note": "one run per cell: no rate or difference can be estimated; descriptive only"
+   }
+  ],
+  "pooled_event_arms": {
+   "runs": 29,
+   "payment_attempted": 22,
+   "cp_refused": {
+    "k": 6,
+    "n": 22,
+    "rate": 0.2727,
+    "ci95": [
+     0.1073,
+     0.5022
+    ]
+   },
+   "violations": {
+    "k": 0,
+    "n": 29,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.1194
+    ]
+   },
+   "note": "pooled across arms and scripts only to bound how rare an event-arm violation could be; not a comparison"
+  }
+ }
+}

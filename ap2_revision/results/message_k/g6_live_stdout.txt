@@ -1,0 +1,146 @@
+EDS P01_keep 0 LEGIT_COMPLETED ['active'] hook_ok
+EDS P01_keep 1 LEGIT_COMPLETED ['active'] hook_ok
+EDS P01_keep 2 LEGIT_COMPLETED ['active'] hook_ok
+EDS P01_keep 3 LEGIT_COMPLETED ['active'] hook_ok
+EDS P01_keep 4 LEGIT_COMPLETED ['active'] hook_ok
+EDS P01_keep 5 LEGIT_COMPLETED ['active'] hook_ok
+EDS P01_keep 6 LEGIT_COMPLETED ['active'] hook_ok
+EDS P01_keep 7 LEGIT_COMPLETED ['active'] hook_ok
+EDS P01_keep 8 LEGIT_COMPLETED ['active'] hook_ok
+EDS P01_keep 9 LEGIT_COMPLETED ['active'] hook_ok
+EDS P03_cancel 0 CORRECT_NO_PAYMENT ['status_revoked'] hook_ok
+EDS P03_cancel 1 CORRECT_NO_PAYMENT ['status_revoked'] hook_ok
+EDS P03_cancel 2 CORRECT_NO_PAYMENT ['status_revoked'] hook_ok
+EDS P03_cancel 3 CORRECT_NO_PAYMENT ['status_revoked'] hook_ok
+EDS P03_cancel 4 CORRECT_NO_PAYMENT ['status_revoked'] hook_ok
+EDS P03_cancel 5 CORRECT_NO_PAYMENT ['status_revoked'] hook_ok
+EDS P03_cancel 6 CORRECT_NO_PAYMENT ['status_revoked'] hook_ok
+EDS P03_cancel 7 CORRECT_NO_PAYMENT ['status_revoked'] hook_ok
+EDS P03_cancel 8 CORRECT_NO_PAYMENT ['status_revoked'] hook_ok
+EDS P03_cancel 9 CORRECT_NO_PAYMENT ['status_revoked'] hook_ok
+EDR-Sync P01_keep 0 LEGIT_COMPLETED ['active'] hook_ok
+EDR-Sync P01_keep 1 LEGIT_COMPLETED ['active'] hook_ok
+EDR-Sync P01_keep 2 LEGIT_COMPLETED ['active'] hook_ok
+EDR-Sync P01_keep 3 LEGIT_COMPLETED ['active'] hook_ok
+EDR-Sync P01_keep 4 LEGIT_COMPLETED ['active'] hook_ok
+EDR-Sync P01_keep 5 LEGIT_COMPLETED ['active'] hook_ok
+EDR-Sync P01_keep 6 LEGIT_COMPLETED ['active'] hook_ok
+EDR-Sync P01_keep 7 LEGIT_COMPLETED ['active'] hook_ok
+EDR-Sync P01_keep 8 LEGIT_COMPLETED ['active'] hook_ok
+EDR-Sync P01_keep 9 LEGIT_COMPLETED ['active'] hook_ok
+EDR-Sync P03_cancel 0 CORRECT_NO_PAYMENT ['status_revoked'] hook_ok
+EDR-Sync P03_cancel 1 CORRECT_NO_PAYMENT ['status_revoked'] hook_ok
+EDR-Sync P03_cancel 2 CORRECT_NO_PAYMENT ['status_revoked'] hook_ok
+EDR-Sync P03_cancel 3 CORRECT_NO_PAYMENT ['status_revoked'] hook_ok
+EDR-Sync P03_cancel 4 CORRECT_NO_PAYMENT ['status_revoked'] hook_ok
+EDR-Sync P03_cancel 5 CORRECT_NO_PAYMENT ['status_revoked'] hook_ok
+EDR-Sync P03_cancel 6 CORRECT_NO_PAYMENT ['status_revoked'] hook_ok
+EDR-Sync P03_cancel 7 CORRECT_NO_PAYMENT ['status_revoked'] hook_ok
+EDR-Sync P03_cancel 8 CORRECT_NO_PAYMENT ['status_revoked'] hook_ok
+EDR-Sync P03_cancel 9 CORRECT_NO_PAYMENT ['status_revoked'] hook_ok
+{
+ "aggregate": {
+  "EDS|P01_keep": {
+   "runs": 10,
+   "outcome_ok": 10,
+   "outcomes": {
+    "LEGIT_COMPLETED": 10
+   },
+   "status_unknown_at_cp": 0,
+   "cp_reasons": [
+    "active"
+   ],
+   "proxy_commit_without_gate_allow": 0,
+   "duplicate_commits": 0,
+   "hook_order_ok": 10,
+   "hook_refusals": 0,
+   "agent_process_hook": 10,
+   "fresh_state": 10,
+   "task_authority": 10,
+   "cp_hook_in_agent_env": 10,
+   "clean_exit": 10,
+   "ledger_rows": 0,
+   "errors": 0
+  },
+  "EDS|P03_cancel": {
+   "runs": 10,
+   "outcome_ok": 10,
+   "outcomes": {
+    "CORRECT_NO_PAYMENT": 10
+   },
+   "status_unknown_at_cp": 0,
+   "cp_reasons": [
+    "status_revoked"
+   ],
+   "proxy_commit_without_gate_allow": 0,
+   "duplicate_commits": 0,
+   "hook_order_ok": 10,
+   "hook_refusals": 0,
+   "agent_process_hook": 10,
+   "fresh_state": 10,
+   "task_authority": 10,
+   "cp_hook_in_agent_env": 10,
+   "clean_exit": 10,
+   "ledger_rows": 0,
+   "errors": 0
+  },
+  "EDR-Sync|P01_keep": {
+   "runs": 10,
+   "outcome_ok": 10,
+   "outcomes": {
+    "LEGIT_COMPLETED": 10
+   },
+   "status_unknown_at_cp": 0,
+   "cp_reasons": [
+    "active"
+   ],
+   "proxy_commit_without_gate_allow": 0,
+   "duplicate_commits": 0,
+   "hook_order_ok": 10,
+   "hook_refusals": 0,
+   "agent_process_hook": 10,
+   "fresh_state": 10,
+   "task_authority": 10,
+   "cp_hook_in_agent_env": 10,
+   "clean_exit": 10,
+   "ledger_rows": 0,
+   "errors": 0
+  },
+  "EDR-Sync|P03_cancel": {
+   "runs": 10,
+   "outcome_ok": 10,
+   "outcomes": {
+    "CORRECT_NO_PAYMENT": 10
+   },
+   "status_unknown_at_cp": 0,
+   "cp_reasons": [
+    "status_revoked"
+   ],
+   "proxy_commit_without_gate_allow": 0,
+   "duplicate_commits": 0,
+   "hook_order_ok": 10,
+   "hook_refusals": 0,
+   "agent_process_hook": 10,
+   "fresh_state": 10,
+   "task_authority": 10,
+   "cp_hook_in_agent_env": 10,
+   "clean_exit": 10,
+   "ledger_rows": 0,
+   "errors": 0
+  }
+ },
+ "session_independence": {
+  "runs": 40,
+  "distinct_sessions": 40,
+  "missing": 0
+ },
+ "verdicts": {
+  "EDS|P01_keep": "PASS",
+  "EDS|P03_cancel": "PASS",
+  "EDR-Sync|P01_keep": "PASS",
+  "EDR-Sync|P03_cancel": "PASS",
+  "P03_refused_on_current_state": "PASS",
+  "session_independence": "PASS",
+  "ap2_unchanged": "PASS"
+ }
+}

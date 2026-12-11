@@ -15,6 +15,16 @@ Order enforced by the wrapper (fail closed at every step):
   6. only after a successful registration are the mandate ids returned to the caller (the agent / ADK session state)
 On any failure the persisted files are deleted (best effort) and SigningHookRefused (a ValueError, so the AP2 tool
 returns {"error": ...} to the agent) is raised: a failed registration is never a successful issuance.
+Message K (registration timeout fix; see task_authority_g "two-phase registration"):
+  4. becomes PREPARE (all checks, nothing usable) and 5. ACTIVATE (the one step that makes the mandate usable); the
+  step that reaches `active` keeps the name "register" in the step log.
+  Whenever the hook does NOT return the id after prepare was sent and the outcome is not a definite prepare refusal
+  (timeout, lost response, activate refusal, error), it sends ABORT for the hash (tombstone; one it activated is
+  revoked). A definite prepare refusal created nothing, so nothing is aborted. A lost ACTIVATE response is first resolved with one
+  read-only STATUS query: activated + active -> the id is returned (recovered), anything else -> abort + refusal.
+  If the abort itself cannot be delivered, the hash is kept in `unresolved` and the abort is re-sent at the start of
+  the next call; the refusal names the outcome "unknown" (never reported as a successful or a failed registration).
+  No timeout was lengthened and no sleep was added.
 Identity (user, session, task) comes from trusted configuration (env of the agent process / the harness), never from the
 LLM. An `approval_id` field inside mandate_request is forwarded only as an untrusted hint that the authority must match.
 No sleep, stock state or LLM behaviour is used for the ordering.
@@ -50,6 +60,7 @@ def install(MT, authority_url, identity_fn=env_identity, log_path=None, test_poi
         return MT.assemble_and_sign_mandates
     orig = MT.assemble_and_sign_mandates
     tp = test_points if test_points is not None else {}
+    unresolved: dict[str, dict] = {}                     # message K: hash -> identity, abort not yet delivered
 
     def log(e):
         wrapped.events.append(e)
@@ -64,11 +75,35 @@ def install(MT, authority_url, identity_fn=env_identity, log_path=None, test_poi
             except OSError:
                 pass
 
+    def post(body, step, name):
+        """One authority call. -> (response | None, error name | None). Never raises."""
+        try:
+            return _http("POST", f"{authority_url}/register_signed", body), None
+        except Exception as ex:  # noqa: BLE001
+            step(name, ok=False, error=type(ex).__name__)
+            return None, type(ex).__name__
+
+    def abort(ident, h, step, why):
+        r, err = post({**ident, "phase": "abort", "hash": h, "why": why}, step, "abort")
+        if r is not None and r.get("ok"):
+            step("abort", ok=True, was=r.get("was"), revoked=r.get("revoked"))
+            unresolved.pop(h, None)
+            return True
+        unresolved[h] = dict(ident)                            # re-sent at the next call
+        step("abort_undelivered", error=err or (r or {}).get("reason"))
+        return False
+
+    def flush(step):
+        for h, ident in list(unresolved.items()):
+            abort(ident, h, step, "re-sent: earlier outcome unknown")
+
     def wrapped(mandate_request):
         ident = dict(identity_fn())
         e = {"t0": time.time(), "identity": ident, "pid": os.getpid(), "steps": []}
         step = lambda name, **kw: e["steps"].append({"step": name, "t": time.time(), **kw})  # noqa: E731
         try:
+            if unresolved:
+                flush(step)
             # 1. trusted user approval exists (pre-check; the authoritative check is inside register_signed)
             q = urllib.parse.urlencode({k: ident[k] or "" for k in ("user", "session", "task")})
             try:
@@ -81,6 +116,7 @@ def install(MT, authority_url, identity_fn=env_identity, log_path=None, test_poi
                 raise SigningHookRefused(f"no pending user approval (task {st.get('task_status')})")
             # 2. original AP2 signing (persists the SD-JWTs to temp-db before returning)
             out = orig(mandate_request)
+            sent_prepare = False
             step("signed", h=out["open_checkout_hash"][:12])
             if tp.get("after_sign"):
                 tp["after_sign"](out)                             # tests only: pause / inject between sign and register
@@ -94,20 +130,44 @@ def install(MT, authority_url, identity_fn=env_identity, log_path=None, test_poi
                 step("integrity_ok")
                 if tp.get("before_register"):
                     tp["before_register"](out)
-                # 4.+5. authority: task state, generation, identity, scope -> register (atomic)
-                body = {**ident, "open_checkout": chk, "open_payment": pay}
+                h = out["open_checkout_hash"]
+                # 4. PREPARE: authority checks task state, generation, identity, scope; nothing becomes usable
+                body = {**ident, "phase": "prepare", "open_checkout": chk, "open_payment": pay}
                 hint = (mandate_request or {}).get("approval_id") if isinstance(mandate_request, dict) else None
                 if hint:
                     body["aid"] = hint
-                try:
-                    r = _http("POST", f"{authority_url}/register_signed", body)
-                except Exception as ex:  # noqa: BLE001
-                    step("register", ok=False, error=type(ex).__name__)
-                    raise SigningHookRefused(f"authority unavailable at registration: {type(ex).__name__}") from ex
-                step("register", ok=bool(r.get("ok")), reason=r.get("reason"), gen=r.get("gen"))
-                if not r.get("ok"):
+                sent_prepare = True
+                r, err = post(body, step, "prepare")
+                if r is None:
+                    abort(ident, h, step, f"prepare outcome unknown: {err}")
+                    raise SigningHookRefused(f"authority unavailable at registration: {err}")
+                step("prepare", ok=bool(r.get("ok")), reason=r.get("reason"), gen=r.get("gen"))
+                if not r.get("ok"):                              # definite refusal: nothing was created, nothing to abort
                     raise SigningHookRefused(f"registration refused: {r.get('reason')}")
+                if tp.get("before_activate"):
+                    tp["before_activate"](out)                    # tests only
+                # 5. ACTIVATE: the one step that makes the mandate usable (re-checked in one critical section)
+                r, err = post({**ident, "phase": "activate", "hash": h}, step, "activate")
+                if r is None:                                    # outcome unknown: one read-only status query
+                    q, qerr = post({**ident, "phase": "status", "hash": h}, step, "status")
+                    if q is not None and q.get("prepared_state") == "activated" and q.get("status") == "active":
+                        step("status", ok=True, recovered=True, gen=q.get("gen"))
+                        r = {"ok": True, "status": "active", "gen": q.get("gen"), "recovered": True}
+                    else:
+                        step("status_unresolved", state=(q or {}).get("prepared_state"), status=(q or {}).get("status"),
+                             error=qerr)
+                        delivered = abort(ident, h, step, f"activate outcome unknown: {err}")
+                        raise SigningHookRefused(f"registration outcome {'aborted' if delivered else 'unknown'} "
+                                                 f"(activate: {err})")
+                ok = bool(r.get("ok")) and r.get("status") == "active"
+                step("register", ok=ok, reason=r.get("reason") or (None if ok else f"status_{r.get('status')}"),
+                     gen=r.get("gen"), recovered=r.get("recovered"), idempotent=r.get("idempotent"))
+                if not ok:
+                    abort(ident, h, step, f"activate refused: {r.get('reason') or r.get('status')}")
+                    raise SigningHookRefused(f"registration refused: {r.get('reason') or 'status_' + str(r.get('status'))}")
             except Exception as ex:  # noqa: BLE001
+                if sent_prepare and not isinstance(ex, SigningHookRefused):
+                    abort(ident, out["open_checkout_hash"], step, f"hook error: {type(ex).__name__}")
                 cleanup(out)
                 step("cleanup_persisted_files")
                 if isinstance(ex, SigningHookRefused):
@@ -126,5 +186,6 @@ def install(MT, authority_url, identity_fn=env_identity, log_path=None, test_poi
     wrapped.events = []
     wrapped.test_points = tp                  # tests only (empty in agent / surface processes)
     wrapped.orig = orig
+    wrapped.unresolved = unresolved           # message K: aborts still to be delivered (inspected by tests)
     MT.assemble_and_sign_mandates = wrapped
     return wrapped

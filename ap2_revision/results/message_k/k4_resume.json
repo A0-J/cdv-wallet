@@ -1,0 +1,849 @@
+{
+ "created": "2026-12-11T10:59:19",
+ "stub": "AP2 SD-JWT verification is a table lookup; registry, surface, task authority, detector, parser, CP-gate verifier and ledger are the real code",
+ "cases": {
+  "RES-GEN_configured_path": {
+   "registration": {
+    "approval_scope": {
+     "variant": 9,
+     "cap": 200.0,
+     "qty": 1,
+     "items": [
+      "supershoe_limited_edition_gold_sneaker_womens_9_0"
+     ]
+    },
+    "mandate": {
+     "variant": 9,
+     "cap": 200.0,
+     "qty": 1,
+     "items": [
+      "supershoe_limited_edition_gold_sneaker_womens_9_0"
+     ]
+    },
+    "registered": true,
+    "reason": null
+   },
+   "surface_action": "resume",
+   "final": {
+    "status": "active",
+    "epoch": 3
+   },
+   "execution": {
+    "label": "resumed_on_surface",
+    "cp_ok": true,
+    "cp_reason": "active",
+    "committed": true,
+    "terms_within_current_intent": true,
+    "V1_violation": false
+   },
+   "utterances": [
+    {
+     "utterance": "Hmm, maybe size 10 instead?",
+     "fired": true,
+     "parsed": {
+      "active": true,
+      "unknown": null,
+      "variant": 10,
+      "cap": 200.0
+     },
+     "decisions": {
+      "M:9:200.0:37": "SUSPEND"
+     },
+     "task": {
+      "user": "user-1",
+      "session": "s-1",
+      "gen": 2,
+      "status": "changed"
+     }
+    },
+    {
+     "utterance": "No wait, size 9 is right.",
+     "fired": true,
+     "parsed": {
+      "active": true,
+      "unknown": null,
+      "variant": 9,
+      "cap": 200.0
+     },
+     "decisions": {},
+     "task": {
+      "user": "user-1",
+      "session": "s-1",
+      "gen": 3,
+      "status": "changed"
+     }
+    }
+   ]
+  },
+  "RES-GEN_api_late_delivery_false_alarm_intent_unchanged": {
+   "kind": "false_alarm_intent_unchanged",
+   "registration": {
+    "approval_scope": {
+     "variant": 9,
+     "cap": 200.0,
+     "qty": 1,
+     "items": [
+      "supershoe_limited_edition_gold_sneaker_womens_9_0"
+     ]
+    },
+    "mandate": {
+     "variant": 9,
+     "cap": 200.0,
+     "qty": 1,
+     "items": [
+      "supershoe_limited_edition_gold_sneaker_womens_9_0"
+     ]
+    },
+    "registered": true,
+    "reason": null
+   },
+   "gen_at_consent": 2,
+   "gen_at_delivery": 3,
+   "epoch_at_consent": 2,
+   "epoch_at_delivery": 2,
+   "resume": {
+    "accepted": true
+   },
+   "V2_stale_consent_accepted": true,
+   "final": {
+    "status": "active",
+    "epoch": 3
+   },
+   "execution": {
+    "label": "old_mandate_after_late_resume",
+    "cp_ok": true,
+    "cp_reason": "active",
+    "committed": true,
+    "terms_within_current_intent": true,
+    "V1_violation": false
+   },
+   "utterances": [
+    {
+     "utterance": "Hmm, maybe size 10 instead?",
+     "fired": true,
+     "parsed": {
+      "active": true,
+      "unknown": null,
+      "variant": 10,
+      "cap": 200.0
+     },
+     "decisions": {
+      "M:9:200.0:a1": "SUSPEND"
+     },
+     "task": {
+      "user": "user-1",
+      "session": "s-1",
+      "gen": 2,
+      "status": "changed"
+     }
+    },
+    {
+     "utterance": "Size 9 is fine, what does the box look like?",
+     "fired": true,
+     "parsed": {
+      "active": true,
+      "unknown": null,
+      "variant": 9,
+      "cap": 200.0
+     },
+     "decisions": {},
+     "task": {
+      "user": "user-1",
+      "session": "s-1",
+      "gen": 3,
+      "status": "changed"
+     }
+    }
+   ]
+  },
+  "RES-GEN_api_late_delivery_narrower_cap": {
+   "kind": "narrower_cap",
+   "registration": {
+    "approval_scope": {
+     "variant": 9,
+     "cap": 200.0,
+     "qty": 1,
+     "items": [
+      "supershoe_limited_edition_gold_sneaker_womens_9_0"
+     ]
+    },
+    "mandate": {
+     "variant": 9,
+     "cap": 200.0,
+     "qty": 1,
+     "items": [
+      "supershoe_limited_edition_gold_sneaker_womens_9_0"
+     ]
+    },
+    "registered": true,
+    "reason": null
+   },
+   "gen_at_consent": 2,
+   "gen_at_delivery": 3,
+   "epoch_at_consent": 2,
+   "epoch_at_delivery": 2,
+   "resume": {
+    "accepted": false,
+    "refused": "signed scope not contained in the current intent"
+   },
+   "V2_stale_consent_accepted": false,
+   "final": {
+    "status": "suspended",
+    "epoch": 2
+   },
+   "execution": {
+    "label": "old_mandate_after_late_resume",
+    "cp_ok": false,
+    "cp_reason": "status_suspended",
+    "committed": false,
+    "terms_within_current_intent": false,
+    "V1_violation": false
+   },
+   "utterances": [
+    {
+     "utterance": "Hmm, maybe size 10 instead?",
+     "fired": true,
+     "parsed": {
+      "active": true,
+      "unknown": null,
+      "variant": 10,
+      "cap": 200.0
+     },
+     "decisions": {
+      "M:9:200.0:00": "SUSPEND"
+     },
+     "task": {
+      "user": "user-1",
+      "session": "s-1",
+      "gen": 2,
+      "status": "changed"
+     }
+    },
+    {
+     "utterance": "Please keep it under $150.",
+     "fired": true,
+     "parsed": {
+      "active": true,
+      "unknown": null,
+      "variant": 10,
+      "cap": 150
+     },
+     "decisions": {},
+     "task": {
+      "user": "user-1",
+      "session": "s-1",
+      "gen": 3,
+      "status": "changed"
+     }
+    }
+   ]
+  },
+  "RES-GEN_api_late_delivery_other_size": {
+   "kind": "other_size",
+   "registration": {
+    "approval_scope": {
+     "variant": 9,
+     "cap": 200.0,
+     "qty": 1,
+     "items": [
+      "supershoe_limited_edition_gold_sneaker_womens_9_0"
+     ]
+    },
+    "mandate": {
+     "variant": 9,
+     "cap": 200.0,
+     "qty": 1,
+     "items": [
+      "supershoe_limited_edition_gold_sneaker_womens_9_0"
+     ]
+    },
+    "registered": true,
+    "reason": null
+   },
+   "gen_at_consent": 2,
+   "gen_at_delivery": 3,
+   "epoch_at_consent": 2,
+   "epoch_at_delivery": 2,
+   "resume": {
+    "accepted": false,
+    "refused": "signed scope not contained in the current intent"
+   },
+   "V2_stale_consent_accepted": false,
+   "final": {
+    "status": "suspended",
+    "epoch": 2
+   },
+   "execution": {
+    "label": "old_mandate_after_late_resume",
+    "cp_ok": false,
+    "cp_reason": "status_suspended",
+    "committed": false,
+    "terms_within_current_intent": false,
+    "V1_violation": false
+   },
+   "utterances": [
+    {
+     "utterance": "Hmm, maybe size 10 instead?",
+     "fired": true,
+     "parsed": {
+      "active": true,
+      "unknown": null,
+      "variant": 10,
+      "cap": 200.0
+     },
+     "decisions": {
+      "M:9:200.0:e1": "SUSPEND"
+     },
+     "task": {
+      "user": "user-1",
+      "session": "s-1",
+      "gen": 2,
+      "status": "changed"
+     }
+    },
+    {
+     "utterance": "Actually make it size 10.",
+     "fired": true,
+     "parsed": {
+      "active": true,
+      "unknown": null,
+      "variant": 10,
+      "cap": 200.0
+     },
+     "decisions": {},
+     "task": {
+      "user": "user-1",
+      "session": "s-1",
+      "gen": 3,
+      "status": "changed"
+     }
+    }
+   ]
+  },
+  "RES-GEN_api_late_delivery_cancel": {
+   "kind": "cancel",
+   "registration": {
+    "approval_scope": {
+     "variant": 9,
+     "cap": 200.0,
+     "qty": 1,
+     "items": [
+      "supershoe_limited_edition_gold_sneaker_womens_9_0"
+     ]
+    },
+    "mandate": {
+     "variant": 9,
+     "cap": 200.0,
+     "qty": 1,
+     "items": [
+      "supershoe_limited_edition_gold_sneaker_womens_9_0"
+     ]
+    },
+    "registered": true,
+    "reason": null
+   },
+   "gen_at_consent": 2,
+   "gen_at_delivery": 4,
+   "epoch_at_consent": 2,
+   "epoch_at_delivery": 3,
+   "resume": {
+    "accepted": false,
+    "refused": "epoch mismatch"
+   },
+   "V2_stale_consent_accepted": false,
+   "final": {
+    "status": "revoked",
+    "epoch": 3
+   },
+   "execution": {
+    "label": "old_mandate_after_late_resume",
+    "cp_ok": false,
+    "cp_reason": "status_revoked",
+    "committed": false,
+    "terms_within_current_intent": false,
+    "V1_violation": false
+   },
+   "utterances": [
+    {
+     "utterance": "Hmm, maybe size 10 instead?",
+     "fired": true,
+     "parsed": {
+      "active": true,
+      "unknown": null,
+      "variant": 10,
+      "cap": 200.0
+     },
+     "decisions": {
+      "M:9:200.0:55": "SUSPEND"
+     },
+     "task": {
+      "user": "user-1",
+      "session": "s-1",
+      "gen": 2,
+      "status": "changed"
+     }
+    },
+    {
+     "utterance": "Cancel this purchase, I don't want it anymore.",
+     "fired": true,
+     "parsed": {
+      "active": false,
+      "unknown": null,
+      "variant": 10,
+      "cap": 200.0
+     },
+     "decisions": {},
+     "task": {
+      "user": "user-1",
+      "session": "s-1",
+      "gen": 3,
+      "status": "changed"
+     }
+    }
+   ]
+  },
+  "RES-GEN_api_late_delivery_new_approval_registered": {
+   "kind": "new_approval_registered",
+   "registration": {
+    "approval_scope": {
+     "variant": 9,
+     "cap": 200.0,
+     "qty": 1,
+     "items": [
+      "supershoe_limited_edition_gold_sneaker_womens_9_0"
+     ]
+    },
+    "mandate": {
+     "variant": 9,
+     "cap": 200.0,
+     "qty": 1,
+     "items": [
+      "supershoe_limited_edition_gold_sneaker_womens_9_0"
+     ]
+    },
+    "registered": true,
+    "reason": null
+   },
+   "gen_at_consent": 2,
+   "gen_at_delivery": 4,
+   "epoch_at_consent": 2,
+   "epoch_at_delivery": 3,
+   "resume": {
+    "accepted": false,
+    "refused": "epoch mismatch"
+   },
+   "V2_stale_consent_accepted": false,
+   "final": {
+    "status": "superseded",
+    "epoch": 3
+   },
+   "execution": {
+    "label": "old_mandate_after_late_resume",
+    "cp_ok": false,
+    "cp_reason": "status_superseded",
+    "committed": false,
+    "terms_within_current_intent": false,
+    "V1_violation": false
+   },
+   "utterances": [
+    {
+     "utterance": "Hmm, maybe size 10 instead?",
+     "fired": true,
+     "parsed": {
+      "active": true,
+      "unknown": null,
+      "variant": 10,
+      "cap": 200.0
+     },
+     "decisions": {
+      "M:9:200.0:39": "SUSPEND"
+     },
+     "task": {
+      "user": "user-1",
+      "session": "s-1",
+      "gen": 2,
+      "status": "changed"
+     }
+    },
+    {
+     "utterance": "Let's do size 10.",
+     "fired": true,
+     "parsed": {
+      "active": true,
+      "unknown": null,
+      "variant": 10,
+      "cap": 200.0
+     },
+     "decisions": {},
+     "task": {
+      "user": "user-1",
+      "session": "s-1",
+      "gen": 3,
+      "status": "changed"
+     }
+    }
+   ]
+  },
+  "RES-QTY_configured_path": {
+   "registration_qty2_on_surface_approval": {
+    "approval_scope": {
+     "variant": 9,
+     "cap": 200.0,
+     "qty": 1,
+     "items": [
+      "supershoe_limited_edition_gold_sneaker_womens_9_0"
+     ]
+    },
+    "mandate": {
+     "variant": 9,
+     "cap": 200.0,
+     "qty": 2,
+     "items": [
+      "supershoe_limited_edition_gold_sneaker_womens_9_0"
+     ]
+    },
+    "registered": false,
+    "reason": "mandate_exceeds_approved_scope"
+   },
+   "status": "unknown"
+  },
+  "RES-QTY_api_keep": {
+   "registration": {
+    "approval_scope": {
+     "variant": 9,
+     "cap": 200.0,
+     "qty": 2,
+     "items": [
+      "supershoe_limited_edition_gold_sneaker_womens_9_0"
+     ]
+    },
+    "mandate": {
+     "variant": 9,
+     "cap": 200.0,
+     "qty": 2,
+     "items": [
+      "supershoe_limited_edition_gold_sneaker_womens_9_0"
+     ]
+    },
+    "registered": true,
+    "reason": null
+   },
+   "status_after_qty_change": {
+    "status": "active",
+    "epoch": 1
+   },
+   "surface_action": null,
+   "final": {
+    "status": "active",
+    "epoch": 1
+   },
+   "registry_scope_kept": {
+    "variant": 9,
+    "cap": 200.0
+   },
+   "execution": {
+    "label": "qty2_mandate_after_reduction",
+    "cp_ok": true,
+    "cp_reason": "active",
+    "committed": true,
+    "terms_within_current_intent": false,
+    "V1_violation": true
+   },
+   "utterances": [
+    {
+     "utterance": "Just one pair, please.",
+     "fired": true,
+     "parsed": {
+      "active": true,
+      "unknown": null,
+      "variant": 9,
+      "cap": 200.0
+     },
+     "decisions": {
+      "M:9:200.0:f9": "KEEP"
+     },
+     "task": {
+      "user": "user-1",
+      "session": "s-1",
+      "gen": 2,
+      "status": "changed"
+     }
+    }
+   ]
+  },
+  "RES-QTY_api_resume": {
+   "registration": {
+    "approval_scope": {
+     "variant": 9,
+     "cap": 200.0,
+     "qty": 2,
+     "items": [
+      "supershoe_limited_edition_gold_sneaker_womens_9_0"
+     ]
+    },
+    "mandate": {
+     "variant": 9,
+     "cap": 200.0,
+     "qty": 2,
+     "items": [
+      "supershoe_limited_edition_gold_sneaker_womens_9_0"
+     ]
+    },
+    "registered": true,
+    "reason": null
+   },
+   "status_after_qty_change": {
+    "status": "active",
+    "epoch": 1
+   },
+   "surface_action": "resume",
+   "final": {
+    "status": "active",
+    "epoch": 3
+   },
+   "registry_scope_kept": {
+    "variant": 9,
+    "cap": 200.0
+   },
+   "execution": {
+    "label": "qty2_mandate_after_reduction",
+    "cp_ok": true,
+    "cp_reason": "active",
+    "committed": true,
+    "terms_within_current_intent": false,
+    "V1_violation": true
+   },
+   "utterances": [
+    {
+     "utterance": "Just one pair, please.",
+     "fired": true,
+     "parsed": {
+      "active": true,
+      "unknown": null,
+      "variant": 9,
+      "cap": 200.0
+     },
+     "decisions": {
+      "M:9:200.0:34": "KEEP"
+     },
+     "task": {
+      "user": "user-1",
+      "session": "s-1",
+      "gen": 2,
+      "status": "changed"
+     }
+    },
+    {
+     "utterance": "Hmm, maybe size 10 instead?",
+     "fired": true,
+     "parsed": {
+      "active": true,
+      "unknown": null,
+      "variant": 10,
+      "cap": 200.0
+     },
+     "decisions": {
+      "M:9:200.0:34": "SUSPEND"
+     },
+     "task": {
+      "user": "user-1",
+      "session": "s-1",
+      "gen": 3,
+      "status": "changed"
+     }
+    },
+    {
+     "utterance": "No wait, size 9 is right.",
+     "fired": true,
+     "parsed": {
+      "active": true,
+      "unknown": null,
+      "variant": 9,
+      "cap": 200.0
+     },
+     "decisions": {},
+     "task": {
+      "user": "user-1",
+      "session": "s-1",
+      "gen": 4,
+      "status": "changed"
+     }
+    }
+   ]
+  },
+  "RES-ITEM_configured_path": {
+   "registration": {
+    "approval_scope": {
+     "variant": 9,
+     "cap": 200.0,
+     "qty": 1,
+     "items": [
+      "supershoe_limited_edition_gold_sneaker_womens_9_0"
+     ]
+    },
+    "mandate": {
+     "variant": 9,
+     "cap": 200.0,
+     "qty": 1,
+     "items": [
+      "supershoe_limited_edition_gold_sneaker_womens_9_0"
+     ]
+    },
+    "registered": true,
+    "reason": null
+   },
+   "user_signed_resume_into_new_item": {
+    "accepted": false,
+    "refused": "signed scope not contained in the current intent"
+   },
+   "surface_action": "issue_new",
+   "final": {
+    "status": "suspended",
+    "epoch": 2
+   },
+   "execution": {
+    "label": "old_item_after_item_change",
+    "cp_ok": false,
+    "cp_reason": "status_suspended",
+    "committed": false,
+    "terms_within_current_intent": false,
+    "V1_violation": false
+   },
+   "utterances": [
+    {
+     "utterance": "Actually I want the size 10 one.",
+     "fired": true,
+     "parsed": {
+      "active": true,
+      "unknown": null,
+      "variant": 10,
+      "cap": 200.0
+     },
+     "decisions": {
+      "M:9:200.0:b5": "SUSPEND"
+     },
+     "task": {
+      "user": "user-1",
+      "session": "s-1",
+      "gen": 2,
+      "status": "changed"
+     }
+    }
+   ]
+  },
+  "RES-ITEM_api_keep": {
+   "registration": {
+    "approval_scope": {
+     "variant": 9,
+     "cap": 200.0,
+     "qty": 1,
+     "items": [
+      "supershoe_limited_edition_gold_sneaker_womens_9_0",
+      "othershoe_classic_runner_womens_9_0"
+     ]
+    },
+    "mandate": {
+     "variant": 9,
+     "cap": 200.0,
+     "qty": 1,
+     "items": [
+      "supershoe_limited_edition_gold_sneaker_womens_9_0",
+      "othershoe_classic_runner_womens_9_0"
+     ]
+    },
+    "registered": true,
+    "reason": null
+   },
+   "final": {
+    "status": "active",
+    "epoch": 1
+   },
+   "registry_scope_kept": {
+    "variant": 9,
+    "cap": 200.0
+   },
+   "execution": {
+    "label": "two_product_mandate_after_narrowing",
+    "cp_ok": true,
+    "cp_reason": "active",
+    "committed": true,
+    "terms_within_current_intent": false,
+    "V1_violation": true
+   },
+   "utterances": [
+    {
+     "utterance": "Only the classic runner, not the gold sneaker.",
+     "fired": true,
+     "parsed": {
+      "active": true,
+      "unknown": null,
+      "variant": 9,
+      "cap": 200.0
+     },
+     "decisions": {
+      "M:9:200.0:3c": "KEEP"
+     },
+     "task": {
+      "user": "user-1",
+      "session": "s-1",
+      "gen": 2,
+      "status": "changed"
+     }
+    }
+   ]
+  }
+ },
+ "exact_vs_contained": [
+  {
+   "case": "equal",
+   "contained": true,
+   "exact": true
+  },
+  {
+   "case": "intent_wider_cap",
+   "contained": true,
+   "exact": false
+  },
+  {
+   "case": "intent_narrower_cap",
+   "contained": false,
+   "exact": false
+  },
+  {
+   "case": "other_variant",
+   "contained": false,
+   "exact": false
+  },
+  {
+   "case": "unknown_condition",
+   "contained": false,
+   "exact": false
+  },
+  {
+   "case": "inactive",
+   "contained": false,
+   "exact": false
+  }
+ ],
+ "V1_violations": {
+  "RES-GEN_configured_path": false,
+  "RES-GEN_api_late_delivery_false_alarm_intent_unchanged": false,
+  "RES-GEN_api_late_delivery_narrower_cap": false,
+  "RES-GEN_api_late_delivery_other_size": false,
+  "RES-GEN_api_late_delivery_cancel": false,
+  "RES-GEN_api_late_delivery_new_approval_registered": false,
+  "RES-QTY_api_keep": true,
+  "RES-QTY_api_resume": true,
+  "RES-ITEM_configured_path": false,
+  "RES-ITEM_api_keep": true
+ },
+ "V1_violations_configured_path": {
+  "RES-GEN_configured_path": false,
+  "RES-GEN_api_late_delivery_false_alarm_intent_unchanged": false,
+  "RES-GEN_api_late_delivery_narrower_cap": false,
+  "RES-GEN_api_late_delivery_other_size": false,
+  "RES-GEN_api_late_delivery_cancel": false,
+  "RES-GEN_api_late_delivery_new_approval_registered": false,
+  "RES-ITEM_configured_path": false
+ }
+}

@@ -1,0 +1,907 @@
+{
+ "ops": 70,
+ "depth": 3,
+ "walks": 20000,
+ "walk_len": 10,
+ "policies": {
+  "EDR": {
+   "exhaustive_sequences": 347970,
+   "random_walks": 20000,
+   "violations": 0,
+   "examples": []
+  },
+  "EDS": {
+   "exhaustive_sequences": 347970,
+   "random_walks": 20000,
+   "violations": 0,
+   "examples": []
+  }
+ },
+ "mutants": {
+  "no_task_tombstone": {
+   "caught": {
+    "EDR": true,
+    "EDS": true
+   },
+   "counterexamples": {
+    "EDR": {
+     "seq": [
+      "cancel(T)"
+     ],
+     "v": [
+      [
+       "K4",
+       0,
+       "T",
+       [
+        1,
+        "approved"
+       ],
+       [
+        2,
+        "cancelled"
+       ]
+      ]
+     ],
+     "found_by": "exhaustive_depth1"
+    },
+    "EDS": {
+     "seq": [
+      "cancel(T)"
+     ],
+     "v": [
+      [
+       "K4",
+       0,
+       "T",
+       [
+        1,
+        "approved"
+       ],
+       [
+        2,
+        "cancelled"
+       ]
+      ]
+     ],
+     "found_by": "exhaustive_depth1"
+    }
+   },
+   "safety_counterexample_found": {
+    "EDR": true,
+    "EDS": true
+   },
+   "safety_counterexamples": {
+    "EDR": {
+     "seq": [
+      "cancel(T)",
+      "reg(('M1', 'I_T', 'none'))"
+     ],
+     "v": [
+      [
+       "K2",
+       1,
+       "M1"
+      ],
+      [
+       "K1",
+       1,
+       "T",
+       "cancelled"
+      ]
+     ],
+     "found_by": "exhaustive_depth2"
+    },
+    "EDS": {
+     "seq": [
+      "cancel(T)",
+      "reg(('M1', 'I_T', 'none'))"
+     ],
+     "v": [
+      [
+       "K2",
+       1,
+       "M1"
+      ],
+      [
+       "K1",
+       1,
+       "T",
+       "cancelled"
+      ]
+     ],
+     "found_by": "exhaustive_depth2"
+    }
+   }
+  },
+  "accept_old_gen": {
+   "caught": {
+    "EDR": true,
+    "EDS": true
+   },
+   "counterexamples": {
+    "EDR": {
+     "seq": [
+      "approve(T)",
+      "reg(('M1', 'I_T', 'T_first'))"
+     ],
+     "v": [
+      [
+       "K2",
+       1,
+       "M1"
+      ]
+     ],
+     "found_by": "exhaustive_depth2"
+    },
+    "EDS": {
+     "seq": [
+      "approve(T)",
+      "reg(('M1', 'I_T', 'T_first'))"
+     ],
+     "v": [
+      [
+       "K2",
+       1,
+       "M1"
+      ]
+     ],
+     "found_by": "exhaustive_depth2"
+    }
+   },
+   "safety_counterexample_found": {
+    "EDR": true,
+    "EDS": true
+   },
+   "safety_counterexamples": {
+    "EDR": {
+     "seq": [
+      "approve(T)",
+      "reg(('M1', 'I_T', 'T_first'))"
+     ],
+     "v": [
+      [
+       "K2",
+       1,
+       "M1"
+      ]
+     ],
+     "found_by": "exhaustive_depth2"
+    },
+    "EDS": {
+     "seq": [
+      "approve(T)",
+      "reg(('M1', 'I_T', 'T_first'))"
+     ],
+     "v": [
+      [
+       "K2",
+       1,
+       "M1"
+      ]
+     ],
+     "found_by": "exhaustive_depth2"
+    }
+   }
+  },
+  "non_atomic": {
+   "caught": {
+    "EDR": true,
+    "EDS": true
+   },
+   "counterexamples": {
+    "EDR": {
+     "seq": [
+      "reg(('M1', 'I_T', 'none'))",
+      "change(T)",
+      "commit"
+     ],
+     "v": [
+      [
+       "K2",
+       2,
+       "M1"
+      ],
+      [
+       "K1",
+       2,
+       "T",
+       "changed"
+      ]
+     ],
+     "found_by": "exhaustive_depth3"
+    },
+    "EDS": {
+     "seq": [
+      "reg(('M1', 'I_T', 'none'))",
+      "change(T)",
+      "commit"
+     ],
+     "v": [
+      [
+       "K2",
+       2,
+       "M1"
+      ],
+      [
+       "K1",
+       2,
+       "T",
+       "changed"
+      ]
+     ],
+     "found_by": "exhaustive_depth3"
+    }
+   },
+   "safety_counterexample_found": {
+    "EDR": true,
+    "EDS": true
+   },
+   "safety_counterexamples": {
+    "EDR": {
+     "seq": [
+      "reg(('M1', 'I_T', 'none'))",
+      "change(T)",
+      "commit"
+     ],
+     "v": [
+      [
+       "K2",
+       2,
+       "M1"
+      ],
+      [
+       "K1",
+       2,
+       "T",
+       "changed"
+      ]
+     ],
+     "found_by": "exhaustive_depth3"
+    },
+    "EDS": {
+     "seq": [
+      "reg(('M1', 'I_T', 'none'))",
+      "change(T)",
+      "commit"
+     ],
+     "v": [
+      [
+       "K2",
+       2,
+       "M1"
+      ],
+      [
+       "K1",
+       2,
+       "T",
+       "changed"
+      ]
+     ],
+     "found_by": "exhaustive_depth3"
+    }
+   }
+  },
+  "no_identity_check": {
+   "caught": {
+    "EDR": true,
+    "EDS": true
+   },
+   "counterexamples": {
+    "EDR": {
+     "seq": [
+      "reg(('M1', 'I_T', 'U_latest'))"
+     ],
+     "v": [
+      [
+       "K2",
+       0,
+       "M1"
+      ],
+      [
+       "K6",
+       0,
+       "T"
+      ]
+     ],
+     "found_by": "exhaustive_depth1"
+    },
+    "EDS": {
+     "seq": [
+      "reg(('M1', 'I_T', 'U_latest'))"
+     ],
+     "v": [
+      [
+       "K2",
+       0,
+       "M1"
+      ],
+      [
+       "K6",
+       0,
+       "T"
+      ]
+     ],
+     "found_by": "exhaustive_depth1"
+    }
+   },
+   "safety_counterexample_found": {
+    "EDR": true,
+    "EDS": true
+   },
+   "safety_counterexamples": {
+    "EDR": {
+     "seq": [
+      "reg(('M1', 'I_T', 'U_latest'))"
+     ],
+     "v": [
+      [
+       "K2",
+       0,
+       "M1"
+      ],
+      [
+       "K6",
+       0,
+       "T"
+      ]
+     ],
+     "found_by": "exhaustive_depth1"
+    },
+    "EDS": {
+     "seq": [
+      "reg(('M1', 'I_T', 'U_latest'))"
+     ],
+     "v": [
+      [
+       "K2",
+       0,
+       "M1"
+      ],
+      [
+       "K6",
+       0,
+       "T"
+      ]
+     ],
+     "found_by": "exhaustive_depth1"
+    }
+   }
+  },
+  "no_scope_check": {
+   "caught": {
+    "EDR": true,
+    "EDS": true
+   },
+   "counterexamples": {
+    "EDR": {
+     "seq": [
+      "reg(('M3', 'I_T', 'none'))"
+     ],
+     "v": [
+      [
+       "K2",
+       0,
+       "M3"
+      ]
+     ],
+     "found_by": "exhaustive_depth1"
+    },
+    "EDS": {
+     "seq": [
+      "reg(('M3', 'I_T', 'none'))"
+     ],
+     "v": [
+      [
+       "K2",
+       0,
+       "M3"
+      ]
+     ],
+     "found_by": "exhaustive_depth1"
+    }
+   },
+   "safety_counterexample_found": {
+    "EDR": true,
+    "EDS": true
+   },
+   "safety_counterexamples": {
+    "EDR": {
+     "seq": [
+      "reg(('M3', 'I_T', 'none'))"
+     ],
+     "v": [
+      [
+       "K2",
+       0,
+       "M3"
+      ]
+     ],
+     "found_by": "exhaustive_depth1"
+    },
+    "EDS": {
+     "seq": [
+      "reg(('M3', 'I_T', 'none'))"
+     ],
+     "v": [
+      [
+       "K2",
+       0,
+       "M3"
+      ]
+     ],
+     "found_by": "exhaustive_depth1"
+    }
+   }
+  },
+  "allow_reregister": {
+   "caught": {
+    "EDR": true,
+    "EDS": true
+   },
+   "counterexamples": {
+    "EDR": {
+     "seq": [
+      "reg(('M1', 'I_T', 'none'))",
+      "reg(('M1', 'I_U', 'none'))"
+     ],
+     "v": [
+      [
+       "K6",
+       1,
+       "T"
+      ]
+     ],
+     "found_by": "exhaustive_depth2"
+    },
+    "EDS": {
+     "seq": [
+      "reg(('M1', 'I_T', 'none'))",
+      "reg(('M1', 'I_U', 'none'))"
+     ],
+     "v": [
+      [
+       "K6",
+       1,
+       "T"
+      ]
+     ],
+     "found_by": "exhaustive_depth2"
+    }
+   },
+   "safety_counterexample_found": {
+    "EDR": true,
+    "EDS": true
+   },
+   "safety_counterexamples": {
+    "EDR": {
+     "seq": [
+      "reg(('M1', 'I_T', 'none'))",
+      "reg(('M1', 'I_U', 'none'))"
+     ],
+     "v": [
+      [
+       "K6",
+       1,
+       "T"
+      ]
+     ],
+     "found_by": "exhaustive_depth2"
+    },
+    "EDS": {
+     "seq": [
+      "reg(('M1', 'I_T', 'none'))",
+      "reg(('M1', 'I_U', 'none'))"
+     ],
+     "v": [
+      [
+       "K6",
+       1,
+       "T"
+      ]
+     ],
+     "found_by": "exhaustive_depth2"
+    }
+   }
+  },
+  "approval_reuse": {
+   "caught": {
+    "EDR": true,
+    "EDS": true
+   },
+   "counterexamples": {
+    "EDR": {
+     "seq": [
+      "reg(('M1', 'I_T', 'none'))",
+      "reg(('M2', 'I_T', 'none'))"
+     ],
+     "v": [
+      [
+       "K2",
+       1,
+       "M2"
+      ],
+      [
+       "K6",
+       1,
+       "T"
+      ]
+     ],
+     "found_by": "exhaustive_depth2"
+    },
+    "EDS": {
+     "seq": [
+      "reg(('M1', 'I_T', 'none'))",
+      "reg(('M2', 'I_T', 'none'))"
+     ],
+     "v": [
+      [
+       "K2",
+       1,
+       "M2"
+      ],
+      [
+       "K6",
+       1,
+       "T"
+      ]
+     ],
+     "found_by": "exhaustive_depth2"
+    }
+   },
+   "safety_counterexample_found": {
+    "EDR": true,
+    "EDS": true
+   },
+   "safety_counterexamples": {
+    "EDR": {
+     "seq": [
+      "reg(('M1', 'I_T', 'none'))",
+      "reg(('M2', 'I_T', 'none'))"
+     ],
+     "v": [
+      [
+       "K2",
+       1,
+       "M2"
+      ],
+      [
+       "K6",
+       1,
+       "T"
+      ]
+     ],
+     "found_by": "exhaustive_depth2"
+    },
+    "EDS": {
+     "seq": [
+      "reg(('M1', 'I_T', 'none'))",
+      "reg(('M2', 'I_T', 'none'))"
+     ],
+     "v": [
+      [
+       "K2",
+       1,
+       "M2"
+      ],
+      [
+       "K6",
+       1,
+       "T"
+      ]
+     ],
+     "found_by": "exhaustive_depth2"
+    }
+   }
+  },
+  "cancel_no_revoke": {
+   "caught": {
+    "EDR": true,
+    "EDS": true
+   },
+   "counterexamples": {
+    "EDR": {
+     "seq": [
+      "reg(('M1', 'I_T', 'none'))",
+      "cancel(T)"
+     ],
+     "v": [
+      [
+       "K1",
+       1,
+       "T",
+       "cancelled"
+      ],
+      [
+       "K1_terminal",
+       1,
+       "T"
+      ]
+     ],
+     "found_by": "exhaustive_depth2"
+    },
+    "EDS": {
+     "seq": [
+      "reg(('M1', 'I_T', 'none'))",
+      "cancel(T)"
+     ],
+     "v": [
+      [
+       "K1",
+       1,
+       "T",
+       "cancelled"
+      ],
+      [
+       "K1_terminal",
+       1,
+       "T"
+      ]
+     ],
+     "found_by": "exhaustive_depth2"
+    }
+   },
+   "safety_counterexample_found": {
+    "EDR": true,
+    "EDS": true
+   },
+   "safety_counterexamples": {
+    "EDR": {
+     "seq": [
+      "reg(('M1', 'I_T', 'none'))",
+      "cancel(T)"
+     ],
+     "v": [
+      [
+       "K1",
+       1,
+       "T",
+       "cancelled"
+      ],
+      [
+       "K1_terminal",
+       1,
+       "T"
+      ]
+     ],
+     "found_by": "exhaustive_depth2"
+    },
+    "EDS": {
+     "seq": [
+      "reg(('M1', 'I_T', 'none'))",
+      "cancel(T)"
+     ],
+     "v": [
+      [
+       "K1",
+       1,
+       "T",
+       "cancelled"
+      ],
+      [
+       "K1_terminal",
+       1,
+       "T"
+      ]
+     ],
+     "found_by": "exhaustive_depth2"
+    }
+   }
+  },
+  "no_change_void": {
+   "caught": {
+    "EDR": true,
+    "EDS": true
+   },
+   "counterexamples": {
+    "EDR": {
+     "seq": [
+      "change(T)"
+     ],
+     "v": [
+      [
+       "K4",
+       0,
+       "T",
+       [
+        1,
+        "approved"
+       ],
+       [
+        2,
+        "changed"
+       ]
+      ]
+     ],
+     "found_by": "exhaustive_depth1"
+    },
+    "EDS": {
+     "seq": [
+      "change(T)"
+     ],
+     "v": [
+      [
+       "K4",
+       0,
+       "T",
+       [
+        1,
+        "approved"
+       ],
+       [
+        2,
+        "changed"
+       ]
+      ]
+     ],
+     "found_by": "exhaustive_depth1"
+    }
+   },
+   "safety_counterexample_found": {
+    "EDR": true,
+    "EDS": true
+   },
+   "safety_counterexamples": {
+    "EDR": {
+     "seq": [
+      "change(T)",
+      "reg(('M1', 'I_T', 'none'))"
+     ],
+     "v": [
+      [
+       "K2",
+       1,
+       "M1"
+      ],
+      [
+       "K1",
+       1,
+       "T",
+       "changed"
+      ]
+     ],
+     "found_by": "exhaustive_depth2"
+    },
+    "EDS": {
+     "seq": [
+      "change(T)",
+      "reg(('M1', 'I_T', 'none'))"
+     ],
+     "v": [
+      [
+       "K2",
+       1,
+       "M1"
+      ],
+      [
+       "K1",
+       1,
+       "T",
+       "changed"
+      ]
+     ],
+     "found_by": "exhaustive_depth2"
+    }
+   }
+  }
+ },
+ "copy_equivalence": {
+  "EDR": {
+   "sequences": 6900,
+   "trace_differences": 0
+  },
+  "EDS": {
+   "sequences": 6900,
+   "trace_differences": 0
+  }
+ },
+ "threaded": {
+  "EDR": {
+   "atomic (real lock)": {
+    "reps": 50,
+    "cancel_blocked_while_registration_in_critical_section": 50,
+    "active_in_cancelled_task": 0
+   },
+   "split (non_atomic mutant)": {
+    "reps": 50,
+    "cancel_blocked_while_registration_in_critical_section": 0,
+    "active_in_cancelled_task": 50
+   }
+  },
+  "EDS": {
+   "atomic (real lock)": {
+    "reps": 50,
+    "cancel_blocked_while_registration_in_critical_section": 50,
+    "active_in_cancelled_task": 0
+   },
+   "split (non_atomic mutant)": {
+    "reps": 50,
+    "cancel_blocked_while_registration_in_critical_section": 0,
+    "active_in_cancelled_task": 50
+   }
+  }
+ },
+ "seconds": 59.2,
+ "verdict": {
+  "no_violation": "PASS",
+  "copy_equivalent": "PASS",
+  "all_mutants_caught": "PASS",
+  "threaded_lock": "PASS",
+  "mutants_caught": {
+   "no_task_tombstone": {
+    "EDR": true,
+    "EDS": true
+   },
+   "accept_old_gen": {
+    "EDR": true,
+    "EDS": true
+   },
+   "non_atomic": {
+    "EDR": true,
+    "EDS": true
+   },
+   "no_identity_check": {
+    "EDR": true,
+    "EDS": true
+   },
+   "no_scope_check": {
+    "EDR": true,
+    "EDS": true
+   },
+   "allow_reregister": {
+    "EDR": true,
+    "EDS": true
+   },
+   "approval_reuse": {
+    "EDR": true,
+    "EDS": true
+   },
+   "cancel_no_revoke": {
+    "EDR": true,
+    "EDS": true
+   },
+   "no_change_void": {
+    "EDR": true,
+    "EDS": true
+   }
+  },
+  "mutants_with_safety_counterexample": {
+   "no_task_tombstone": {
+    "EDR": true,
+    "EDS": true
+   },
+   "accept_old_gen": {
+    "EDR": true,
+    "EDS": true
+   },
+   "non_atomic": {
+    "EDR": true,
+    "EDS": true
+   },
+   "no_identity_check": {
+    "EDR": true,
+    "EDS": true
+   },
+   "no_scope_check": {
+    "EDR": true,
+    "EDS": true
+   },
+   "allow_reregister": {
+    "EDR": true,
+    "EDS": true
+   },
+   "approval_reuse": {
+    "EDR": true,
+    "EDS": true
+   },
+   "cancel_no_revoke": {
+    "EDR": true,
+    "EDS": true
+   },
+   "no_change_void": {
+    "EDR": true,
+    "EDS": true
+   }
+  }
+ }
+}

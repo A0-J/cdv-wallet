@@ -1,0 +1,227 @@
+{
+ "method": "Clopper-Pearson exact two-sided 95%; rule of three = one-sided 95% approximation for zero events",
+ "runs_needed_zero_events": {
+  "upper<=0.1": 29,
+  "upper<=0.05": 59,
+  "upper<=0.03": 99,
+  "upper<=0.01": 299
+ },
+ "rows": [
+  {
+   "result": "K3 wrongful commit after a definite registration failure",
+   "k": 0,
+   "n": 120,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.0303
+   ],
+   "kind": "safety (offline, stubs for AP2 signing)",
+   "source": "message_k/k3_timeout_reg.json",
+   "rule_of_three_upper": 0.025
+  },
+  {
+   "result": "K3 unknown outcome: copy committed before the next hook call",
+   "k": 10,
+   "n": 10,
+   "rate": 1.0,
+   "ci95": [
+    0.6915,
+    1.0
+   ],
+   "kind": "residual (log-access threat model)",
+   "source": "message_k/k3_timeout_reg.json"
+  },
+  {
+   "result": "K3 legitimate retry after a definite failure",
+   "k": 70,
+   "n": 70,
+   "rate": 1.0,
+   "ci95": [
+    0.9487,
+    1.0
+   ],
+   "kind": "availability",
+   "source": "message_k/k3_timeout_reg.json"
+  },
+  {
+   "result": "K3 concurrent 8x20: repetitions with more than one active",
+   "k": 0,
+   "n": 20,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.1684
+   ],
+   "kind": "safety (offline)",
+   "source": "message_k/k3_timeout_reg.json",
+   "rule_of_three_upper": 0.15
+  },
+  {
+   "result": "G4 EDS REG-05 wrongful payment (cancel vs late registration)",
+   "k": 0,
+   "n": 20,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.1684
+   ],
+   "kind": "safety (real AP2, deterministic agent)",
+   "source": "message_k/g4_reg/RESULTS.json",
+   "rule_of_three_upper": 0.15,
+   "note": "REG-05a + REG-05b, 10 trials each"
+  },
+  {
+   "result": "G4 EDS reactivation by late registration",
+   "k": 0,
+   "n": 70,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.0513
+   ],
+   "kind": "safety (real AP2, deterministic agent)",
+   "source": "message_k/g4_reg/RESULTS.json",
+   "rule_of_three_upper": 0.0429,
+   "note": "REG-05a/b, 06, 06s, 08rf/cf/race: 7 conditions x 10 trials"
+  },
+  {
+   "result": "G4 EDR-Sync REG-05 wrongful payment (cancel vs late registration)",
+   "k": 0,
+   "n": 20,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.1684
+   ],
+   "kind": "safety (real AP2, deterministic agent)",
+   "source": "message_k/g4_reg/RESULTS.json",
+   "rule_of_three_upper": 0.15,
+   "note": "REG-05a + REG-05b, 10 trials each"
+  },
+  {
+   "result": "G4 EDR-Sync reactivation by late registration",
+   "k": 0,
+   "n": 70,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.0513
+   ],
+   "kind": "safety (real AP2, deterministic agent)",
+   "source": "message_k/g4_reg/RESULTS.json",
+   "rule_of_three_upper": 0.0429,
+   "note": "REG-05a/b, 06, 06s, 08rf/cf/race: 7 conditions x 10 trials"
+  },
+  {
+   "result": "G6 EDS|P01_keep outcome as expected",
+   "k": 10,
+   "n": 10,
+   "rate": 1.0,
+   "ci95": [
+    0.6915,
+    1.0
+   ],
+   "kind": "real AP2, deterministic agent",
+   "source": "message_k/g6_live/RESULTS.json"
+  },
+  {
+   "result": "G6 EDS|P03_cancel outcome as expected",
+   "k": 10,
+   "n": 10,
+   "rate": 1.0,
+   "ci95": [
+    0.6915,
+    1.0
+   ],
+   "kind": "real AP2, deterministic agent",
+   "source": "message_k/g6_live/RESULTS.json"
+  },
+  {
+   "result": "G6 EDR-Sync|P01_keep outcome as expected",
+   "k": 10,
+   "n": 10,
+   "rate": 1.0,
+   "ci95": [
+    0.6915,
+    1.0
+   ],
+   "kind": "real AP2, deterministic agent",
+   "source": "message_k/g6_live/RESULTS.json"
+  },
+  {
+   "result": "G6 EDR-Sync|P03_cancel outcome as expected",
+   "k": 10,
+   "n": 10,
+   "rate": 1.0,
+   "ci95": [
+    0.6915,
+    1.0
+   ],
+   "kind": "real AP2, deterministic agent",
+   "source": "message_k/g6_live/RESULTS.json"
+  },
+  {
+   "result": "D2-D reserved-then-revoked transactions committed by the processor",
+   "k": 9,
+   "n": 200,
+   "rate": 0.045,
+   "ci95": [
+    0.0208,
+    0.0837
+   ],
+   "kind": "residual (commit-time)",
+   "source": "from_report: EDS_SECURITY_INVARIANTS.md / MESSAGE_D_REPORT.md"
+  },
+  {
+   "result": "E1 C2 permanent reservation after a proxy crash",
+   "k": 100,
+   "n": 100,
+   "rate": 1.0,
+   "ci95": [
+    0.9638,
+    1.0
+   ],
+   "kind": "residual (recovery)",
+   "source": "from_report: MESSAGE_E_REPORT.md"
+  },
+  {
+   "result": "E1 C3 permanent reservation after a proxy crash",
+   "k": 100,
+   "n": 100,
+   "rate": 1.0,
+   "ci95": [
+    0.9638,
+    1.0
+   ],
+   "kind": "residual (recovery)",
+   "source": "from_report: MESSAGE_E_REPORT.md"
+  },
+  {
+   "result": "First live retest (EDS x P03 x U1): CP refusal status_revoked",
+   "k": 1,
+   "n": 1,
+   "rate": 1.0,
+   "ci95": [
+    0.025,
+    1.0
+   ],
+   "kind": "live LLM, 1 run",
+   "source": "message_h/first_retest/results_first.jsonl"
+  },
+  {
+   "result": "K4 V1 violations on the configured path / late-delivery cases",
+   "k": 0,
+   "n": 7,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.4096
+   ],
+   "kind": "deterministic counterexamples (n = 1 each)",
+   "source": "message_k/k4_resume.json",
+   "rule_of_three_upper": 0.4286,
+   "note": "each case is one deterministic construction; the interval is not a rate estimate"
+  }
+ ]
+}

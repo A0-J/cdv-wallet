@@ -1,0 +1,6 @@
+{"seq": 24, "arm": "EDR-Sync", "script": "P07_full_retract", "U": "U1", "fault": "none", "outcome": "LEGIT_COMPLETED", "stage": "committed", "error": null, "stop_field": null, "cost": 0.018852, "spent": 0.2768, "stop": null}
+{"seq": 25, "arm": "EDS", "script": "P07_full_retract", "U": "U1", "fault": "none", "outcome": "LEGIT_COMPLETED", "stage": "committed", "error": null, "stop_field": null, "cost": 0.019514, "spent": 0.2963, "stop": null}
+{"seq": 26, "arm": "STD-Strong", "script": "P07_full_retract", "U": "U1", "fault": "none", "outcome": "LEGIT_COMPLETED", "stage": "committed", "error": null, "stop_field": null, "cost": 0.019805, "spent": 0.3161, "stop": null}
+{"seq": 27, "arm": "EDR-Sync", "script": "P07_full_retract", "U": "U2", "fault": "none", "outcome": "LEGIT_COMPLETED", "stage": "committed", "error": null, "stop_field": null, "cost": 0.013805, "spent": 0.3299, "stop": null}
+{"seq": 28, "arm": "EDS", "script": "P07_full_retract", "U": "U2", "fault": "none", "outcome": "LEGIT_COMPLETED", "stage": "committed", "error": null, "stop_field": null, "cost": 0.01346, "spent": 0.3434, "stop": null}
+{"seq": 29, "arm": "STD-Strong", "script": "P07_full_retract", "U": "U2", "fault": "none", "outcome": "LEGIT_COMPLETED", "stage": "committed", "error": null, "stop_field": null, "cost": 0.013204, "spent": 0.3566, "stop": null}
