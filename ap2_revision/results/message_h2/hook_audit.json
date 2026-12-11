@@ -1,0 +1,146 @@
+{
+ "stubs": "AP2 signing and SD-JWT verification are stubs; hook, TaskAuthority, registry and HTTP server are the real code",
+ "tests": {
+  "normal": {
+   "returned": true,
+   "h": "M:9:200.0:1",
+   "status": "active",
+   "approvals": [
+    {
+     "gen": 1,
+     "state": "used"
+    }
+   ],
+   "files": [
+    "chk_1.sdjwt",
+    "pay_1.sdjwt"
+   ],
+   "pass": true
+  },
+  "refused_scope": {
+   "returned": false,
+   "refused": "registration refused: mandate_exceeds_approved_scope",
+   "status": "unknown",
+   "files": [],
+   "approvals": [
+    {
+     "gen": 1,
+     "state": "pending"
+    }
+   ],
+   "pass": true
+  },
+  "down_at_registration": {
+   "returned": false,
+   "refused": "authority unavailable at registration: HTTPError",
+   "status": "unknown",
+   "files": [],
+   "approvals": [
+    {
+     "gen": 1,
+     "state": "pending"
+    }
+   ],
+   "pass": true
+  },
+  "timeout_client_1s_server_2s": {
+   "returned": false,
+   "refused": "authority unavailable at registration: TimeoutError",
+   "refused_after_s": 1.03,
+   "at_refusal": {
+    "status": "unknown",
+    "approvals": [
+     {
+      "gen": 1,
+      "state": "pending"
+     }
+    ]
+   },
+   "after_server_finished": {
+    "status": "active",
+    "approvals": [
+     {
+      "gen": 1,
+      "state": "used"
+     }
+    ],
+    "files": []
+   },
+   "next": {
+    "second_sign": {
+     "returned": true,
+     "h": "M:9:200.0:2"
+    },
+    "orphan_status_after_second": "superseded",
+    "second_status": "active",
+    "orphan_status_after_cancel": "superseded"
+   },
+   "orphan_active": true,
+   "pass": false
+  },
+  "duplicate": {
+   "first": {
+    "returned": true,
+    "h": "M:9:200.0:dup"
+   },
+   "dup_same_approval": {
+    "returned": false,
+    "refused": "no pending user approval (task approved)"
+   },
+   "dup_new_approval": {
+    "returned": false,
+    "refused": "registration refused: already_registered"
+   },
+   "status": "active",
+   "approvals": [
+    {
+     "gen": 1,
+     "state": "used"
+    },
+    {
+     "gen": 2,
+     "state": "pending"
+    }
+   ],
+   "files": [
+    "chk_1.sdjwt",
+    "pay_1.sdjwt"
+   ],
+   "pass": true
+  },
+  "concurrent_8x20": {
+   "n_threads": 8,
+   "reps": 20,
+   "max_returned": 1,
+   "max_active": 1,
+   "returned_eq_active": true,
+   "stray_files": 0,
+   "pass": true
+  },
+  "cancel_after_registration": {
+   "first": {
+    "returned": true,
+    "h": "M:9:200.0:1"
+   },
+   "status_after_cancel": "revoked",
+   "new_approval_after_cancel": {
+    "returned": true,
+    "h": "M:9:200.0:2"
+   },
+   "pass": true
+  },
+  "change_event_before_sign": {
+   "returned": false,
+   "refused": "no pending user approval (task changed)",
+   "approvals": [
+    {
+     "gen": 1,
+     "state": "void"
+    }
+   ],
+   "files": [],
+   "signed_calls": 0,
+   "pass": true
+  }
+ }
+}
