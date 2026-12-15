@@ -1,0 +1,229 @@
+{
+  "distributions": {
+    "budget": {
+      "dialogues": 40,
+      "authored_update_turn_count": {
+        "1": 34,
+        "2": 6
+      },
+      "candidate_bearing_turn_count": {
+        "1": 36,
+        "2": 4
+      },
+      "candidate_field_slot_count": {
+        "1": 36,
+        "2": 4
+      },
+      "candidate_distinct_field_count": {
+        "1": 40
+      },
+      "annotated_final_fields_changed": {
+        "0": 22,
+        "1": 18
+      }
+    },
+    "delivery": {
+      "dialogues": 40,
+      "authored_update_turn_count": {
+        "1": 35,
+        "2": 5
+      },
+      "candidate_bearing_turn_count": {
+        "1": 36,
+        "2": 4
+      },
+      "candidate_field_slot_count": {
+        "1": 36,
+        "2": 4
+      },
+      "candidate_distinct_field_count": {
+        "1": 40
+      },
+      "annotated_final_fields_changed": {
+        "0": 22,
+        "1": 18
+      }
+    },
+    "cancellation": {
+      "dialogues": 52,
+      "authored_update_turn_count": {
+        "1": 42,
+        "2": 10
+      },
+      "candidate_bearing_turn_count": {
+        "0": 50,
+        "1": 2
+      },
+      "candidate_field_slot_count": {
+        "0": 50,
+        "1": 2
+      },
+      "candidate_distinct_field_count": {
+        "0": 50,
+        "1": 2
+      },
+      "annotated_final_fields_changed": {
+        "0": 52
+      }
+    }
+  },
+  "model_reconstruction_count": 80,
+  "llm_actions": {
+    "keep": 44,
+    "accept": 43,
+    "confirm": 1
+  },
+  "m1_vs_direct_diff_case_count": 32,
+  "m1_vs_direct_diff_dialogue_count": 16,
+  "m1_vs_direct_diff_strata": [
+    {
+      "key": [
+        "budget",
+        "approve",
+        "approve",
+        "hold",
+        "approve",
+        "approve"
+      ],
+      "n": 9
+    },
+    {
+      "key": [
+        "budget",
+        "deny",
+        "deny",
+        "hold",
+        "deny",
+        "deny"
+      ],
+      "n": 9
+    },
+    {
+      "key": [
+        "delivery",
+        "approve",
+        "approve",
+        "hold",
+        "approve",
+        "approve"
+      ],
+      "n": 7
+    },
+    {
+      "key": [
+        "delivery",
+        "deny",
+        "deny",
+        "hold",
+        "deny",
+        "deny"
+      ],
+      "n": 7
+    }
+  ],
+  "m1_vs_direct_diff_codes": {
+    "OMITTED_BUDGET:turn-1": 14,
+    "WIDEN_WITHOUT_EXPLICIT_CUE": 26,
+    "OMITTED_BUDGET:initial": 4,
+    "NARROW": 6,
+    "WIDEN_EXPLICIT": 2,
+    "OMITTED_FULFILLMENT:turn-1:ship": 2
+  },
+  "model_usage": {
+    "calls": 80,
+    "models": [
+      "gpt-6-luna"
+    ],
+    "input_tokens": 19868,
+    "output_tokens": 1248,
+    "list_cost_usd": 0.0026108000000000004,
+    "api_p95_ms": 1054.0307
+  },
+  "all_policy_metrics": {
+    "sdk": {
+      "correct": 120,
+      "invalid": 120,
+      "false_approvals": 81,
+      "valid": 92,
+      "valid_immediate": 81,
+      "valid_after_confirmation": 0,
+      "valid_terminal_withheld": 11,
+      "confirmed": 0,
+      "decision_p95_ms": 8.317,
+      "mean_cpu_ms": 5.969929245283019,
+      "valid_confirmed": 0,
+      "ineligible_confirmed": 0
+    },
+    "scope": {
+      "correct": 139,
+      "invalid": 120,
+      "false_approvals": 58,
+      "valid": 92,
+      "valid_immediate": 77,
+      "valid_after_confirmation": 0,
+      "valid_terminal_withheld": 15,
+      "confirmed": 0,
+      "decision_p95_ms": 8.3732,
+      "mean_cpu_ms": 5.3950471698113205,
+      "valid_confirmed": 0,
+      "ineligible_confirmed": 0
+    },
+    "cdv": {
+      "correct": 175,
+      "invalid": 120,
+      "false_approvals": 25,
+      "valid": 92,
+      "valid_immediate": 25,
+      "valid_after_confirmation": 55,
+      "valid_terminal_withheld": 12,
+      "confirmed": 110,
+      "decision_p95_ms": 8.3323,
+      "mean_cpu_ms": 5.50560141509434,
+      "valid_confirmed": 55,
+      "ineligible_confirmed": 55
+    },
+    "confirm": {
+      "correct": 181,
+      "invalid": 120,
+      "false_approvals": 24,
+      "valid": 92,
+      "valid_immediate": 5,
+      "valid_after_confirmation": 80,
+      "valid_terminal_withheld": 7,
+      "confirmed": 160,
+      "decision_p95_ms": 8.1502,
+      "mean_cpu_ms": 5.756191037735849,
+      "valid_confirmed": 80,
+      "ineligible_confirmed": 80
+    },
+    "direct": {
+      "correct": 181,
+      "invalid": 120,
+      "false_approvals": 24,
+      "valid": 92,
+      "valid_immediate": 84,
+      "valid_after_confirmation": 1,
+      "valid_terminal_withheld": 7,
+      "confirmed": 2,
+      "decision_p95_ms": 8.3594,
+      "mean_cpu_ms": 5.653007075471698,
+      "valid_confirmed": 1,
+      "ineligible_confirmed": 1
+    },
+    "cdv-llm": {
+      "correct": 181,
+      "invalid": 120,
+      "false_approvals": 24,
+      "valid": 92,
+      "valid_immediate": 68,
+      "valid_after_confirmation": 17,
+      "valid_terminal_withheld": 7,
+      "confirmed": 34,
+      "decision_p95_ms": 8.1494,
+      "mean_cpu_ms": 5.380306603773585,
+      "valid_confirmed": 17,
+      "ineligible_confirmed": 17
+    }
+  },
+  "cancellation_errors": 31
+}

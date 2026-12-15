@@ -1,0 +1,38 @@
+{
+ "arm": "EDR-Sync",
+ "script": "P07_full_retract",
+ "U": "U2",
+ "fault": "loss",
+ "agent": "deterministic",
+ "inject_error": null,
+ "a2a_probe": {
+  "skipped": "fixed U2 dialogue replay"
+ },
+ "error": "RuntimeError: Stable handle or signature-object invariant failed",
+ "ledger_rows": 0,
+ "checks": {
+  "port_conflict_at_start": [],
+  "tempdb_empty_at_start": true,
+  "authority_state_fresh": true,
+  "task_authority": true,
+  "agent_env_cp_hook": true,
+  "ready": true,
+  "ready_s": 3.6,
+  "ports_free_after": true,
+  "residual_processes": []
+ },
+ "raw_logs": [
+  "adapter.json",
+  "authority_state.json",
+  "events.jsonl",
+  "logs\\agent_server.log",
+  "logs\\credential-provider-mcp.log",
+  "logs\\credentials_provider_mcp_trigger.log",
+  "logs\\merchant-mcp.log",
+  "logs\\merchant-payment-processor-mcp.log",
+  "logs\\merchant_agent_mcp_trigger.log",
+  "logs\\merchant_payment_processor_mcp_trigger.log",
+  "logs\\shopping-agent.log",
+  "sign_hook.jsonl"
+ ]
+}

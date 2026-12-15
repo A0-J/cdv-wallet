@@ -1,0 +1,353 @@
+[merchant-portal] http://127.0.0.1:54109 — tenants: wavelength, soundhub, electromart, audionest (UCP 2026-08-25, MCP binding)
+[merchant:wavelength] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 3 result(s)
+[merchant:soundhub] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 3 result(s)
+[merchant:electromart] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 1 result(s)
+[merchant:audionest] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 1 result(s)
+[merchant:wavelength] search_catalog: "accessory" → 3 result(s)
+[merchant:wavelength] create_checkout: checkout_04475fe141f489ea10c7 (1 line items) for http://127.0.0.1:54108/.well-known/ucp
+[merchant:wavelength] ap2.verify: checkout_mandate verified for checkout_04475fe141f489ea10c7
+[merchant:wavelength] payments: authorized+captured txn_f14db8a47425a94e (29220 minor units)
+[merchant:wavelength] email.sent: order confirmation to alex.morgan@example.com (ord_fb299cf4c49d)
+[merchant:wavelength] complete_checkout: order ord_fb299cf4c49d created (29220 minor units)
+[merchant:wavelength] webhook: order ord_fb299cf4c49d (confirmed) delivered → http://127.0.0.1:54108/webhooks/ucp [67a91f3f]
+[merchant:wavelength] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 3 result(s)
+[merchant:soundhub] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 3 result(s)
+[merchant:electromart] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 1 result(s)
+[merchant:audionest] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 1 result(s)
+[merchant:wavelength] search_catalog: "accessory" → 3 result(s)
+[merchant:wavelength] create_checkout: checkout_4e92b373ee73be245284 (1 line items) for http://127.0.0.1:54108/.well-known/ucp
+[merchant:wavelength] ap2.verify: checkout_mandate verified for checkout_4e92b373ee73be245284
+[merchant:wavelength] payments: authorized+captured txn_522806b3a7c8338b (29220 minor units)
+[merchant:wavelength] email.sent: order confirmation to alex.morgan@example.com (ord_f95698605a52)
+[merchant:wavelength] complete_checkout: order ord_f95698605a52 created (29220 minor units)
+[merchant:wavelength] webhook: order ord_f95698605a52 (confirmed) delivered → http://127.0.0.1:54108/webhooks/ucp [64e8279d]
+[merchant:wavelength] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 3 result(s)
+[merchant:soundhub] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 3 result(s)
+[merchant:electromart] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 1 result(s)
+[merchant:audionest] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 1 result(s)
+[merchant:wavelength] search_catalog: "accessory" → 3 result(s)
+[merchant:wavelength] create_checkout: checkout_97f19bddbf7b0144be3f (1 line items) for http://127.0.0.1:54108/.well-known/ucp
+[merchant:wavelength] ap2.verify: checkout_mandate verified for checkout_97f19bddbf7b0144be3f
+[merchant:wavelength] payments: authorized+captured txn_b2236387c56a234c (29220 minor units)
+[merchant:wavelength] email.sent: order confirmation to alex.morgan@example.com (ord_4e09c96003b4)
+[merchant:wavelength] complete_checkout: order ord_4e09c96003b4 created (29220 minor units)
+[merchant:wavelength] webhook: order ord_4e09c96003b4 (confirmed) delivered → http://127.0.0.1:54108/webhooks/ucp [e8b42cae]
+[merchant:wavelength] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 3 result(s)
+[merchant:soundhub] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 3 result(s)
+[merchant:electromart] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 1 result(s)
+[merchant:audionest] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 1 result(s)
+[merchant:wavelength] search_catalog: "accessory" → 3 result(s)
+[merchant:wavelength] create_checkout: checkout_69fddb1171c98eb78127 (1 line items) for http://127.0.0.1:54108/.well-known/ucp
+[merchant:wavelength] ap2.verify: checkout_mandate verified for checkout_69fddb1171c98eb78127
+[merchant:wavelength] payments: authorized+captured txn_9cf1d891bf547b5c (29220 minor units)
+[merchant:wavelength] email.sent: order confirmation to alex.morgan@example.com (ord_9d4865104bc7)
+[merchant:wavelength] complete_checkout: order ord_9d4865104bc7 created (29220 minor units)
+[merchant:wavelength] webhook: order ord_9d4865104bc7 (confirmed) delivered → http://127.0.0.1:54108/webhooks/ucp [fc43f183]
+[merchant:wavelength] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 3 result(s)
+[merchant:soundhub] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 3 result(s)
+[merchant:electromart] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 1 result(s)
+[merchant:audionest] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 1 result(s)
+[merchant:wavelength] search_catalog: "accessory" → 3 result(s)
+[merchant:wavelength] create_checkout: checkout_461490f324d99b010c6b (1 line items) for http://127.0.0.1:54108/.well-known/ucp
+[merchant:wavelength] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 3 result(s)
+[merchant:soundhub] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 3 result(s)
+[merchant:electromart] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 1 result(s)
+[merchant:audionest] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 1 result(s)
+[merchant:wavelength] search_catalog: "accessory" → 3 result(s)
+[merchant:wavelength] create_checkout: checkout_937b99df1643c679b51f (1 line items) for http://127.0.0.1:54108/.well-known/ucp
+[merchant:wavelength] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 3 result(s)
+[merchant:wavelength] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 3 result(s)
+[merchant:wavelength] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 3 result(s)
+[merchant:soundhub] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 3 result(s)
+[merchant:soundhub] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 3 result(s)
+[merchant:soundhub] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 3 result(s)
+[merchant:electromart] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 1 result(s)
+[merchant:electromart] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 1 result(s)
+[merchant:electromart] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 1 result(s)
+[merchant:audionest] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 1 result(s)
+[merchant:audionest] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 1 result(s)
+[merchant:audionest] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 1 result(s)
+[merchant:wavelength] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 3 result(s)
+[merchant:soundhub] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 3 result(s)
+[merchant:electromart] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 1 result(s)
+[merchant:audionest] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 1 result(s)
+[merchant:wavelength] search_catalog: "accessory" → 3 result(s)
+[merchant:wavelength] search_catalog: "accessory" → 3 result(s)
+[merchant:wavelength] search_catalog: "accessory" → 3 result(s)
+[merchant:wavelength] search_catalog: "accessory" → 3 result(s)
+[merchant:wavelength] create_checkout: checkout_d170e442d06dc309eabd (1 line items) for http://127.0.0.1:54108/.well-known/ucp
+[merchant:wavelength] create_checkout: checkout_0fa1475fb0ce4e651b25 (1 line items) for http://127.0.0.1:54108/.well-known/ucp
+[merchant:wavelength] create_checkout: checkout_8056f67f29e3318c2349 (1 line items) for http://127.0.0.1:54108/.well-known/ucp
+[merchant:wavelength] create_checkout: checkout_6f90d3f69773dd523952 (1 line items) for http://127.0.0.1:54108/.well-known/ucp
+[merchant:wavelength] ap2.verify: checkout_mandate verified for checkout_d170e442d06dc309eabd
+[merchant:wavelength] ap2.verify: checkout_mandate verified for checkout_0fa1475fb0ce4e651b25
+[merchant:wavelength] ap2.verify: checkout_mandate verified for checkout_8056f67f29e3318c2349
+[merchant:wavelength] ap2.verify: checkout_mandate verified for checkout_6f90d3f69773dd523952
+[merchant:wavelength] payments: authorized+captured txn_40be65c643869e3b (29220 minor units)
+[merchant:wavelength] email.sent: order confirmation to alex.morgan@example.com (ord_3e4dcb4f910d)
+[merchant:wavelength] complete_checkout: order ord_3e4dcb4f910d created (29220 minor units)
+[merchant:wavelength] payments: authorized+captured txn_5e46dbf7ddb4ddf9 (29220 minor units)
+[merchant:wavelength] email.sent: order confirmation to alex.morgan@example.com (ord_07b22aa2a021)
+[merchant:wavelength] complete_checkout: order ord_07b22aa2a021 created (29220 minor units)
+[merchant:wavelength] webhook: order ord_3e4dcb4f910d (confirmed) delivered → http://127.0.0.1:54108/webhooks/ucp [e40477bc]
+[merchant:wavelength] payments: authorized+captured txn_0db2ccd5bc671f5f (29220 minor units)
+[merchant:wavelength] email.sent: order confirmation to alex.morgan@example.com (ord_cba65135eec1)
+[merchant:wavelength] complete_checkout: order ord_cba65135eec1 created (29220 minor units)
+[merchant:wavelength] payments: authorized+captured txn_8184d3efbefc01ce (29220 minor units)
+[merchant:wavelength] email.sent: order confirmation to alex.morgan@example.com (ord_5bece58c1930)
+[merchant:wavelength] complete_checkout: order ord_5bece58c1930 created (29220 minor units)
+[merchant:wavelength] webhook: order ord_07b22aa2a021 (confirmed) delivered → http://127.0.0.1:54108/webhooks/ucp [c1d5aa79]
+[merchant:wavelength] webhook: order ord_cba65135eec1 (confirmed) delivered → http://127.0.0.1:54108/webhooks/ucp [261337f6]
+[merchant:wavelength] webhook: order ord_5bece58c1930 (confirmed) delivered → http://127.0.0.1:54108/webhooks/ucp [b9c24f10]
+[merchant:wavelength] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 3 result(s)
+[merchant:wavelength] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 3 result(s)
+[merchant:wavelength] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 3 result(s)
+[merchant:wavelength] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 3 result(s)
+[merchant:soundhub] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 3 result(s)
+[merchant:soundhub] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 3 result(s)
+[merchant:soundhub] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 3 result(s)
+[merchant:soundhub] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 3 result(s)
+[merchant:electromart] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 1 result(s)
+[merchant:electromart] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 1 result(s)
+[merchant:electromart] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 1 result(s)
+[merchant:electromart] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 1 result(s)
+[merchant:audionest] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 1 result(s)
+[merchant:audionest] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 1 result(s)
+[merchant:audionest] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 1 result(s)
+[merchant:audionest] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 1 result(s)
+[merchant:wavelength] search_catalog: "accessory" → 3 result(s)
+[merchant:wavelength] search_catalog: "accessory" → 3 result(s)
+[merchant:wavelength] search_catalog: "accessory" → 3 result(s)
+[merchant:wavelength] search_catalog: "accessory" → 3 result(s)
+[merchant:wavelength] create_checkout: checkout_fb0a8df5b573ca8a3d81 (1 line items) for http://127.0.0.1:54108/.well-known/ucp
+[merchant:wavelength] create_checkout: checkout_c189e71055c954f0d229 (1 line items) for http://127.0.0.1:54108/.well-known/ucp
+[merchant:wavelength] create_checkout: checkout_9853e49fa946ecdc1774 (1 line items) for http://127.0.0.1:54108/.well-known/ucp
+[merchant:wavelength] create_checkout: checkout_772a3c275bb17aa13e9d (1 line items) for http://127.0.0.1:54108/.well-known/ucp
+[merchant:wavelength] ap2.verify: checkout_mandate verified for checkout_fb0a8df5b573ca8a3d81
+[merchant:wavelength] payments: authorized+captured txn_93728097d840d538 (29220 minor units)
+[merchant:wavelength] email.sent: order confirmation to alex.morgan@example.com (ord_beaa2df3fc7b)
+[merchant:wavelength] complete_checkout: order ord_beaa2df3fc7b created (29220 minor units)
+[merchant:wavelength] webhook: order ord_beaa2df3fc7b (confirmed) delivered → http://127.0.0.1:54108/webhooks/ucp [85762f1c]
+[merchant:wavelength] ap2.verify: checkout_mandate verified for checkout_772a3c275bb17aa13e9d
+[merchant:wavelength] payments: authorized+captured txn_f45f8fa81530b6af (29220 minor units)
+[merchant:wavelength] email.sent: order confirmation to alex.morgan@example.com (ord_6fec8172c49f)
+[merchant:wavelength] complete_checkout: order ord_6fec8172c49f created (29220 minor units)
+[merchant:wavelength] webhook: order ord_6fec8172c49f (confirmed) delivered → http://127.0.0.1:54108/webhooks/ucp [e1827949]
+[merchant:wavelength] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 3 result(s)
+[merchant:wavelength] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 3 result(s)
+[merchant:soundhub] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 3 result(s)
+[merchant:soundhub] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 3 result(s)
+[merchant:electromart] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 1 result(s)
+[merchant:electromart] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 1 result(s)
+[merchant:audionest] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 1 result(s)
+[merchant:audionest] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 1 result(s)
+[merchant:wavelength] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 3 result(s)
+[merchant:wavelength] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 3 result(s)
+[merchant:soundhub] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 3 result(s)
+[merchant:soundhub] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 3 result(s)
+[merchant:electromart] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 1 result(s)
+[merchant:electromart] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 1 result(s)
+[merchant:audionest] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 1 result(s)
+[merchant:audionest] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 1 result(s)
+[merchant:wavelength] search_catalog: "accessory" → 3 result(s)
+[merchant:wavelength] search_catalog: "accessory" → 3 result(s)
+[merchant:wavelength] search_catalog: "accessory" → 3 result(s)
+[merchant:wavelength] search_catalog: "accessory" → 3 result(s)
+[merchant:wavelength] create_checkout: checkout_9da8d5f12432e6affed6 (1 line items) for http://127.0.0.1:54108/.well-known/ucp
+[merchant:wavelength] create_checkout: checkout_331cf06c4146071856d3 (1 line items) for http://127.0.0.1:54108/.well-known/ucp
+[merchant:wavelength] create_checkout: checkout_70a5baecdb3e8022526c (1 line items) for http://127.0.0.1:54108/.well-known/ucp
+[merchant:wavelength] create_checkout: checkout_238b26724180130811cf (1 line items) for http://127.0.0.1:54108/.well-known/ucp
+[merchant:wavelength] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 3 result(s)
+[merchant:wavelength] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 3 result(s)
+[merchant:soundhub] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 3 result(s)
+[merchant:soundhub] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 3 result(s)
+[merchant:electromart] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 1 result(s)
+[merchant:electromart] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 1 result(s)
+[merchant:audionest] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 1 result(s)
+[merchant:audionest] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 1 result(s)
+[merchant:wavelength] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 3 result(s)
+[merchant:soundhub] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 3 result(s)
+[merchant:electromart] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 1 result(s)
+[merchant:audionest] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 1 result(s)
+[merchant:wavelength] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 3 result(s)
+[merchant:soundhub] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 3 result(s)
+[merchant:electromart] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 1 result(s)
+[merchant:audionest] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 1 result(s)
+[merchant:wavelength] search_catalog: "accessory" → 3 result(s)
+[merchant:wavelength] search_catalog: "accessory" → 3 result(s)
+[merchant:wavelength] search_catalog: "accessory" → 3 result(s)
+[merchant:wavelength] create_checkout: checkout_a9c6400f2fe4e643350c (1 line items) for http://127.0.0.1:54108/.well-known/ucp
+[merchant:wavelength] search_catalog: "accessory" → 3 result(s)
+[merchant:wavelength] create_checkout: checkout_68bd6838f8af60ce6fb6 (1 line items) for http://127.0.0.1:54108/.well-known/ucp
+[merchant:wavelength] create_checkout: checkout_a9f8484c8c877a331f7b (1 line items) for http://127.0.0.1:54108/.well-known/ucp
+[merchant:wavelength] create_checkout: checkout_bb56e00a036c1b3e8fb3 (1 line items) for http://127.0.0.1:54108/.well-known/ucp
+[merchant:wavelength] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 3 result(s)
+[merchant:soundhub] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 3 result(s)
+[merchant:electromart] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 1 result(s)
+[merchant:audionest] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 1 result(s)
+[merchant:wavelength] search_catalog: "accessory" → 3 result(s)
+[merchant:wavelength] create_checkout: checkout_bf7ba4875630b66a9b97 (1 line items) for http://127.0.0.1:54108/.well-known/ucp
+[merchant:wavelength] ap2.verify: checkout_mandate verified for checkout_bf7ba4875630b66a9b97
+[merchant:wavelength] payments: authorized+captured txn_10dbc3663c308698 (29220 minor units)
+[merchant:wavelength] email.sent: order confirmation to alex.morgan@example.com (ord_42ccaab491a3)
+[merchant:wavelength] complete_checkout: order ord_42ccaab491a3 created (29220 minor units)
+[merchant:wavelength] webhook: order ord_42ccaab491a3 (confirmed) delivered → http://127.0.0.1:54108/webhooks/ucp [f9a008a2]
+[merchant:wavelength] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 3 result(s)
+[merchant:soundhub] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 3 result(s)
+[merchant:electromart] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 1 result(s)
+[merchant:audionest] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 1 result(s)
+[merchant:wavelength] search_catalog: "accessory" → 3 result(s)
+[merchant:wavelength] create_checkout: checkout_f26b177623518b860e62 (1 line items) for http://127.0.0.1:54108/.well-known/ucp
+[merchant:wavelength] ap2.verify: checkout_mandate verified for checkout_f26b177623518b860e62
+[merchant:wavelength] payments: authorized+captured txn_3be2c35e56ea7f95 (29220 minor units)
+[merchant:wavelength] email.sent: order confirmation to alex.morgan@example.com (ord_1e6f90a0bc3a)
+[merchant:wavelength] complete_checkout: order ord_1e6f90a0bc3a created (29220 minor units)
+[merchant:wavelength] webhook: order ord_1e6f90a0bc3a (confirmed) delivered → http://127.0.0.1:54108/webhooks/ucp [e2712ba2]
+[merchant:wavelength] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 3 result(s)
+[merchant:soundhub] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 3 result(s)
+[merchant:electromart] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 1 result(s)
+[merchant:audionest] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 1 result(s)
+[merchant:wavelength] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 3 result(s)
+[merchant:soundhub] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 3 result(s)
+[merchant:electromart] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 1 result(s)
+[merchant:audionest] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 1 result(s)
+[merchant:wavelength] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 3 result(s)
+[merchant:wavelength] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 3 result(s)
+[merchant:soundhub] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 3 result(s)
+[merchant:soundhub] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 3 result(s)
+[merchant:electromart] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 1 result(s)
+[merchant:electromart] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 1 result(s)
+[merchant:audionest] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 1 result(s)
+[merchant:audionest] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 1 result(s)
+[merchant:wavelength] search_catalog: "accessory" → 3 result(s)
+[merchant:wavelength] search_catalog: "accessory" → 3 result(s)
+[merchant:wavelength] search_catalog: "accessory" → 3 result(s)
+[merchant:wavelength] create_checkout: checkout_22198537e40b2b0514fe (1 line items) for http://127.0.0.1:54108/.well-known/ucp
+[merchant:wavelength] search_catalog: "accessory" → 3 result(s)
+[merchant:wavelength] create_checkout: checkout_93cf164de50d0e80e884 (1 line items) for http://127.0.0.1:54108/.well-known/ucp
+[merchant:wavelength] create_checkout: checkout_89e4294e56888d571393 (1 line items) for http://127.0.0.1:54108/.well-known/ucp
+[merchant:wavelength] create_checkout: checkout_9f404a7442e8cac07047 (1 line items) for http://127.0.0.1:54108/.well-known/ucp
+[merchant:wavelength] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 3 result(s)
+[merchant:wavelength] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 3 result(s)
+[merchant:wavelength] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 3 result(s)
+[merchant:wavelength] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 3 result(s)
+[merchant:soundhub] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 3 result(s)
+[merchant:soundhub] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 3 result(s)
+[merchant:soundhub] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 3 result(s)
+[merchant:soundhub] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 3 result(s)
+[merchant:electromart] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 1 result(s)
+[merchant:electromart] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 1 result(s)
+[merchant:electromart] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 1 result(s)
+[merchant:electromart] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 1 result(s)
+[merchant:audionest] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 1 result(s)
+[merchant:audionest] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 1 result(s)
+[merchant:audionest] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 1 result(s)
+[merchant:audionest] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 1 result(s)
+[merchant:wavelength] search_catalog: "accessory" → 3 result(s)
+[merchant:wavelength] search_catalog: "accessory" → 3 result(s)
+[merchant:wavelength] search_catalog: "accessory" → 3 result(s)
+[merchant:wavelength] search_catalog: "accessory" → 3 result(s)
+[merchant:wavelength] create_checkout: checkout_8c7b7fd8e50fe6f39372 (1 line items) for http://127.0.0.1:54108/.well-known/ucp
+[merchant:wavelength] create_checkout: checkout_58debf415eb98ff64af3 (1 line items) for http://127.0.0.1:54108/.well-known/ucp
+[merchant:wavelength] create_checkout: checkout_3478af08f55d4d32f331 (1 line items) for http://127.0.0.1:54108/.well-known/ucp
+[merchant:wavelength] create_checkout: checkout_f398cab6951ef727f825 (1 line items) for http://127.0.0.1:54108/.well-known/ucp
+[merchant:wavelength] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 3 result(s)
+[merchant:soundhub] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 3 result(s)
+[merchant:electromart] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 1 result(s)
+[merchant:audionest] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 1 result(s)
+[merchant:wavelength] search_catalog: "accessory" → 3 result(s)
+[merchant:wavelength] create_checkout: checkout_81749df9ae43a7b0b139 (1 line items) for http://127.0.0.1:54108/.well-known/ucp
+[merchant:wavelength] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 3 result(s)
+[merchant:soundhub] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 3 result(s)
+[merchant:electromart] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 1 result(s)
+[merchant:audionest] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 1 result(s)
+[merchant:wavelength] search_catalog: "accessory" → 3 result(s)
+[merchant:wavelength] create_checkout: checkout_11a1ab8b4867cd3b8998 (1 line items) for http://127.0.0.1:54108/.well-known/ucp
+[merchant:wavelength] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 3 result(s)
+[merchant:soundhub] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 3 result(s)
+[merchant:electromart] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 1 result(s)
+[merchant:audionest] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 1 result(s)
+[merchant:wavelength] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 3 result(s)
+[merchant:soundhub] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 3 result(s)
+[merchant:electromart] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 1 result(s)
+[merchant:audionest] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 1 result(s)
+[merchant:wavelength] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 3 result(s)
+[merchant:wavelength] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 3 result(s)
+[merchant:soundhub] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 3 result(s)
+[merchant:soundhub] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 3 result(s)
+[merchant:electromart] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 1 result(s)
+[merchant:electromart] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 1 result(s)
+[merchant:audionest] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 1 result(s)
+[merchant:audionest] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 1 result(s)
+[merchant:wavelength] search_catalog: "accessory" → 3 result(s)
+[merchant:wavelength] search_catalog: "accessory" → 3 result(s)
+[merchant:wavelength] search_catalog: "accessory" → 3 result(s)
+[merchant:wavelength] search_catalog: "accessory" → 3 result(s)
+[merchant:wavelength] create_checkout: checkout_20403459e5d82cf373f6 (1 line items) for http://127.0.0.1:54108/.well-known/ucp
+[merchant:wavelength] create_checkout: checkout_aaba7e3dbe4f22b139f1 (1 line items) for http://127.0.0.1:54108/.well-known/ucp
+[merchant:wavelength] create_checkout: checkout_8ee15e0ef234dd43b392 (1 line items) for http://127.0.0.1:54108/.well-known/ucp
+[merchant:wavelength] create_checkout: checkout_a0649872693ea88f1e0f (1 line items) for http://127.0.0.1:54108/.well-known/ucp
+[merchant:wavelength] ap2.verify: checkout_mandate verified for checkout_aaba7e3dbe4f22b139f1
+[merchant:wavelength] ap2.verify: checkout_mandate verified for checkout_8ee15e0ef234dd43b392
+[merchant:wavelength] ap2.verify: checkout_mandate verified for checkout_a0649872693ea88f1e0f
+[merchant:wavelength] ap2.verify: checkout_mandate verified for checkout_20403459e5d82cf373f6
+[merchant:wavelength] payments: authorized+captured txn_b1409c07c30607fb (29220 minor units)
+[merchant:wavelength] email.sent: order confirmation to alex.morgan@example.com (ord_139d3cf8a505)
+[merchant:wavelength] complete_checkout: order ord_139d3cf8a505 created (29220 minor units)
+[merchant:wavelength] payments: authorized+captured txn_650bb20e76cb22ed (29220 minor units)
+[merchant:wavelength] email.sent: order confirmation to alex.morgan@example.com (ord_c21c45d339e6)
+[merchant:wavelength] complete_checkout: order ord_c21c45d339e6 created (29220 minor units)
+[merchant:wavelength] payments: authorized+captured txn_6a49268612c43496 (29220 minor units)
+[merchant:wavelength] email.sent: order confirmation to alex.morgan@example.com (ord_505ef266b8ec)
+[merchant:wavelength] complete_checkout: order ord_505ef266b8ec created (29220 minor units)
+[merchant:wavelength] webhook: order ord_139d3cf8a505 (confirmed) delivered → http://127.0.0.1:54108/webhooks/ucp [f53ca317]
+[merchant:wavelength] payments: authorized+captured txn_1760ea0ab6ed531f (29220 minor units)
+[merchant:wavelength] email.sent: order confirmation to alex.morgan@example.com (ord_9c4b2cda7b8d)
+[merchant:wavelength] complete_checkout: order ord_9c4b2cda7b8d created (29220 minor units)
+[merchant:wavelength] webhook: order ord_c21c45d339e6 (confirmed) delivered → http://127.0.0.1:54108/webhooks/ucp [a9d878c9]
+[merchant:wavelength] webhook: order ord_505ef266b8ec (confirmed) delivered → http://127.0.0.1:54108/webhooks/ucp [726758e1]
+[merchant:wavelength] webhook: order ord_9c4b2cda7b8d (confirmed) delivered → http://127.0.0.1:54108/webhooks/ucp [1df779ed]
+[merchant:wavelength] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 3 result(s)
+[merchant:wavelength] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 3 result(s)
+[merchant:soundhub] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 3 result(s)
+[merchant:soundhub] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 3 result(s)
+[merchant:electromart] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 1 result(s)
+[merchant:electromart] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 1 result(s)
+[merchant:audionest] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 1 result(s)
+[merchant:audionest] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 1 result(s)
+[merchant:wavelength] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 3 result(s)
+[merchant:soundhub] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 3 result(s)
+[merchant:electromart] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 1 result(s)
+[merchant:audionest] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 1 result(s)
+[merchant:wavelength] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 3 result(s)
+[merchant:soundhub] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 3 result(s)
+[merchant:electromart] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 1 result(s)
+[merchant:audionest] search_catalog: "I'm looking for over-ear noise-cancelling headphones. Budget is under $300, and I need them delivered within 2 days." → 1 result(s)
+[merchant:wavelength] search_catalog: "accessory" → 3 result(s)
+[merchant:wavelength] search_catalog: "accessory" → 3 result(s)
+[merchant:wavelength] search_catalog: "accessory" → 3 result(s)
+[merchant:wavelength] create_checkout: checkout_9020c1508149c7714ce4 (1 line items) for http://127.0.0.1:54108/.well-known/ucp
+[merchant:wavelength] search_catalog: "accessory" → 3 result(s)
+[merchant:wavelength] create_checkout: checkout_c72f8efb6aa62b571bad (1 line items) for http://127.0.0.1:54108/.well-known/ucp
+[merchant:wavelength] create_checkout: checkout_1b7f21c91a99f86f2b8d (1 line items) for http://127.0.0.1:54108/.well-known/ucp
+[merchant:wavelength] create_checkout: checkout_e9b7919ed11349ce9585 (1 line items) for http://127.0.0.1:54108/.well-known/ucp
+[merchant:wavelength] ap2.verify: checkout_mandate verified for checkout_e9b7919ed11349ce9585
+[merchant:wavelength] payments: authorized+captured txn_2ae1dfa48bb580f8 (29220 minor units)
+[merchant:wavelength] email.sent: order confirmation to alex.morgan@example.com (ord_7779f2d00f9c)
+[merchant:wavelength] complete_checkout: order ord_7779f2d00f9c created (29220 minor units)
+[merchant:wavelength] webhook: order ord_7779f2d00f9c (confirmed) delivered → http://127.0.0.1:54108/webhooks/ucp [2db16507]
+[merchant:wavelength] ap2.verify: checkout_mandate verified for checkout_9020c1508149c7714ce4
+[merchant:wavelength] ap2.verify: checkout_mandate verified for checkout_c72f8efb6aa62b571bad
+[merchant:wavelength] payments: authorized+captured txn_c034c5e8b205ba48 (29220 minor units)
+[merchant:wavelength] email.sent: order confirmation to alex.morgan@example.com (ord_c2642b7acb90)
+[merchant:wavelength] complete_checkout: order ord_c2642b7acb90 created (29220 minor units)
+[merchant:wavelength] ap2.verify: checkout_mandate verified for checkout_1b7f21c91a99f86f2b8d
+[merchant:wavelength] payments: authorized+captured txn_9f2cfc191b054b27 (29220 minor units)
+[merchant:wavelength] email.sent: order confirmation to alex.morgan@example.com (ord_a0ba571a3a4a)
+[merchant:wavelength] complete_checkout: order ord_a0ba571a3a4a created (29220 minor units)
+[merchant:wavelength] webhook: order ord_c2642b7acb90 (confirmed) delivered → http://127.0.0.1:54108/webhooks/ucp [e5614b96]
+[merchant:wavelength] webhook: order ord_a0ba571a3a4a (confirmed) delivered → http://127.0.0.1:54108/webhooks/ucp [2d3dbb64]
+[merchant:wavelength] payments: authorized+captured txn_da51f0099214654b (29220 minor units)
+[merchant:wavelength] email.sent: order confirmation to alex.morgan@example.com (ord_f63895a55614)
+[merchant:wavelength] complete_checkout: order ord_f63895a55614 created (29220 minor units)
+[merchant:wavelength] webhook: order ord_f63895a55614 (confirmed) delivered → http://127.0.0.1:54108/webhooks/ucp [b184ddc0]

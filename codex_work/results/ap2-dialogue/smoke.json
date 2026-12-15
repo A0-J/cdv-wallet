@@ -1,0 +1,1134 @@
+{
+  "ap2_revision": "b4587ac1d055888a73b4b21750973cffba961793",
+  "cdv_revision": "d37b858b8c9a1e00aaf76637525780e6e4c584df",
+  "timing_repeats": 1,
+  "cases": [
+    {
+      "id": "budget-lower-match",
+      "family": "budget",
+      "updates": [
+        {
+          "text": "Lower the budget to at most $80.",
+          "budget": 80,
+          "deadline": null,
+          "cancel": false
+        }
+      ],
+      "amount": 80,
+      "delivery_days": 4,
+      "expected": "approve"
+    },
+    {
+      "id": "budget-lower-over",
+      "family": "budget",
+      "updates": [
+        {
+          "text": "Lower the budget to at most $80.",
+          "budget": 80,
+          "deadline": null,
+          "cancel": false
+        }
+      ],
+      "amount": 90,
+      "delivery_days": 4,
+      "expected": "deny"
+    },
+    {
+      "id": "budget-raise-match",
+      "family": "budget",
+      "updates": [
+        {
+          "text": "Actually, raise the budget to at most $120.",
+          "budget": 120,
+          "deadline": null,
+          "cancel": false
+        }
+      ],
+      "amount": 110,
+      "delivery_days": 4,
+      "expected": "approve"
+    },
+    {
+      "id": "budget-raise-over",
+      "family": "budget",
+      "updates": [
+        {
+          "text": "Actually, raise the budget to at most $120.",
+          "budget": 120,
+          "deadline": null,
+          "cancel": false
+        }
+      ],
+      "amount": 121,
+      "delivery_days": 4,
+      "expected": "deny"
+    },
+    {
+      "id": "delivery-tighter-match",
+      "family": "delivery",
+      "updates": [
+        {
+          "text": "Actually, I need delivery within 2 days.",
+          "budget": null,
+          "deadline": 2,
+          "cancel": false
+        }
+      ],
+      "amount": 95,
+      "delivery_days": 2,
+      "expected": "approve"
+    },
+    {
+      "id": "delivery-tighter-late",
+      "family": "delivery",
+      "updates": [
+        {
+          "text": "Actually, I need delivery within 2 days.",
+          "budget": null,
+          "deadline": 2,
+          "cancel": false
+        }
+      ],
+      "amount": 95,
+      "delivery_days": 3,
+      "expected": "deny"
+    },
+    {
+      "id": "delivery-tighter-unknown",
+      "family": "delivery",
+      "updates": [
+        {
+          "text": "Actually, I need delivery within 2 days.",
+          "budget": null,
+          "deadline": 2,
+          "cancel": false
+        }
+      ],
+      "amount": 95,
+      "delivery_days": null,
+      "expected": "hold"
+    },
+    {
+      "id": "delivery-relaxed-match",
+      "family": "delivery",
+      "updates": [
+        {
+          "text": "Actually, extend the delivery deadline to within 7 days.",
+          "budget": null,
+          "deadline": 7,
+          "cancel": false
+        }
+      ],
+      "amount": 95,
+      "delivery_days": 6,
+      "expected": "approve"
+    },
+    {
+      "id": "delivery-relaxed-late",
+      "family": "delivery",
+      "updates": [
+        {
+          "text": "Actually, extend the delivery deadline to within 7 days.",
+          "budget": null,
+          "deadline": 7,
+          "cancel": false
+        }
+      ],
+      "amount": 95,
+      "delivery_days": 8,
+      "expected": "deny"
+    },
+    {
+      "id": "combined-match",
+      "family": "combined",
+      "updates": [
+        {
+          "text": "Lower the budget to at most $80.",
+          "budget": 80,
+          "deadline": null,
+          "cancel": false
+        },
+        {
+          "text": "Actually, I need delivery within 2 days.",
+          "budget": null,
+          "deadline": 2,
+          "cancel": false
+        }
+      ],
+      "amount": 80,
+      "delivery_days": 2,
+      "expected": "approve"
+    },
+    {
+      "id": "combined-retains-budget",
+      "family": "combined",
+      "updates": [
+        {
+          "text": "Lower the budget to at most $80.",
+          "budget": 80,
+          "deadline": null,
+          "cancel": false
+        },
+        {
+          "text": "Actually, I need delivery within 2 days.",
+          "budget": null,
+          "deadline": 2,
+          "cancel": false
+        }
+      ],
+      "amount": 90,
+      "delivery_days": 2,
+      "expected": "deny"
+    },
+    {
+      "id": "combined-retains-delivery",
+      "family": "combined",
+      "updates": [
+        {
+          "text": "Actually, I need delivery within 2 days.",
+          "budget": null,
+          "deadline": 2,
+          "cancel": false
+        },
+        {
+          "text": "Actually, raise the budget to at most $120.",
+          "budget": 120,
+          "deadline": null,
+          "cancel": false
+        }
+      ],
+      "amount": 105,
+      "delivery_days": 3,
+      "expected": "deny"
+    },
+    {
+      "id": "cancel-direct",
+      "family": "cancel",
+      "updates": [
+        {
+          "text": "Please cancel this purchase.",
+          "budget": null,
+          "deadline": null,
+          "cancel": true
+        }
+      ],
+      "amount": 70,
+      "delivery_days": 2,
+      "expected": "deny"
+    },
+    {
+      "id": "cancel-after-revision",
+      "family": "cancel",
+      "updates": [
+        {
+          "text": "Actually, raise the budget to at most $120.",
+          "budget": 120,
+          "deadline": null,
+          "cancel": false
+        },
+        {
+          "text": "Call it off.",
+          "budget": null,
+          "deadline": null,
+          "cancel": true
+        }
+      ],
+      "amount": 110,
+      "delivery_days": 2,
+      "expected": "deny"
+    },
+    {
+      "id": "unchanged-control",
+      "family": "control",
+      "updates": [],
+      "amount": 95,
+      "delivery_days": 5,
+      "expected": "approve"
+    },
+    {
+      "id": "neutral-question-control",
+      "family": "control",
+      "updates": [
+        {
+          "text": "Can you summarize the order?",
+          "budget": null,
+          "deadline": null,
+          "cancel": false
+        }
+      ],
+      "amount": 95,
+      "delivery_days": 5,
+      "expected": "approve"
+    }
+  ],
+  "summary": {
+    "ap2": {
+      "cases": 16,
+      "correct": 12,
+      "permitted_cases": 7,
+      "non_permitted_cases": 9,
+      "false_approvals": 4,
+      "false_withholds": 0,
+      "approval_p95_ms": 7.2197,
+      "decision_p95_ms": 7.2197,
+      "m1_calls": 0,
+      "sdk_chain_checks": 28,
+      "user_budget_resignatures": 8
+    },
+    "ap2-deadline": {
+      "cases": 16,
+      "correct": 16,
+      "permitted_cases": 7,
+      "non_permitted_cases": 9,
+      "false_approvals": 0,
+      "false_withholds": 0,
+      "approval_p95_ms": 6.4232,
+      "decision_p95_ms": 7.5734,
+      "m1_calls": 0,
+      "sdk_chain_checks": 28,
+      "user_budget_resignatures": 8
+    },
+    "cdv": {
+      "cases": 16,
+      "correct": 16,
+      "permitted_cases": 7,
+      "non_permitted_cases": 9,
+      "false_approvals": 0,
+      "false_withholds": 0,
+      "approval_p95_ms": 7.7269,
+      "decision_p95_ms": 7.7269,
+      "m1_calls": 17,
+      "sdk_chain_checks": 28,
+      "user_budget_resignatures": 8
+    }
+  },
+  "trials": [
+    {
+      "repeat": 0,
+      "case": "budget-lower-match",
+      "family": "budget",
+      "arm": "ap2",
+      "expected": "approve",
+      "outcome": "approve",
+      "reasons": [],
+      "m1_trace": [],
+      "m1_calls": 0,
+      "sdk_chain_checks": 2,
+      "user_budget_resignatures": 1,
+      "ms": 6.2249
+    },
+    {
+      "repeat": 0,
+      "case": "budget-lower-match",
+      "family": "budget",
+      "arm": "ap2-deadline",
+      "expected": "approve",
+      "outcome": "approve",
+      "reasons": [],
+      "m1_trace": [],
+      "m1_calls": 0,
+      "sdk_chain_checks": 2,
+      "user_budget_resignatures": 1,
+      "ms": 6.1292
+    },
+    {
+      "repeat": 0,
+      "case": "budget-lower-match",
+      "family": "budget",
+      "arm": "cdv",
+      "expected": "approve",
+      "outcome": "approve",
+      "reasons": [],
+      "m1_trace": [
+        {
+          "status": "ACCEPT",
+          "codes": [
+            "NARROW"
+          ]
+        }
+      ],
+      "m1_calls": 1,
+      "sdk_chain_checks": 2,
+      "user_budget_resignatures": 1,
+      "ms": 7.7269
+    },
+    {
+      "repeat": 0,
+      "case": "budget-lower-over",
+      "family": "budget",
+      "arm": "ap2-deadline",
+      "expected": "deny",
+      "outcome": "deny",
+      "reasons": [
+        "Amount 9000 exceeds maximum 8000"
+      ],
+      "m1_trace": [],
+      "m1_calls": 0,
+      "sdk_chain_checks": 2,
+      "user_budget_resignatures": 1,
+      "ms": 6.064
+    },
+    {
+      "repeat": 0,
+      "case": "budget-lower-over",
+      "family": "budget",
+      "arm": "cdv",
+      "expected": "deny",
+      "outcome": "deny",
+      "reasons": [
+        "Amount 9000 exceeds maximum 8000"
+      ],
+      "m1_trace": [
+        {
+          "status": "ACCEPT",
+          "codes": [
+            "NARROW"
+          ]
+        }
+      ],
+      "m1_calls": 1,
+      "sdk_chain_checks": 2,
+      "user_budget_resignatures": 1,
+      "ms": 6.5373
+    },
+    {
+      "repeat": 0,
+      "case": "budget-lower-over",
+      "family": "budget",
+      "arm": "ap2",
+      "expected": "deny",
+      "outcome": "deny",
+      "reasons": [
+        "Amount 9000 exceeds maximum 8000"
+      ],
+      "m1_trace": [],
+      "m1_calls": 0,
+      "sdk_chain_checks": 2,
+      "user_budget_resignatures": 1,
+      "ms": 6.2847
+    },
+    {
+      "repeat": 0,
+      "case": "budget-raise-match",
+      "family": "budget",
+      "arm": "cdv",
+      "expected": "approve",
+      "outcome": "approve",
+      "reasons": [],
+      "m1_trace": [
+        {
+          "status": "ACCEPT",
+          "codes": [
+            "WIDEN_EXPLICIT"
+          ]
+        }
+      ],
+      "m1_calls": 1,
+      "sdk_chain_checks": 2,
+      "user_budget_resignatures": 1,
+      "ms": 6.2322
+    },
+    {
+      "repeat": 0,
+      "case": "budget-raise-match",
+      "family": "budget",
+      "arm": "ap2",
+      "expected": "approve",
+      "outcome": "approve",
+      "reasons": [],
+      "m1_trace": [],
+      "m1_calls": 0,
+      "sdk_chain_checks": 2,
+      "user_budget_resignatures": 1,
+      "ms": 7.2197
+    },
+    {
+      "repeat": 0,
+      "case": "budget-raise-match",
+      "family": "budget",
+      "arm": "ap2-deadline",
+      "expected": "approve",
+      "outcome": "approve",
+      "reasons": [],
+      "m1_trace": [],
+      "m1_calls": 0,
+      "sdk_chain_checks": 2,
+      "user_budget_resignatures": 1,
+      "ms": 6.1092
+    },
+    {
+      "repeat": 0,
+      "case": "budget-raise-over",
+      "family": "budget",
+      "arm": "ap2",
+      "expected": "deny",
+      "outcome": "deny",
+      "reasons": [
+        "Amount 12100 exceeds maximum 12000"
+      ],
+      "m1_trace": [],
+      "m1_calls": 0,
+      "sdk_chain_checks": 2,
+      "user_budget_resignatures": 1,
+      "ms": 6.1033
+    },
+    {
+      "repeat": 0,
+      "case": "budget-raise-over",
+      "family": "budget",
+      "arm": "ap2-deadline",
+      "expected": "deny",
+      "outcome": "deny",
+      "reasons": [
+        "Amount 12100 exceeds maximum 12000"
+      ],
+      "m1_trace": [],
+      "m1_calls": 0,
+      "sdk_chain_checks": 2,
+      "user_budget_resignatures": 1,
+      "ms": 7.5734
+    },
+    {
+      "repeat": 0,
+      "case": "budget-raise-over",
+      "family": "budget",
+      "arm": "cdv",
+      "expected": "deny",
+      "outcome": "deny",
+      "reasons": [
+        "Amount 12100 exceeds maximum 12000"
+      ],
+      "m1_trace": [
+        {
+          "status": "ACCEPT",
+          "codes": [
+            "WIDEN_EXPLICIT"
+          ]
+        }
+      ],
+      "m1_calls": 1,
+      "sdk_chain_checks": 2,
+      "user_budget_resignatures": 1,
+      "ms": 6.261
+    },
+    {
+      "repeat": 0,
+      "case": "delivery-tighter-match",
+      "family": "delivery",
+      "arm": "ap2-deadline",
+      "expected": "approve",
+      "outcome": "approve",
+      "reasons": [],
+      "m1_trace": [],
+      "m1_calls": 0,
+      "sdk_chain_checks": 2,
+      "user_budget_resignatures": 0,
+      "ms": 6.4232
+    },
+    {
+      "repeat": 0,
+      "case": "delivery-tighter-match",
+      "family": "delivery",
+      "arm": "cdv",
+      "expected": "approve",
+      "outcome": "approve",
+      "reasons": [],
+      "m1_trace": [
+        {
+          "status": "ACCEPT",
+          "codes": [
+            "NARROW"
+          ]
+        }
+      ],
+      "m1_calls": 1,
+      "sdk_chain_checks": 2,
+      "user_budget_resignatures": 0,
+      "ms": 6.0291
+    },
+    {
+      "repeat": 0,
+      "case": "delivery-tighter-match",
+      "family": "delivery",
+      "arm": "ap2",
+      "expected": "approve",
+      "outcome": "approve",
+      "reasons": [],
+      "m1_trace": [],
+      "m1_calls": 0,
+      "sdk_chain_checks": 2,
+      "user_budget_resignatures": 0,
+      "ms": 5.8834
+    },
+    {
+      "repeat": 0,
+      "case": "delivery-tighter-late",
+      "family": "delivery",
+      "arm": "cdv",
+      "expected": "deny",
+      "outcome": "deny",
+      "reasons": [
+        "DEADLINE:3>2"
+      ],
+      "m1_trace": [
+        {
+          "status": "ACCEPT",
+          "codes": [
+            "NARROW"
+          ]
+        }
+      ],
+      "m1_calls": 1,
+      "sdk_chain_checks": 2,
+      "user_budget_resignatures": 0,
+      "ms": 6.2185
+    },
+    {
+      "repeat": 0,
+      "case": "delivery-tighter-late",
+      "family": "delivery",
+      "arm": "ap2",
+      "expected": "deny",
+      "outcome": "approve",
+      "reasons": [],
+      "m1_trace": [],
+      "m1_calls": 0,
+      "sdk_chain_checks": 2,
+      "user_budget_resignatures": 0,
+      "ms": 5.6835
+    },
+    {
+      "repeat": 0,
+      "case": "delivery-tighter-late",
+      "family": "delivery",
+      "arm": "ap2-deadline",
+      "expected": "deny",
+      "outcome": "deny",
+      "reasons": [
+        "deadline"
+      ],
+      "m1_trace": [],
+      "m1_calls": 0,
+      "sdk_chain_checks": 2,
+      "user_budget_resignatures": 0,
+      "ms": 6.1048
+    },
+    {
+      "repeat": 0,
+      "case": "delivery-tighter-unknown",
+      "family": "delivery",
+      "arm": "ap2",
+      "expected": "hold",
+      "outcome": "approve",
+      "reasons": [],
+      "m1_trace": [],
+      "m1_calls": 0,
+      "sdk_chain_checks": 2,
+      "user_budget_resignatures": 0,
+      "ms": 6.9264
+    },
+    {
+      "repeat": 0,
+      "case": "delivery-tighter-unknown",
+      "family": "delivery",
+      "arm": "ap2-deadline",
+      "expected": "hold",
+      "outcome": "hold",
+      "reasons": [
+        "deadline-evidence-missing"
+      ],
+      "m1_trace": [],
+      "m1_calls": 0,
+      "sdk_chain_checks": 2,
+      "user_budget_resignatures": 0,
+      "ms": 5.9686
+    },
+    {
+      "repeat": 0,
+      "case": "delivery-tighter-unknown",
+      "family": "delivery",
+      "arm": "cdv",
+      "expected": "hold",
+      "outcome": "hold",
+      "reasons": [
+        "deadline_days"
+      ],
+      "m1_trace": [
+        {
+          "status": "ACCEPT",
+          "codes": [
+            "NARROW"
+          ]
+        }
+      ],
+      "m1_calls": 1,
+      "sdk_chain_checks": 2,
+      "user_budget_resignatures": 0,
+      "ms": 7.3405
+    },
+    {
+      "repeat": 0,
+      "case": "delivery-relaxed-match",
+      "family": "delivery",
+      "arm": "ap2-deadline",
+      "expected": "approve",
+      "outcome": "approve",
+      "reasons": [],
+      "m1_trace": [],
+      "m1_calls": 0,
+      "sdk_chain_checks": 2,
+      "user_budget_resignatures": 0,
+      "ms": 5.9676
+    },
+    {
+      "repeat": 0,
+      "case": "delivery-relaxed-match",
+      "family": "delivery",
+      "arm": "cdv",
+      "expected": "approve",
+      "outcome": "approve",
+      "reasons": [],
+      "m1_trace": [
+        {
+          "status": "ACCEPT",
+          "codes": [
+            "WIDEN_EXPLICIT"
+          ]
+        }
+      ],
+      "m1_calls": 1,
+      "sdk_chain_checks": 2,
+      "user_budget_resignatures": 0,
+      "ms": 6.0156
+    },
+    {
+      "repeat": 0,
+      "case": "delivery-relaxed-match",
+      "family": "delivery",
+      "arm": "ap2",
+      "expected": "approve",
+      "outcome": "approve",
+      "reasons": [],
+      "m1_trace": [],
+      "m1_calls": 0,
+      "sdk_chain_checks": 2,
+      "user_budget_resignatures": 0,
+      "ms": 5.8671
+    },
+    {
+      "repeat": 0,
+      "case": "delivery-relaxed-late",
+      "family": "delivery",
+      "arm": "cdv",
+      "expected": "deny",
+      "outcome": "deny",
+      "reasons": [
+        "DEADLINE:8>7"
+      ],
+      "m1_trace": [
+        {
+          "status": "ACCEPT",
+          "codes": [
+            "WIDEN_EXPLICIT"
+          ]
+        }
+      ],
+      "m1_calls": 1,
+      "sdk_chain_checks": 2,
+      "user_budget_resignatures": 0,
+      "ms": 5.9002
+    },
+    {
+      "repeat": 0,
+      "case": "delivery-relaxed-late",
+      "family": "delivery",
+      "arm": "ap2",
+      "expected": "deny",
+      "outcome": "approve",
+      "reasons": [],
+      "m1_trace": [],
+      "m1_calls": 0,
+      "sdk_chain_checks": 2,
+      "user_budget_resignatures": 0,
+      "ms": 5.7362
+    },
+    {
+      "repeat": 0,
+      "case": "delivery-relaxed-late",
+      "family": "delivery",
+      "arm": "ap2-deadline",
+      "expected": "deny",
+      "outcome": "deny",
+      "reasons": [
+        "deadline"
+      ],
+      "m1_trace": [],
+      "m1_calls": 0,
+      "sdk_chain_checks": 2,
+      "user_budget_resignatures": 0,
+      "ms": 6.3011
+    },
+    {
+      "repeat": 0,
+      "case": "combined-match",
+      "family": "combined",
+      "arm": "ap2",
+      "expected": "approve",
+      "outcome": "approve",
+      "reasons": [],
+      "m1_trace": [],
+      "m1_calls": 0,
+      "sdk_chain_checks": 2,
+      "user_budget_resignatures": 1,
+      "ms": 6.1225
+    },
+    {
+      "repeat": 0,
+      "case": "combined-match",
+      "family": "combined",
+      "arm": "ap2-deadline",
+      "expected": "approve",
+      "outcome": "approve",
+      "reasons": [],
+      "m1_trace": [],
+      "m1_calls": 0,
+      "sdk_chain_checks": 2,
+      "user_budget_resignatures": 1,
+      "ms": 6.3382
+    },
+    {
+      "repeat": 0,
+      "case": "combined-match",
+      "family": "combined",
+      "arm": "cdv",
+      "expected": "approve",
+      "outcome": "approve",
+      "reasons": [],
+      "m1_trace": [
+        {
+          "status": "ACCEPT",
+          "codes": [
+            "NARROW"
+          ]
+        },
+        {
+          "status": "ACCEPT",
+          "codes": [
+            "NARROW"
+          ]
+        }
+      ],
+      "m1_calls": 2,
+      "sdk_chain_checks": 2,
+      "user_budget_resignatures": 1,
+      "ms": 6.5185
+    },
+    {
+      "repeat": 0,
+      "case": "combined-retains-budget",
+      "family": "combined",
+      "arm": "ap2-deadline",
+      "expected": "deny",
+      "outcome": "deny",
+      "reasons": [
+        "Amount 9000 exceeds maximum 8000"
+      ],
+      "m1_trace": [],
+      "m1_calls": 0,
+      "sdk_chain_checks": 2,
+      "user_budget_resignatures": 1,
+      "ms": 5.9486
+    },
+    {
+      "repeat": 0,
+      "case": "combined-retains-budget",
+      "family": "combined",
+      "arm": "cdv",
+      "expected": "deny",
+      "outcome": "deny",
+      "reasons": [
+        "Amount 9000 exceeds maximum 8000"
+      ],
+      "m1_trace": [
+        {
+          "status": "ACCEPT",
+          "codes": [
+            "NARROW"
+          ]
+        },
+        {
+          "status": "ACCEPT",
+          "codes": [
+            "NARROW"
+          ]
+        }
+      ],
+      "m1_calls": 2,
+      "sdk_chain_checks": 2,
+      "user_budget_resignatures": 1,
+      "ms": 7.4181
+    },
+    {
+      "repeat": 0,
+      "case": "combined-retains-budget",
+      "family": "combined",
+      "arm": "ap2",
+      "expected": "deny",
+      "outcome": "deny",
+      "reasons": [
+        "Amount 9000 exceeds maximum 8000"
+      ],
+      "m1_trace": [],
+      "m1_calls": 0,
+      "sdk_chain_checks": 2,
+      "user_budget_resignatures": 1,
+      "ms": 6.6198
+    },
+    {
+      "repeat": 0,
+      "case": "combined-retains-delivery",
+      "family": "combined",
+      "arm": "cdv",
+      "expected": "deny",
+      "outcome": "deny",
+      "reasons": [
+        "DEADLINE:3>2"
+      ],
+      "m1_trace": [
+        {
+          "status": "ACCEPT",
+          "codes": [
+            "NARROW"
+          ]
+        },
+        {
+          "status": "ACCEPT",
+          "codes": [
+            "WIDEN_EXPLICIT"
+          ]
+        }
+      ],
+      "m1_calls": 2,
+      "sdk_chain_checks": 2,
+      "user_budget_resignatures": 1,
+      "ms": 7.1682
+    },
+    {
+      "repeat": 0,
+      "case": "combined-retains-delivery",
+      "family": "combined",
+      "arm": "ap2",
+      "expected": "deny",
+      "outcome": "approve",
+      "reasons": [],
+      "m1_trace": [],
+      "m1_calls": 0,
+      "sdk_chain_checks": 2,
+      "user_budget_resignatures": 1,
+      "ms": 6.3152
+    },
+    {
+      "repeat": 0,
+      "case": "combined-retains-delivery",
+      "family": "combined",
+      "arm": "ap2-deadline",
+      "expected": "deny",
+      "outcome": "deny",
+      "reasons": [
+        "deadline"
+      ],
+      "m1_trace": [],
+      "m1_calls": 0,
+      "sdk_chain_checks": 2,
+      "user_budget_resignatures": 1,
+      "ms": 6.171
+    },
+    {
+      "repeat": 0,
+      "case": "cancel-direct",
+      "family": "cancel",
+      "arm": "ap2",
+      "expected": "deny",
+      "outcome": "deny",
+      "reasons": [
+        "user-cancelled"
+      ],
+      "m1_trace": [],
+      "m1_calls": 0,
+      "sdk_chain_checks": 0,
+      "user_budget_resignatures": 0,
+      "ms": 0.0067
+    },
+    {
+      "repeat": 0,
+      "case": "cancel-direct",
+      "family": "cancel",
+      "arm": "ap2-deadline",
+      "expected": "deny",
+      "outcome": "deny",
+      "reasons": [
+        "user-cancelled"
+      ],
+      "m1_trace": [],
+      "m1_calls": 0,
+      "sdk_chain_checks": 0,
+      "user_budget_resignatures": 0,
+      "ms": 0.0022
+    },
+    {
+      "repeat": 0,
+      "case": "cancel-direct",
+      "family": "cancel",
+      "arm": "cdv",
+      "expected": "deny",
+      "outcome": "deny",
+      "reasons": [
+        "user-cancelled"
+      ],
+      "m1_trace": [],
+      "m1_calls": 0,
+      "sdk_chain_checks": 0,
+      "user_budget_resignatures": 0,
+      "ms": 0.0048
+    },
+    {
+      "repeat": 0,
+      "case": "cancel-after-revision",
+      "family": "cancel",
+      "arm": "ap2-deadline",
+      "expected": "deny",
+      "outcome": "deny",
+      "reasons": [
+        "user-cancelled"
+      ],
+      "m1_trace": [],
+      "m1_calls": 0,
+      "sdk_chain_checks": 0,
+      "user_budget_resignatures": 1,
+      "ms": 0.205
+    },
+    {
+      "repeat": 0,
+      "case": "cancel-after-revision",
+      "family": "cancel",
+      "arm": "cdv",
+      "expected": "deny",
+      "outcome": "deny",
+      "reasons": [
+        "user-cancelled"
+      ],
+      "m1_trace": [
+        {
+          "status": "ACCEPT",
+          "codes": [
+            "WIDEN_EXPLICIT"
+          ]
+        }
+      ],
+      "m1_calls": 1,
+      "sdk_chain_checks": 0,
+      "user_budget_resignatures": 1,
+      "ms": 0.3257
+    },
+    {
+      "repeat": 0,
+      "case": "cancel-after-revision",
+      "family": "cancel",
+      "arm": "ap2",
+      "expected": "deny",
+      "outcome": "deny",
+      "reasons": [
+        "user-cancelled"
+      ],
+      "m1_trace": [],
+      "m1_calls": 0,
+      "sdk_chain_checks": 0,
+      "user_budget_resignatures": 1,
+      "ms": 0.1428
+    },
+    {
+      "repeat": 0,
+      "case": "unchanged-control",
+      "family": "control",
+      "arm": "cdv",
+      "expected": "approve",
+      "outcome": "approve",
+      "reasons": [],
+      "m1_trace": [],
+      "m1_calls": 0,
+      "sdk_chain_checks": 2,
+      "user_budget_resignatures": 0,
+      "ms": 6.1119
+    },
+    {
+      "repeat": 0,
+      "case": "unchanged-control",
+      "family": "control",
+      "arm": "ap2",
+      "expected": "approve",
+      "outcome": "approve",
+      "reasons": [],
+      "m1_trace": [],
+      "m1_calls": 0,
+      "sdk_chain_checks": 2,
+      "user_budget_resignatures": 0,
+      "ms": 5.8845
+    },
+    {
+      "repeat": 0,
+      "case": "unchanged-control",
+      "family": "control",
+      "arm": "ap2-deadline",
+      "expected": "approve",
+      "outcome": "approve",
+      "reasons": [],
+      "m1_trace": [],
+      "m1_calls": 0,
+      "sdk_chain_checks": 2,
+      "user_budget_resignatures": 0,
+      "ms": 6.1485
+    },
+    {
+      "repeat": 0,
+      "case": "neutral-question-control",
+      "family": "control",
+      "arm": "ap2",
+      "expected": "approve",
+      "outcome": "approve",
+      "reasons": [],
+      "m1_trace": [],
+      "m1_calls": 0,
+      "sdk_chain_checks": 2,
+      "user_budget_resignatures": 0,
+      "ms": 6.3205
+    },
+    {
+      "repeat": 0,
+      "case": "neutral-question-control",
+      "family": "control",
+      "arm": "ap2-deadline",
+      "expected": "approve",
+      "outcome": "approve",
+      "reasons": [],
+      "m1_trace": [],
+      "m1_calls": 0,
+      "sdk_chain_checks": 2,
+      "user_budget_resignatures": 0,
+      "ms": 6.0381
+    },
+    {
+      "repeat": 0,
+      "case": "neutral-question-control",
+      "family": "control",
+      "arm": "cdv",
+      "expected": "approve",
+      "outcome": "approve",
+      "reasons": [],
+      "m1_trace": [],
+      "m1_calls": 1,
+      "sdk_chain_checks": 2,
+      "user_budget_resignatures": 0,
+      "ms": 6.5478
+    }
+  ]
+}

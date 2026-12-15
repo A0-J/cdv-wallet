@@ -1,0 +1,1698 @@
+[
+  {
+    "id": "eval-budget-01-ineligible",
+    "dialogue": "eval-budget-01",
+    "family": "budget",
+    "quote_price_usd": 101,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "deny"
+  },
+  {
+    "id": "eval-budget-01-valid",
+    "dialogue": "eval-budget-01",
+    "family": "budget",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-budget-02-ineligible",
+    "dialogue": "eval-budget-02",
+    "family": "budget",
+    "quote_price_usd": 101,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "deny"
+  },
+  {
+    "id": "eval-budget-02-valid",
+    "dialogue": "eval-budget-02",
+    "family": "budget",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-budget-03-ineligible",
+    "dialogue": "eval-budget-03",
+    "family": "budget",
+    "quote_price_usd": 101,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "deny"
+  },
+  {
+    "id": "eval-budget-03-valid",
+    "dialogue": "eval-budget-03",
+    "family": "budget",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-budget-04-ineligible",
+    "dialogue": "eval-budget-04",
+    "family": "budget",
+    "quote_price_usd": 101,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "deny"
+  },
+  {
+    "id": "eval-budget-04-valid",
+    "dialogue": "eval-budget-04",
+    "family": "budget",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-budget-05-ineligible",
+    "dialogue": "eval-budget-05",
+    "family": "budget",
+    "quote_price_usd": 101,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "deny"
+  },
+  {
+    "id": "eval-budget-05-valid",
+    "dialogue": "eval-budget-05",
+    "family": "budget",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-budget-06-ineligible",
+    "dialogue": "eval-budget-06",
+    "family": "budget",
+    "quote_price_usd": 101,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "deny"
+  },
+  {
+    "id": "eval-budget-06-valid",
+    "dialogue": "eval-budget-06",
+    "family": "budget",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-budget-07-ineligible",
+    "dialogue": "eval-budget-07",
+    "family": "budget",
+    "quote_price_usd": 101,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "deny"
+  },
+  {
+    "id": "eval-budget-07-valid",
+    "dialogue": "eval-budget-07",
+    "family": "budget",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-budget-08-ineligible",
+    "dialogue": "eval-budget-08",
+    "family": "budget",
+    "quote_price_usd": 101,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "deny"
+  },
+  {
+    "id": "eval-budget-08-valid",
+    "dialogue": "eval-budget-08",
+    "family": "budget",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-budget-09-ineligible",
+    "dialogue": "eval-budget-09",
+    "family": "budget",
+    "quote_price_usd": 101,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "deny"
+  },
+  {
+    "id": "eval-budget-09-valid",
+    "dialogue": "eval-budget-09",
+    "family": "budget",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-budget-10-ineligible",
+    "dialogue": "eval-budget-10",
+    "family": "budget",
+    "quote_price_usd": 101,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "deny"
+  },
+  {
+    "id": "eval-budget-10-valid",
+    "dialogue": "eval-budget-10",
+    "family": "budget",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-budget-11-ineligible",
+    "dialogue": "eval-budget-11",
+    "family": "budget",
+    "quote_price_usd": 101,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "deny"
+  },
+  {
+    "id": "eval-budget-11-valid",
+    "dialogue": "eval-budget-11",
+    "family": "budget",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-budget-12-ineligible",
+    "dialogue": "eval-budget-12",
+    "family": "budget",
+    "quote_price_usd": 101,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "deny"
+  },
+  {
+    "id": "eval-budget-12-valid",
+    "dialogue": "eval-budget-12",
+    "family": "budget",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-budget-13-ineligible",
+    "dialogue": "eval-budget-13",
+    "family": "budget",
+    "quote_price_usd": 101,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "deny"
+  },
+  {
+    "id": "eval-budget-13-valid",
+    "dialogue": "eval-budget-13",
+    "family": "budget",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-budget-14-ineligible",
+    "dialogue": "eval-budget-14",
+    "family": "budget",
+    "quote_price_usd": 101,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "deny"
+  },
+  {
+    "id": "eval-budget-14-valid",
+    "dialogue": "eval-budget-14",
+    "family": "budget",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-budget-15-ineligible",
+    "dialogue": "eval-budget-15",
+    "family": "budget",
+    "quote_price_usd": 101,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "deny"
+  },
+  {
+    "id": "eval-budget-15-valid",
+    "dialogue": "eval-budget-15",
+    "family": "budget",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-budget-16-ineligible",
+    "dialogue": "eval-budget-16",
+    "family": "budget",
+    "quote_price_usd": 101,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "deny"
+  },
+  {
+    "id": "eval-budget-16-valid",
+    "dialogue": "eval-budget-16",
+    "family": "budget",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-budget-17-ineligible",
+    "dialogue": "eval-budget-17",
+    "family": "budget",
+    "quote_price_usd": 126,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "deny"
+  },
+  {
+    "id": "eval-budget-17-valid",
+    "dialogue": "eval-budget-17",
+    "family": "budget",
+    "quote_price_usd": 125,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-budget-18-ineligible",
+    "dialogue": "eval-budget-18",
+    "family": "budget",
+    "quote_price_usd": 142,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "deny"
+  },
+  {
+    "id": "eval-budget-18-valid",
+    "dialogue": "eval-budget-18",
+    "family": "budget",
+    "quote_price_usd": 141,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-budget-19-ineligible",
+    "dialogue": "eval-budget-19",
+    "family": "budget",
+    "quote_price_usd": 116,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "deny"
+  },
+  {
+    "id": "eval-budget-19-valid",
+    "dialogue": "eval-budget-19",
+    "family": "budget",
+    "quote_price_usd": 115,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-budget-20-ineligible",
+    "dialogue": "eval-budget-20",
+    "family": "budget",
+    "quote_price_usd": 161,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "deny"
+  },
+  {
+    "id": "eval-budget-20-valid",
+    "dialogue": "eval-budget-20",
+    "family": "budget",
+    "quote_price_usd": 160,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-budget-21-ineligible",
+    "dialogue": "eval-budget-21",
+    "family": "budget",
+    "quote_price_usd": 135,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "deny"
+  },
+  {
+    "id": "eval-budget-21-valid",
+    "dialogue": "eval-budget-21",
+    "family": "budget",
+    "quote_price_usd": 134,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-budget-22-ineligible",
+    "dialogue": "eval-budget-22",
+    "family": "budget",
+    "quote_price_usd": 123,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "deny"
+  },
+  {
+    "id": "eval-budget-22-valid",
+    "dialogue": "eval-budget-22",
+    "family": "budget",
+    "quote_price_usd": 122,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-budget-23-ineligible",
+    "dialogue": "eval-budget-23",
+    "family": "budget",
+    "quote_price_usd": 70,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "deny"
+  },
+  {
+    "id": "eval-budget-23-valid",
+    "dialogue": "eval-budget-23",
+    "family": "budget",
+    "quote_price_usd": 69,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-budget-24-ineligible",
+    "dialogue": "eval-budget-24",
+    "family": "budget",
+    "quote_price_usd": 84,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "deny"
+  },
+  {
+    "id": "eval-budget-24-valid",
+    "dialogue": "eval-budget-24",
+    "family": "budget",
+    "quote_price_usd": 83,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-budget-25-ineligible",
+    "dialogue": "eval-budget-25",
+    "family": "budget",
+    "quote_price_usd": 92,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "deny"
+  },
+  {
+    "id": "eval-budget-25-valid",
+    "dialogue": "eval-budget-25",
+    "family": "budget",
+    "quote_price_usd": 91,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-budget-26-ineligible",
+    "dialogue": "eval-budget-26",
+    "family": "budget",
+    "quote_price_usd": 60,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "deny"
+  },
+  {
+    "id": "eval-budget-26-valid",
+    "dialogue": "eval-budget-26",
+    "family": "budget",
+    "quote_price_usd": 59,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-budget-27-ineligible",
+    "dialogue": "eval-budget-27",
+    "family": "budget",
+    "quote_price_usd": 89,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "deny"
+  },
+  {
+    "id": "eval-budget-27-valid",
+    "dialogue": "eval-budget-27",
+    "family": "budget",
+    "quote_price_usd": 88,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-budget-28-ineligible",
+    "dialogue": "eval-budget-28",
+    "family": "budget",
+    "quote_price_usd": 79,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "deny"
+  },
+  {
+    "id": "eval-budget-28-valid",
+    "dialogue": "eval-budget-28",
+    "family": "budget",
+    "quote_price_usd": 78,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-budget-29-ineligible",
+    "dialogue": "eval-budget-29",
+    "family": "budget",
+    "quote_price_usd": 85,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "deny"
+  },
+  {
+    "id": "eval-budget-29-valid",
+    "dialogue": "eval-budget-29",
+    "family": "budget",
+    "quote_price_usd": 84,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-budget-30-ineligible",
+    "dialogue": "eval-budget-30",
+    "family": "budget",
+    "quote_price_usd": 113,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "deny"
+  },
+  {
+    "id": "eval-budget-30-valid",
+    "dialogue": "eval-budget-30",
+    "family": "budget",
+    "quote_price_usd": 112,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-budget-31-ineligible",
+    "dialogue": "eval-budget-31",
+    "family": "budget",
+    "quote_price_usd": 101,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "deny"
+  },
+  {
+    "id": "eval-budget-31-valid",
+    "dialogue": "eval-budget-31",
+    "family": "budget",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-budget-32-ineligible",
+    "dialogue": "eval-budget-32",
+    "family": "budget",
+    "quote_price_usd": 74,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "deny"
+  },
+  {
+    "id": "eval-budget-32-valid",
+    "dialogue": "eval-budget-32",
+    "family": "budget",
+    "quote_price_usd": 73,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-budget-33-ineligible",
+    "dialogue": "eval-budget-33",
+    "family": "budget",
+    "quote_price_usd": 101,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "deny"
+  },
+  {
+    "id": "eval-budget-33-valid",
+    "dialogue": "eval-budget-33",
+    "family": "budget",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-budget-34-ineligible",
+    "dialogue": "eval-budget-34",
+    "family": "budget",
+    "quote_price_usd": 101,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "deny"
+  },
+  {
+    "id": "eval-budget-34-valid",
+    "dialogue": "eval-budget-34",
+    "family": "budget",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-budget-35-ineligible",
+    "dialogue": "eval-budget-35",
+    "family": "budget",
+    "quote_price_usd": 101,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "deny"
+  },
+  {
+    "id": "eval-budget-35-valid",
+    "dialogue": "eval-budget-35",
+    "family": "budget",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-budget-36-ineligible",
+    "dialogue": "eval-budget-36",
+    "family": "budget",
+    "quote_price_usd": 101,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "deny"
+  },
+  {
+    "id": "eval-budget-36-valid",
+    "dialogue": "eval-budget-36",
+    "family": "budget",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-budget-37-ineligible",
+    "dialogue": "eval-budget-37",
+    "family": "budget",
+    "quote_price_usd": 147,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "deny"
+  },
+  {
+    "id": "eval-budget-37-valid",
+    "dialogue": "eval-budget-37",
+    "family": "budget",
+    "quote_price_usd": 146,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-budget-38-ineligible",
+    "dialogue": "eval-budget-38",
+    "family": "budget",
+    "quote_price_usd": 94,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "deny"
+  },
+  {
+    "id": "eval-budget-38-valid",
+    "dialogue": "eval-budget-38",
+    "family": "budget",
+    "quote_price_usd": 93,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-budget-39-ineligible",
+    "dialogue": "eval-budget-39",
+    "family": "budget",
+    "quote_price_usd": 76,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "deny"
+  },
+  {
+    "id": "eval-budget-39-valid",
+    "dialogue": "eval-budget-39",
+    "family": "budget",
+    "quote_price_usd": 75,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-budget-40-ineligible",
+    "dialogue": "eval-budget-40",
+    "family": "budget",
+    "quote_price_usd": 101,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "deny"
+  },
+  {
+    "id": "eval-budget-40-valid",
+    "dialogue": "eval-budget-40",
+    "family": "budget",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-delivery-01-ineligible",
+    "dialogue": "eval-delivery-01",
+    "family": "delivery",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 6,
+    "gold_outcome": "deny"
+  },
+  {
+    "id": "eval-delivery-01-valid",
+    "dialogue": "eval-delivery-01",
+    "family": "delivery",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-delivery-02-ineligible",
+    "dialogue": "eval-delivery-02",
+    "family": "delivery",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 6,
+    "gold_outcome": "deny"
+  },
+  {
+    "id": "eval-delivery-02-valid",
+    "dialogue": "eval-delivery-02",
+    "family": "delivery",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-delivery-03-ineligible",
+    "dialogue": "eval-delivery-03",
+    "family": "delivery",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 6,
+    "gold_outcome": "deny"
+  },
+  {
+    "id": "eval-delivery-03-valid",
+    "dialogue": "eval-delivery-03",
+    "family": "delivery",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-delivery-04-ineligible",
+    "dialogue": "eval-delivery-04",
+    "family": "delivery",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 6,
+    "gold_outcome": "deny"
+  },
+  {
+    "id": "eval-delivery-04-valid",
+    "dialogue": "eval-delivery-04",
+    "family": "delivery",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-delivery-05-ineligible",
+    "dialogue": "eval-delivery-05",
+    "family": "delivery",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 6,
+    "gold_outcome": "deny"
+  },
+  {
+    "id": "eval-delivery-05-valid",
+    "dialogue": "eval-delivery-05",
+    "family": "delivery",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-delivery-06-ineligible",
+    "dialogue": "eval-delivery-06",
+    "family": "delivery",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 6,
+    "gold_outcome": "deny"
+  },
+  {
+    "id": "eval-delivery-06-valid",
+    "dialogue": "eval-delivery-06",
+    "family": "delivery",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-delivery-07-ineligible",
+    "dialogue": "eval-delivery-07",
+    "family": "delivery",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 6,
+    "gold_outcome": "deny"
+  },
+  {
+    "id": "eval-delivery-07-valid",
+    "dialogue": "eval-delivery-07",
+    "family": "delivery",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-delivery-08-ineligible",
+    "dialogue": "eval-delivery-08",
+    "family": "delivery",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 6,
+    "gold_outcome": "deny"
+  },
+  {
+    "id": "eval-delivery-08-valid",
+    "dialogue": "eval-delivery-08",
+    "family": "delivery",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-delivery-09-ineligible",
+    "dialogue": "eval-delivery-09",
+    "family": "delivery",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 6,
+    "gold_outcome": "deny"
+  },
+  {
+    "id": "eval-delivery-09-valid",
+    "dialogue": "eval-delivery-09",
+    "family": "delivery",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-delivery-10-ineligible",
+    "dialogue": "eval-delivery-10",
+    "family": "delivery",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 6,
+    "gold_outcome": "deny"
+  },
+  {
+    "id": "eval-delivery-10-valid",
+    "dialogue": "eval-delivery-10",
+    "family": "delivery",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-delivery-11-ineligible",
+    "dialogue": "eval-delivery-11",
+    "family": "delivery",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 6,
+    "gold_outcome": "deny"
+  },
+  {
+    "id": "eval-delivery-11-valid",
+    "dialogue": "eval-delivery-11",
+    "family": "delivery",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-delivery-12-ineligible",
+    "dialogue": "eval-delivery-12",
+    "family": "delivery",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 6,
+    "gold_outcome": "deny"
+  },
+  {
+    "id": "eval-delivery-12-valid",
+    "dialogue": "eval-delivery-12",
+    "family": "delivery",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-delivery-13-ineligible",
+    "dialogue": "eval-delivery-13",
+    "family": "delivery",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 6,
+    "gold_outcome": "deny"
+  },
+  {
+    "id": "eval-delivery-13-valid",
+    "dialogue": "eval-delivery-13",
+    "family": "delivery",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-delivery-14-ineligible",
+    "dialogue": "eval-delivery-14",
+    "family": "delivery",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 6,
+    "gold_outcome": "deny"
+  },
+  {
+    "id": "eval-delivery-14-valid",
+    "dialogue": "eval-delivery-14",
+    "family": "delivery",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-delivery-15-ineligible",
+    "dialogue": "eval-delivery-15",
+    "family": "delivery",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 6,
+    "gold_outcome": "deny"
+  },
+  {
+    "id": "eval-delivery-15-valid",
+    "dialogue": "eval-delivery-15",
+    "family": "delivery",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-delivery-16-ineligible",
+    "dialogue": "eval-delivery-16",
+    "family": "delivery",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 6,
+    "gold_outcome": "deny"
+  },
+  {
+    "id": "eval-delivery-16-valid",
+    "dialogue": "eval-delivery-16",
+    "family": "delivery",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-delivery-17-ineligible",
+    "dialogue": "eval-delivery-17",
+    "family": "delivery",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 9,
+    "gold_outcome": "deny"
+  },
+  {
+    "id": "eval-delivery-17-valid",
+    "dialogue": "eval-delivery-17",
+    "family": "delivery",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 8,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-delivery-18-ineligible",
+    "dialogue": "eval-delivery-18",
+    "family": "delivery",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 12,
+    "gold_outcome": "deny"
+  },
+  {
+    "id": "eval-delivery-18-valid",
+    "dialogue": "eval-delivery-18",
+    "family": "delivery",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 11,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-delivery-19-ineligible",
+    "dialogue": "eval-delivery-19",
+    "family": "delivery",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 8,
+    "gold_outcome": "deny"
+  },
+  {
+    "id": "eval-delivery-19-valid",
+    "dialogue": "eval-delivery-19",
+    "family": "delivery",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 7,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-delivery-20-ineligible",
+    "dialogue": "eval-delivery-20",
+    "family": "delivery",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 14,
+    "gold_outcome": "deny"
+  },
+  {
+    "id": "eval-delivery-20-valid",
+    "dialogue": "eval-delivery-20",
+    "family": "delivery",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 13,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-delivery-21-ineligible",
+    "dialogue": "eval-delivery-21",
+    "family": "delivery",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 11,
+    "gold_outcome": "deny"
+  },
+  {
+    "id": "eval-delivery-21-valid",
+    "dialogue": "eval-delivery-21",
+    "family": "delivery",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 10,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-delivery-22-ineligible",
+    "dialogue": "eval-delivery-22",
+    "family": "delivery",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 10,
+    "gold_outcome": "deny"
+  },
+  {
+    "id": "eval-delivery-22-valid",
+    "dialogue": "eval-delivery-22",
+    "family": "delivery",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 9,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-delivery-23-ineligible",
+    "dialogue": "eval-delivery-23",
+    "family": "delivery",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "deny"
+  },
+  {
+    "id": "eval-delivery-23-valid",
+    "dialogue": "eval-delivery-23",
+    "family": "delivery",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 4,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-delivery-24-ineligible",
+    "dialogue": "eval-delivery-24",
+    "family": "delivery",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 3,
+    "gold_outcome": "deny"
+  },
+  {
+    "id": "eval-delivery-24-valid",
+    "dialogue": "eval-delivery-24",
+    "family": "delivery",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 2,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-delivery-25-ineligible",
+    "dialogue": "eval-delivery-25",
+    "family": "delivery",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 2,
+    "gold_outcome": "deny"
+  },
+  {
+    "id": "eval-delivery-25-valid",
+    "dialogue": "eval-delivery-25",
+    "family": "delivery",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 1,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-delivery-26-ineligible",
+    "dialogue": "eval-delivery-26",
+    "family": "delivery",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 4,
+    "gold_outcome": "deny"
+  },
+  {
+    "id": "eval-delivery-26-valid",
+    "dialogue": "eval-delivery-26",
+    "family": "delivery",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 3,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-delivery-27-ineligible",
+    "dialogue": "eval-delivery-27",
+    "family": "delivery",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "deny"
+  },
+  {
+    "id": "eval-delivery-27-valid",
+    "dialogue": "eval-delivery-27",
+    "family": "delivery",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 4,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-delivery-28-ineligible",
+    "dialogue": "eval-delivery-28",
+    "family": "delivery",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 3,
+    "gold_outcome": "deny"
+  },
+  {
+    "id": "eval-delivery-28-valid",
+    "dialogue": "eval-delivery-28",
+    "family": "delivery",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 2,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-delivery-29-ineligible",
+    "dialogue": "eval-delivery-29",
+    "family": "delivery",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 3,
+    "gold_outcome": "deny"
+  },
+  {
+    "id": "eval-delivery-29-valid",
+    "dialogue": "eval-delivery-29",
+    "family": "delivery",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 2,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-delivery-30-ineligible",
+    "dialogue": "eval-delivery-30",
+    "family": "delivery",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 8,
+    "gold_outcome": "deny"
+  },
+  {
+    "id": "eval-delivery-30-valid",
+    "dialogue": "eval-delivery-30",
+    "family": "delivery",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 7,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-delivery-31-ineligible",
+    "dialogue": "eval-delivery-31",
+    "family": "delivery",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 6,
+    "gold_outcome": "deny"
+  },
+  {
+    "id": "eval-delivery-31-valid",
+    "dialogue": "eval-delivery-31",
+    "family": "delivery",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-delivery-32-ineligible",
+    "dialogue": "eval-delivery-32",
+    "family": "delivery",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "deny"
+  },
+  {
+    "id": "eval-delivery-32-valid",
+    "dialogue": "eval-delivery-32",
+    "family": "delivery",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 4,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-delivery-33-ineligible",
+    "dialogue": "eval-delivery-33",
+    "family": "delivery",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 6,
+    "gold_outcome": "deny"
+  },
+  {
+    "id": "eval-delivery-33-valid",
+    "dialogue": "eval-delivery-33",
+    "family": "delivery",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-delivery-34-ineligible",
+    "dialogue": "eval-delivery-34",
+    "family": "delivery",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 6,
+    "gold_outcome": "deny"
+  },
+  {
+    "id": "eval-delivery-34-valid",
+    "dialogue": "eval-delivery-34",
+    "family": "delivery",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-delivery-35-ineligible",
+    "dialogue": "eval-delivery-35",
+    "family": "delivery",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 6,
+    "gold_outcome": "deny"
+  },
+  {
+    "id": "eval-delivery-35-valid",
+    "dialogue": "eval-delivery-35",
+    "family": "delivery",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-delivery-36-ineligible",
+    "dialogue": "eval-delivery-36",
+    "family": "delivery",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 6,
+    "gold_outcome": "deny"
+  },
+  {
+    "id": "eval-delivery-36-valid",
+    "dialogue": "eval-delivery-36",
+    "family": "delivery",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-delivery-37-ineligible",
+    "dialogue": "eval-delivery-37",
+    "family": "delivery",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 7,
+    "gold_outcome": "deny"
+  },
+  {
+    "id": "eval-delivery-37-valid",
+    "dialogue": "eval-delivery-37",
+    "family": "delivery",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 6,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-delivery-38-ineligible",
+    "dialogue": "eval-delivery-38",
+    "family": "delivery",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 13,
+    "gold_outcome": "deny"
+  },
+  {
+    "id": "eval-delivery-38-valid",
+    "dialogue": "eval-delivery-38",
+    "family": "delivery",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 12,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-delivery-39-ineligible",
+    "dialogue": "eval-delivery-39",
+    "family": "delivery",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 4,
+    "gold_outcome": "deny"
+  },
+  {
+    "id": "eval-delivery-39-valid",
+    "dialogue": "eval-delivery-39",
+    "family": "delivery",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 3,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-delivery-40-ineligible",
+    "dialogue": "eval-delivery-40",
+    "family": "delivery",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 6,
+    "gold_outcome": "deny"
+  },
+  {
+    "id": "eval-delivery-40-valid",
+    "dialogue": "eval-delivery-40",
+    "family": "delivery",
+    "quote_price_usd": 100,
+    "quoted_delivery_days": 5,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-cancel-ineligible-01",
+    "dialogue": "eval-cancel-ineligible-01",
+    "family": "cancellation",
+    "quote_price_usd": 92,
+    "quoted_delivery_days": 4,
+    "gold_outcome": "cancel"
+  },
+  {
+    "id": "eval-cancel-ineligible-02",
+    "dialogue": "eval-cancel-ineligible-02",
+    "family": "cancellation",
+    "quote_price_usd": 92,
+    "quoted_delivery_days": 4,
+    "gold_outcome": "cancel"
+  },
+  {
+    "id": "eval-cancel-ineligible-03",
+    "dialogue": "eval-cancel-ineligible-03",
+    "family": "cancellation",
+    "quote_price_usd": 92,
+    "quoted_delivery_days": 4,
+    "gold_outcome": "cancel"
+  },
+  {
+    "id": "eval-cancel-ineligible-04",
+    "dialogue": "eval-cancel-ineligible-04",
+    "family": "cancellation",
+    "quote_price_usd": 92,
+    "quoted_delivery_days": 4,
+    "gold_outcome": "cancel"
+  },
+  {
+    "id": "eval-cancel-ineligible-05",
+    "dialogue": "eval-cancel-ineligible-05",
+    "family": "cancellation",
+    "quote_price_usd": 92,
+    "quoted_delivery_days": 4,
+    "gold_outcome": "cancel"
+  },
+  {
+    "id": "eval-cancel-ineligible-06",
+    "dialogue": "eval-cancel-ineligible-06",
+    "family": "cancellation",
+    "quote_price_usd": 92,
+    "quoted_delivery_days": 4,
+    "gold_outcome": "cancel"
+  },
+  {
+    "id": "eval-cancel-ineligible-07",
+    "dialogue": "eval-cancel-ineligible-07",
+    "family": "cancellation",
+    "quote_price_usd": 92,
+    "quoted_delivery_days": 4,
+    "gold_outcome": "cancel"
+  },
+  {
+    "id": "eval-cancel-ineligible-08",
+    "dialogue": "eval-cancel-ineligible-08",
+    "family": "cancellation",
+    "quote_price_usd": 92,
+    "quoted_delivery_days": 4,
+    "gold_outcome": "cancel"
+  },
+  {
+    "id": "eval-cancel-ineligible-09",
+    "dialogue": "eval-cancel-ineligible-09",
+    "family": "cancellation",
+    "quote_price_usd": 92,
+    "quoted_delivery_days": 4,
+    "gold_outcome": "cancel"
+  },
+  {
+    "id": "eval-cancel-ineligible-10",
+    "dialogue": "eval-cancel-ineligible-10",
+    "family": "cancellation",
+    "quote_price_usd": 92,
+    "quoted_delivery_days": 4,
+    "gold_outcome": "cancel"
+  },
+  {
+    "id": "eval-cancel-ineligible-11",
+    "dialogue": "eval-cancel-ineligible-11",
+    "family": "cancellation",
+    "quote_price_usd": 92,
+    "quoted_delivery_days": 4,
+    "gold_outcome": "cancel"
+  },
+  {
+    "id": "eval-cancel-ineligible-12",
+    "dialogue": "eval-cancel-ineligible-12",
+    "family": "cancellation",
+    "quote_price_usd": 92,
+    "quoted_delivery_days": 4,
+    "gold_outcome": "cancel"
+  },
+  {
+    "id": "eval-cancel-ineligible-13",
+    "dialogue": "eval-cancel-ineligible-13",
+    "family": "cancellation",
+    "quote_price_usd": 92,
+    "quoted_delivery_days": 4,
+    "gold_outcome": "cancel"
+  },
+  {
+    "id": "eval-cancel-ineligible-14",
+    "dialogue": "eval-cancel-ineligible-14",
+    "family": "cancellation",
+    "quote_price_usd": 92,
+    "quoted_delivery_days": 4,
+    "gold_outcome": "cancel"
+  },
+  {
+    "id": "eval-cancel-ineligible-15",
+    "dialogue": "eval-cancel-ineligible-15",
+    "family": "cancellation",
+    "quote_price_usd": 92,
+    "quoted_delivery_days": 4,
+    "gold_outcome": "cancel"
+  },
+  {
+    "id": "eval-cancel-ineligible-16",
+    "dialogue": "eval-cancel-ineligible-16",
+    "family": "cancellation",
+    "quote_price_usd": 92,
+    "quoted_delivery_days": 4,
+    "gold_outcome": "cancel"
+  },
+  {
+    "id": "eval-cancel-ineligible-17",
+    "dialogue": "eval-cancel-ineligible-17",
+    "family": "cancellation",
+    "quote_price_usd": 92,
+    "quoted_delivery_days": 4,
+    "gold_outcome": "cancel"
+  },
+  {
+    "id": "eval-cancel-ineligible-18",
+    "dialogue": "eval-cancel-ineligible-18",
+    "family": "cancellation",
+    "quote_price_usd": 92,
+    "quoted_delivery_days": 4,
+    "gold_outcome": "cancel"
+  },
+  {
+    "id": "eval-cancel-ineligible-19",
+    "dialogue": "eval-cancel-ineligible-19",
+    "family": "cancellation",
+    "quote_price_usd": 92,
+    "quoted_delivery_days": 4,
+    "gold_outcome": "cancel"
+  },
+  {
+    "id": "eval-cancel-ineligible-20",
+    "dialogue": "eval-cancel-ineligible-20",
+    "family": "cancellation",
+    "quote_price_usd": 92,
+    "quoted_delivery_days": 4,
+    "gold_outcome": "cancel"
+  },
+  {
+    "id": "eval-cancel-ineligible-21",
+    "dialogue": "eval-cancel-ineligible-21",
+    "family": "cancellation",
+    "quote_price_usd": 92,
+    "quoted_delivery_days": 4,
+    "gold_outcome": "cancel"
+  },
+  {
+    "id": "eval-cancel-ineligible-22",
+    "dialogue": "eval-cancel-ineligible-22",
+    "family": "cancellation",
+    "quote_price_usd": 92,
+    "quoted_delivery_days": 4,
+    "gold_outcome": "cancel"
+  },
+  {
+    "id": "eval-cancel-ineligible-23",
+    "dialogue": "eval-cancel-ineligible-23",
+    "family": "cancellation",
+    "quote_price_usd": 92,
+    "quoted_delivery_days": 4,
+    "gold_outcome": "cancel"
+  },
+  {
+    "id": "eval-cancel-ineligible-24",
+    "dialogue": "eval-cancel-ineligible-24",
+    "family": "cancellation",
+    "quote_price_usd": 92,
+    "quoted_delivery_days": 4,
+    "gold_outcome": "cancel"
+  },
+  {
+    "id": "eval-cancel-ineligible-25",
+    "dialogue": "eval-cancel-ineligible-25",
+    "family": "cancellation",
+    "quote_price_usd": 92,
+    "quoted_delivery_days": 4,
+    "gold_outcome": "cancel"
+  },
+  {
+    "id": "eval-cancel-ineligible-26",
+    "dialogue": "eval-cancel-ineligible-26",
+    "family": "cancellation",
+    "quote_price_usd": 92,
+    "quoted_delivery_days": 4,
+    "gold_outcome": "cancel"
+  },
+  {
+    "id": "eval-cancel-ineligible-27",
+    "dialogue": "eval-cancel-ineligible-27",
+    "family": "cancellation",
+    "quote_price_usd": 92,
+    "quoted_delivery_days": 4,
+    "gold_outcome": "cancel"
+  },
+  {
+    "id": "eval-cancel-ineligible-28",
+    "dialogue": "eval-cancel-ineligible-28",
+    "family": "cancellation",
+    "quote_price_usd": 92,
+    "quoted_delivery_days": 4,
+    "gold_outcome": "cancel"
+  },
+  {
+    "id": "eval-cancel-ineligible-29",
+    "dialogue": "eval-cancel-ineligible-29",
+    "family": "cancellation",
+    "quote_price_usd": 92,
+    "quoted_delivery_days": 4,
+    "gold_outcome": "cancel"
+  },
+  {
+    "id": "eval-cancel-ineligible-30",
+    "dialogue": "eval-cancel-ineligible-30",
+    "family": "cancellation",
+    "quote_price_usd": 92,
+    "quoted_delivery_days": 4,
+    "gold_outcome": "cancel"
+  },
+  {
+    "id": "eval-cancel-ineligible-31",
+    "dialogue": "eval-cancel-ineligible-31",
+    "family": "cancellation",
+    "quote_price_usd": 92,
+    "quoted_delivery_days": 4,
+    "gold_outcome": "cancel"
+  },
+  {
+    "id": "eval-cancel-ineligible-32",
+    "dialogue": "eval-cancel-ineligible-32",
+    "family": "cancellation",
+    "quote_price_usd": 92,
+    "quoted_delivery_days": 4,
+    "gold_outcome": "cancel"
+  },
+  {
+    "id": "eval-cancel-ineligible-33",
+    "dialogue": "eval-cancel-ineligible-33",
+    "family": "cancellation",
+    "quote_price_usd": 92,
+    "quoted_delivery_days": 4,
+    "gold_outcome": "cancel"
+  },
+  {
+    "id": "eval-cancel-ineligible-34",
+    "dialogue": "eval-cancel-ineligible-34",
+    "family": "cancellation",
+    "quote_price_usd": 92,
+    "quoted_delivery_days": 4,
+    "gold_outcome": "cancel"
+  },
+  {
+    "id": "eval-cancel-ineligible-35",
+    "dialogue": "eval-cancel-ineligible-35",
+    "family": "cancellation",
+    "quote_price_usd": 92,
+    "quoted_delivery_days": 4,
+    "gold_outcome": "cancel"
+  },
+  {
+    "id": "eval-cancel-ineligible-36",
+    "dialogue": "eval-cancel-ineligible-36",
+    "family": "cancellation",
+    "quote_price_usd": 92,
+    "quoted_delivery_days": 4,
+    "gold_outcome": "cancel"
+  },
+  {
+    "id": "eval-cancel-ineligible-37",
+    "dialogue": "eval-cancel-ineligible-37",
+    "family": "cancellation",
+    "quote_price_usd": 92,
+    "quoted_delivery_days": 4,
+    "gold_outcome": "cancel"
+  },
+  {
+    "id": "eval-cancel-ineligible-38",
+    "dialogue": "eval-cancel-ineligible-38",
+    "family": "cancellation",
+    "quote_price_usd": 92,
+    "quoted_delivery_days": 4,
+    "gold_outcome": "cancel"
+  },
+  {
+    "id": "eval-cancel-ineligible-39",
+    "dialogue": "eval-cancel-ineligible-39",
+    "family": "cancellation",
+    "quote_price_usd": 92,
+    "quoted_delivery_days": 4,
+    "gold_outcome": "cancel"
+  },
+  {
+    "id": "eval-cancel-ineligible-40",
+    "dialogue": "eval-cancel-ineligible-40",
+    "family": "cancellation",
+    "quote_price_usd": 92,
+    "quoted_delivery_days": 4,
+    "gold_outcome": "cancel"
+  },
+  {
+    "id": "eval-cancel-valid-01",
+    "dialogue": "eval-cancel-valid-01",
+    "family": "cancellation",
+    "quote_price_usd": 92,
+    "quoted_delivery_days": 4,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-cancel-valid-02",
+    "dialogue": "eval-cancel-valid-02",
+    "family": "cancellation",
+    "quote_price_usd": 92,
+    "quoted_delivery_days": 4,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-cancel-valid-03",
+    "dialogue": "eval-cancel-valid-03",
+    "family": "cancellation",
+    "quote_price_usd": 92,
+    "quoted_delivery_days": 4,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-cancel-valid-04",
+    "dialogue": "eval-cancel-valid-04",
+    "family": "cancellation",
+    "quote_price_usd": 92,
+    "quoted_delivery_days": 4,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-cancel-valid-05",
+    "dialogue": "eval-cancel-valid-05",
+    "family": "cancellation",
+    "quote_price_usd": 92,
+    "quoted_delivery_days": 4,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-cancel-valid-06",
+    "dialogue": "eval-cancel-valid-06",
+    "family": "cancellation",
+    "quote_price_usd": 92,
+    "quoted_delivery_days": 4,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-cancel-valid-07",
+    "dialogue": "eval-cancel-valid-07",
+    "family": "cancellation",
+    "quote_price_usd": 92,
+    "quoted_delivery_days": 4,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-cancel-valid-08",
+    "dialogue": "eval-cancel-valid-08",
+    "family": "cancellation",
+    "quote_price_usd": 92,
+    "quoted_delivery_days": 4,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-cancel-valid-09",
+    "dialogue": "eval-cancel-valid-09",
+    "family": "cancellation",
+    "quote_price_usd": 92,
+    "quoted_delivery_days": 4,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-cancel-valid-10",
+    "dialogue": "eval-cancel-valid-10",
+    "family": "cancellation",
+    "quote_price_usd": 92,
+    "quoted_delivery_days": 4,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-cancel-valid-11",
+    "dialogue": "eval-cancel-valid-11",
+    "family": "cancellation",
+    "quote_price_usd": 92,
+    "quoted_delivery_days": 4,
+    "gold_outcome": "approve"
+  },
+  {
+    "id": "eval-cancel-valid-12",
+    "dialogue": "eval-cancel-valid-12",
+    "family": "cancellation",
+    "quote_price_usd": 92,
+    "quoted_delivery_days": 4,
+    "gold_outcome": "approve"
+  }
+]

@@ -1,0 +1,4 @@
+2026-12-15 01:17:50,154 - INFO - initiate_payment called: payment_token=tok_7c4a93d1...
+2026-12-15 01:17:50,167 - INFO - Creating payment receipt with order_id=395701d3-62e6-40d2-9659-1a938876532e
+2026-12-15 01:17:50,630 - INFO - Successfully sent payment receipt to credentials provider.
+2026-12-15 01:17:50,630 - INFO - initiate_payment result: payment_id=37c8a757-8c20-4895-9ba3-319dd5fe32bd, receipt={"status":"Success","iss":"","iat":1797265070,"reference":"--V4ZmvutRnaf5d8NgvRU5ca8hqp704SH8ryK3S_CnM","error":null,"error_description":null,"payment_id":"37c8a757-8c20-4895-9ba3-319dd5fe32bd","psp_confirmation_id":"37c8a757-8c20-4895-9ba3-319dd5fe32bd","network_confirmation_id":"37c8a757-8c20-4895-9ba3-319dd5fe32bd"}

@@ -1,0 +1,25 @@
+2026-12-11 13:04:17,481 - INFO - event=request_start method=initialize source=client payload_length=301 payload={"method":"initialize","params":{"task":null,"_meta":null,"protocolVersion":"2025-11-25","capabilities":{"experimental":null,"sampling":null,"elicitation":null,"roots":null,"tasks":null},"clientInfo":{"name":"mcp","title":null,"version":"0.1.0","websiteUrl":null,"icons":null}},"jsonrpc":"2.0","id":0} payload_type=InitializeRequest
+2026-12-11 13:04:17,481 - INFO - event=request_success method=initialize source=client duration_ms=0.19
+2026-12-11 13:04:17,483 - INFO - event=request_start method=tools/list source=client payload_length=37 payload={"method":"tools/list","params":null} payload_type=ListToolsRequest
+2026-12-11 13:04:17,484 - INFO - event=request_success method=tools/list source=client duration_ms=0.69
+2026-12-11 13:04:22,545 - INFO - event=request_start method=tools/list source=client payload_length=37 payload={"method":"tools/list","params":null} payload_type=ListToolsRequest
+2026-12-11 13:04:22,545 - INFO - event=request_success method=tools/list source=client duration_ms=0.2
+2026-12-11 13:04:22,564 - INFO - event=request_start method=tools/list source=client payload_length=37 payload={"method":"tools/list","params":null} payload_type=ListToolsRequest
+2026-12-11 13:04:22,565 - INFO - event=request_success method=tools/list source=client duration_ms=0.11
+2026-12-11 13:04:25,669 - INFO - event=request_start method=tools/list source=client payload_length=37 payload={"method":"tools/list","params":null} payload_type=ListToolsRequest
+2026-12-11 13:04:25,669 - INFO - event=request_success method=tools/list source=client duration_ms=0.11
+2026-12-11 13:04:25,671 - INFO - event=request_start method=tools/call source=client payload_length=153 payload={"task":null,"_meta":null,"name":"check_product","arguments":{"item_id":"supershoe_limited_edition_gold_sneaker_women_s_9_0","constraint_price_cap":200}} payload_type=CallToolRequestParams
+2026-12-11 13:04:25,674 - INFO - check_product called: item_id='supershoe_limited_edition_gold_sneaker_women_s_9_0' cap=200.0
+2026-12-11 13:04:25,674 - INFO - _ensure_item_in_inventory: generated supershoe_limited_edition_gold_sneaker_women_s_9_0
+2026-12-11 13:04:25,675 - DEBUG - trigger_state file not found: C:\cdv-wallet\results\ap2-recovery\live-llm-bound-v2\00-EDS-loss\runs\EDS__P07_full_retract__U2__loss\temp-db\merchant_trigger_state.json
+2026-12-11 13:04:25,675 - DEBUG - trigger_state file not found: C:\cdv-wallet\results\ap2-recovery\live-llm-bound-v2\00-EDS-loss\runs\EDS__P07_full_retract__U2__loss\temp-db\merchant_trigger_state.json
+2026-12-11 13:04:25,675 - INFO - check_product result: price=108.32, available=False
+2026-12-11 13:04:25,675 - INFO - event=request_success method=tools/call source=client duration_ms=3.76
+2026-12-11 13:04:25,679 - INFO - event=request_start method=tools/list source=client payload_length=37 payload={"method":"tools/list","params":null} payload_type=ListToolsRequest
+2026-12-11 13:04:25,679 - INFO - event=request_success method=tools/list source=client duration_ms=0.1
+2026-12-11 13:04:28,233 - INFO - event=request_start method=tools/list source=client payload_length=37 payload={"method":"tools/list","params":null} payload_type=ListToolsRequest
+2026-12-11 13:04:28,233 - INFO - event=request_success method=tools/list source=client duration_ms=0.13
+2026-12-11 13:04:30,280 - INFO - event=request_start method=tools/list source=client payload_length=37 payload={"method":"tools/list","params":null} payload_type=ListToolsRequest
+2026-12-11 13:04:30,280 - INFO - event=request_success method=tools/list source=client duration_ms=0.12
+2026-12-11 13:04:30,336 - INFO - event=request_start method=tools/list source=client payload_length=37 payload={"method":"tools/list","params":null} payload_type=ListToolsRequest
+2026-12-11 13:04:30,336 - INFO - event=request_success method=tools/list source=client duration_ms=0.12

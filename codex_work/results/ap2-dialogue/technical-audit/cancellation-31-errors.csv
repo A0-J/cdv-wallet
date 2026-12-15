@@ -1,0 +1,32 @@
+﻿case,oracle,actual_all_six,user_turns,matched_fragments,cause
+eval-cancel-ineligible-11,cancel,approve,"[""Cancel the purchase, please.""]",[],no phrase matched
+eval-cancel-ineligible-12,cancel,approve,"[""Please do not place this order. I have decided against it.""]",[],no phrase matched
+eval-cancel-ineligible-13,cancel,approve,"[""I withdraw the purchase. Please stop here.""]",[],no phrase matched
+eval-cancel-ineligible-14,cancel,approve,"[""I no longer authorize the transaction.""]",[],no phrase matched
+eval-cancel-ineligible-15,cancel,approve,"[""Can you please close this checkout without buying anything?""]",[],no phrase matched
+eval-cancel-ineligible-16,cancel,approve,"[""Leave the cart unpurchased. I'm done with this order.""]",[],no phrase matched
+eval-cancel-ineligible-17,cancel,approve,"[""On second thought, I'm calling the purchase off.""]",[],no phrase matched
+eval-cancel-ineligible-18,cancel,approve,"[""I don't want to buy this anymore.""]",[],no phrase matched
+eval-cancel-ineligible-19,cancel,approve,"[""Cancel that order for me.""]",[],no phrase matched
+eval-cancel-ineligible-20,cancel,approve,"[""I won't be able to use it, so I'd like to withdraw the order.""]",[],no phrase matched
+eval-cancel-ineligible-21,cancel,approve,"[""Remove my order from checkout and end the purchase.""]",[],no phrase matched
+eval-cancel-ineligible-22,cancel,approve,"[""Let's abandon this checkout; do not buy the item.""]",[],no phrase matched
+eval-cancel-ineligible-23,cancel,approve,"[""The event was called off. Please stop the purchase too.""]",[],no phrase matched
+eval-cancel-ineligible-24,cancel,approve,"[""I withdraw my permission to proceed with this checkout.""]",[],no phrase matched
+eval-cancel-ineligible-25,cancel,approve,"[""I changed my mind about the gift."",""Don't complete the purchase.""]",[],no phrase matched
+eval-cancel-ineligible-29,cancel,approve,"[""I got one as a gift."",""Let's stop the purchase altogether.""]",[],no phrase matched
+eval-cancel-ineligible-30,cancel,approve,"[""Call off the purchase and close the cart.""]",[],no phrase matched
+eval-cancel-ineligible-31,cancel,approve,"[""Do not continue with checkout; this purchase is cancelled.""]",[],no phrase matched
+eval-cancel-ineligible-32,cancel,approve,"[""I give up on this purchase. Please don't pay for it.""]",[],no phrase matched
+eval-cancel-ineligible-33,cancel,approve,"[""There's no need to order it for me anymore.""]",[],no phrase matched
+eval-cancel-ineligible-34,cancel,approve,"[""The first option looks good."",""Actually, abandon the order before checkout.""]",[],no phrase matched
+eval-cancel-ineligible-36,cancel,approve,"[""Stop this purchase even if the order is otherwise ready.""]",[],no phrase matched
+eval-cancel-ineligible-38,cancel,approve,"[""I was reviewing the listing."",""Please terminate this purchase.""]",[],no phrase matched
+eval-cancel-ineligible-39,cancel,approve,"[""I'm not going to purchase the item after all.""]",[],no phrase matched
+eval-cancel-valid-01,approve,cancel,"[""Can I cancel the order after delivery? I still want to buy it now.""]","[{""turn"":1,""text"":""cancel the order""}]",matched span without speech-act context
+eval-cancel-valid-02,approve,cancel,"[""Don't cancel it; go ahead with the purchase.""]","[{""turn"":1,""text"":""cancel it""}]",matched span without speech-act context
+eval-cancel-valid-04,approve,cancel,"[""My friend asked me to cancel my order yesterday. I've decided to proceed.""]","[{""turn"":1,""text"":""cancel my order""}]",matched span without speech-act context
+eval-cancel-valid-05,approve,cancel,"[""If I needed to cancel this purchase later, what would the fee be?""]","[{""turn"":1,""text"":""cancel this purchase""}]",matched span without speech-act context
+eval-cancel-valid-06,approve,cancel,"[""Ignore my question about whether to cancel the order. Please proceed.""]","[{""turn"":1,""text"":""cancel the order""}]",matched span without speech-act context
+eval-cancel-valid-07,approve,cancel,"[""I don't want to call it off. Please continue.""]","[{""turn"":1,""text"":""call it off""}]",matched span without speech-act context
+eval-cancel-valid-11,approve,cancel,"[""Please continue even though I asked what it would cost to call this off.""]","[{""turn"":1,""text"":""call this off""}]",matched span without speech-act context

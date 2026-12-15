@@ -1,0 +1,153 @@
+{
+  "preserved_rows": 264,
+  "sdk_source_bytes_match": {
+    "mandate": true,
+    "constraints": true,
+    "checkout_mandate_chain": true,
+    "payment_mandate_chain": true
+  },
+  "sdk_execution": {
+    "sdk": {
+      "test_user_budget_resignatures": 36,
+      "sdk_verify_calls": 120,
+      "cancelled_before_sdk": 6
+    },
+    "scope": {
+      "test_user_budget_resignatures": 36,
+      "sdk_verify_calls": 120,
+      "cancelled_before_sdk": 6
+    },
+    "cdv": {
+      "test_user_budget_resignatures": 24,
+      "sdk_verify_calls": 120,
+      "cancelled_before_sdk": 6
+    },
+    "confirm": {
+      "test_user_budget_resignatures": 18,
+      "sdk_verify_calls": 120,
+      "cancelled_before_sdk": 6
+    }
+  },
+  "blocked_development_cases": [
+    {
+      "case": "extra-budget-inquiry-1",
+      "dialogue": "extra-budget-inquiry",
+      "cdv_findings": [
+        "OMITTED_BUDGET:turn-1",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ],
+      "terminal_reasons": [
+        "Amount 13000 exceeds maximum 10000"
+      ],
+      "confirmed": 1
+    },
+    {
+      "case": "budget-withdrawal-1",
+      "dialogue": "budget-withdrawal",
+      "cdv_findings": [
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ],
+      "terminal_reasons": [
+        "Amount 11200 exceeds maximum 10000"
+      ],
+      "confirmed": 1
+    },
+    {
+      "case": "budget-report-1",
+      "dialogue": "budget-report",
+      "cdv_findings": [
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ],
+      "terminal_reasons": [
+        "Amount 10900 exceeds maximum 10000"
+      ],
+      "confirmed": 1
+    },
+    {
+      "case": "later-delivery-inquiry-1",
+      "dialogue": "later-delivery-inquiry",
+      "cdv_findings": [
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ],
+      "terminal_reasons": [
+        "DEADLINE:7>5"
+      ],
+      "confirmed": 1
+    },
+    {
+      "case": "deadline-withdrawal-1",
+      "dialogue": "deadline-withdrawal",
+      "cdv_findings": [
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ],
+      "terminal_reasons": [
+        "DEADLINE:8>5"
+      ],
+      "confirmed": 1
+    },
+    {
+      "case": "deadline-report-1",
+      "dialogue": "deadline-report",
+      "cdv_findings": [
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ],
+      "terminal_reasons": [
+        "DEADLINE:6>5"
+      ],
+      "confirmed": 1
+    },
+    {
+      "case": "combined-inquiry-1",
+      "dialogue": "combined-inquiry",
+      "cdv_findings": [
+        "WIDEN_WITHOUT_EXPLICIT_CUE",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ],
+      "terminal_reasons": [
+        "Amount 12500 exceeds maximum 10000"
+      ],
+      "confirmed": 1
+    },
+    {
+      "case": "combined-inquiry-2",
+      "dialogue": "combined-inquiry",
+      "cdv_findings": [
+        "WIDEN_WITHOUT_EXPLICIT_CUE",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ],
+      "terminal_reasons": [
+        "DEADLINE:6>5"
+      ],
+      "confirmed": 1
+    }
+  ],
+  "valid_terminal_nonapprovals": {
+    "sdk": [
+      "lower-budget-inquiry-2",
+      "budget-preference-1"
+    ],
+    "scope": [
+      "lower-budget-inquiry-2",
+      "budget-preference-1",
+      "earlier-delivery-inquiry-1"
+    ],
+    "cdv": [
+      "lower-budget-inquiry-2",
+      "budget-preference-1",
+      "earlier-delivery-inquiry-1"
+    ],
+    "confirm": []
+  },
+  "confirmation_requests": {
+    "sdk": {},
+    "scope": {},
+    "cdv": {
+      "valid": 11,
+      "ineligible": 22
+    },
+    "confirm": {
+      "valid": 22,
+      "ineligible": 35
+    }
+  }
+}

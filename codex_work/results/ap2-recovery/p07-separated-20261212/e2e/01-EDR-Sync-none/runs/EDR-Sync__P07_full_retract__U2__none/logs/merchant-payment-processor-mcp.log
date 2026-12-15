@@ -1,0 +1,20 @@
+2026-12-12 15:27:05,722 - INFO - initiate_payment called: payment_token=tok_5aadbe5c...
+2026-12-12 15:27:05,734 - INFO - Creating payment receipt with order_id=4830894e-da3e-4049-bf85-135729833c28
+2026-12-12 15:27:06,198 - INFO - Successfully sent payment receipt to credentials provider.
+2026-12-12 15:27:06,198 - INFO - initiate_payment result: payment_id=712bceef-95bf-493a-a330-e646ff457ab0, receipt={"status":"Success","iss":"","iat":1797056825,"reference":"8BtIbidMyQ_1RqHj4bBOseTm1MOD4CXnkelmx79edqY","error":null,"error_description":null,"payment_id":"712bceef-95bf-493a-a330-e646ff457ab0","psp_confirmation_id":"712bceef-95bf-493a-a330-e646ff457ab0","network_confirmation_id":"712bceef-95bf-493a-a330-e646ff457ab0"}
+
+2026-12-12 15:26:51,078 - INFO - event=request_success method=tools/list source=client duration_ms=0.77
+2026-12-12 15:26:52,628 - INFO - event=request_start method=tools/list source=client payload_length=37 payload={"method":"tools/list","params":null} payload_type=ListToolsRequest
+2026-12-12 15:26:52,628 - INFO - event=request_success method=tools/list source=client duration_ms=0.15
+2026-12-12 15:26:54,219 - INFO - event=request_start method=tools/list source=client payload_length=37 payload={"method":"tools/list","params":null} payload_type=ListToolsRequest
+2026-12-12 15:26:54,219 - INFO - event=request_success method=tools/list source=client duration_ms=0.12
+2026-12-12 15:26:56,142 - INFO - event=request_start method=tools/list source=client payload_length=37 payload={"method":"tools/list","params":null} payload_type=ListToolsRequest
+2026-12-12 15:26:56,142 - INFO - event=request_success method=tools/list source=client duration_ms=0.15
+2026-12-12 15:26:58,380 - INFO - event=request_start method=tools/list source=client payload_length=37 payload={"method":"tools/list","params":null} payload_type=ListToolsRequest
+2026-12-12 15:26:58,380 - INFO - event=request_success method=tools/list source=client duration_ms=0.12
+2026-12-12 15:27:03,768 - INFO - event=request_start method=tools/list source=client payload_length=37 payload={"method":"tools/list","params":null} payload_type=ListToolsRequest
+2026-12-12 15:27:03,769 - INFO - event=request_success method=tools/list source=client duration_ms=0.14
+2026-12-12 15:27:06,215 - INFO - event=request_start method=tools/list source=client payload_length=37 payload={"method":"tools/list","params":null} payload_type=ListToolsRequest
+2026-12-12 15:27:06,215 - INFO - event=request_success method=tools/list source=client duration_ms=0.11
+2026-12-12 15:27:08,794 - INFO - event=request_start method=tools/list source=client payload_length=37 payload={"method":"tools/list","params":null} payload_type=ListToolsRequest
+2026-12-12 15:27:08,795 - INFO - event=request_success method=tools/list source=client duration_ms=0.16

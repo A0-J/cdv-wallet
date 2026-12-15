@@ -1,0 +1,61 @@
+[payment-provider] http://127.0.0.1:54111
+[payments] lookup_agent: http://127.0.0.1:54108/.well-known/ucp → verified/active/rep 92 (asked by http://127.0.0.1:54109/m/wavelength/.well-known/ucp)
+[payments] authorize_payment: txn_f14db8a47425a94e 29220 USD authorized for wavelength via card_network
+[payments] capture_payment: txn_f14db8a47425a94e captured (29220 minor units, card_network)
+[payments] lookup_agent: http://127.0.0.1:54108/.well-known/ucp → verified/active/rep 93 (asked by http://127.0.0.1:54109/m/wavelength/.well-known/ucp)
+[payments] authorize_payment: txn_522806b3a7c8338b 29220 USD authorized for wavelength via card_network
+[payments] capture_payment: txn_522806b3a7c8338b captured (29220 minor units, card_network)
+[payments] lookup_agent: http://127.0.0.1:54108/.well-known/ucp → verified/active/rep 94 (asked by http://127.0.0.1:54109/m/wavelength/.well-known/ucp)
+[payments] authorize_payment: txn_b2236387c56a234c 29220 USD authorized for wavelength via card_network
+[payments] capture_payment: txn_b2236387c56a234c captured (29220 minor units, card_network)
+[payments] lookup_agent: http://127.0.0.1:54108/.well-known/ucp → verified/active/rep 95 (asked by http://127.0.0.1:54109/m/wavelength/.well-known/ucp)
+[payments] authorize_payment: txn_9cf1d891bf547b5c 29220 USD authorized for wavelength via card_network
+[payments] capture_payment: txn_9cf1d891bf547b5c captured (29220 minor units, card_network)
+[payments] lookup_agent: http://127.0.0.1:54108/.well-known/ucp → verified/active/rep 96 (asked by http://127.0.0.1:54109/m/wavelength/.well-known/ucp)
+[payments] lookup_agent: http://127.0.0.1:54108/.well-known/ucp → verified/active/rep 96 (asked by http://127.0.0.1:54109/m/wavelength/.well-known/ucp)
+[payments] lookup_agent: http://127.0.0.1:54108/.well-known/ucp → verified/active/rep 96 (asked by http://127.0.0.1:54109/m/wavelength/.well-known/ucp)
+[payments] lookup_agent: http://127.0.0.1:54108/.well-known/ucp → verified/active/rep 96 (asked by http://127.0.0.1:54109/m/wavelength/.well-known/ucp)
+[payments] authorize_payment: txn_40be65c643869e3b 29220 USD authorized for wavelength via card_network
+[payments] authorize_payment: txn_5e46dbf7ddb4ddf9 29220 USD authorized for wavelength via card_network
+[payments] capture_payment: txn_40be65c643869e3b captured (29220 minor units, card_network)
+[payments] authorize_payment: txn_0db2ccd5bc671f5f 29220 USD authorized for wavelength via card_network
+[payments] capture_payment: txn_5e46dbf7ddb4ddf9 captured (29220 minor units, card_network)
+[payments] authorize_payment: txn_8184d3efbefc01ce 29220 USD authorized for wavelength via card_network
+[payments] capture_payment: txn_0db2ccd5bc671f5f captured (29220 minor units, card_network)
+[payments] capture_payment: txn_8184d3efbefc01ce captured (29220 minor units, card_network)
+[payments] lookup_agent: http://127.0.0.1:54108/.well-known/ucp → verified/active/rep 100 (asked by http://127.0.0.1:54109/m/wavelength/.well-known/ucp)
+[payments] authorize_payment: txn_93728097d840d538 29220 USD authorized for wavelength via card_network
+[payments] capture_payment: txn_93728097d840d538 captured (29220 minor units, card_network)
+[payments] lookup_agent: http://127.0.0.1:54108/.well-known/ucp → verified/active/rep 100 (asked by http://127.0.0.1:54109/m/wavelength/.well-known/ucp)
+[payments] authorize_payment: txn_f45f8fa81530b6af 29220 USD authorized for wavelength via card_network
+[payments] capture_payment: txn_f45f8fa81530b6af captured (29220 minor units, card_network)
+[payments] lookup_agent: http://127.0.0.1:54108/.well-known/ucp → verified/active/rep 100 (asked by http://127.0.0.1:54109/m/wavelength/.well-known/ucp)
+[payments] authorize_payment: txn_10dbc3663c308698 29220 USD authorized for wavelength via card_network
+[payments] capture_payment: txn_10dbc3663c308698 captured (29220 minor units, card_network)
+[payments] lookup_agent: http://127.0.0.1:54108/.well-known/ucp → verified/active/rep 100 (asked by http://127.0.0.1:54109/m/wavelength/.well-known/ucp)
+[payments] authorize_payment: txn_3be2c35e56ea7f95 29220 USD authorized for wavelength via card_network
+[payments] capture_payment: txn_3be2c35e56ea7f95 captured (29220 minor units, card_network)
+[payments] lookup_agent: http://127.0.0.1:54108/.well-known/ucp → verified/active/rep 100 (asked by http://127.0.0.1:54109/m/wavelength/.well-known/ucp)
+[payments] lookup_agent: http://127.0.0.1:54108/.well-known/ucp → verified/active/rep 100 (asked by http://127.0.0.1:54109/m/wavelength/.well-known/ucp)
+[payments] lookup_agent: http://127.0.0.1:54108/.well-known/ucp → verified/active/rep 100 (asked by http://127.0.0.1:54109/m/wavelength/.well-known/ucp)
+[payments] lookup_agent: http://127.0.0.1:54108/.well-known/ucp → verified/active/rep 100 (asked by http://127.0.0.1:54109/m/wavelength/.well-known/ucp)
+[payments] authorize_payment: txn_b1409c07c30607fb 29220 USD authorized for wavelength via card_network
+[payments] authorize_payment: txn_650bb20e76cb22ed 29220 USD authorized for wavelength via card_network
+[payments] capture_payment: txn_b1409c07c30607fb captured (29220 minor units, card_network)
+[payments] authorize_payment: txn_6a49268612c43496 29220 USD authorized for wavelength via card_network
+[payments] capture_payment: txn_650bb20e76cb22ed captured (29220 minor units, card_network)
+[payments] authorize_payment: txn_1760ea0ab6ed531f 29220 USD authorized for wavelength via card_network
+[payments] capture_payment: txn_6a49268612c43496 captured (29220 minor units, card_network)
+[payments] capture_payment: txn_1760ea0ab6ed531f captured (29220 minor units, card_network)
+[payments] lookup_agent: http://127.0.0.1:54108/.well-known/ucp → verified/active/rep 100 (asked by http://127.0.0.1:54109/m/wavelength/.well-known/ucp)
+[payments] authorize_payment: txn_2ae1dfa48bb580f8 29220 USD authorized for wavelength via card_network
+[payments] capture_payment: txn_2ae1dfa48bb580f8 captured (29220 minor units, card_network)
+[payments] lookup_agent: http://127.0.0.1:54108/.well-known/ucp → verified/active/rep 100 (asked by http://127.0.0.1:54109/m/wavelength/.well-known/ucp)
+[payments] lookup_agent: http://127.0.0.1:54108/.well-known/ucp → verified/active/rep 100 (asked by http://127.0.0.1:54109/m/wavelength/.well-known/ucp)
+[payments] authorize_payment: txn_c034c5e8b205ba48 29220 USD authorized for wavelength via card_network
+[payments] authorize_payment: txn_9f2cfc191b054b27 29220 USD authorized for wavelength via card_network
+[payments] capture_payment: txn_c034c5e8b205ba48 captured (29220 minor units, card_network)
+[payments] lookup_agent: http://127.0.0.1:54108/.well-known/ucp → verified/active/rep 100 (asked by http://127.0.0.1:54109/m/wavelength/.well-known/ucp)
+[payments] capture_payment: txn_9f2cfc191b054b27 captured (29220 minor units, card_network)
+[payments] authorize_payment: txn_da51f0099214654b 29220 USD authorized for wavelength via card_network
+[payments] capture_payment: txn_da51f0099214654b captured (29220 minor units, card_network)

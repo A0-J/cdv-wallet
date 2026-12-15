@@ -1,0 +1,20 @@
+{
+  "policy": "EDR-Sync",
+  "fault": "none",
+  "outcome": null,
+  "stage": null,
+  "binding_observed": false,
+  "binding_corrections": 0,
+  "hash_error": false,
+  "codes": [],
+  "reserved": false,
+  "processor_commit": false,
+  "completed": false,
+  "receipt_count": null,
+  "resumes": 0,
+  "reissues": 0,
+  "gate_reasons": [],
+  "model_calls": 0,
+  "error": "AttributeError: 'types.SimpleNamespace' object has no attribute 'STDOUT'",
+  "run_dir": "C:\\cdv-wallet\\results\\ap2-recovery\\live-llm-bound-v1\\00-EDR-Sync-none\\runs\\EDR-Sync__P07_full_retract__U2__none"
+}

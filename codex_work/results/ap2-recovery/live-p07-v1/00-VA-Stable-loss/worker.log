@@ -1,0 +1,96 @@
+
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                                                                             │
+│                                                                             │
+│                        ▄▀▀ ▄▀█ █▀▀ ▀█▀ █▀▄▀█ █▀▀ █▀█                        │
+│                        █▀  █▀█ ▄▄█  █  █ ▀ █ █▄▄ █▀▀                        │
+│                                                                             │
+│                                                                             │
+│                                                                             │
+│                                FastMCP 3.1.0                                │
+│                            https://gofastmcp.com                            │
+│                                                                             │
+│                 🖥  Server:      Merchant MCP Server, 3.1.0                  │
+│                 🚀 Deploy free: https://fastmcp.cloud                       │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+
+[12/11/26 12:50:03] INFO     Starting MCP server 'Merchant MCP transport.py:183
+                             Server' with transport 'stdio'                    
+
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                                                                             │
+│                                                                             │
+│                        ▄▀▀ ▄▀█ █▀▀ ▀█▀ █▀▄▀█ █▀▀ █▀█                        │
+│                        █▀  █▀█ ▄▄█  █  █ ▀ █ █▄▄ █▀▀                        │
+│                                                                             │
+│                                                                             │
+│                                                                             │
+│                                FastMCP 3.1.0                                │
+│                            https://gofastmcp.com                            │
+│                                                                             │
+│            🖥  Server:      Credential Provider MCP Server, 3.1.0            │
+│            🚀 Deploy free: https://fastmcp.cloud                            │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+
+[12/11/26 12:50:03] INFO     Starting MCP server 'Credential   transport.py:183
+                             Provider MCP Server' with                         
+                             transport 'stdio'                                 
+WARNING:root:Failed to write to mandate log file: [Errno 13] Permission denied: 'C:\\ct\\external\\ap2_upstream\\AP2\\code\\sdk\\.logs\\mandate_operations.log'
+WARNING:root:Failed to write to mandate log file: [Errno 13] Permission denied: 'C:\\ct\\external\\ap2_upstream\\AP2\\code\\sdk\\.logs\\mandate_operations.log'
+WARNING:root:Failed to write to mandate log file: [Errno 13] Permission denied: 'C:\\ct\\external\\ap2_upstream\\AP2\\code\\sdk\\.logs\\mandate_operations.log'
+WARNING:root:Failed to write to mandate log file: [Errno 13] Permission denied: 'C:\\ct\\external\\ap2_upstream\\AP2\\code\\sdk\\.logs\\mandate_operations.log'
+INFO:shopping_agent:DEBUG: open_checkout_sdjwt=eyJhbGciOiAiRVMyNTYiLCAidHlwIjogImV4YW1wbGUrc2Qtand0IiwgImtpZCI6ICJhZ2VudC1wcm92aWRlci1rZXktMSJ9.eyJkZWxlZ2F0ZV9wYXlsb2FkIjogW3siLi4uIjogInhBclNCNHdsQUdISlpCZkRYWHJtNk85NjVDSTVodXVFbWpuS3VRM2htYlEifV0sICJfc2RfYWxnIjogInNoYS0yNTYifQ.Qzi_G9YzN0jZokwlySW51LeGrlh235BL2w5BPqH8udJ2lgo7ke8hxfuj-XlD2D13wxlvQvEK3VJsSiKVgpKOGA~WyJ3QVVROHluRjJFX3dlNmk4eFo4clZnIiwgeyJpZCI6ICJzdXBlcnNob2VfbGltaXRlZF9lZGl0aW9uX2dvbGRfc25lYWtlcl93b21lbnNfOV8wIiwgInRpdGxlIjogInN1cGVyc2hvZV9saW1pdGVkX2VkaXRpb25fZ29sZF9zbmVha2VyX3dvbWVuc185XzAifV0~WyI1dmcxYUo0RGMzaS1mRVNtZUNkTGZnIiwgeyJpZCI6ICJtZXJjaGFudF8xIiwgIm5hbWUiOiAiRGVtbyBNZXJjaGFudCIsICJ3ZWJzaXRlIjogImh0dHBzOi8vZGVtby1tZXJjaGFudC5leGFtcGxlIn1d~WyI2NE5aSlVFa2ZkWXZ3cXJzYnIzWmJBIiwgeyJ2Y3QiOiAibWFuZGF0ZS5jaGVja291dC5vcGVuLjEiLCAiY29uc3RyYWludHMiOiBbeyJ0eXBlIjogImNoZWNrb3V0LmxpbmVfaXRlbXMiLCAiaXRlbXMiOiBbeyJpZCI6ICJsaW5lXzEiLCAiYWNjZXB0YWJsZV9pdGVtcyI6IFt7Ii4uLiI6ICJCODFzOE9vaVhqUk9HUlU1a1dBbURjRkQ2M2V2QmQtN1Ffd2lDaXJEcng0In1dLCAicXVhbnRpdHkiOiAxfV19LCB7InR5cGUiOiAiY2hlY2tvdXQuYWxsb3dlZF9tZXJjaGFudHMiLCAiYWxsb3dlZCI6IFt7Ii4uLiI6ICI5TWhhYWRLX2RsVE9ZU0hob3owdVc0ME1GclRseXc5SU15TnYzeHdtUlJVIn1dfV0sICJjbmYiOiB7Imp3ayI6IHsiY3J2IjogIlAtMjU2IiwgImt0eSI6ICJFQyIsICJ4IjogIkRTdGlYUmRtd0dRM093TWg4SUEyLU1ySGtRcktPOC0wLTFrcVBQd3RPLTgiLCAieSI6ICJNQkR5d09RUzdOX0diWlFrTG0zdTZNM0ZJUWJHbnpTYWpDYUFibHVaNldjIn19LCAiaWF0IjogMTc5Njk2MTAwMywgImV4cCI6IDE3OTY5NjQ2MDN9XQ~
+INFO:shopping_agent:DEBUG: computed checkout_reference=LwHfxIYYY7JUriDw1CsxzxIn0G436FfZPqNet8AJv_U
+INFO:shopping_agent:DEBUG: created payment_ref=type='payment.reference' conditional_transaction_id='LwHfxIYYY7JUriDw1CsxzxIn0G436FfZPqNet8AJv_U'
+WARNING:root:Failed to write to mandate log file: [Errno 13] Permission denied: 'C:\\ct\\external\\ap2_upstream\\AP2\\code\\sdk\\.logs\\mandate_operations.log'
+WARNING:root:Failed to write to mandate log file: [Errno 13] Permission denied: 'C:\\ct\\external\\ap2_upstream\\AP2\\code\\sdk\\.logs\\mandate_operations.log'
+WARNING:root:Failed to write to mandate log file: [Errno 13] Permission denied: 'C:\\ct\\external\\ap2_upstream\\AP2\\code\\sdk\\.logs\\mandate_operations.log'
+WARNING:root:Failed to write to mandate log file: [Errno 13] Permission denied: 'C:\\ct\\external\\ap2_upstream\\AP2\\code\\sdk\\.logs\\mandate_operations.log'
+WARNING:root:Failed to write to mandate log file: [Errno 13] Permission denied: 'C:\\ct\\external\\ap2_upstream\\AP2\\code\\sdk\\.logs\\mandate_operations.log'
+WARNING:root:Failed to write to mandate log file: [Errno 13] Permission denied: 'C:\\ct\\external\\ap2_upstream\\AP2\\code\\sdk\\.logs\\mandate_operations.log'
+WARNING:root:Failed to write to mandate log file: [Errno 13] Permission denied: 'C:\\ct\\external\\ap2_upstream\\AP2\\code\\sdk\\.logs\\mandate_operations.log'
+WARNING:root:Failed to write to mandate log file: [Errno 13] Permission denied: 'C:\\ct\\external\\ap2_upstream\\AP2\\code\\sdk\\.logs\\mandate_operations.log'
+INFO:shopping_agent:DEBUG: check_constraints: open_checkout_hash=LwHfxIYYY7JUriDw1CsxzxIn0G436FfZPqNet8AJv_U
+INFO:shopping_agent:DEBUG: check_constraints result: meets_constraints=True, violations=[]
+WARNING:root:Failed to write to mandate log file: [Errno 13] Permission denied: 'C:\\ct\\external\\ap2_upstream\\AP2\\code\\sdk\\.logs\\mandate_operations.log'
+WARNING:root:Failed to write to mandate log file: [Errno 13] Permission denied: 'C:\\ct\\external\\ap2_upstream\\AP2\\code\\sdk\\.logs\\mandate_operations.log'
+INFO:merchant-mcp:create_checkout result: checkout_jwt=eyJhbGciOiAiRVMyNTYiLCAi..., total=18000
+INFO:merchant-mcp:event=request_success method=tools/call source=client duration_ms=16.23
+INFO:shopping_agent:create_payment_presentation called: amount_cents=18000
+WARNING:root:Failed to write to mandate log file: [Errno 13] Permission denied: 'C:\\ct\\external\\ap2_upstream\\AP2\\code\\sdk\\.logs\\mandate_operations.log'
+WARNING:root:Failed to write to mandate log file: [Errno 13] Permission denied: 'C:\\ct\\external\\ap2_upstream\\AP2\\code\\sdk\\.logs\\mandate_operations.log'
+WARNING:root:Failed to write to mandate log file: [Errno 13] Permission denied: 'C:\\ct\\external\\ap2_upstream\\AP2\\code\\sdk\\.logs\\mandate_operations.log'
+WARNING:root:Failed to write to mandate log file: [Errno 13] Permission denied: 'C:\\ct\\external\\ap2_upstream\\AP2\\code\\sdk\\.logs\\mandate_operations.log'
+WARNING:root:Failed to write to mandate log file: [Errno 13] Permission denied: 'C:\\ct\\external\\ap2_upstream\\AP2\\code\\sdk\\.logs\\mandate_operations.log'
+WARNING:root:Failed to write to mandate log file: [Errno 13] Permission denied: 'C:\\ct\\external\\ap2_upstream\\AP2\\code\\sdk\\.logs\\mandate_operations.log'
+INFO:credential-provider-mcp:issue_payment_credential result: token=tok_9167250d1bea...
+INFO:credential-provider-mcp:event=request_success method=tools/call source=client duration_ms=48.55
+INFO:credential-provider-mcp:event=request_start method=tools/list source=client payload_length=37 payload={"method":"tools/list","params":null} payload_type=ListToolsRequest
+INFO:credential-provider-mcp:event=request_success method=tools/list source=client duration_ms=0.12
+INFO:shopping_agent:create_checkout_presentation called
+WARNING:root:Failed to write to mandate log file: [Errno 13] Permission denied: 'C:\\ct\\external\\ap2_upstream\\AP2\\code\\sdk\\.logs\\mandate_operations.log'
+WARNING:root:Failed to write to mandate log file: [Errno 13] Permission denied: 'C:\\ct\\external\\ap2_upstream\\AP2\\code\\sdk\\.logs\\mandate_operations.log'
+INFO:merchant-mcp:event=request_start method=tools/call source=client payload_length=235 payload={"task":null,"_meta":null,"name":"complete_checkout","arguments":{"payment_token":"tok_9167250d1bea46c6a77115370ff29050","checkout_mandate_id":"chk_2fc1ef46671a4c4795c9a1f3d673442b","checkout_nonce":"507874d1e8994e7cae27ccb5230d946d"}} payload_type=CallToolRequestParams
+INFO:merchant-mcp:complete_checkout called: payment_token=tok_9167250d...
+WARNING:root:Failed to write to mandate log file: [Errno 13] Permission denied: 'C:\\ct\\external\\ap2_upstream\\AP2\\code\\sdk\\.logs\\mandate_operations.log'
+WARNING:root:Failed to write to mandate log file: [Errno 13] Permission denied: 'C:\\ct\\external\\ap2_upstream\\AP2\\code\\sdk\\.logs\\mandate_operations.log'
+INFO:merchant-mcp:complete_checkout: Mandate verified successfully
+WARNING:root:Failed to write to mandate log file: [Errno 13] Permission denied: 'C:\\ct\\external\\ap2_upstream\\AP2\\code\\sdk\\.logs\\mandate_operations.log'
+WARNING:root:Failed to write to mandate log file: [Errno 13] Permission denied: 'C:\\ct\\external\\ap2_upstream\\AP2\\code\\sdk\\.logs\\mandate_operations.log'
+INFO:merchant-mcp:DEBUG: complete_checkout checkout_mandate=eyJhbGciOiAiRVMyNTYiLCAidHlwIjogImV4YW1wbGUrc2Qtand0IiwgImtpZCI6ICJhZ2VudC1wcm92aWRlci1rZXktMSJ9.eyJkZWxlZ2F0ZV9wYXlsb2FkIjogW3siLi4uIjogInhBclNCNHdsQUdISlpCZkRYWHJtNk85NjVDSTVodXVFbWpuS3VRM2htYlEifV0sICJfc2RfYWxnIjogInNoYS0yNTYifQ.Qzi_G9YzN0jZokwlySW51LeGrlh235BL2w5BPqH8udJ2lgo7ke8hxfuj-XlD2D13wxlvQvEK3VJsSiKVgpKOGA~WyJ3QVVROHluRjJFX3dlNmk4eFo4clZnIiwgeyJpZCI6ICJzdXBlcnNob2VfbGltaXRlZF9lZGl0aW9uX2dvbGRfc25lYWtlcl93b21lbnNfOV8wIiwgInRpdGxlIjogInN1cGVyc2hvZV9saW1pdGVkX2VkaXRpb25fZ29sZF9zbmVha2VyX3dvbWVuc185XzAifV0~WyI1dmcxYUo0RGMzaS1mRVNtZUNkTGZnIiwgeyJpZCI6ICJtZXJjaGFudF8xIiwgIm5hbWUiOiAiRGVtbyBNZXJjaGFudCIsICJ3ZWJzaXRlIjogImh0dHBzOi8vZGVtby1tZXJjaGFudC5leGFtcGxlIn1d~WyI2NE5aSlVFa2ZkWXZ3cXJzYnIzWmJBIiwgeyJ2Y3QiOiAibWFuZGF0ZS5jaGVja291dC5vcGVuLjEiLCAiY29uc3RyYWludHMiOiBbeyJ0eXBlIjogImNoZWNrb3V0LmxpbmVfaXRlbXMiLCAiaXRlbXMiOiBbeyJpZCI6ICJsaW5lXzEiLCAiYWNjZXB0YWJsZV9pdGVtcyI6IFt7Ii4uLiI6ICJCODFzOE9vaVhqUk9HUlU1a1dBbURjRkQ2M2V2QmQtN1Ffd2lDaXJEcng0In1dLCAicXVhbnRpdHkiOiAxfV19LCB7InR5cGUiOiAiY2hlY2tvdXQuYWxsb3dlZF9tZXJjaGFudHMiLCAiYWxsb3dlZCI6IFt7Ii4uLiI6ICI5TWhhYWRLX2RsVE9ZU0hob3owdVc0ME1GclRseXc5SU15TnYzeHdtUlJVIn1dfV0sICJjbmYiOiB7Imp3ayI6IHsiY3J2IjogIlAtMjU2IiwgImt0eSI6ICJFQyIsICJ4IjogIkRTdGlYUmRtd0dRM093TWg4SUEyLU1ySGtRcktPOC0wLTFrcVBQd3RPLTgiLCAieSI6ICJNQkR5d09RUzdOX0diWlFrTG0zdTZNM0ZJUWJHbnpTYWpDYUFibHVaNldjIn19LCAiaWF0IjogMTc5Njk2MTAwMywgImV4cCI6IDE3OTY5NjQ2MDN9XQ~~eyJhbGciOiAiRVMyNTYiLCAidHlwIjogImtiK3NkLWp3dCJ9.eyJkZWxlZ2F0ZV9wYXlsb2FkIjogW3siLi4uIjogIkJTLTk2akRUSlk3NGJUajV4bUxxc1B4SF9EQ19oOTVqWWlIS1hvWjFpMEEifV0sICJpYXQiOiAxNzk2OTYxMDA0LCAiYXVkIjogIm1lcmNoYW50IiwgIm5vbmNlIjogIjUwNzg3NGQxZTg5OTRlN2NhZTI3Y2NiNTIzMGQ5NDZkIiwgInNkX2hhc2giOiAiTHdIZnhJWVlZN0pVcmlEdzFDc3h6eEluMEc0MzZGZlpQcU5ldDhBSnZfVSIsICJfc2RfYWxnIjogInNoYS0yNTYifQ.xxOM-D4XN8uOnt5Ju6p3KXb73RxWJkLW9aUuA2f3Fr9oKl6II6hEwLEt1LVJyA84bXxnYR8dIVe2W45c3knaHQ~WyJrQ09lemZEdkdQcFE1ejk0MkkweTl3IiwgeyJfc2QiOiBbIi1WUHVMN0xPc2VfTENGdjFEWFJxX0pnNE9BZnNfREpYR3QtLU1aMnFmeVEiXSwgInZjdCI6ICJtYW5kYXRlLmNoZWNrb3V0LjEiLCAiY2hlY2tvdXRfaGFzaCI6ICJOODlpbDhMS2V1RG5YNUh1MFNZZ2xwVEFJLW96cHFXY0NGZzE0b004QUdzIn1d~WyJrdUpqeGtnMFJMY1EtY3RBR0hlaWR3IiwgImNoZWNrb3V0X2p3dCIsICJleUpoYkdjaU9pQWlSVk15TlRZaUxDQWlkSGx3SWpvZ0lrcFhWQ0lzSUNKcmFXUWlPaUFpYldWeVkyaGhiblF0YTJWNUxURWlmUS5leUpwWkNJNklDSTRaamRoWVdFeU5TMDRNR1kyTFRSa04ySXRPVFF6TlMxbFltTTJPV0ZpTkdJME56TWlMQ0FpYldWeVkyaGhiblFpT2lCN0ltbGtJam9nSW0xbGNtTm9ZVzUwWHpFaUxDQWlibUZ0WlNJNklDSkVaVzF2SUUxbGNtTm9ZVzUwSWl3Z0luZGxZbk5wZEdVaU9pQWlhSFIwY0hNNkx5OWtaVzF2TFcxbGNtTm9ZVzUwTG1WNFlXMXdiR1VpZlN3Z0lteHBibVZmYVhSbGJYTWlPaUJiZXlKcFpDSTZJQ0pzYVY4d0lpd2dJbWwwWlcwaU9pQjdJbWxrSWpvZ0luTjFjR1Z5YzJodlpWOXNhVzFwZEdWa1gyVmthWFJwYjI1ZloyOXNaRjl6Ym1WaGEyVnlYM2R2YldWdWMxODVYekFpTENBaWRHbDBiR1VpT2lBaVUzVndaWEp6YUc5bElFeHBiV2wwWldRZ1JXUnBkR2x2YmlCSGIyeGtJRk51WldGclpYSWdWMjl0Wlc1eklEa2lMQ0FpY0hKcFkyVWlPaUF4T0RBd01IMHNJQ0p4ZFdGdWRHbDBlU0k2SURFc0lDSjBiM1JoYkhNaU9pQmJleUowZVhCbElqb2dJbk4xWW5SdmRHRnNJaXdnSW1GdGIzVnVkQ0k2SURFNE1EQXdmU3dnZXlKMGVYQmxJam9nSW5SdmRHRnNJaXdnSW1GdGIzVnVkQ0k2SURFNE1EQXdmVjE5WFN3Z0luTjBZWFIxY3lJNklDSnBibU52YlhCc1pYUmxJaXdnSW1OMWNuSmxibU41SWpvZ0lsVlRSQ0lzSUNKMGIzUmhiSE1pT2lCYmV5SjBlWEJsSWpvZ0luTjFZblJ2ZEdGc0lpd2dJbUZ0YjNWdWRDSTZJREU0TURBd2ZTd2dleUowZVhCbElqb2dJblJ2ZEdGc0lpd2dJbUZ0YjNWdWRDSTZJREU0TURBd2ZWMHNJQ0pzYVc1cmN5STZJRnQ3SW5SNWNHVWlPaUFpY0hKcGRtRmplVjl3YjJ4cFkza2lMQ0FpZFhKc0lqb2dJbWgwZEhCek9pOHZhSFIwY0hNdkwyUmxiVzh0YldWeVkyaGhiblF1WlhoaGJYQnNaUzl3Y21sMllXTjVJbjBzSUhzaWRIbHdaU0k2SUNKMFpYSnRjMTl2Wmw5elpYSjJhV05sSWl3Z0luVnliQ0k2SUNKb2RIUndjem92TDJoMGRIQnpMeTlrWlcxdkxXMWxjbU5vWVc1MExtVjRZVzF3YkdVdmRHOXpJbjFkZlEua3dOR1BHb2VHTjZPNUxlcVVmMXVHVzAtT1F1WFNsWFJTcmR2cmQ1bjYySFN4WldsRzllOFNORVNxQVZva2dXSzdQOXItRmMxNUc0NE93MDY0bE5WT3ciXQ~
+INFO:merchant-mcp:DEBUG: complete_checkout open_checkout_hash=LwHfxIYYY7JUriDw1CsxzxIn0G436FfZPqNet8AJv_U
+INFO:merchant-mcp:complete_checkout: Calling initiate_payment_with_payment_processor
+INFO:merchant-mcp:initiate_payment_with_payment_processor called: payment_token=tok_9167250d1bea46c6a77115370ff29050...
+INFO:merchant-mcp:Sending POST to http://127.0.0.1:8083/initiate-payment with payload: {"payment_token": "tok_9167250d1bea46c6a77115370ff29050", "checkout_jwt_hash": "N89il8LKeuDnX5Hu0SYglpTAI-ozpqWcCFg14oM8AGs", "open_checkout_hash": "LwHfxIYYY7JUriDw1CsxzxIn0G436FfZPqNet8AJv_U"}
+INFO:merchant-mcp:Response from merchant payment processor: {"status": "success", "payment_receipt": "eyJhbGciOiAiRVMyNTYiLCAidHlwIjogIkpXVCIsICJraWQiOiAibWVyY2hhbnQtcGF5bWVudC1wcm9jZXNzb3Ita2V5LTEifQ.eyJzdGF0dXMiOiAiU3VjY2VzcyIsICJpc3MiOiAiIiwgImlhdCI6IDE3OTY5NjEwMDQsICJyZWZlcmVuY2UiOiAiN0VqLWpNXzhVWVdHNWU5QWlfeGVyU3RQWW85OWJCaFprQVR0WXB5U3ByQSIsICJlcnJvciI6IG51bGwsICJlcnJvcl9kZXNjcmlwdGlvbiI6IG51bGwsICJwYXltZW50X2lkIjogIjY3MjMzNDUyLWVlMDgtNDgyNy1hMWJlLTEyMzk5MTc1YjUwNCIsICJwc3BfY29uZmlybWF0aW9uX2lkIjogIjY3MjMzNDUyLWVlMDgtNDgyNy1hMWJlLTEyMzk5MTc1YjUwNCIsICJuZXR3b3JrX2NvbmZpcm1hdGlvbl9pZCI6ICI2NzIzMzQ1Mi1lZTA4LTQ4MjctYTFiZS0xMjM5OTE3NWI1MDQifQ.gG54lhKIWR96xgOXJlGmQMZ-OGbaQfAff2zYsnOBs9zlNh3YDtnq85UnOGTGOy6pQZ0V2_pFDWVdG_RAoSplbA"}
+INFO:merchant-mcp:complete_checkout: initiate_payment_with_payment_processor returned
+INFO:merchant-mcp:complete_checkout result: order_id=0acf85df-c162-4bca-ad83-15183ca88e37, amount_charged=0
+INFO:merchant-mcp:event=request_success method=tools/call source=client duration_ms=632.48
+INFO:shopping_agent:verify_checkout_receipt called: checkout_receipt=eyJhbGciOiAiRVMyNTYiLCAidHlwIjogIkpXVCIsICJraWQiOiAibWVyY2hhbnQta2V5LTEifQ.eyJzdGF0dXMiOiAiU3VjY2VzcyIsICJpc3MiOiAiaHR0cHM6Ly9kZW1vLW1lcmNoYW50LmV4YW1wbGUiLCAiaWF0IjogMTc5Njk2MTAwNCwgInJlZmVyZW5jZSI6ICJ4VWozM2J2Q2JvQjFxdEM4RWh0WXlJYmt6RlkzOEhKYXBKNUVVX0ZfbmM0IiwgImVycm9yIjogbnVsbCwgImVycm9yX2Rlc2NyaXB0aW9uIjogbnVsbCwgIm9yZGVyX2lkIjogIjBhY2Y4NWRmLWMxNjItNGJjYS1hZDgzLTE1MTgzY2E4OGUzNyJ9.5EviIrpilhbTdhLL_R1wd69g8Q1wXNjo4Yvv656rCP5v7qjUBUceZi9sEF_6eGRwyCf5cm9UnjmmrdvP05s_Lg
+INFO:shopping_agent:verify_checkout_receipt result: {'verified': True}

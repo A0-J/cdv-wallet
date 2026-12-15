@@ -1,0 +1,322 @@
+[
+  {
+    "fault": "none",
+    "policies": {
+      "VA-Stable": {
+        "runs": 3,
+        "signatures": [
+          2
+        ],
+        "verifications": [
+          2
+        ],
+        "sign_ns": {
+          "median_ms": 2.893,
+          "mean_ms": 2.8992666666666667,
+          "min_ms": 2.7939,
+          "max_ms": 3.0109
+        },
+        "verify_ns": {
+          "median_ms": 0.2311,
+          "mean_ms": 0.23026666666666665,
+          "min_ms": 0.2225,
+          "max_ms": 0.2372
+        },
+        "crypto_ns": {
+          "median_ms": 3.1155,
+          "mean_ms": 3.1295333333333333,
+          "min_ms": 3.025,
+          "max_ms": 3.2481
+        },
+        "recovery_ns": {
+          "median_ms": 2233.6353,
+          "mean_ms": 2216.2621666666664,
+          "min_ms": 2166.4593,
+          "max_ms": 2248.6919
+        },
+        "recovery_noncrypto_ns": {
+          "median_ms": 2230.5198,
+          "mean_ms": 2213.1326333333336,
+          "min_ms": 2163.4343,
+          "max_ms": 2245.4438
+        },
+        "outside_recovery_ns": {
+          "median_ms": 814.7389,
+          "mean_ms": 814.0616666666666,
+          "min_ms": 795.5062,
+          "max_ms": 831.9399
+        },
+        "order_ns": {
+          "median_ms": 3063.4308,
+          "mean_ms": 3030.3238333333334,
+          "min_ms": 2961.9655,
+          "max_ms": 3065.5752
+        },
+        "child_startup_ns": {
+          "median_ms": 1964.6869,
+          "mean_ms": 1943.7774,
+          "min_ms": 1878.584,
+          "max_ms": 1988.0613
+        }
+      },
+      "EDS": {
+        "runs": 3,
+        "signatures": [
+          1
+        ],
+        "verifications": [
+          1
+        ],
+        "sign_ns": {
+          "median_ms": 0.1806,
+          "mean_ms": 0.18433333333333335,
+          "min_ms": 0.175,
+          "max_ms": 0.1974
+        },
+        "verify_ns": {
+          "median_ms": 0.1136,
+          "mean_ms": 0.1116,
+          "min_ms": 0.1053,
+          "max_ms": 0.1159
+        },
+        "crypto_ns": {
+          "median_ms": 0.2965,
+          "mean_ms": 0.2959333333333333,
+          "min_ms": 0.2803,
+          "max_ms": 0.311
+        },
+        "recovery_ns": {
+          "median_ms": 2.1161,
+          "mean_ms": 2.0884666666666667,
+          "min_ms": 1.9582,
+          "max_ms": 2.1911
+        },
+        "recovery_noncrypto_ns": {
+          "median_ms": 1.8196,
+          "mean_ms": 1.7925333333333333,
+          "min_ms": 1.6779,
+          "max_ms": 1.8801
+        },
+        "outside_recovery_ns": {
+          "median_ms": 804.0067,
+          "mean_ms": 796.9218333333333,
+          "min_ms": 777.5795,
+          "max_ms": 809.1793
+        },
+        "order_ns": {
+          "median_ms": 805.9649,
+          "mean_ms": 799.0103,
+          "min_ms": 779.7706,
+          "max_ms": 811.2954
+        },
+        "child_startup_ns": null
+      }
+    },
+    "paired_savings": {
+      "sign_ns": {
+        "median_ms": 2.718,
+        "mean_ms": 2.7149333333333336,
+        "min_ms": 2.6133,
+        "max_ms": 2.8135
+      },
+      "verify_ns": {
+        "median_ms": 0.1172,
+        "mean_ms": 0.11866666666666667,
+        "min_ms": 0.1152,
+        "max_ms": 0.1236
+      },
+      "crypto_ns": {
+        "median_ms": 2.8352,
+        "mean_ms": 2.8336,
+        "min_ms": 2.7285,
+        "max_ms": 2.9371
+      },
+      "recovery_ns": {
+        "median_ms": 2231.6771,
+        "mean_ms": 2214.1737,
+        "min_ms": 2164.3432,
+        "max_ms": 2246.5008
+      },
+      "recovery_noncrypto_ns": {
+        "median_ms": 2228.8419,
+        "mean_ms": 2211.3401,
+        "min_ms": 2161.6147,
+        "max_ms": 2243.5637
+      },
+      "outside_recovery_ns": {
+        "median_ms": 27.9332,
+        "mean_ms": 17.139833333333332,
+        "min_ms": -13.6731,
+        "max_ms": 37.1594
+      },
+      "order_ns": {
+        "median_ms": 2259.6103,
+        "mean_ms": 2231.3135333333335,
+        "min_ms": 2150.6701,
+        "max_ms": 2283.6602
+      }
+    },
+    "pairs": 3,
+    "faster": 3
+  },
+  {
+    "fault": "loss",
+    "policies": {
+      "VA-Stable": {
+        "runs": 3,
+        "signatures": [
+          2
+        ],
+        "verifications": [
+          2
+        ],
+        "sign_ns": {
+          "median_ms": 2.9,
+          "mean_ms": 2.9108,
+          "min_ms": 2.8755,
+          "max_ms": 2.9569
+        },
+        "verify_ns": {
+          "median_ms": 0.2313,
+          "mean_ms": 0.22913333333333336,
+          "min_ms": 0.2199,
+          "max_ms": 0.2362
+        },
+        "crypto_ns": {
+          "median_ms": 3.1313,
+          "mean_ms": 3.1399333333333335,
+          "min_ms": 3.0954,
+          "max_ms": 3.1931
+        },
+        "recovery_ns": {
+          "median_ms": 2211.1585,
+          "mean_ms": 2213.3179666666665,
+          "min_ms": 2185.2695,
+          "max_ms": 2243.5259
+        },
+        "recovery_noncrypto_ns": {
+          "median_ms": 2207.9654,
+          "mean_ms": 2210.1780333333336,
+          "min_ms": 2182.1382,
+          "max_ms": 2240.4305
+        },
+        "outside_recovery_ns": {
+          "median_ms": 774.1032,
+          "mean_ms": 777.4720333333333,
+          "min_ms": 769.3393,
+          "max_ms": 788.9736
+        },
+        "order_ns": {
+          "median_ms": 3000.1321,
+          "mean_ms": 2990.79,
+          "min_ms": 2954.6088,
+          "max_ms": 3017.6291
+        },
+        "child_startup_ns": {
+          "median_ms": 1936.6046,
+          "mean_ms": 1926.1787333333332,
+          "min_ms": 1882.3451,
+          "max_ms": 1959.5865
+        }
+      },
+      "EDS": {
+        "runs": 3,
+        "signatures": [
+          1
+        ],
+        "verifications": [
+          1
+        ],
+        "sign_ns": {
+          "median_ms": 0.1875,
+          "mean_ms": 0.18986666666666666,
+          "min_ms": 0.1802,
+          "max_ms": 0.2019
+        },
+        "verify_ns": {
+          "median_ms": 0.1073,
+          "mean_ms": 0.10693333333333332,
+          "min_ms": 0.1057,
+          "max_ms": 0.1078
+        },
+        "crypto_ns": {
+          "median_ms": 0.2953,
+          "mean_ms": 0.2968,
+          "min_ms": 0.2859,
+          "max_ms": 0.3092
+        },
+        "recovery_ns": {
+          "median_ms": 2.0144,
+          "mean_ms": 2.0841333333333334,
+          "min_ms": 1.9849,
+          "max_ms": 2.2531
+        },
+        "recovery_noncrypto_ns": {
+          "median_ms": 1.7285,
+          "mean_ms": 1.7873333333333332,
+          "min_ms": 1.6757,
+          "max_ms": 1.9578
+        },
+        "outside_recovery_ns": {
+          "median_ms": 800.1077,
+          "mean_ms": 798.6594333333334,
+          "min_ms": 782.5922,
+          "max_ms": 813.2784
+        },
+        "order_ns": {
+          "median_ms": 802.3608,
+          "mean_ms": 800.7435666666667,
+          "min_ms": 784.6066,
+          "max_ms": 815.2633
+        },
+        "child_startup_ns": null
+      }
+    },
+    "paired_savings": {
+      "sign_ns": {
+        "median_ms": 2.7198,
+        "mean_ms": 2.7209333333333334,
+        "min_ms": 2.688,
+        "max_ms": 2.755
+      },
+      "verify_ns": {
+        "median_ms": 0.1256,
+        "mean_ms": 0.1222,
+        "min_ms": 0.1121,
+        "max_ms": 0.1289
+      },
+      "crypto_ns": {
+        "median_ms": 2.8454,
+        "mean_ms": 2.8431333333333333,
+        "min_ms": 2.8001,
+        "max_ms": 2.8839
+      },
+      "recovery_ns": {
+        "median_ms": 2209.1736,
+        "mean_ms": 2211.2338333333337,
+        "min_ms": 2183.2551,
+        "max_ms": 2241.2728
+      },
+      "recovery_noncrypto_ns": {
+        "median_ms": 2206.2897,
+        "mean_ms": 2208.3907,
+        "min_ms": 2180.4097,
+        "max_ms": 2238.4727
+      },
+      "outside_recovery_ns": {
+        "median_ms": -24.3048,
+        "mean_ms": -21.1874,
+        "min_ms": -26.0045,
+        "max_ms": -13.2529
+      },
+      "order_ns": {
+        "median_ms": 2184.8688,
+        "mean_ms": 2190.0464333333334,
+        "min_ms": 2170.0022,
+        "max_ms": 2215.2683
+      }
+    },
+    "pairs": 3,
+    "faster": 3
+  }
+]

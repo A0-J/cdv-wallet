@@ -1,0 +1,43 @@
+{
+ "arm": "EDS",
+ "script": "P07_full_retract",
+ "U": "U2",
+ "fault": "loss",
+ "agent": "llm",
+ "inject_error": null,
+ "a2a_probe": null,
+ "agent_mode": "live",
+ "elements": {
+  "ev": true,
+  "policy": "EDS",
+  "range": "machine",
+  "channel": "sync"
+ },
+ "stop": "no initial mandate_request",
+ "transport_events": [],
+ "receipts_delta": 0,
+ "ledger_rows": 2,
+ "checks": {
+  "port_conflict_at_start": [],
+  "tempdb_empty_at_start": true,
+  "authority_state_fresh": true,
+  "task_authority": true,
+  "agent_env_cp_hook": true,
+  "ready": true,
+  "ready_s": 3.1,
+  "ports_free_after": true,
+  "residual_processes": []
+ },
+ "raw_logs": [
+  "adapter.json",
+  "events.jsonl",
+  "logs\\agent_server.log",
+  "logs\\credential-provider-mcp.log",
+  "logs\\credentials_provider_mcp_trigger.log",
+  "logs\\merchant-mcp.log",
+  "logs\\merchant-payment-processor-mcp.log",
+  "logs\\merchant_agent_mcp_trigger.log",
+  "logs\\merchant_payment_processor_mcp_trigger.log",
+  "logs\\shopping-agent.log"
+ ]
+}

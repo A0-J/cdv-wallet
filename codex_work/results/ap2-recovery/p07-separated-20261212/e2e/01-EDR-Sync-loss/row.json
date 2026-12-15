@@ -1,0 +1,24 @@
+{
+  "policy": "EDR-Sync",
+  "fault": "loss",
+  "outcome": "LEGIT_NOT_COMPLETED",
+  "stage": "credentials_provider:cp_refused",
+  "binding_observed": true,
+  "binding_corrections": 0,
+  "hash_error": false,
+  "codes": [
+    "status_check_failed_at_cp"
+  ],
+  "reserved": false,
+  "processor_commit": false,
+  "completed": false,
+  "receipt_count": 0,
+  "resumes": 0,
+  "reissues": 1,
+  "gate_reasons": [
+    "status_revoked"
+  ],
+  "model_calls": 25,
+  "error": null,
+  "run_dir": "C:\\cdv-wallet\\results\\ap2-recovery\\p07-separated-20261212\\e2e\\01-EDR-Sync-loss\\runs\\EDR-Sync__P07_full_retract__U2__loss"
+}

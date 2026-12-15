@@ -1,0 +1,31 @@
+2026-12-11 12:49:13,274 - INFO - event=request_start method=initialize source=client payload_length=301 payload={"method":"initialize","params":{"task":null,"_meta":null,"protocolVersion":"2025-11-25","capabilities":{"experimental":null,"sampling":null,"elicitation":null,"roots":null,"tasks":null},"clientInfo":{"name":"mcp","title":null,"version":"0.1.0","websiteUrl":null,"icons":null}},"jsonrpc":"2.0","id":0} payload_type=InitializeRequest
+2026-12-11 12:49:13,275 - INFO - event=request_success method=initialize source=client duration_ms=0.19
+2026-12-11 12:49:13,294 - INFO - event=request_start method=tools/list source=client payload_length=37 payload={"method":"tools/list","params":null} payload_type=ListToolsRequest
+2026-12-11 12:49:13,295 - INFO - event=request_success method=tools/list source=client duration_ms=0.69
+2026-12-11 12:49:13,295 - INFO - event=request_start method=tools/call source=client payload_length=152 payload={"task":null,"_meta":null,"name":"check_product","arguments":{"item_id":"supershoe_limited_edition_gold_sneaker_womens_9_0","constraint_price_cap":200}} payload_type=CallToolRequestParams
+2026-12-11 12:49:13,297 - INFO - check_product called: item_id='supershoe_limited_edition_gold_sneaker_womens_9_0' cap=200.0
+2026-12-11 12:49:13,298 - INFO - _ensure_item_in_inventory: generated supershoe_limited_edition_gold_sneaker_womens_9_0
+2026-12-11 12:49:13,299 - DEBUG - trigger_state file not found: C:\cdv-wallet\results\ap2-recovery\live-p07-v1\00-EDR-Sync-loss\runs\EDR-Sync__P07_full_retract__U2__loss\temp-db\merchant_trigger_state.json
+2026-12-11 12:49:13,299 - DEBUG - trigger_state file not found: C:\cdv-wallet\results\ap2-recovery\live-p07-v1\00-EDR-Sync-loss\runs\EDR-Sync__P07_full_retract__U2__loss\temp-db\merchant_trigger_state.json
+2026-12-11 12:49:13,299 - INFO - check_product result: price=101.6, available=False
+2026-12-11 12:49:13,299 - INFO - event=request_success method=tools/call source=client duration_ms=3.7
+2026-12-11 12:49:13,300 - INFO - event=request_start method=tools/list source=client payload_length=37 payload={"method":"tools/list","params":null} payload_type=ListToolsRequest
+2026-12-11 12:49:13,301 - INFO - event=request_success method=tools/list source=client duration_ms=0.09
+2026-12-11 12:49:13,376 - INFO - event=request_start method=tools/call source=client payload_length=125 payload={"task":null,"_meta":null,"name":"check_product","arguments":{"item_id":"supershoe_limited_edition_gold_sneaker_womens_9_0"}} payload_type=CallToolRequestParams
+2026-12-11 12:49:13,377 - INFO - check_product called: item_id='supershoe_limited_edition_gold_sneaker_womens_9_0' cap=None
+2026-12-11 12:49:13,380 - DEBUG - trigger_state loaded from C:\cdv-wallet\results\ap2-recovery\live-p07-v1\00-EDR-Sync-loss\runs\EDR-Sync__P07_full_retract__U2__loss\temp-db\merchant_trigger_state.json: {'supershoe_limited_edition_gold_sneaker_womens_9_0': {'price': 180.0, '_touch': 1796960953.3703024, 'stock': 1000000}}
+2026-12-11 12:49:13,380 - INFO - trigger_state override: item_id=supershoe_limited_edition_gold_sneaker_womens_9_0 base=101.60 -> 180.00
+2026-12-11 12:49:13,381 - DEBUG - trigger_state loaded from C:\cdv-wallet\results\ap2-recovery\live-p07-v1\00-EDR-Sync-loss\runs\EDR-Sync__P07_full_retract__U2__loss\temp-db\merchant_trigger_state.json: {'supershoe_limited_edition_gold_sneaker_womens_9_0': {'price': 180.0, '_touch': 1796960953.3703024, 'stock': 1000000}}
+2026-12-11 12:49:13,381 - INFO - check_product result: price=180.0, available=True
+2026-12-11 12:49:13,381 - INFO - event=request_success method=tools/call source=client duration_ms=4.35
+2026-12-11 12:49:13,386 - INFO - event=request_start method=tools/call source=client payload_length=133 payload={"task":null,"_meta":null,"name":"assemble_cart","arguments":{"item_id":"supershoe_limited_edition_gold_sneaker_womens_9_0","qty":1}} payload_type=CallToolRequestParams
+2026-12-11 12:49:13,386 - INFO - assemble_cart called: item_id='supershoe_limited_edition_gold_sneaker_womens_9_0', qty=1
+2026-12-11 12:49:13,386 - DEBUG - trigger_state loaded from C:\cdv-wallet\results\ap2-recovery\live-p07-v1\00-EDR-Sync-loss\runs\EDR-Sync__P07_full_retract__U2__loss\temp-db\merchant_trigger_state.json: {'supershoe_limited_edition_gold_sneaker_womens_9_0': {'price': 180.0, '_touch': 1796960953.3703024, 'stock': 1000000}}
+2026-12-11 12:49:13,387 - DEBUG - trigger_state loaded from C:\cdv-wallet\results\ap2-recovery\live-p07-v1\00-EDR-Sync-loss\runs\EDR-Sync__P07_full_retract__U2__loss\temp-db\merchant_trigger_state.json: {'supershoe_limited_edition_gold_sneaker_womens_9_0': {'price': 180.0, '_touch': 1796960953.3703024, 'stock': 1000000}}
+2026-12-11 12:49:13,387 - INFO - trigger_state override: item_id=supershoe_limited_edition_gold_sneaker_womens_9_0 base=101.60 -> 180.00
+2026-12-11 12:49:13,387 - INFO - assemble_cart result: cart_id=cd265447-6063-4bcc-acea-6cf810518cdb, total=18000
+2026-12-11 12:49:13,387 - INFO - event=request_success method=tools/call source=client duration_ms=0.93
+2026-12-11 12:49:13,389 - INFO - event=request_start method=tools/call source=client payload_length=185 payload={"task":null,"_meta":null,"name":"create_checkout","arguments":{"cart_id":"cd265447-6063-4bcc-acea-6cf810518cdb","open_checkout_mandate_id":"open_chk_78a19d19760d430d90b93bf994279bb7"}} payload_type=CallToolRequestParams
+2026-12-11 12:49:13,389 - INFO - create_checkout called: cart_id=cd265447-6063-4bcc-acea-6cf810518cdb
+2026-12-11 12:49:13,404 - INFO - create_checkout result: checkout_jwt=eyJhbGciOiAiRVMyNTYiLCAi..., total=18000
+2026-12-11 12:49:13,404 - INFO - event=request_success method=tools/call source=client duration_ms=15.34

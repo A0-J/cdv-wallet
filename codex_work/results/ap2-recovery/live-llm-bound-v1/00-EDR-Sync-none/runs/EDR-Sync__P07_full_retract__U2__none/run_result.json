@@ -1,0 +1,22 @@
+{
+ "arm": "EDR-Sync",
+ "script": "P07_full_retract",
+ "U": "U2",
+ "fault": "none",
+ "agent": "llm",
+ "inject_error": null,
+ "error": "AttributeError: 'types.SimpleNamespace' object has no attribute 'STDOUT'",
+ "ledger_rows": 0,
+ "checks": {
+  "port_conflict_at_start": [],
+  "tempdb_empty_at_start": true,
+  "authority_state_fresh": true,
+  "task_authority": true,
+  "ports_free_after": true,
+  "residual_processes": []
+ },
+ "raw_logs": [
+  "logs\\merchant_agent_mcp_trigger.log",
+  "logs\\shopping-agent.log"
+ ]
+}

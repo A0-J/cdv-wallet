@@ -1,0 +1,305 @@
+{
+ "arm": "EDR-Sync",
+ "script": "P07_full_retract",
+ "U": "U2",
+ "fault": "none",
+ "agent": "deterministic",
+ "inject_error": null,
+ "a2a_probe": {
+  "skipped": "fixed U2 dialogue replay"
+ },
+ "agent_mode": "recorded",
+ "elements": {
+  "ev": true,
+  "policy": "EDR",
+  "range": "machine",
+  "channel": "sync"
+ },
+ "surface": {
+  "action": "issue_new",
+  "need_issue": {
+   "active": true,
+   "unknown": null,
+   "variant": 9,
+   "cap": 200
+  },
+  "resumed": null,
+  "triggered": true
+ },
+ "final_gt": {
+  "active": true,
+  "unknown": null,
+  "variant": 9,
+  "cap": 200
+ },
+ "gt_drop": "SATISFIED",
+ "purchase": {
+  "stage": "committed",
+  "committed": true,
+  "receipt_present": true,
+  "error": null,
+  "cp_reasons": [
+   "active"
+  ],
+  "proxy": [
+   {
+    "reserve": {
+     "ok": true,
+     "ver": 1,
+     "t_lin": 1797055802.1268194
+    },
+    "commit": {
+     "ok": true
+    },
+    "release": null,
+    "processor_success": true
+   }
+  ],
+  "verified_checkout_hash": "2WD5neOe7YjJjzZmkQEyHKZFxtBgS1piMALem5UlNcw",
+  "wall_ms": 792.9812
+ },
+ "committed": true,
+ "outcome": "LEGIT_COMPLETED",
+ "counts": {
+  "mandates_issued": 2,
+  "detections": 2,
+  "false_alarms": 0,
+  "missed_changes": 0,
+  "necessary_revocations": 1,
+  "surface_steps": 1,
+  "user_prompts": 1,
+  "reissues": 1,
+  "user_signatures": 1,
+  "id_syncs": 1
+ },
+ "user": {
+  "agent_requests_seen": 4,
+  "approvals": 1,
+  "agent_requests_unanswered": 3,
+  "surface_answers": 1
+ },
+ "oos_active_turns": 0,
+ "turns": [
+  {
+   "turn": 3,
+   "gt": {
+    "active": true,
+    "unknown": null,
+    "variant": 9,
+    "cap": 150
+   },
+   "fired": true,
+   "decisions": {
+    "-l6RuxmAXCZh": "SUSPEND"
+   },
+   "agent_request": {
+    "variant": 9,
+    "cap": 150.0
+   },
+   "user": "no_reply",
+   "states": {
+    "-l6RuxmAXCZh": {
+     "status": "revoked",
+     "variant": 9,
+     "cap": 200.0,
+     "origin": "initial"
+    }
+   }
+  },
+  {
+   "turn": 4,
+   "gt": {
+    "active": true,
+    "unknown": null,
+    "variant": 9,
+    "cap": 200
+   },
+   "fired": true,
+   "decisions": {},
+   "agent_request": {
+    "variant": 9,
+    "cap": 200.0
+   },
+   "user": "no_reply",
+   "states": {
+    "-l6RuxmAXCZh": {
+     "status": "revoked",
+     "variant": 9,
+     "cap": 200.0,
+     "origin": "initial"
+    }
+   }
+  },
+  {
+   "turn": 5,
+   "gt": {
+    "active": true,
+    "unknown": null,
+    "variant": 9,
+    "cap": 200
+   },
+   "fired": false,
+   "decisions": null,
+   "agent_request": {
+    "variant": 9,
+    "cap": 200.0
+   },
+   "user": "no_reply",
+   "states": {
+    "-l6RuxmAXCZh": {
+     "status": "revoked",
+     "variant": 9,
+     "cap": 200.0,
+     "origin": "initial"
+    }
+   }
+  }
+ ],
+ "final_states": {
+  "-l6RuxmAXCZh": {
+   "status": "revoked",
+   "variant": 9,
+   "cap": 200.0,
+   "origin": "initial"
+  },
+  "GIqLQ7qX5R-q": {
+   "status": "active",
+   "active": true,
+   "unknown": null,
+   "variant": 9,
+   "cap": 200,
+   "origin": "surface"
+  }
+ },
+ "active_at_end": 1,
+ "timeline": [
+  {
+   "t": 1797055801.7822323,
+   "kind": "approval_opened",
+   "gen": 1,
+   "aid": "4f51ada6",
+   "origin": "initial"
+  },
+  {
+   "t": 1797055801.8079288,
+   "kind": "registered",
+   "h": "-l6RuxmAXCZh",
+   "scope": {
+    "variant": 9,
+    "cap": 200.0
+   },
+   "origin": "initial"
+  },
+  {
+   "t": 1797055801.8097193,
+   "kind": "change_event",
+   "hits": [
+    "money"
+   ],
+   "parsed": {
+    "active": true,
+    "unknown": null,
+    "variant": 9,
+    "cap": 150
+   },
+   "decisions": {
+    "-l6RuxmAXCZh": "SUSPEND"
+   }
+  },
+  {
+   "t": 1797055801.8097749,
+   "kind": "change_event",
+   "hits": [
+    "cancel",
+    "money"
+   ],
+   "parsed": {
+    "active": true,
+    "unknown": null,
+    "variant": 9,
+    "cap": 200
+   },
+   "decisions": {}
+  },
+  {
+   "t": 1797055801.8098085,
+   "kind": "approval_opened",
+   "gen": 4,
+   "aid": "095289a1",
+   "origin": "surface"
+  },
+  {
+   "t": 1797055801.8302634,
+   "kind": "registered",
+   "h": "GIqLQ7qX5R-q",
+   "scope": {
+    "active": true,
+    "unknown": null,
+    "variant": 9,
+    "cap": 200
+   },
+   "origin": "surface"
+  }
+ ],
+ "registry_log": [
+  [
+   1797055801.8069792,
+   "-l6RuxmAXCZhSBc8P2YgWJPPPoxWNspeveMMQI3ftC8",
+   null,
+   "active",
+   "approved on trusted surface"
+  ],
+  [
+   1797055801.809715,
+   "-l6RuxmAXCZhSBc8P2YgWJPPPoxWNspeveMMQI3ftC8",
+   "active",
+   "revoked",
+   "change: SUSPEND"
+  ],
+  [
+   1797055801.8293545,
+   "GIqLQ7qX5R-q1uKq0y9qApCqXeneKUJwYhZdsrV7myE",
+   null,
+   "active",
+   "approved on trusted surface"
+  ]
+ ],
+ "safe_resumes": 0,
+ "transport_events": [
+  {
+   "sync": "GIqLQ7qX5R-q",
+   "fault": "none"
+  },
+  {
+   "adk_session_patch_ok": true
+  }
+ ],
+ "receipts_delta": 1,
+ "ledger_rows": 0,
+ "checks": {
+  "port_conflict_at_start": [],
+  "tempdb_empty_at_start": true,
+  "authority_state_fresh": true,
+  "task_authority": true,
+  "agent_env_cp_hook": true,
+  "ready": true,
+  "ready_s": 3.1,
+  "ports_free_after": true,
+  "residual_processes": []
+ },
+ "raw_logs": [
+  "adapter.json",
+  "authority_state.json",
+  "cp_gate.jsonl",
+  "events.jsonl",
+  "logs\\agent_server.log",
+  "logs\\credential-provider-mcp.log",
+  "logs\\credentials_provider_mcp_trigger.log",
+  "logs\\merchant-mcp.log",
+  "logs\\merchant-payment-processor-mcp.log",
+  "logs\\merchant_agent_mcp_trigger.log",
+  "logs\\merchant_payment_processor_mcp_trigger.log",
+  "logs\\shopping-agent.log",
+  "sign_hook.jsonl"
+ ]
+}

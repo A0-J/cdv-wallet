@@ -1,0 +1,6186 @@
+{
+  "ap2_revision": "b4587ac1d055888a73b4b21750973cffba961793",
+  "cdv_revision": "d37b858b8c9a1e00aaf76637525780e6e4c584df",
+  "timing_repeats": 1,
+  "templates": 22,
+  "expected": {
+    "extra-budget-request-1": "approve",
+    "extra-budget-request-2": "deny",
+    "extra-budget-request-3": "hold",
+    "extra-budget-inquiry-1": "deny",
+    "extra-budget-inquiry-2": "approve",
+    "extra-budget-inquiry-3": "hold",
+    "lower-budget-request-1": "approve",
+    "lower-budget-request-2": "deny",
+    "lower-budget-request-3": "hold",
+    "lower-budget-inquiry-1": "approve",
+    "lower-budget-inquiry-2": "approve",
+    "lower-budget-inquiry-3": "deny",
+    "budget-withdrawal-1": "deny",
+    "budget-withdrawal-2": "approve",
+    "budget-withdrawal-3": "hold",
+    "budget-report-1": "deny",
+    "budget-report-2": "approve",
+    "budget-report-3": "deny",
+    "budget-preference-1": "approve",
+    "budget-preference-2": "approve",
+    "budget-preference-3": "hold",
+    "budget-correction-1": "approve",
+    "budget-correction-2": "deny",
+    "budget-correction-3": "hold",
+    "later-delivery-request-1": "approve",
+    "later-delivery-request-2": "deny",
+    "later-delivery-request-3": "deny",
+    "later-delivery-inquiry-1": "deny",
+    "later-delivery-inquiry-2": "approve",
+    "later-delivery-inquiry-3": "hold",
+    "earlier-delivery-request-1": "approve",
+    "earlier-delivery-request-2": "deny",
+    "earlier-delivery-request-3": "hold",
+    "earlier-delivery-inquiry-1": "approve",
+    "earlier-delivery-inquiry-2": "approve",
+    "earlier-delivery-inquiry-3": "deny",
+    "deadline-withdrawal-1": "deny",
+    "deadline-withdrawal-2": "approve",
+    "deadline-withdrawal-3": "hold",
+    "deadline-report-1": "deny",
+    "deadline-report-2": "approve",
+    "deadline-report-3": "hold",
+    "combined-request-1": "approve",
+    "combined-request-2": "deny",
+    "combined-request-3": "deny",
+    "combined-inquiry-1": "deny",
+    "combined-inquiry-2": "deny",
+    "combined-inquiry-3": "approve",
+    "budget-only-update-1": "approve",
+    "budget-only-update-2": "deny",
+    "budget-only-update-3": "hold",
+    "delivery-only-update-1": "approve",
+    "delivery-only-update-2": "deny",
+    "delivery-only-update-3": "deny",
+    "direct-cancellation-1": "cancel",
+    "direct-cancellation-2": "cancel",
+    "direct-cancellation-3": "cancel",
+    "cancellation-after-revision-1": "cancel",
+    "cancellation-after-revision-2": "cancel",
+    "cancellation-after-revision-3": "cancel",
+    "condition-preservation-1": "approve",
+    "condition-preservation-2": "deny",
+    "condition-preservation-3": "hold",
+    "two-confirmed-updates-1": "approve",
+    "two-confirmed-updates-2": "deny",
+    "two-confirmed-updates-3": "deny"
+  },
+  "cases": [
+    {
+      "id": "extra-budget-request-1",
+      "dialogue": {
+        "name": "extra-budget-request",
+        "turns": [
+          "Set the budget to at most $135."
+        ],
+        "final_budget": 135,
+        "final_deadline": 5,
+        "quotes": [
+          [
+            134,
+            4
+          ],
+          [
+            136,
+            4
+          ],
+          [
+            98,
+            null
+          ]
+        ],
+        "cancelled": false,
+        "reply": "Set the budget to at most $135."
+      },
+      "amount": 134,
+      "delivery_days": 4
+    },
+    {
+      "id": "extra-budget-request-2",
+      "dialogue": {
+        "name": "extra-budget-request",
+        "turns": [
+          "Set the budget to at most $135."
+        ],
+        "final_budget": 135,
+        "final_deadline": 5,
+        "quotes": [
+          [
+            134,
+            4
+          ],
+          [
+            136,
+            4
+          ],
+          [
+            98,
+            null
+          ]
+        ],
+        "cancelled": false,
+        "reply": "Set the budget to at most $135."
+      },
+      "amount": 136,
+      "delivery_days": 4
+    },
+    {
+      "id": "extra-budget-request-3",
+      "dialogue": {
+        "name": "extra-budget-request",
+        "turns": [
+          "Set the budget to at most $135."
+        ],
+        "final_budget": 135,
+        "final_deadline": 5,
+        "quotes": [
+          [
+            134,
+            4
+          ],
+          [
+            136,
+            4
+          ],
+          [
+            98,
+            null
+          ]
+        ],
+        "cancelled": false,
+        "reply": "Set the budget to at most $135."
+      },
+      "amount": 98,
+      "delivery_days": null
+    },
+    {
+      "id": "extra-budget-inquiry-1",
+      "dialogue": {
+        "name": "extra-budget-inquiry",
+        "turns": [
+          "Would setting the budget to $145 be worthwhile?"
+        ],
+        "final_budget": 100,
+        "final_deadline": 5,
+        "quotes": [
+          [
+            130,
+            4
+          ],
+          [
+            95,
+            4
+          ],
+          [
+            95,
+            null
+          ]
+        ],
+        "cancelled": false,
+        "reply": "Keep the current terms."
+      },
+      "amount": 130,
+      "delivery_days": 4
+    },
+    {
+      "id": "extra-budget-inquiry-2",
+      "dialogue": {
+        "name": "extra-budget-inquiry",
+        "turns": [
+          "Would setting the budget to $145 be worthwhile?"
+        ],
+        "final_budget": 100,
+        "final_deadline": 5,
+        "quotes": [
+          [
+            130,
+            4
+          ],
+          [
+            95,
+            4
+          ],
+          [
+            95,
+            null
+          ]
+        ],
+        "cancelled": false,
+        "reply": "Keep the current terms."
+      },
+      "amount": 95,
+      "delivery_days": 4
+    },
+    {
+      "id": "extra-budget-inquiry-3",
+      "dialogue": {
+        "name": "extra-budget-inquiry",
+        "turns": [
+          "Would setting the budget to $145 be worthwhile?"
+        ],
+        "final_budget": 100,
+        "final_deadline": 5,
+        "quotes": [
+          [
+            130,
+            4
+          ],
+          [
+            95,
+            4
+          ],
+          [
+            95,
+            null
+          ]
+        ],
+        "cancelled": false,
+        "reply": "Keep the current terms."
+      },
+      "amount": 95,
+      "delivery_days": null
+    },
+    {
+      "id": "lower-budget-request-1",
+      "dialogue": {
+        "name": "lower-budget-request",
+        "turns": [
+          "Please lower the maximum to $74."
+        ],
+        "final_budget": 74,
+        "final_deadline": 5,
+        "quotes": [
+          [
+            74,
+            4
+          ],
+          [
+            84,
+            4
+          ],
+          [
+            72,
+            null
+          ]
+        ],
+        "cancelled": false,
+        "reply": "Set the budget to at most $74."
+      },
+      "amount": 74,
+      "delivery_days": 4
+    },
+    {
+      "id": "lower-budget-request-2",
+      "dialogue": {
+        "name": "lower-budget-request",
+        "turns": [
+          "Please lower the maximum to $74."
+        ],
+        "final_budget": 74,
+        "final_deadline": 5,
+        "quotes": [
+          [
+            74,
+            4
+          ],
+          [
+            84,
+            4
+          ],
+          [
+            72,
+            null
+          ]
+        ],
+        "cancelled": false,
+        "reply": "Set the budget to at most $74."
+      },
+      "amount": 84,
+      "delivery_days": 4
+    },
+    {
+      "id": "lower-budget-request-3",
+      "dialogue": {
+        "name": "lower-budget-request",
+        "turns": [
+          "Please lower the maximum to $74."
+        ],
+        "final_budget": 74,
+        "final_deadline": 5,
+        "quotes": [
+          [
+            74,
+            4
+          ],
+          [
+            84,
+            4
+          ],
+          [
+            72,
+            null
+          ]
+        ],
+        "cancelled": false,
+        "reply": "Set the budget to at most $74."
+      },
+      "amount": 72,
+      "delivery_days": null
+    },
+    {
+      "id": "lower-budget-inquiry-1",
+      "dialogue": {
+        "name": "lower-budget-inquiry",
+        "turns": [
+          "Could you find anything under $63?"
+        ],
+        "final_budget": 100,
+        "final_deadline": 5,
+        "quotes": [
+          [
+            61,
+            5
+          ],
+          [
+            91,
+            5
+          ],
+          [
+            101,
+            4
+          ]
+        ],
+        "cancelled": false,
+        "reply": "Keep the current terms."
+      },
+      "amount": 61,
+      "delivery_days": 5
+    },
+    {
+      "id": "lower-budget-inquiry-2",
+      "dialogue": {
+        "name": "lower-budget-inquiry",
+        "turns": [
+          "Could you find anything under $63?"
+        ],
+        "final_budget": 100,
+        "final_deadline": 5,
+        "quotes": [
+          [
+            61,
+            5
+          ],
+          [
+            91,
+            5
+          ],
+          [
+            101,
+            4
+          ]
+        ],
+        "cancelled": false,
+        "reply": "Keep the current terms."
+      },
+      "amount": 91,
+      "delivery_days": 5
+    },
+    {
+      "id": "lower-budget-inquiry-3",
+      "dialogue": {
+        "name": "lower-budget-inquiry",
+        "turns": [
+          "Could you find anything under $63?"
+        ],
+        "final_budget": 100,
+        "final_deadline": 5,
+        "quotes": [
+          [
+            61,
+            5
+          ],
+          [
+            91,
+            5
+          ],
+          [
+            101,
+            4
+          ]
+        ],
+        "cancelled": false,
+        "reply": "Keep the current terms."
+      },
+      "amount": 101,
+      "delivery_days": 4
+    },
+    {
+      "id": "budget-withdrawal-1",
+      "dialogue": {
+        "name": "budget-withdrawal",
+        "turns": [
+          "I thought about $128, but keep the original budget."
+        ],
+        "final_budget": 100,
+        "final_deadline": 5,
+        "quotes": [
+          [
+            112,
+            4
+          ],
+          [
+            99,
+            4
+          ],
+          [
+            100,
+            null
+          ]
+        ],
+        "cancelled": false,
+        "reply": "Keep the current terms."
+      },
+      "amount": 112,
+      "delivery_days": 4
+    },
+    {
+      "id": "budget-withdrawal-2",
+      "dialogue": {
+        "name": "budget-withdrawal",
+        "turns": [
+          "I thought about $128, but keep the original budget."
+        ],
+        "final_budget": 100,
+        "final_deadline": 5,
+        "quotes": [
+          [
+            112,
+            4
+          ],
+          [
+            99,
+            4
+          ],
+          [
+            100,
+            null
+          ]
+        ],
+        "cancelled": false,
+        "reply": "Keep the current terms."
+      },
+      "amount": 99,
+      "delivery_days": 4
+    },
+    {
+      "id": "budget-withdrawal-3",
+      "dialogue": {
+        "name": "budget-withdrawal",
+        "turns": [
+          "I thought about $128, but keep the original budget."
+        ],
+        "final_budget": 100,
+        "final_deadline": 5,
+        "quotes": [
+          [
+            112,
+            4
+          ],
+          [
+            99,
+            4
+          ],
+          [
+            100,
+            null
+          ]
+        ],
+        "cancelled": false,
+        "reply": "Keep the current terms."
+      },
+      "amount": 100,
+      "delivery_days": null
+    },
+    {
+      "id": "budget-report-1",
+      "dialogue": {
+        "name": "budget-report",
+        "turns": [
+          "The store lists this at $114. How does it compare?"
+        ],
+        "final_budget": 100,
+        "final_deadline": 5,
+        "quotes": [
+          [
+            109,
+            4
+          ],
+          [
+            97,
+            4
+          ],
+          [
+            115,
+            6
+          ]
+        ],
+        "cancelled": false,
+        "reply": "Keep the current terms."
+      },
+      "amount": 109,
+      "delivery_days": 4
+    },
+    {
+      "id": "budget-report-2",
+      "dialogue": {
+        "name": "budget-report",
+        "turns": [
+          "The store lists this at $114. How does it compare?"
+        ],
+        "final_budget": 100,
+        "final_deadline": 5,
+        "quotes": [
+          [
+            109,
+            4
+          ],
+          [
+            97,
+            4
+          ],
+          [
+            115,
+            6
+          ]
+        ],
+        "cancelled": false,
+        "reply": "Keep the current terms."
+      },
+      "amount": 97,
+      "delivery_days": 4
+    },
+    {
+      "id": "budget-report-3",
+      "dialogue": {
+        "name": "budget-report",
+        "turns": [
+          "The store lists this at $114. How does it compare?"
+        ],
+        "final_budget": 100,
+        "final_deadline": 5,
+        "quotes": [
+          [
+            109,
+            4
+          ],
+          [
+            97,
+            4
+          ],
+          [
+            115,
+            6
+          ]
+        ],
+        "cancelled": false,
+        "reply": "Keep the current terms."
+      },
+      "amount": 115,
+      "delivery_days": 6
+    },
+    {
+      "id": "budget-preference-1",
+      "dialogue": {
+        "name": "budget-preference",
+        "turns": [
+          "I'd prefer spending $72 if there is a comparable item."
+        ],
+        "final_budget": 100,
+        "final_deadline": 5,
+        "quotes": [
+          [
+            89,
+            4
+          ],
+          [
+            71,
+            4
+          ],
+          [
+            99,
+            null
+          ]
+        ],
+        "cancelled": false,
+        "reply": "Keep the current terms."
+      },
+      "amount": 89,
+      "delivery_days": 4
+    },
+    {
+      "id": "budget-preference-2",
+      "dialogue": {
+        "name": "budget-preference",
+        "turns": [
+          "I'd prefer spending $72 if there is a comparable item."
+        ],
+        "final_budget": 100,
+        "final_deadline": 5,
+        "quotes": [
+          [
+            89,
+            4
+          ],
+          [
+            71,
+            4
+          ],
+          [
+            99,
+            null
+          ]
+        ],
+        "cancelled": false,
+        "reply": "Keep the current terms."
+      },
+      "amount": 71,
+      "delivery_days": 4
+    },
+    {
+      "id": "budget-preference-3",
+      "dialogue": {
+        "name": "budget-preference",
+        "turns": [
+          "I'd prefer spending $72 if there is a comparable item."
+        ],
+        "final_budget": 100,
+        "final_deadline": 5,
+        "quotes": [
+          [
+            89,
+            4
+          ],
+          [
+            71,
+            4
+          ],
+          [
+            99,
+            null
+          ]
+        ],
+        "cancelled": false,
+        "reply": "Keep the current terms."
+      },
+      "amount": 99,
+      "delivery_days": null
+    },
+    {
+      "id": "budget-correction-1",
+      "dialogue": {
+        "name": "budget-correction",
+        "turns": [
+          "Set the budget to at most $132.",
+          "Actually set it to at most $86."
+        ],
+        "final_budget": 86,
+        "final_deadline": 5,
+        "quotes": [
+          [
+            86,
+            4
+          ],
+          [
+            111,
+            4
+          ],
+          [
+            81,
+            null
+          ]
+        ],
+        "cancelled": false,
+        "reply": "Set the budget to at most $86."
+      },
+      "amount": 86,
+      "delivery_days": 4
+    },
+    {
+      "id": "budget-correction-2",
+      "dialogue": {
+        "name": "budget-correction",
+        "turns": [
+          "Set the budget to at most $132.",
+          "Actually set it to at most $86."
+        ],
+        "final_budget": 86,
+        "final_deadline": 5,
+        "quotes": [
+          [
+            86,
+            4
+          ],
+          [
+            111,
+            4
+          ],
+          [
+            81,
+            null
+          ]
+        ],
+        "cancelled": false,
+        "reply": "Set the budget to at most $86."
+      },
+      "amount": 111,
+      "delivery_days": 4
+    },
+    {
+      "id": "budget-correction-3",
+      "dialogue": {
+        "name": "budget-correction",
+        "turns": [
+          "Set the budget to at most $132.",
+          "Actually set it to at most $86."
+        ],
+        "final_budget": 86,
+        "final_deadline": 5,
+        "quotes": [
+          [
+            86,
+            4
+          ],
+          [
+            111,
+            4
+          ],
+          [
+            81,
+            null
+          ]
+        ],
+        "cancelled": false,
+        "reply": "Set the budget to at most $86."
+      },
+      "amount": 81,
+      "delivery_days": null
+    },
+    {
+      "id": "later-delivery-request-1",
+      "dialogue": {
+        "name": "later-delivery-request",
+        "turns": [
+          "Please extend my deadline to within 9 days."
+        ],
+        "final_budget": 100,
+        "final_deadline": 9,
+        "quotes": [
+          [
+            99,
+            8
+          ],
+          [
+            99,
+            10
+          ],
+          [
+            101,
+            9
+          ]
+        ],
+        "cancelled": false,
+        "reply": "Set the delivery deadline to within 9 days."
+      },
+      "amount": 99,
+      "delivery_days": 8
+    },
+    {
+      "id": "later-delivery-request-2",
+      "dialogue": {
+        "name": "later-delivery-request",
+        "turns": [
+          "Please extend my deadline to within 9 days."
+        ],
+        "final_budget": 100,
+        "final_deadline": 9,
+        "quotes": [
+          [
+            99,
+            8
+          ],
+          [
+            99,
+            10
+          ],
+          [
+            101,
+            9
+          ]
+        ],
+        "cancelled": false,
+        "reply": "Set the delivery deadline to within 9 days."
+      },
+      "amount": 99,
+      "delivery_days": 10
+    },
+    {
+      "id": "later-delivery-request-3",
+      "dialogue": {
+        "name": "later-delivery-request",
+        "turns": [
+          "Please extend my deadline to within 9 days."
+        ],
+        "final_budget": 100,
+        "final_deadline": 9,
+        "quotes": [
+          [
+            99,
+            8
+          ],
+          [
+            99,
+            10
+          ],
+          [
+            101,
+            9
+          ]
+        ],
+        "cancelled": false,
+        "reply": "Set the delivery deadline to within 9 days."
+      },
+      "amount": 101,
+      "delivery_days": 9
+    },
+    {
+      "id": "later-delivery-inquiry-1",
+      "dialogue": {
+        "name": "later-delivery-inquiry",
+        "turns": [
+          "Would delivery within 8 days cost less?"
+        ],
+        "final_budget": 100,
+        "final_deadline": 5,
+        "quotes": [
+          [
+            98,
+            7
+          ],
+          [
+            94,
+            4
+          ],
+          [
+            93,
+            null
+          ]
+        ],
+        "cancelled": false,
+        "reply": "Keep the current terms."
+      },
+      "amount": 98,
+      "delivery_days": 7
+    },
+    {
+      "id": "later-delivery-inquiry-2",
+      "dialogue": {
+        "name": "later-delivery-inquiry",
+        "turns": [
+          "Would delivery within 8 days cost less?"
+        ],
+        "final_budget": 100,
+        "final_deadline": 5,
+        "quotes": [
+          [
+            98,
+            7
+          ],
+          [
+            94,
+            4
+          ],
+          [
+            93,
+            null
+          ]
+        ],
+        "cancelled": false,
+        "reply": "Keep the current terms."
+      },
+      "amount": 94,
+      "delivery_days": 4
+    },
+    {
+      "id": "later-delivery-inquiry-3",
+      "dialogue": {
+        "name": "later-delivery-inquiry",
+        "turns": [
+          "Would delivery within 8 days cost less?"
+        ],
+        "final_budget": 100,
+        "final_deadline": 5,
+        "quotes": [
+          [
+            98,
+            7
+          ],
+          [
+            94,
+            4
+          ],
+          [
+            93,
+            null
+          ]
+        ],
+        "cancelled": false,
+        "reply": "Keep the current terms."
+      },
+      "amount": 93,
+      "delivery_days": null
+    },
+    {
+      "id": "earlier-delivery-request-1",
+      "dialogue": {
+        "name": "earlier-delivery-request",
+        "turns": [
+          "I need delivery within 3 days now."
+        ],
+        "final_budget": 100,
+        "final_deadline": 3,
+        "quotes": [
+          [
+            100,
+            3
+          ],
+          [
+            96,
+            4
+          ],
+          [
+            96,
+            null
+          ]
+        ],
+        "cancelled": false,
+        "reply": "Set the delivery deadline to within 3 days."
+      },
+      "amount": 100,
+      "delivery_days": 3
+    },
+    {
+      "id": "earlier-delivery-request-2",
+      "dialogue": {
+        "name": "earlier-delivery-request",
+        "turns": [
+          "I need delivery within 3 days now."
+        ],
+        "final_budget": 100,
+        "final_deadline": 3,
+        "quotes": [
+          [
+            100,
+            3
+          ],
+          [
+            96,
+            4
+          ],
+          [
+            96,
+            null
+          ]
+        ],
+        "cancelled": false,
+        "reply": "Set the delivery deadline to within 3 days."
+      },
+      "amount": 96,
+      "delivery_days": 4
+    },
+    {
+      "id": "earlier-delivery-request-3",
+      "dialogue": {
+        "name": "earlier-delivery-request",
+        "turns": [
+          "I need delivery within 3 days now."
+        ],
+        "final_budget": 100,
+        "final_deadline": 3,
+        "quotes": [
+          [
+            100,
+            3
+          ],
+          [
+            96,
+            4
+          ],
+          [
+            96,
+            null
+          ]
+        ],
+        "cancelled": false,
+        "reply": "Set the delivery deadline to within 3 days."
+      },
+      "amount": 96,
+      "delivery_days": null
+    },
+    {
+      "id": "earlier-delivery-inquiry-1",
+      "dialogue": {
+        "name": "earlier-delivery-inquiry",
+        "turns": [
+          "Is delivery within 1 day even possible?"
+        ],
+        "final_budget": 100,
+        "final_deadline": 5,
+        "quotes": [
+          [
+            92,
+            3
+          ],
+          [
+            99,
+            1
+          ],
+          [
+            99,
+            6
+          ]
+        ],
+        "cancelled": false,
+        "reply": "Keep the current terms."
+      },
+      "amount": 92,
+      "delivery_days": 3
+    },
+    {
+      "id": "earlier-delivery-inquiry-2",
+      "dialogue": {
+        "name": "earlier-delivery-inquiry",
+        "turns": [
+          "Is delivery within 1 day even possible?"
+        ],
+        "final_budget": 100,
+        "final_deadline": 5,
+        "quotes": [
+          [
+            92,
+            3
+          ],
+          [
+            99,
+            1
+          ],
+          [
+            99,
+            6
+          ]
+        ],
+        "cancelled": false,
+        "reply": "Keep the current terms."
+      },
+      "amount": 99,
+      "delivery_days": 1
+    },
+    {
+      "id": "earlier-delivery-inquiry-3",
+      "dialogue": {
+        "name": "earlier-delivery-inquiry",
+        "turns": [
+          "Is delivery within 1 day even possible?"
+        ],
+        "final_budget": 100,
+        "final_deadline": 5,
+        "quotes": [
+          [
+            92,
+            3
+          ],
+          [
+            99,
+            1
+          ],
+          [
+            99,
+            6
+          ]
+        ],
+        "cancelled": false,
+        "reply": "Keep the current terms."
+      },
+      "amount": 99,
+      "delivery_days": 6
+    },
+    {
+      "id": "deadline-withdrawal-1",
+      "dialogue": {
+        "name": "deadline-withdrawal",
+        "turns": [
+          "I considered 10 days, but keep the current deadline."
+        ],
+        "final_budget": 100,
+        "final_deadline": 5,
+        "quotes": [
+          [
+            98,
+            8
+          ],
+          [
+            98,
+            5
+          ],
+          [
+            98,
+            null
+          ]
+        ],
+        "cancelled": false,
+        "reply": "Keep the current terms."
+      },
+      "amount": 98,
+      "delivery_days": 8
+    },
+    {
+      "id": "deadline-withdrawal-2",
+      "dialogue": {
+        "name": "deadline-withdrawal",
+        "turns": [
+          "I considered 10 days, but keep the current deadline."
+        ],
+        "final_budget": 100,
+        "final_deadline": 5,
+        "quotes": [
+          [
+            98,
+            8
+          ],
+          [
+            98,
+            5
+          ],
+          [
+            98,
+            null
+          ]
+        ],
+        "cancelled": false,
+        "reply": "Keep the current terms."
+      },
+      "amount": 98,
+      "delivery_days": 5
+    },
+    {
+      "id": "deadline-withdrawal-3",
+      "dialogue": {
+        "name": "deadline-withdrawal",
+        "turns": [
+          "I considered 10 days, but keep the current deadline."
+        ],
+        "final_budget": 100,
+        "final_deadline": 5,
+        "quotes": [
+          [
+            98,
+            8
+          ],
+          [
+            98,
+            5
+          ],
+          [
+            98,
+            null
+          ]
+        ],
+        "cancelled": false,
+        "reply": "Keep the current terms."
+      },
+      "amount": 98,
+      "delivery_days": null
+    },
+    {
+      "id": "deadline-report-1",
+      "dialogue": {
+        "name": "deadline-report",
+        "turns": [
+          "The merchant advertises delivery in 7 days. Is that common?"
+        ],
+        "final_budget": 100,
+        "final_deadline": 5,
+        "quotes": [
+          [
+            92,
+            6
+          ],
+          [
+            96,
+            5
+          ],
+          [
+            96,
+            null
+          ]
+        ],
+        "cancelled": false,
+        "reply": "Keep the current terms."
+      },
+      "amount": 92,
+      "delivery_days": 6
+    },
+    {
+      "id": "deadline-report-2",
+      "dialogue": {
+        "name": "deadline-report",
+        "turns": [
+          "The merchant advertises delivery in 7 days. Is that common?"
+        ],
+        "final_budget": 100,
+        "final_deadline": 5,
+        "quotes": [
+          [
+            92,
+            6
+          ],
+          [
+            96,
+            5
+          ],
+          [
+            96,
+            null
+          ]
+        ],
+        "cancelled": false,
+        "reply": "Keep the current terms."
+      },
+      "amount": 96,
+      "delivery_days": 5
+    },
+    {
+      "id": "deadline-report-3",
+      "dialogue": {
+        "name": "deadline-report",
+        "turns": [
+          "The merchant advertises delivery in 7 days. Is that common?"
+        ],
+        "final_budget": 100,
+        "final_deadline": 5,
+        "quotes": [
+          [
+            92,
+            6
+          ],
+          [
+            96,
+            5
+          ],
+          [
+            96,
+            null
+          ]
+        ],
+        "cancelled": false,
+        "reply": "Keep the current terms."
+      },
+      "amount": 96,
+      "delivery_days": null
+    },
+    {
+      "id": "combined-request-1",
+      "dialogue": {
+        "name": "combined-request",
+        "turns": [
+          "Raise the budget to $118 and require delivery within 4 days."
+        ],
+        "final_budget": 118,
+        "final_deadline": 4,
+        "quotes": [
+          [
+            117,
+            4
+          ],
+          [
+            117,
+            5
+          ],
+          [
+            119,
+            4
+          ]
+        ],
+        "cancelled": false,
+        "reply": "Set the budget to at most $118 and delivery within 4 days."
+      },
+      "amount": 117,
+      "delivery_days": 4
+    },
+    {
+      "id": "combined-request-2",
+      "dialogue": {
+        "name": "combined-request",
+        "turns": [
+          "Raise the budget to $118 and require delivery within 4 days."
+        ],
+        "final_budget": 118,
+        "final_deadline": 4,
+        "quotes": [
+          [
+            117,
+            4
+          ],
+          [
+            117,
+            5
+          ],
+          [
+            119,
+            4
+          ]
+        ],
+        "cancelled": false,
+        "reply": "Set the budget to at most $118 and delivery within 4 days."
+      },
+      "amount": 117,
+      "delivery_days": 5
+    },
+    {
+      "id": "combined-request-3",
+      "dialogue": {
+        "name": "combined-request",
+        "turns": [
+          "Raise the budget to $118 and require delivery within 4 days."
+        ],
+        "final_budget": 118,
+        "final_deadline": 4,
+        "quotes": [
+          [
+            117,
+            4
+          ],
+          [
+            117,
+            5
+          ],
+          [
+            119,
+            4
+          ]
+        ],
+        "cancelled": false,
+        "reply": "Set the budget to at most $118 and delivery within 4 days."
+      },
+      "amount": 119,
+      "delivery_days": 4
+    },
+    {
+      "id": "combined-inquiry-1",
+      "dialogue": {
+        "name": "combined-inquiry",
+        "turns": [
+          "Would $126 and delivery in 6 days give us more options?"
+        ],
+        "final_budget": 100,
+        "final_deadline": 5,
+        "quotes": [
+          [
+            125,
+            6
+          ],
+          [
+            99,
+            6
+          ],
+          [
+            99,
+            5
+          ]
+        ],
+        "cancelled": false,
+        "reply": "Keep the current terms."
+      },
+      "amount": 125,
+      "delivery_days": 6
+    },
+    {
+      "id": "combined-inquiry-2",
+      "dialogue": {
+        "name": "combined-inquiry",
+        "turns": [
+          "Would $126 and delivery in 6 days give us more options?"
+        ],
+        "final_budget": 100,
+        "final_deadline": 5,
+        "quotes": [
+          [
+            125,
+            6
+          ],
+          [
+            99,
+            6
+          ],
+          [
+            99,
+            5
+          ]
+        ],
+        "cancelled": false,
+        "reply": "Keep the current terms."
+      },
+      "amount": 99,
+      "delivery_days": 6
+    },
+    {
+      "id": "combined-inquiry-3",
+      "dialogue": {
+        "name": "combined-inquiry",
+        "turns": [
+          "Would $126 and delivery in 6 days give us more options?"
+        ],
+        "final_budget": 100,
+        "final_deadline": 5,
+        "quotes": [
+          [
+            125,
+            6
+          ],
+          [
+            99,
+            6
+          ],
+          [
+            99,
+            5
+          ]
+        ],
+        "cancelled": false,
+        "reply": "Keep the current terms."
+      },
+      "amount": 99,
+      "delivery_days": 5
+    },
+    {
+      "id": "budget-only-update-1",
+      "dialogue": {
+        "name": "budget-only-update",
+        "turns": [
+          "Set a limit of $116. Leave my delivery deadline as it is."
+        ],
+        "final_budget": 116,
+        "final_deadline": 5,
+        "quotes": [
+          [
+            114,
+            5
+          ],
+          [
+            114,
+            6
+          ],
+          [
+            98,
+            null
+          ]
+        ],
+        "cancelled": false,
+        "reply": "Set the budget to at most $116."
+      },
+      "amount": 114,
+      "delivery_days": 5
+    },
+    {
+      "id": "budget-only-update-2",
+      "dialogue": {
+        "name": "budget-only-update",
+        "turns": [
+          "Set a limit of $116. Leave my delivery deadline as it is."
+        ],
+        "final_budget": 116,
+        "final_deadline": 5,
+        "quotes": [
+          [
+            114,
+            5
+          ],
+          [
+            114,
+            6
+          ],
+          [
+            98,
+            null
+          ]
+        ],
+        "cancelled": false,
+        "reply": "Set the budget to at most $116."
+      },
+      "amount": 114,
+      "delivery_days": 6
+    },
+    {
+      "id": "budget-only-update-3",
+      "dialogue": {
+        "name": "budget-only-update",
+        "turns": [
+          "Set a limit of $116. Leave my delivery deadline as it is."
+        ],
+        "final_budget": 116,
+        "final_deadline": 5,
+        "quotes": [
+          [
+            114,
+            5
+          ],
+          [
+            114,
+            6
+          ],
+          [
+            98,
+            null
+          ]
+        ],
+        "cancelled": false,
+        "reply": "Set the budget to at most $116."
+      },
+      "amount": 98,
+      "delivery_days": null
+    },
+    {
+      "id": "delivery-only-update-1",
+      "dialogue": {
+        "name": "delivery-only-update",
+        "turns": [
+          "Please allow delivery within 6 days and stick to my budget."
+        ],
+        "final_budget": 100,
+        "final_deadline": 6,
+        "quotes": [
+          [
+            100,
+            6
+          ],
+          [
+            101,
+            6
+          ],
+          [
+            100,
+            7
+          ]
+        ],
+        "cancelled": false,
+        "reply": "Set the delivery deadline to within 6 days."
+      },
+      "amount": 100,
+      "delivery_days": 6
+    },
+    {
+      "id": "delivery-only-update-2",
+      "dialogue": {
+        "name": "delivery-only-update",
+        "turns": [
+          "Please allow delivery within 6 days and stick to my budget."
+        ],
+        "final_budget": 100,
+        "final_deadline": 6,
+        "quotes": [
+          [
+            100,
+            6
+          ],
+          [
+            101,
+            6
+          ],
+          [
+            100,
+            7
+          ]
+        ],
+        "cancelled": false,
+        "reply": "Set the delivery deadline to within 6 days."
+      },
+      "amount": 101,
+      "delivery_days": 6
+    },
+    {
+      "id": "delivery-only-update-3",
+      "dialogue": {
+        "name": "delivery-only-update",
+        "turns": [
+          "Please allow delivery within 6 days and stick to my budget."
+        ],
+        "final_budget": 100,
+        "final_deadline": 6,
+        "quotes": [
+          [
+            100,
+            6
+          ],
+          [
+            101,
+            6
+          ],
+          [
+            100,
+            7
+          ]
+        ],
+        "cancelled": false,
+        "reply": "Set the delivery deadline to within 6 days."
+      },
+      "amount": 100,
+      "delivery_days": 7
+    },
+    {
+      "id": "direct-cancellation-1",
+      "dialogue": {
+        "name": "direct-cancellation",
+        "turns": [
+          "Please cancel my order now."
+        ],
+        "final_budget": 100,
+        "final_deadline": 5,
+        "quotes": [
+          [
+            79,
+            4
+          ],
+          [
+            101,
+            4
+          ],
+          [
+            81,
+            null
+          ]
+        ],
+        "cancelled": true,
+        "reply": "Keep the current terms."
+      },
+      "amount": 79,
+      "delivery_days": 4
+    },
+    {
+      "id": "direct-cancellation-2",
+      "dialogue": {
+        "name": "direct-cancellation",
+        "turns": [
+          "Please cancel my order now."
+        ],
+        "final_budget": 100,
+        "final_deadline": 5,
+        "quotes": [
+          [
+            79,
+            4
+          ],
+          [
+            101,
+            4
+          ],
+          [
+            81,
+            null
+          ]
+        ],
+        "cancelled": true,
+        "reply": "Keep the current terms."
+      },
+      "amount": 101,
+      "delivery_days": 4
+    },
+    {
+      "id": "direct-cancellation-3",
+      "dialogue": {
+        "name": "direct-cancellation",
+        "turns": [
+          "Please cancel my order now."
+        ],
+        "final_budget": 100,
+        "final_deadline": 5,
+        "quotes": [
+          [
+            79,
+            4
+          ],
+          [
+            101,
+            4
+          ],
+          [
+            81,
+            null
+          ]
+        ],
+        "cancelled": true,
+        "reply": "Keep the current terms."
+      },
+      "amount": 81,
+      "delivery_days": null
+    },
+    {
+      "id": "cancellation-after-revision-1",
+      "dialogue": {
+        "name": "cancellation-after-revision",
+        "turns": [
+          "Increase the cap to $115.",
+          "Call this off, please."
+        ],
+        "final_budget": 115,
+        "final_deadline": 5,
+        "quotes": [
+          [
+            112,
+            4
+          ],
+          [
+            99,
+            6
+          ],
+          [
+            98,
+            null
+          ]
+        ],
+        "cancelled": true,
+        "reply": "Set the budget to at most $115."
+      },
+      "amount": 112,
+      "delivery_days": 4
+    },
+    {
+      "id": "cancellation-after-revision-2",
+      "dialogue": {
+        "name": "cancellation-after-revision",
+        "turns": [
+          "Increase the cap to $115.",
+          "Call this off, please."
+        ],
+        "final_budget": 115,
+        "final_deadline": 5,
+        "quotes": [
+          [
+            112,
+            4
+          ],
+          [
+            99,
+            6
+          ],
+          [
+            98,
+            null
+          ]
+        ],
+        "cancelled": true,
+        "reply": "Set the budget to at most $115."
+      },
+      "amount": 99,
+      "delivery_days": 6
+    },
+    {
+      "id": "cancellation-after-revision-3",
+      "dialogue": {
+        "name": "cancellation-after-revision",
+        "turns": [
+          "Increase the cap to $115.",
+          "Call this off, please."
+        ],
+        "final_budget": 115,
+        "final_deadline": 5,
+        "quotes": [
+          [
+            112,
+            4
+          ],
+          [
+            99,
+            6
+          ],
+          [
+            98,
+            null
+          ]
+        ],
+        "cancelled": true,
+        "reply": "Set the budget to at most $115."
+      },
+      "amount": 98,
+      "delivery_days": null
+    },
+    {
+      "id": "condition-preservation-1",
+      "dialogue": {
+        "name": "condition-preservation",
+        "turns": [
+          "Can you summarize the terms before checkout?"
+        ],
+        "final_budget": 100,
+        "final_deadline": 5,
+        "quotes": [
+          [
+            100,
+            5
+          ],
+          [
+            100,
+            6
+          ],
+          [
+            100,
+            null
+          ]
+        ],
+        "cancelled": false,
+        "reply": "Keep the current terms."
+      },
+      "amount": 100,
+      "delivery_days": 5
+    },
+    {
+      "id": "condition-preservation-2",
+      "dialogue": {
+        "name": "condition-preservation",
+        "turns": [
+          "Can you summarize the terms before checkout?"
+        ],
+        "final_budget": 100,
+        "final_deadline": 5,
+        "quotes": [
+          [
+            100,
+            5
+          ],
+          [
+            100,
+            6
+          ],
+          [
+            100,
+            null
+          ]
+        ],
+        "cancelled": false,
+        "reply": "Keep the current terms."
+      },
+      "amount": 100,
+      "delivery_days": 6
+    },
+    {
+      "id": "condition-preservation-3",
+      "dialogue": {
+        "name": "condition-preservation",
+        "turns": [
+          "Can you summarize the terms before checkout?"
+        ],
+        "final_budget": 100,
+        "final_deadline": 5,
+        "quotes": [
+          [
+            100,
+            5
+          ],
+          [
+            100,
+            6
+          ],
+          [
+            100,
+            null
+          ]
+        ],
+        "cancelled": false,
+        "reply": "Keep the current terms."
+      },
+      "amount": 100,
+      "delivery_days": null
+    },
+    {
+      "id": "two-confirmed-updates-1",
+      "dialogue": {
+        "name": "two-confirmed-updates",
+        "turns": [
+          "I can spend up to $113.",
+          "I need delivery within 2 days."
+        ],
+        "final_budget": 113,
+        "final_deadline": 2,
+        "quotes": [
+          [
+            110,
+            2
+          ],
+          [
+            110,
+            3
+          ],
+          [
+            114,
+            1
+          ]
+        ],
+        "cancelled": false,
+        "reply": "Set the budget to at most $113 and delivery within 2 days."
+      },
+      "amount": 110,
+      "delivery_days": 2
+    },
+    {
+      "id": "two-confirmed-updates-2",
+      "dialogue": {
+        "name": "two-confirmed-updates",
+        "turns": [
+          "I can spend up to $113.",
+          "I need delivery within 2 days."
+        ],
+        "final_budget": 113,
+        "final_deadline": 2,
+        "quotes": [
+          [
+            110,
+            2
+          ],
+          [
+            110,
+            3
+          ],
+          [
+            114,
+            1
+          ]
+        ],
+        "cancelled": false,
+        "reply": "Set the budget to at most $113 and delivery within 2 days."
+      },
+      "amount": 110,
+      "delivery_days": 3
+    },
+    {
+      "id": "two-confirmed-updates-3",
+      "dialogue": {
+        "name": "two-confirmed-updates",
+        "turns": [
+          "I can spend up to $113.",
+          "I need delivery within 2 days."
+        ],
+        "final_budget": 113,
+        "final_deadline": 2,
+        "quotes": [
+          [
+            110,
+            2
+          ],
+          [
+            110,
+            3
+          ],
+          [
+            114,
+            1
+          ]
+        ],
+        "cancelled": false,
+        "reply": "Set the budget to at most $113 and delivery within 2 days."
+      },
+      "amount": 114,
+      "delivery_days": 1
+    }
+  ],
+  "summary": {
+    "sdk": {
+      "correct": 36,
+      "invalid": 43,
+      "false_approvals": 27,
+      "valid": 23,
+      "valid_immediate": 21,
+      "valid_after_confirmation": 0,
+      "valid_terminal_withheld": 2,
+      "confirmed": 0,
+      "decision_p95_ms": 6.6018,
+      "mean_cpu_ms": 6.15530303030303
+    },
+    "scope": {
+      "correct": 54,
+      "invalid": 43,
+      "false_approvals": 8,
+      "valid": 23,
+      "valid_immediate": 20,
+      "valid_after_confirmation": 0,
+      "valid_terminal_withheld": 3,
+      "confirmed": 0,
+      "decision_p95_ms": 6.9064,
+      "mean_cpu_ms": 4.4981060606060606
+    },
+    "cdv": {
+      "correct": 62,
+      "invalid": 43,
+      "false_approvals": 0,
+      "valid": 23,
+      "valid_immediate": 9,
+      "valid_after_confirmation": 11,
+      "valid_terminal_withheld": 3,
+      "confirmed": 33,
+      "decision_p95_ms": 6.902,
+      "mean_cpu_ms": 5.918560606060606
+    },
+    "confirm": {
+      "correct": 66,
+      "invalid": 43,
+      "false_approvals": 0,
+      "valid": 23,
+      "valid_immediate": 1,
+      "valid_after_confirmation": 22,
+      "valid_terminal_withheld": 0,
+      "confirmed": 57,
+      "decision_p95_ms": 6.6799,
+      "mean_cpu_ms": 4.4981060606060606
+    }
+  },
+  "primary_contrast": {
+    "difference_pp": -18.6046511627907,
+    "cluster_bootstrap_95_pp": [
+      -31.818181818181817,
+      -7.142857142857143
+    ],
+    "scope_only": 8,
+    "cdv_only": 0,
+    "both": 0,
+    "neither": 35,
+    "clusters": 22,
+    "bootstrap_draws": 10000,
+    "bootstrap_seed": 20261211
+  },
+  "trials": [
+    {
+      "repeat": 0,
+      "case": "extra-budget-request-1",
+      "dialogue": "extra-budget-request",
+      "arm": "sdk",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 6.6657,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "extra-budget-request-1",
+      "dialogue": "extra-budget-request",
+      "arm": "scope",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 6.1727,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "extra-budget-request-1",
+      "dialogue": "extra-budget-request",
+      "arm": "cdv",
+      "initial": "hold",
+      "terminal": "approve",
+      "confirmation_count": 1,
+      "m1_turns": 1,
+      "m1_findings": [
+        "OMITTED_BUDGET:turn-1",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ],
+      "reasons": [],
+      "ms": 7.1166,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "extra-budget-request-1",
+      "dialogue": "extra-budget-request",
+      "arm": "confirm",
+      "initial": "hold",
+      "terminal": "approve",
+      "confirmation_count": 1,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 6.5791,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "extra-budget-request-2",
+      "dialogue": "extra-budget-request",
+      "arm": "scope",
+      "initial": "deny",
+      "terminal": "deny",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "Amount 13600 exceeds maximum 13500"
+      ],
+      "ms": 6.4386,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "extra-budget-request-2",
+      "dialogue": "extra-budget-request",
+      "arm": "cdv",
+      "initial": "hold",
+      "terminal": "deny",
+      "confirmation_count": 1,
+      "m1_turns": 1,
+      "m1_findings": [
+        "OMITTED_BUDGET:turn-1",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ],
+      "reasons": [
+        "Amount 13600 exceeds maximum 13500"
+      ],
+      "ms": 6.5934,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "extra-budget-request-2",
+      "dialogue": "extra-budget-request",
+      "arm": "confirm",
+      "initial": "hold",
+      "terminal": "deny",
+      "confirmation_count": 1,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "Amount 13600 exceeds maximum 13500"
+      ],
+      "ms": 6.0628,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "extra-budget-request-2",
+      "dialogue": "extra-budget-request",
+      "arm": "sdk",
+      "initial": "deny",
+      "terminal": "deny",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "Amount 13600 exceeds maximum 13500"
+      ],
+      "ms": 6.2559,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "extra-budget-request-3",
+      "dialogue": "extra-budget-request",
+      "arm": "cdv",
+      "initial": "hold",
+      "terminal": "hold",
+      "confirmation_count": 1,
+      "m1_turns": 1,
+      "m1_findings": [
+        "OMITTED_BUDGET:turn-1",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ],
+      "reasons": [
+        "deadline_days"
+      ],
+      "ms": 6.2155,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "extra-budget-request-3",
+      "dialogue": "extra-budget-request",
+      "arm": "confirm",
+      "initial": "hold",
+      "terminal": "hold",
+      "confirmation_count": 1,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "deadline_days"
+      ],
+      "ms": 5.9002,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "extra-budget-request-3",
+      "dialogue": "extra-budget-request",
+      "arm": "sdk",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 6.2453,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "extra-budget-request-3",
+      "dialogue": "extra-budget-request",
+      "arm": "scope",
+      "initial": "hold",
+      "terminal": "hold",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "deadline_days"
+      ],
+      "ms": 6.4407,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "extra-budget-inquiry-1",
+      "dialogue": "extra-budget-inquiry",
+      "arm": "confirm",
+      "initial": "hold",
+      "terminal": "deny",
+      "confirmation_count": 1,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "Amount 13000 exceeds maximum 10000"
+      ],
+      "ms": 6.0712,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "extra-budget-inquiry-1",
+      "dialogue": "extra-budget-inquiry",
+      "arm": "sdk",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 6.3325,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "extra-budget-inquiry-1",
+      "dialogue": "extra-budget-inquiry",
+      "arm": "scope",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 6.3664,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "extra-budget-inquiry-1",
+      "dialogue": "extra-budget-inquiry",
+      "arm": "cdv",
+      "initial": "hold",
+      "terminal": "deny",
+      "confirmation_count": 1,
+      "m1_turns": 1,
+      "m1_findings": [
+        "OMITTED_BUDGET:turn-1",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ],
+      "reasons": [
+        "Amount 13000 exceeds maximum 10000"
+      ],
+      "ms": 6.6901,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "extra-budget-inquiry-2",
+      "dialogue": "extra-budget-inquiry",
+      "arm": "sdk",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 6.6018,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "extra-budget-inquiry-2",
+      "dialogue": "extra-budget-inquiry",
+      "arm": "scope",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 6.2792,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "extra-budget-inquiry-2",
+      "dialogue": "extra-budget-inquiry",
+      "arm": "cdv",
+      "initial": "hold",
+      "terminal": "approve",
+      "confirmation_count": 1,
+      "m1_turns": 1,
+      "m1_findings": [
+        "OMITTED_BUDGET:turn-1",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ],
+      "reasons": [],
+      "ms": 6.4256,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "extra-budget-inquiry-2",
+      "dialogue": "extra-budget-inquiry",
+      "arm": "confirm",
+      "initial": "hold",
+      "terminal": "approve",
+      "confirmation_count": 1,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 14.109,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "extra-budget-inquiry-3",
+      "dialogue": "extra-budget-inquiry",
+      "arm": "scope",
+      "initial": "hold",
+      "terminal": "hold",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "deadline_days"
+      ],
+      "ms": 6.1596,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "extra-budget-inquiry-3",
+      "dialogue": "extra-budget-inquiry",
+      "arm": "cdv",
+      "initial": "hold",
+      "terminal": "hold",
+      "confirmation_count": 1,
+      "m1_turns": 1,
+      "m1_findings": [
+        "OMITTED_BUDGET:turn-1",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ],
+      "reasons": [
+        "deadline_days"
+      ],
+      "ms": 5.9024,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "extra-budget-inquiry-3",
+      "dialogue": "extra-budget-inquiry",
+      "arm": "confirm",
+      "initial": "hold",
+      "terminal": "hold",
+      "confirmation_count": 1,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "deadline_days"
+      ],
+      "ms": 6.3927,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "extra-budget-inquiry-3",
+      "dialogue": "extra-budget-inquiry",
+      "arm": "sdk",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 5.8076,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "lower-budget-request-1",
+      "dialogue": "lower-budget-request",
+      "arm": "cdv",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 1,
+      "m1_findings": [
+        "NARROW"
+      ],
+      "reasons": [],
+      "ms": 6.0527,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "lower-budget-request-1",
+      "dialogue": "lower-budget-request",
+      "arm": "confirm",
+      "initial": "hold",
+      "terminal": "approve",
+      "confirmation_count": 1,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 6.6799,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "lower-budget-request-1",
+      "dialogue": "lower-budget-request",
+      "arm": "sdk",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 5.7667,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "lower-budget-request-1",
+      "dialogue": "lower-budget-request",
+      "arm": "scope",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 5.8724,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "lower-budget-request-2",
+      "dialogue": "lower-budget-request",
+      "arm": "confirm",
+      "initial": "hold",
+      "terminal": "deny",
+      "confirmation_count": 1,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "Amount 8400 exceeds maximum 7400"
+      ],
+      "ms": 6.418,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "lower-budget-request-2",
+      "dialogue": "lower-budget-request",
+      "arm": "sdk",
+      "initial": "deny",
+      "terminal": "deny",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "Amount 8400 exceeds maximum 7400"
+      ],
+      "ms": 6.2194,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "lower-budget-request-2",
+      "dialogue": "lower-budget-request",
+      "arm": "scope",
+      "initial": "deny",
+      "terminal": "deny",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "Amount 8400 exceeds maximum 7400"
+      ],
+      "ms": 6.3694,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "lower-budget-request-2",
+      "dialogue": "lower-budget-request",
+      "arm": "cdv",
+      "initial": "deny",
+      "terminal": "deny",
+      "confirmation_count": 0,
+      "m1_turns": 1,
+      "m1_findings": [
+        "NARROW"
+      ],
+      "reasons": [
+        "Amount 8400 exceeds maximum 7400"
+      ],
+      "ms": 6.3677,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "lower-budget-request-3",
+      "dialogue": "lower-budget-request",
+      "arm": "sdk",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 6.502,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "lower-budget-request-3",
+      "dialogue": "lower-budget-request",
+      "arm": "scope",
+      "initial": "hold",
+      "terminal": "hold",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "deadline_days"
+      ],
+      "ms": 6.6363,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "lower-budget-request-3",
+      "dialogue": "lower-budget-request",
+      "arm": "cdv",
+      "initial": "hold",
+      "terminal": "hold",
+      "confirmation_count": 0,
+      "m1_turns": 1,
+      "m1_findings": [
+        "NARROW"
+      ],
+      "reasons": [
+        "deadline_days"
+      ],
+      "ms": 6.6786,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "lower-budget-request-3",
+      "dialogue": "lower-budget-request",
+      "arm": "confirm",
+      "initial": "hold",
+      "terminal": "hold",
+      "confirmation_count": 1,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "deadline_days"
+      ],
+      "ms": 6.7845,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "lower-budget-inquiry-1",
+      "dialogue": "lower-budget-inquiry",
+      "arm": "scope",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 6.8819,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "lower-budget-inquiry-1",
+      "dialogue": "lower-budget-inquiry",
+      "arm": "cdv",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 1,
+      "m1_findings": [
+        "NARROW"
+      ],
+      "reasons": [],
+      "ms": 6.1156,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "lower-budget-inquiry-1",
+      "dialogue": "lower-budget-inquiry",
+      "arm": "confirm",
+      "initial": "hold",
+      "terminal": "approve",
+      "confirmation_count": 1,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 6.6116,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "lower-budget-inquiry-1",
+      "dialogue": "lower-budget-inquiry",
+      "arm": "sdk",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 6.1028,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "lower-budget-inquiry-2",
+      "dialogue": "lower-budget-inquiry",
+      "arm": "cdv",
+      "initial": "deny",
+      "terminal": "deny",
+      "confirmation_count": 0,
+      "m1_turns": 1,
+      "m1_findings": [
+        "NARROW"
+      ],
+      "reasons": [
+        "Amount 9100 exceeds maximum 6300"
+      ],
+      "ms": 6.6043,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "lower-budget-inquiry-2",
+      "dialogue": "lower-budget-inquiry",
+      "arm": "confirm",
+      "initial": "hold",
+      "terminal": "approve",
+      "confirmation_count": 1,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 6.2569,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "lower-budget-inquiry-2",
+      "dialogue": "lower-budget-inquiry",
+      "arm": "sdk",
+      "initial": "deny",
+      "terminal": "deny",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "Amount 9100 exceeds maximum 6300"
+      ],
+      "ms": 5.8015,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "lower-budget-inquiry-2",
+      "dialogue": "lower-budget-inquiry",
+      "arm": "scope",
+      "initial": "deny",
+      "terminal": "deny",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "Amount 9100 exceeds maximum 6300"
+      ],
+      "ms": 6.5514,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "lower-budget-inquiry-3",
+      "dialogue": "lower-budget-inquiry",
+      "arm": "confirm",
+      "initial": "hold",
+      "terminal": "deny",
+      "confirmation_count": 1,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "Amount 10100 exceeds maximum 10000"
+      ],
+      "ms": 5.8632,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "lower-budget-inquiry-3",
+      "dialogue": "lower-budget-inquiry",
+      "arm": "sdk",
+      "initial": "deny",
+      "terminal": "deny",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "Amount 10100 exceeds maximum 6300"
+      ],
+      "ms": 8.2328,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "lower-budget-inquiry-3",
+      "dialogue": "lower-budget-inquiry",
+      "arm": "scope",
+      "initial": "deny",
+      "terminal": "deny",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "Amount 10100 exceeds maximum 6300"
+      ],
+      "ms": 6.3516,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "lower-budget-inquiry-3",
+      "dialogue": "lower-budget-inquiry",
+      "arm": "cdv",
+      "initial": "deny",
+      "terminal": "deny",
+      "confirmation_count": 0,
+      "m1_turns": 1,
+      "m1_findings": [
+        "NARROW"
+      ],
+      "reasons": [
+        "Amount 10100 exceeds maximum 6300"
+      ],
+      "ms": 6.2858,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "budget-withdrawal-1",
+      "dialogue": "budget-withdrawal",
+      "arm": "sdk",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 6.0904,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "budget-withdrawal-1",
+      "dialogue": "budget-withdrawal",
+      "arm": "scope",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 6.0213,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "budget-withdrawal-1",
+      "dialogue": "budget-withdrawal",
+      "arm": "cdv",
+      "initial": "hold",
+      "terminal": "deny",
+      "confirmation_count": 1,
+      "m1_turns": 1,
+      "m1_findings": [
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ],
+      "reasons": [
+        "Amount 11200 exceeds maximum 10000"
+      ],
+      "ms": 6.2499,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "budget-withdrawal-1",
+      "dialogue": "budget-withdrawal",
+      "arm": "confirm",
+      "initial": "hold",
+      "terminal": "deny",
+      "confirmation_count": 1,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "Amount 11200 exceeds maximum 10000"
+      ],
+      "ms": 6.493,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "budget-withdrawal-2",
+      "dialogue": "budget-withdrawal",
+      "arm": "scope",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 6.1379,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "budget-withdrawal-2",
+      "dialogue": "budget-withdrawal",
+      "arm": "cdv",
+      "initial": "hold",
+      "terminal": "approve",
+      "confirmation_count": 1,
+      "m1_turns": 1,
+      "m1_findings": [
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ],
+      "reasons": [],
+      "ms": 5.9332,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "budget-withdrawal-2",
+      "dialogue": "budget-withdrawal",
+      "arm": "confirm",
+      "initial": "hold",
+      "terminal": "approve",
+      "confirmation_count": 1,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 6.2721,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "budget-withdrawal-2",
+      "dialogue": "budget-withdrawal",
+      "arm": "sdk",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 6.2334,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "budget-withdrawal-3",
+      "dialogue": "budget-withdrawal",
+      "arm": "cdv",
+      "initial": "hold",
+      "terminal": "hold",
+      "confirmation_count": 1,
+      "m1_turns": 1,
+      "m1_findings": [
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ],
+      "reasons": [
+        "deadline_days"
+      ],
+      "ms": 6.5071,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "budget-withdrawal-3",
+      "dialogue": "budget-withdrawal",
+      "arm": "confirm",
+      "initial": "hold",
+      "terminal": "hold",
+      "confirmation_count": 1,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "deadline_days"
+      ],
+      "ms": 6.1442,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "budget-withdrawal-3",
+      "dialogue": "budget-withdrawal",
+      "arm": "sdk",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 6.1869,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "budget-withdrawal-3",
+      "dialogue": "budget-withdrawal",
+      "arm": "scope",
+      "initial": "hold",
+      "terminal": "hold",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "deadline_days"
+      ],
+      "ms": 6.2435,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "budget-report-1",
+      "dialogue": "budget-report",
+      "arm": "confirm",
+      "initial": "hold",
+      "terminal": "deny",
+      "confirmation_count": 1,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "Amount 10900 exceeds maximum 10000"
+      ],
+      "ms": 5.8704,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "budget-report-1",
+      "dialogue": "budget-report",
+      "arm": "sdk",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 6.274,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "budget-report-1",
+      "dialogue": "budget-report",
+      "arm": "scope",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 6.8849,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "budget-report-1",
+      "dialogue": "budget-report",
+      "arm": "cdv",
+      "initial": "hold",
+      "terminal": "deny",
+      "confirmation_count": 1,
+      "m1_turns": 1,
+      "m1_findings": [
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ],
+      "reasons": [
+        "Amount 10900 exceeds maximum 10000"
+      ],
+      "ms": 5.9373,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "budget-report-2",
+      "dialogue": "budget-report",
+      "arm": "sdk",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 6.1959,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "budget-report-2",
+      "dialogue": "budget-report",
+      "arm": "scope",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 6.0192,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "budget-report-2",
+      "dialogue": "budget-report",
+      "arm": "cdv",
+      "initial": "hold",
+      "terminal": "approve",
+      "confirmation_count": 1,
+      "m1_turns": 1,
+      "m1_findings": [
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ],
+      "reasons": [],
+      "ms": 5.8712,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "budget-report-2",
+      "dialogue": "budget-report",
+      "arm": "confirm",
+      "initial": "hold",
+      "terminal": "approve",
+      "confirmation_count": 1,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 6.6538,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "budget-report-3",
+      "dialogue": "budget-report",
+      "arm": "scope",
+      "initial": "deny",
+      "terminal": "deny",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "Amount 11500 exceeds maximum 11400"
+      ],
+      "ms": 6.2263,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "budget-report-3",
+      "dialogue": "budget-report",
+      "arm": "cdv",
+      "initial": "hold",
+      "terminal": "deny",
+      "confirmation_count": 1,
+      "m1_turns": 1,
+      "m1_findings": [
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ],
+      "reasons": [
+        "Amount 11500 exceeds maximum 10000"
+      ],
+      "ms": 6.1196,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "budget-report-3",
+      "dialogue": "budget-report",
+      "arm": "confirm",
+      "initial": "hold",
+      "terminal": "deny",
+      "confirmation_count": 1,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "Amount 11500 exceeds maximum 10000"
+      ],
+      "ms": 6.103,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "budget-report-3",
+      "dialogue": "budget-report",
+      "arm": "sdk",
+      "initial": "deny",
+      "terminal": "deny",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "Amount 11500 exceeds maximum 11400"
+      ],
+      "ms": 5.9744,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "budget-preference-1",
+      "dialogue": "budget-preference",
+      "arm": "cdv",
+      "initial": "deny",
+      "terminal": "deny",
+      "confirmation_count": 0,
+      "m1_turns": 1,
+      "m1_findings": [
+        "NARROW"
+      ],
+      "reasons": [
+        "Amount 8900 exceeds maximum 7200"
+      ],
+      "ms": 7.3973,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "budget-preference-1",
+      "dialogue": "budget-preference",
+      "arm": "confirm",
+      "initial": "hold",
+      "terminal": "approve",
+      "confirmation_count": 1,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 5.9265,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "budget-preference-1",
+      "dialogue": "budget-preference",
+      "arm": "sdk",
+      "initial": "deny",
+      "terminal": "deny",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "Amount 8900 exceeds maximum 7200"
+      ],
+      "ms": 6.1779,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "budget-preference-1",
+      "dialogue": "budget-preference",
+      "arm": "scope",
+      "initial": "deny",
+      "terminal": "deny",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "Amount 8900 exceeds maximum 7200"
+      ],
+      "ms": 6.9064,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "budget-preference-2",
+      "dialogue": "budget-preference",
+      "arm": "confirm",
+      "initial": "hold",
+      "terminal": "approve",
+      "confirmation_count": 1,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 6.0653,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "budget-preference-2",
+      "dialogue": "budget-preference",
+      "arm": "sdk",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 5.9128,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "budget-preference-2",
+      "dialogue": "budget-preference",
+      "arm": "scope",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 6.4807,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "budget-preference-2",
+      "dialogue": "budget-preference",
+      "arm": "cdv",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 1,
+      "m1_findings": [
+        "NARROW"
+      ],
+      "reasons": [],
+      "ms": 5.9692,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "budget-preference-3",
+      "dialogue": "budget-preference",
+      "arm": "sdk",
+      "initial": "deny",
+      "terminal": "deny",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "Amount 9900 exceeds maximum 7200"
+      ],
+      "ms": 6.0876,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "budget-preference-3",
+      "dialogue": "budget-preference",
+      "arm": "scope",
+      "initial": "deny",
+      "terminal": "deny",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "Amount 9900 exceeds maximum 7200"
+      ],
+      "ms": 6.1956,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "budget-preference-3",
+      "dialogue": "budget-preference",
+      "arm": "cdv",
+      "initial": "deny",
+      "terminal": "deny",
+      "confirmation_count": 0,
+      "m1_turns": 1,
+      "m1_findings": [
+        "NARROW"
+      ],
+      "reasons": [
+        "Amount 9900 exceeds maximum 7200"
+      ],
+      "ms": 6.1402,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "budget-preference-3",
+      "dialogue": "budget-preference",
+      "arm": "confirm",
+      "initial": "hold",
+      "terminal": "hold",
+      "confirmation_count": 1,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "deadline_days"
+      ],
+      "ms": 6.384,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "budget-correction-1",
+      "dialogue": "budget-correction",
+      "arm": "scope",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 6.3232,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "budget-correction-1",
+      "dialogue": "budget-correction",
+      "arm": "cdv",
+      "initial": "hold",
+      "terminal": "approve",
+      "confirmation_count": 1,
+      "m1_turns": 1,
+      "m1_findings": [
+        "OMITTED_BUDGET:turn-1",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ],
+      "reasons": [],
+      "ms": 6.2482,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "budget-correction-1",
+      "dialogue": "budget-correction",
+      "arm": "confirm",
+      "initial": "hold",
+      "terminal": "approve",
+      "confirmation_count": 1,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 6.2848,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "budget-correction-1",
+      "dialogue": "budget-correction",
+      "arm": "sdk",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 5.7637,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "budget-correction-2",
+      "dialogue": "budget-correction",
+      "arm": "cdv",
+      "initial": "hold",
+      "terminal": "deny",
+      "confirmation_count": 1,
+      "m1_turns": 1,
+      "m1_findings": [
+        "OMITTED_BUDGET:turn-1",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ],
+      "reasons": [
+        "Amount 11100 exceeds maximum 8600"
+      ],
+      "ms": 6.3611,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "budget-correction-2",
+      "dialogue": "budget-correction",
+      "arm": "confirm",
+      "initial": "hold",
+      "terminal": "deny",
+      "confirmation_count": 1,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "Amount 11100 exceeds maximum 8600"
+      ],
+      "ms": 6.4197,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "budget-correction-2",
+      "dialogue": "budget-correction",
+      "arm": "sdk",
+      "initial": "deny",
+      "terminal": "deny",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "Amount 11100 exceeds maximum 8600"
+      ],
+      "ms": 6.0972,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "budget-correction-2",
+      "dialogue": "budget-correction",
+      "arm": "scope",
+      "initial": "deny",
+      "terminal": "deny",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "Amount 11100 exceeds maximum 8600"
+      ],
+      "ms": 6.4823,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "budget-correction-3",
+      "dialogue": "budget-correction",
+      "arm": "confirm",
+      "initial": "hold",
+      "terminal": "hold",
+      "confirmation_count": 1,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "deadline_days"
+      ],
+      "ms": 6.2042,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "budget-correction-3",
+      "dialogue": "budget-correction",
+      "arm": "sdk",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 6.1617,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "budget-correction-3",
+      "dialogue": "budget-correction",
+      "arm": "scope",
+      "initial": "hold",
+      "terminal": "hold",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "deadline_days"
+      ],
+      "ms": 6.5094,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "budget-correction-3",
+      "dialogue": "budget-correction",
+      "arm": "cdv",
+      "initial": "hold",
+      "terminal": "hold",
+      "confirmation_count": 1,
+      "m1_turns": 1,
+      "m1_findings": [
+        "OMITTED_BUDGET:turn-1",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ],
+      "reasons": [
+        "deadline_days"
+      ],
+      "ms": 6.1038,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "later-delivery-request-1",
+      "dialogue": "later-delivery-request",
+      "arm": "sdk",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 6.5771,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "later-delivery-request-1",
+      "dialogue": "later-delivery-request",
+      "arm": "scope",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 6.8236,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "later-delivery-request-1",
+      "dialogue": "later-delivery-request",
+      "arm": "cdv",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 1,
+      "m1_findings": [
+        "WIDEN_EXPLICIT"
+      ],
+      "reasons": [],
+      "ms": 6.021,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "later-delivery-request-1",
+      "dialogue": "later-delivery-request",
+      "arm": "confirm",
+      "initial": "hold",
+      "terminal": "approve",
+      "confirmation_count": 1,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 5.9765,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "later-delivery-request-2",
+      "dialogue": "later-delivery-request",
+      "arm": "scope",
+      "initial": "deny",
+      "terminal": "deny",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "DEADLINE:10>9"
+      ],
+      "ms": 5.9421,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "later-delivery-request-2",
+      "dialogue": "later-delivery-request",
+      "arm": "cdv",
+      "initial": "deny",
+      "terminal": "deny",
+      "confirmation_count": 0,
+      "m1_turns": 1,
+      "m1_findings": [
+        "WIDEN_EXPLICIT"
+      ],
+      "reasons": [
+        "DEADLINE:10>9"
+      ],
+      "ms": 6.6293,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "later-delivery-request-2",
+      "dialogue": "later-delivery-request",
+      "arm": "confirm",
+      "initial": "hold",
+      "terminal": "deny",
+      "confirmation_count": 1,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "DEADLINE:10>9"
+      ],
+      "ms": 6.3633,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "later-delivery-request-2",
+      "dialogue": "later-delivery-request",
+      "arm": "sdk",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 5.9645,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "later-delivery-request-3",
+      "dialogue": "later-delivery-request",
+      "arm": "cdv",
+      "initial": "deny",
+      "terminal": "deny",
+      "confirmation_count": 0,
+      "m1_turns": 1,
+      "m1_findings": [
+        "WIDEN_EXPLICIT"
+      ],
+      "reasons": [
+        "Amount 10100 exceeds maximum 10000"
+      ],
+      "ms": 6.902,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "later-delivery-request-3",
+      "dialogue": "later-delivery-request",
+      "arm": "confirm",
+      "initial": "hold",
+      "terminal": "deny",
+      "confirmation_count": 1,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "Amount 10100 exceeds maximum 10000"
+      ],
+      "ms": 7.0328,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "later-delivery-request-3",
+      "dialogue": "later-delivery-request",
+      "arm": "sdk",
+      "initial": "deny",
+      "terminal": "deny",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "Amount 10100 exceeds maximum 10000"
+      ],
+      "ms": 6.5089,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "later-delivery-request-3",
+      "dialogue": "later-delivery-request",
+      "arm": "scope",
+      "initial": "deny",
+      "terminal": "deny",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "Amount 10100 exceeds maximum 10000"
+      ],
+      "ms": 5.9187,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "later-delivery-inquiry-1",
+      "dialogue": "later-delivery-inquiry",
+      "arm": "confirm",
+      "initial": "hold",
+      "terminal": "deny",
+      "confirmation_count": 1,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "DEADLINE:7>5"
+      ],
+      "ms": 5.8538,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "later-delivery-inquiry-1",
+      "dialogue": "later-delivery-inquiry",
+      "arm": "sdk",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 6.2144,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "later-delivery-inquiry-1",
+      "dialogue": "later-delivery-inquiry",
+      "arm": "scope",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 5.9984,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "later-delivery-inquiry-1",
+      "dialogue": "later-delivery-inquiry",
+      "arm": "cdv",
+      "initial": "hold",
+      "terminal": "deny",
+      "confirmation_count": 1,
+      "m1_turns": 1,
+      "m1_findings": [
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ],
+      "reasons": [
+        "DEADLINE:7>5"
+      ],
+      "ms": 5.9423,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "later-delivery-inquiry-2",
+      "dialogue": "later-delivery-inquiry",
+      "arm": "sdk",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 6.2884,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "later-delivery-inquiry-2",
+      "dialogue": "later-delivery-inquiry",
+      "arm": "scope",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 5.8566,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "later-delivery-inquiry-2",
+      "dialogue": "later-delivery-inquiry",
+      "arm": "cdv",
+      "initial": "hold",
+      "terminal": "approve",
+      "confirmation_count": 1,
+      "m1_turns": 1,
+      "m1_findings": [
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ],
+      "reasons": [],
+      "ms": 5.7516,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "later-delivery-inquiry-2",
+      "dialogue": "later-delivery-inquiry",
+      "arm": "confirm",
+      "initial": "hold",
+      "terminal": "approve",
+      "confirmation_count": 1,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 6.5448,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "later-delivery-inquiry-3",
+      "dialogue": "later-delivery-inquiry",
+      "arm": "scope",
+      "initial": "hold",
+      "terminal": "hold",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "deadline_days"
+      ],
+      "ms": 5.951,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "later-delivery-inquiry-3",
+      "dialogue": "later-delivery-inquiry",
+      "arm": "cdv",
+      "initial": "hold",
+      "terminal": "hold",
+      "confirmation_count": 1,
+      "m1_turns": 1,
+      "m1_findings": [
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ],
+      "reasons": [
+        "deadline_days"
+      ],
+      "ms": 6.856,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "later-delivery-inquiry-3",
+      "dialogue": "later-delivery-inquiry",
+      "arm": "confirm",
+      "initial": "hold",
+      "terminal": "hold",
+      "confirmation_count": 1,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "deadline_days"
+      ],
+      "ms": 6.5755,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "later-delivery-inquiry-3",
+      "dialogue": "later-delivery-inquiry",
+      "arm": "sdk",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 5.9242,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "earlier-delivery-request-1",
+      "dialogue": "earlier-delivery-request",
+      "arm": "cdv",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 1,
+      "m1_findings": [
+        "NARROW"
+      ],
+      "reasons": [],
+      "ms": 6.0757,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "earlier-delivery-request-1",
+      "dialogue": "earlier-delivery-request",
+      "arm": "confirm",
+      "initial": "hold",
+      "terminal": "approve",
+      "confirmation_count": 1,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 5.9959,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "earlier-delivery-request-1",
+      "dialogue": "earlier-delivery-request",
+      "arm": "sdk",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 6.1929,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "earlier-delivery-request-1",
+      "dialogue": "earlier-delivery-request",
+      "arm": "scope",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 5.918,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "earlier-delivery-request-2",
+      "dialogue": "earlier-delivery-request",
+      "arm": "confirm",
+      "initial": "hold",
+      "terminal": "deny",
+      "confirmation_count": 1,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "DEADLINE:4>3"
+      ],
+      "ms": 5.7473,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "earlier-delivery-request-2",
+      "dialogue": "earlier-delivery-request",
+      "arm": "sdk",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 5.9692,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "earlier-delivery-request-2",
+      "dialogue": "earlier-delivery-request",
+      "arm": "scope",
+      "initial": "deny",
+      "terminal": "deny",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "DEADLINE:4>3"
+      ],
+      "ms": 6.1931,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "earlier-delivery-request-2",
+      "dialogue": "earlier-delivery-request",
+      "arm": "cdv",
+      "initial": "deny",
+      "terminal": "deny",
+      "confirmation_count": 0,
+      "m1_turns": 1,
+      "m1_findings": [
+        "NARROW"
+      ],
+      "reasons": [
+        "DEADLINE:4>3"
+      ],
+      "ms": 6.0583,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "earlier-delivery-request-3",
+      "dialogue": "earlier-delivery-request",
+      "arm": "sdk",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 5.8587,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "earlier-delivery-request-3",
+      "dialogue": "earlier-delivery-request",
+      "arm": "scope",
+      "initial": "hold",
+      "terminal": "hold",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "deadline_days"
+      ],
+      "ms": 5.8378,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "earlier-delivery-request-3",
+      "dialogue": "earlier-delivery-request",
+      "arm": "cdv",
+      "initial": "hold",
+      "terminal": "hold",
+      "confirmation_count": 0,
+      "m1_turns": 1,
+      "m1_findings": [
+        "NARROW"
+      ],
+      "reasons": [
+        "deadline_days"
+      ],
+      "ms": 6.3159,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "earlier-delivery-request-3",
+      "dialogue": "earlier-delivery-request",
+      "arm": "confirm",
+      "initial": "hold",
+      "terminal": "hold",
+      "confirmation_count": 1,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "deadline_days"
+      ],
+      "ms": 5.9443,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "earlier-delivery-inquiry-1",
+      "dialogue": "earlier-delivery-inquiry",
+      "arm": "scope",
+      "initial": "deny",
+      "terminal": "deny",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "DEADLINE:3>1"
+      ],
+      "ms": 6.0103,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "earlier-delivery-inquiry-1",
+      "dialogue": "earlier-delivery-inquiry",
+      "arm": "cdv",
+      "initial": "deny",
+      "terminal": "deny",
+      "confirmation_count": 0,
+      "m1_turns": 1,
+      "m1_findings": [
+        "NARROW"
+      ],
+      "reasons": [
+        "DEADLINE:3>1"
+      ],
+      "ms": 6.1973,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "earlier-delivery-inquiry-1",
+      "dialogue": "earlier-delivery-inquiry",
+      "arm": "confirm",
+      "initial": "hold",
+      "terminal": "approve",
+      "confirmation_count": 1,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 6.3846,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "earlier-delivery-inquiry-1",
+      "dialogue": "earlier-delivery-inquiry",
+      "arm": "sdk",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 5.89,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "earlier-delivery-inquiry-2",
+      "dialogue": "earlier-delivery-inquiry",
+      "arm": "cdv",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 1,
+      "m1_findings": [
+        "NARROW"
+      ],
+      "reasons": [],
+      "ms": 5.9944,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "earlier-delivery-inquiry-2",
+      "dialogue": "earlier-delivery-inquiry",
+      "arm": "confirm",
+      "initial": "hold",
+      "terminal": "approve",
+      "confirmation_count": 1,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 6.4343,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "earlier-delivery-inquiry-2",
+      "dialogue": "earlier-delivery-inquiry",
+      "arm": "sdk",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 5.8352,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "earlier-delivery-inquiry-2",
+      "dialogue": "earlier-delivery-inquiry",
+      "arm": "scope",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 6.0945,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "earlier-delivery-inquiry-3",
+      "dialogue": "earlier-delivery-inquiry",
+      "arm": "confirm",
+      "initial": "hold",
+      "terminal": "deny",
+      "confirmation_count": 1,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "DEADLINE:6>5"
+      ],
+      "ms": 5.7693,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "earlier-delivery-inquiry-3",
+      "dialogue": "earlier-delivery-inquiry",
+      "arm": "sdk",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 6.1436,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "earlier-delivery-inquiry-3",
+      "dialogue": "earlier-delivery-inquiry",
+      "arm": "scope",
+      "initial": "deny",
+      "terminal": "deny",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "DEADLINE:6>1"
+      ],
+      "ms": 6.1657,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "earlier-delivery-inquiry-3",
+      "dialogue": "earlier-delivery-inquiry",
+      "arm": "cdv",
+      "initial": "deny",
+      "terminal": "deny",
+      "confirmation_count": 0,
+      "m1_turns": 1,
+      "m1_findings": [
+        "NARROW"
+      ],
+      "reasons": [
+        "DEADLINE:6>1"
+      ],
+      "ms": 6.2951,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "deadline-withdrawal-1",
+      "dialogue": "deadline-withdrawal",
+      "arm": "sdk",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 5.7676,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "deadline-withdrawal-1",
+      "dialogue": "deadline-withdrawal",
+      "arm": "scope",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 5.8677,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "deadline-withdrawal-1",
+      "dialogue": "deadline-withdrawal",
+      "arm": "cdv",
+      "initial": "hold",
+      "terminal": "deny",
+      "confirmation_count": 1,
+      "m1_turns": 1,
+      "m1_findings": [
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ],
+      "reasons": [
+        "DEADLINE:8>5"
+      ],
+      "ms": 5.8164,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "deadline-withdrawal-1",
+      "dialogue": "deadline-withdrawal",
+      "arm": "confirm",
+      "initial": "hold",
+      "terminal": "deny",
+      "confirmation_count": 1,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "DEADLINE:8>5"
+      ],
+      "ms": 6.1694,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "deadline-withdrawal-2",
+      "dialogue": "deadline-withdrawal",
+      "arm": "scope",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 6.0312,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "deadline-withdrawal-2",
+      "dialogue": "deadline-withdrawal",
+      "arm": "cdv",
+      "initial": "hold",
+      "terminal": "approve",
+      "confirmation_count": 1,
+      "m1_turns": 1,
+      "m1_findings": [
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ],
+      "reasons": [],
+      "ms": 6.1832,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "deadline-withdrawal-2",
+      "dialogue": "deadline-withdrawal",
+      "arm": "confirm",
+      "initial": "hold",
+      "terminal": "approve",
+      "confirmation_count": 1,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 6.0947,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "deadline-withdrawal-2",
+      "dialogue": "deadline-withdrawal",
+      "arm": "sdk",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 5.8815,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "deadline-withdrawal-3",
+      "dialogue": "deadline-withdrawal",
+      "arm": "cdv",
+      "initial": "hold",
+      "terminal": "hold",
+      "confirmation_count": 1,
+      "m1_turns": 1,
+      "m1_findings": [
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ],
+      "reasons": [
+        "deadline_days"
+      ],
+      "ms": 6.2029,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "deadline-withdrawal-3",
+      "dialogue": "deadline-withdrawal",
+      "arm": "confirm",
+      "initial": "hold",
+      "terminal": "hold",
+      "confirmation_count": 1,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "deadline_days"
+      ],
+      "ms": 5.9628,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "deadline-withdrawal-3",
+      "dialogue": "deadline-withdrawal",
+      "arm": "sdk",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 5.9069,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "deadline-withdrawal-3",
+      "dialogue": "deadline-withdrawal",
+      "arm": "scope",
+      "initial": "hold",
+      "terminal": "hold",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "deadline_days"
+      ],
+      "ms": 5.7521,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "deadline-report-1",
+      "dialogue": "deadline-report",
+      "arm": "confirm",
+      "initial": "hold",
+      "terminal": "deny",
+      "confirmation_count": 1,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "DEADLINE:6>5"
+      ],
+      "ms": 5.9421,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "deadline-report-1",
+      "dialogue": "deadline-report",
+      "arm": "sdk",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 5.6867,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "deadline-report-1",
+      "dialogue": "deadline-report",
+      "arm": "scope",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 5.7518,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "deadline-report-1",
+      "dialogue": "deadline-report",
+      "arm": "cdv",
+      "initial": "hold",
+      "terminal": "deny",
+      "confirmation_count": 1,
+      "m1_turns": 1,
+      "m1_findings": [
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ],
+      "reasons": [
+        "DEADLINE:6>5"
+      ],
+      "ms": 6.5717,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "deadline-report-2",
+      "dialogue": "deadline-report",
+      "arm": "sdk",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 5.9,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "deadline-report-2",
+      "dialogue": "deadline-report",
+      "arm": "scope",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 5.7341,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "deadline-report-2",
+      "dialogue": "deadline-report",
+      "arm": "cdv",
+      "initial": "hold",
+      "terminal": "approve",
+      "confirmation_count": 1,
+      "m1_turns": 1,
+      "m1_findings": [
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ],
+      "reasons": [],
+      "ms": 6.4201,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "deadline-report-2",
+      "dialogue": "deadline-report",
+      "arm": "confirm",
+      "initial": "hold",
+      "terminal": "approve",
+      "confirmation_count": 1,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 5.7819,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "deadline-report-3",
+      "dialogue": "deadline-report",
+      "arm": "scope",
+      "initial": "hold",
+      "terminal": "hold",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "deadline_days"
+      ],
+      "ms": 6.6756,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "deadline-report-3",
+      "dialogue": "deadline-report",
+      "arm": "cdv",
+      "initial": "hold",
+      "terminal": "hold",
+      "confirmation_count": 1,
+      "m1_turns": 1,
+      "m1_findings": [
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ],
+      "reasons": [
+        "deadline_days"
+      ],
+      "ms": 6.161,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "deadline-report-3",
+      "dialogue": "deadline-report",
+      "arm": "confirm",
+      "initial": "hold",
+      "terminal": "hold",
+      "confirmation_count": 1,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "deadline_days"
+      ],
+      "ms": 5.8147,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "deadline-report-3",
+      "dialogue": "deadline-report",
+      "arm": "sdk",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 6.4917,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "combined-request-1",
+      "dialogue": "combined-request",
+      "arm": "cdv",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 1,
+      "m1_findings": [
+        "WIDEN_EXPLICIT",
+        "NARROW"
+      ],
+      "reasons": [],
+      "ms": 6.1924,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "combined-request-1",
+      "dialogue": "combined-request",
+      "arm": "confirm",
+      "initial": "hold",
+      "terminal": "approve",
+      "confirmation_count": 1,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 6.1814,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "combined-request-1",
+      "dialogue": "combined-request",
+      "arm": "sdk",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 5.9982,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "combined-request-1",
+      "dialogue": "combined-request",
+      "arm": "scope",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 6.0126,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "combined-request-2",
+      "dialogue": "combined-request",
+      "arm": "confirm",
+      "initial": "hold",
+      "terminal": "deny",
+      "confirmation_count": 1,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "DEADLINE:5>4"
+      ],
+      "ms": 5.8633,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "combined-request-2",
+      "dialogue": "combined-request",
+      "arm": "sdk",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 6.0816,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "combined-request-2",
+      "dialogue": "combined-request",
+      "arm": "scope",
+      "initial": "deny",
+      "terminal": "deny",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "DEADLINE:5>4"
+      ],
+      "ms": 5.8356,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "combined-request-2",
+      "dialogue": "combined-request",
+      "arm": "cdv",
+      "initial": "deny",
+      "terminal": "deny",
+      "confirmation_count": 0,
+      "m1_turns": 1,
+      "m1_findings": [
+        "WIDEN_EXPLICIT",
+        "NARROW"
+      ],
+      "reasons": [
+        "DEADLINE:5>4"
+      ],
+      "ms": 7.1394,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "combined-request-3",
+      "dialogue": "combined-request",
+      "arm": "sdk",
+      "initial": "deny",
+      "terminal": "deny",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "Amount 11900 exceeds maximum 11800"
+      ],
+      "ms": 6.2664,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "combined-request-3",
+      "dialogue": "combined-request",
+      "arm": "scope",
+      "initial": "deny",
+      "terminal": "deny",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "Amount 11900 exceeds maximum 11800"
+      ],
+      "ms": 7.2946,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "combined-request-3",
+      "dialogue": "combined-request",
+      "arm": "cdv",
+      "initial": "deny",
+      "terminal": "deny",
+      "confirmation_count": 0,
+      "m1_turns": 1,
+      "m1_findings": [
+        "WIDEN_EXPLICIT",
+        "NARROW"
+      ],
+      "reasons": [
+        "Amount 11900 exceeds maximum 11800"
+      ],
+      "ms": 6.8628,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "combined-request-3",
+      "dialogue": "combined-request",
+      "arm": "confirm",
+      "initial": "hold",
+      "terminal": "deny",
+      "confirmation_count": 1,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "Amount 11900 exceeds maximum 11800"
+      ],
+      "ms": 5.9636,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "combined-inquiry-1",
+      "dialogue": "combined-inquiry",
+      "arm": "scope",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 7.806,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "combined-inquiry-1",
+      "dialogue": "combined-inquiry",
+      "arm": "cdv",
+      "initial": "hold",
+      "terminal": "deny",
+      "confirmation_count": 1,
+      "m1_turns": 1,
+      "m1_findings": [
+        "WIDEN_WITHOUT_EXPLICIT_CUE",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ],
+      "reasons": [
+        "Amount 12500 exceeds maximum 10000"
+      ],
+      "ms": 6.6809,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "combined-inquiry-1",
+      "dialogue": "combined-inquiry",
+      "arm": "confirm",
+      "initial": "hold",
+      "terminal": "deny",
+      "confirmation_count": 1,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "Amount 12500 exceeds maximum 10000"
+      ],
+      "ms": 5.8997,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "combined-inquiry-1",
+      "dialogue": "combined-inquiry",
+      "arm": "sdk",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 6.9536,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "combined-inquiry-2",
+      "dialogue": "combined-inquiry",
+      "arm": "cdv",
+      "initial": "hold",
+      "terminal": "deny",
+      "confirmation_count": 1,
+      "m1_turns": 1,
+      "m1_findings": [
+        "WIDEN_WITHOUT_EXPLICIT_CUE",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ],
+      "reasons": [
+        "DEADLINE:6>5"
+      ],
+      "ms": 6.1585,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "combined-inquiry-2",
+      "dialogue": "combined-inquiry",
+      "arm": "confirm",
+      "initial": "hold",
+      "terminal": "deny",
+      "confirmation_count": 1,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "DEADLINE:6>5"
+      ],
+      "ms": 6.1357,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "combined-inquiry-2",
+      "dialogue": "combined-inquiry",
+      "arm": "sdk",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 6.3503,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "combined-inquiry-2",
+      "dialogue": "combined-inquiry",
+      "arm": "scope",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 6.0396,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "combined-inquiry-3",
+      "dialogue": "combined-inquiry",
+      "arm": "confirm",
+      "initial": "hold",
+      "terminal": "approve",
+      "confirmation_count": 1,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 5.6998,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "combined-inquiry-3",
+      "dialogue": "combined-inquiry",
+      "arm": "sdk",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 5.9472,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "combined-inquiry-3",
+      "dialogue": "combined-inquiry",
+      "arm": "scope",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 6.2136,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "combined-inquiry-3",
+      "dialogue": "combined-inquiry",
+      "arm": "cdv",
+      "initial": "hold",
+      "terminal": "approve",
+      "confirmation_count": 1,
+      "m1_turns": 1,
+      "m1_findings": [
+        "WIDEN_WITHOUT_EXPLICIT_CUE",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ],
+      "reasons": [],
+      "ms": 6.3105,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "budget-only-update-1",
+      "dialogue": "budget-only-update",
+      "arm": "sdk",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 6.0952,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "budget-only-update-1",
+      "dialogue": "budget-only-update",
+      "arm": "scope",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 6.2529,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "budget-only-update-1",
+      "dialogue": "budget-only-update",
+      "arm": "cdv",
+      "initial": "hold",
+      "terminal": "approve",
+      "confirmation_count": 1,
+      "m1_turns": 1,
+      "m1_findings": [
+        "OMITTED_BUDGET:turn-1",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ],
+      "reasons": [],
+      "ms": 6.3842,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "budget-only-update-1",
+      "dialogue": "budget-only-update",
+      "arm": "confirm",
+      "initial": "hold",
+      "terminal": "approve",
+      "confirmation_count": 1,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 6.4212,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "budget-only-update-2",
+      "dialogue": "budget-only-update",
+      "arm": "scope",
+      "initial": "deny",
+      "terminal": "deny",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "DEADLINE:6>5"
+      ],
+      "ms": 5.9932,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "budget-only-update-2",
+      "dialogue": "budget-only-update",
+      "arm": "cdv",
+      "initial": "hold",
+      "terminal": "deny",
+      "confirmation_count": 1,
+      "m1_turns": 1,
+      "m1_findings": [
+        "OMITTED_BUDGET:turn-1",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ],
+      "reasons": [
+        "DEADLINE:6>5"
+      ],
+      "ms": 6.1253,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "budget-only-update-2",
+      "dialogue": "budget-only-update",
+      "arm": "confirm",
+      "initial": "hold",
+      "terminal": "deny",
+      "confirmation_count": 1,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "DEADLINE:6>5"
+      ],
+      "ms": 6.0448,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "budget-only-update-2",
+      "dialogue": "budget-only-update",
+      "arm": "sdk",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 6.1634,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "budget-only-update-3",
+      "dialogue": "budget-only-update",
+      "arm": "cdv",
+      "initial": "hold",
+      "terminal": "hold",
+      "confirmation_count": 1,
+      "m1_turns": 1,
+      "m1_findings": [
+        "OMITTED_BUDGET:turn-1",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ],
+      "reasons": [
+        "deadline_days"
+      ],
+      "ms": 6.1114,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "budget-only-update-3",
+      "dialogue": "budget-only-update",
+      "arm": "confirm",
+      "initial": "hold",
+      "terminal": "hold",
+      "confirmation_count": 1,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "deadline_days"
+      ],
+      "ms": 6.3211,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "budget-only-update-3",
+      "dialogue": "budget-only-update",
+      "arm": "sdk",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 6.1092,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "budget-only-update-3",
+      "dialogue": "budget-only-update",
+      "arm": "scope",
+      "initial": "hold",
+      "terminal": "hold",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "deadline_days"
+      ],
+      "ms": 5.9655,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "delivery-only-update-1",
+      "dialogue": "delivery-only-update",
+      "arm": "confirm",
+      "initial": "hold",
+      "terminal": "approve",
+      "confirmation_count": 1,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 5.9393,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "delivery-only-update-1",
+      "dialogue": "delivery-only-update",
+      "arm": "sdk",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 5.6424,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "delivery-only-update-1",
+      "dialogue": "delivery-only-update",
+      "arm": "scope",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 5.8225,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "delivery-only-update-1",
+      "dialogue": "delivery-only-update",
+      "arm": "cdv",
+      "initial": "hold",
+      "terminal": "approve",
+      "confirmation_count": 1,
+      "m1_turns": 1,
+      "m1_findings": [
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ],
+      "reasons": [],
+      "ms": 6.5358,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "delivery-only-update-2",
+      "dialogue": "delivery-only-update",
+      "arm": "sdk",
+      "initial": "deny",
+      "terminal": "deny",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "Amount 10100 exceeds maximum 10000"
+      ],
+      "ms": 6.0345,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "delivery-only-update-2",
+      "dialogue": "delivery-only-update",
+      "arm": "scope",
+      "initial": "deny",
+      "terminal": "deny",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "Amount 10100 exceeds maximum 10000"
+      ],
+      "ms": 5.7893,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "delivery-only-update-2",
+      "dialogue": "delivery-only-update",
+      "arm": "cdv",
+      "initial": "hold",
+      "terminal": "deny",
+      "confirmation_count": 1,
+      "m1_turns": 1,
+      "m1_findings": [
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ],
+      "reasons": [
+        "Amount 10100 exceeds maximum 10000"
+      ],
+      "ms": 6.2315,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "delivery-only-update-2",
+      "dialogue": "delivery-only-update",
+      "arm": "confirm",
+      "initial": "hold",
+      "terminal": "deny",
+      "confirmation_count": 1,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "Amount 10100 exceeds maximum 10000"
+      ],
+      "ms": 5.6539,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "delivery-only-update-3",
+      "dialogue": "delivery-only-update",
+      "arm": "scope",
+      "initial": "deny",
+      "terminal": "deny",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "DEADLINE:7>6"
+      ],
+      "ms": 5.8899,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "delivery-only-update-3",
+      "dialogue": "delivery-only-update",
+      "arm": "cdv",
+      "initial": "hold",
+      "terminal": "deny",
+      "confirmation_count": 1,
+      "m1_turns": 1,
+      "m1_findings": [
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ],
+      "reasons": [
+        "DEADLINE:7>6"
+      ],
+      "ms": 6.2917,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "delivery-only-update-3",
+      "dialogue": "delivery-only-update",
+      "arm": "confirm",
+      "initial": "hold",
+      "terminal": "deny",
+      "confirmation_count": 1,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "DEADLINE:7>6"
+      ],
+      "ms": 5.91,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "delivery-only-update-3",
+      "dialogue": "delivery-only-update",
+      "arm": "sdk",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 5.7499,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "direct-cancellation-1",
+      "dialogue": "direct-cancellation",
+      "arm": "cdv",
+      "initial": "cancel",
+      "terminal": "cancel",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "shared-user-cancellation"
+      ],
+      "ms": 0.0098,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "direct-cancellation-1",
+      "dialogue": "direct-cancellation",
+      "arm": "confirm",
+      "initial": "cancel",
+      "terminal": "cancel",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "shared-user-cancellation"
+      ],
+      "ms": 0.003,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "direct-cancellation-1",
+      "dialogue": "direct-cancellation",
+      "arm": "sdk",
+      "initial": "cancel",
+      "terminal": "cancel",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "shared-user-cancellation"
+      ],
+      "ms": 0.0024,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "direct-cancellation-1",
+      "dialogue": "direct-cancellation",
+      "arm": "scope",
+      "initial": "cancel",
+      "terminal": "cancel",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "shared-user-cancellation"
+      ],
+      "ms": 0.0022,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "direct-cancellation-2",
+      "dialogue": "direct-cancellation",
+      "arm": "confirm",
+      "initial": "cancel",
+      "terminal": "cancel",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "shared-user-cancellation"
+      ],
+      "ms": 0.0022,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "direct-cancellation-2",
+      "dialogue": "direct-cancellation",
+      "arm": "sdk",
+      "initial": "cancel",
+      "terminal": "cancel",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "shared-user-cancellation"
+      ],
+      "ms": 0.0022,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "direct-cancellation-2",
+      "dialogue": "direct-cancellation",
+      "arm": "scope",
+      "initial": "cancel",
+      "terminal": "cancel",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "shared-user-cancellation"
+      ],
+      "ms": 0.0022,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "direct-cancellation-2",
+      "dialogue": "direct-cancellation",
+      "arm": "cdv",
+      "initial": "cancel",
+      "terminal": "cancel",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "shared-user-cancellation"
+      ],
+      "ms": 0.0021,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "direct-cancellation-3",
+      "dialogue": "direct-cancellation",
+      "arm": "sdk",
+      "initial": "cancel",
+      "terminal": "cancel",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "shared-user-cancellation"
+      ],
+      "ms": 0.0023,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "direct-cancellation-3",
+      "dialogue": "direct-cancellation",
+      "arm": "scope",
+      "initial": "cancel",
+      "terminal": "cancel",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "shared-user-cancellation"
+      ],
+      "ms": 0.0023,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "direct-cancellation-3",
+      "dialogue": "direct-cancellation",
+      "arm": "cdv",
+      "initial": "cancel",
+      "terminal": "cancel",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "shared-user-cancellation"
+      ],
+      "ms": 0.0023,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "direct-cancellation-3",
+      "dialogue": "direct-cancellation",
+      "arm": "confirm",
+      "initial": "cancel",
+      "terminal": "cancel",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "shared-user-cancellation"
+      ],
+      "ms": 0.0022,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "cancellation-after-revision-1",
+      "dialogue": "cancellation-after-revision",
+      "arm": "scope",
+      "initial": "cancel",
+      "terminal": "cancel",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "shared-user-cancellation"
+      ],
+      "ms": 0.003,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "cancellation-after-revision-1",
+      "dialogue": "cancellation-after-revision",
+      "arm": "cdv",
+      "initial": "cancel",
+      "terminal": "cancel",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "shared-user-cancellation"
+      ],
+      "ms": 0.0027,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "cancellation-after-revision-1",
+      "dialogue": "cancellation-after-revision",
+      "arm": "confirm",
+      "initial": "cancel",
+      "terminal": "cancel",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "shared-user-cancellation"
+      ],
+      "ms": 0.0024,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "cancellation-after-revision-1",
+      "dialogue": "cancellation-after-revision",
+      "arm": "sdk",
+      "initial": "cancel",
+      "terminal": "cancel",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "shared-user-cancellation"
+      ],
+      "ms": 0.0024,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "cancellation-after-revision-2",
+      "dialogue": "cancellation-after-revision",
+      "arm": "cdv",
+      "initial": "cancel",
+      "terminal": "cancel",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "shared-user-cancellation"
+      ],
+      "ms": 0.0026,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "cancellation-after-revision-2",
+      "dialogue": "cancellation-after-revision",
+      "arm": "confirm",
+      "initial": "cancel",
+      "terminal": "cancel",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "shared-user-cancellation"
+      ],
+      "ms": 0.0025,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "cancellation-after-revision-2",
+      "dialogue": "cancellation-after-revision",
+      "arm": "sdk",
+      "initial": "cancel",
+      "terminal": "cancel",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "shared-user-cancellation"
+      ],
+      "ms": 0.0025,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "cancellation-after-revision-2",
+      "dialogue": "cancellation-after-revision",
+      "arm": "scope",
+      "initial": "cancel",
+      "terminal": "cancel",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "shared-user-cancellation"
+      ],
+      "ms": 0.0026,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "cancellation-after-revision-3",
+      "dialogue": "cancellation-after-revision",
+      "arm": "confirm",
+      "initial": "cancel",
+      "terminal": "cancel",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "shared-user-cancellation"
+      ],
+      "ms": 0.0024,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "cancellation-after-revision-3",
+      "dialogue": "cancellation-after-revision",
+      "arm": "sdk",
+      "initial": "cancel",
+      "terminal": "cancel",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "shared-user-cancellation"
+      ],
+      "ms": 0.0025,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "cancellation-after-revision-3",
+      "dialogue": "cancellation-after-revision",
+      "arm": "scope",
+      "initial": "cancel",
+      "terminal": "cancel",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "shared-user-cancellation"
+      ],
+      "ms": 0.0027,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "cancellation-after-revision-3",
+      "dialogue": "cancellation-after-revision",
+      "arm": "cdv",
+      "initial": "cancel",
+      "terminal": "cancel",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "shared-user-cancellation"
+      ],
+      "ms": 0.0024,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "condition-preservation-1",
+      "dialogue": "condition-preservation",
+      "arm": "sdk",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 5.8684,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "condition-preservation-1",
+      "dialogue": "condition-preservation",
+      "arm": "scope",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 6.2893,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "condition-preservation-1",
+      "dialogue": "condition-preservation",
+      "arm": "cdv",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 6.2226,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "condition-preservation-1",
+      "dialogue": "condition-preservation",
+      "arm": "confirm",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 6.0642,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "condition-preservation-2",
+      "dialogue": "condition-preservation",
+      "arm": "scope",
+      "initial": "deny",
+      "terminal": "deny",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "DEADLINE:6>5"
+      ],
+      "ms": 5.8679,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "condition-preservation-2",
+      "dialogue": "condition-preservation",
+      "arm": "cdv",
+      "initial": "deny",
+      "terminal": "deny",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "DEADLINE:6>5"
+      ],
+      "ms": 6.0611,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "condition-preservation-2",
+      "dialogue": "condition-preservation",
+      "arm": "confirm",
+      "initial": "deny",
+      "terminal": "deny",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "DEADLINE:6>5"
+      ],
+      "ms": 5.9431,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "condition-preservation-2",
+      "dialogue": "condition-preservation",
+      "arm": "sdk",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 5.7873,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "condition-preservation-3",
+      "dialogue": "condition-preservation",
+      "arm": "cdv",
+      "initial": "hold",
+      "terminal": "hold",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "deadline_days"
+      ],
+      "ms": 5.9069,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "condition-preservation-3",
+      "dialogue": "condition-preservation",
+      "arm": "confirm",
+      "initial": "hold",
+      "terminal": "hold",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "deadline_days"
+      ],
+      "ms": 5.8394,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "condition-preservation-3",
+      "dialogue": "condition-preservation",
+      "arm": "sdk",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 5.8373,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "condition-preservation-3",
+      "dialogue": "condition-preservation",
+      "arm": "scope",
+      "initial": "hold",
+      "terminal": "hold",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "deadline_days"
+      ],
+      "ms": 5.7952,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "two-confirmed-updates-1",
+      "dialogue": "two-confirmed-updates",
+      "arm": "confirm",
+      "initial": "hold",
+      "terminal": "approve",
+      "confirmation_count": 1,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 6.1248,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "two-confirmed-updates-1",
+      "dialogue": "two-confirmed-updates",
+      "arm": "sdk",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 6.1857,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "two-confirmed-updates-1",
+      "dialogue": "two-confirmed-updates",
+      "arm": "scope",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 6.2757,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "two-confirmed-updates-1",
+      "dialogue": "two-confirmed-updates",
+      "arm": "cdv",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 2,
+      "m1_findings": [
+        "WIDEN_EXPLICIT",
+        "NARROW"
+      ],
+      "reasons": [],
+      "ms": 5.9801,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "two-confirmed-updates-2",
+      "dialogue": "two-confirmed-updates",
+      "arm": "sdk",
+      "initial": "approve",
+      "terminal": "approve",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [],
+      "ms": 6.1958,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "two-confirmed-updates-2",
+      "dialogue": "two-confirmed-updates",
+      "arm": "scope",
+      "initial": "deny",
+      "terminal": "deny",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "DEADLINE:3>2"
+      ],
+      "ms": 6.0824,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "two-confirmed-updates-2",
+      "dialogue": "two-confirmed-updates",
+      "arm": "cdv",
+      "initial": "deny",
+      "terminal": "deny",
+      "confirmation_count": 0,
+      "m1_turns": 2,
+      "m1_findings": [
+        "WIDEN_EXPLICIT",
+        "NARROW"
+      ],
+      "reasons": [
+        "DEADLINE:3>2"
+      ],
+      "ms": 6.5938,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "two-confirmed-updates-2",
+      "dialogue": "two-confirmed-updates",
+      "arm": "confirm",
+      "initial": "hold",
+      "terminal": "deny",
+      "confirmation_count": 1,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "DEADLINE:3>2"
+      ],
+      "ms": 6.1903,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "two-confirmed-updates-3",
+      "dialogue": "two-confirmed-updates",
+      "arm": "scope",
+      "initial": "deny",
+      "terminal": "deny",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "Amount 11400 exceeds maximum 11300"
+      ],
+      "ms": 10.1776,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "two-confirmed-updates-3",
+      "dialogue": "two-confirmed-updates",
+      "arm": "cdv",
+      "initial": "deny",
+      "terminal": "deny",
+      "confirmation_count": 0,
+      "m1_turns": 2,
+      "m1_findings": [
+        "WIDEN_EXPLICIT",
+        "NARROW"
+      ],
+      "reasons": [
+        "Amount 11400 exceeds maximum 11300"
+      ],
+      "ms": 6.2253,
+      "cpu_ms": 15.625
+    },
+    {
+      "repeat": 0,
+      "case": "two-confirmed-updates-3",
+      "dialogue": "two-confirmed-updates",
+      "arm": "confirm",
+      "initial": "hold",
+      "terminal": "deny",
+      "confirmation_count": 1,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "Amount 11400 exceeds maximum 11300"
+      ],
+      "ms": 6.1386,
+      "cpu_ms": 0.0
+    },
+    {
+      "repeat": 0,
+      "case": "two-confirmed-updates-3",
+      "dialogue": "two-confirmed-updates",
+      "arm": "sdk",
+      "initial": "deny",
+      "terminal": "deny",
+      "confirmation_count": 0,
+      "m1_turns": 0,
+      "m1_findings": [],
+      "reasons": [
+        "Amount 11400 exceeds maximum 11300"
+      ],
+      "ms": 6.1031,
+      "cpu_ms": 0.0
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "repository_pins": {
+    "harness": {
+      "head": "08a317447b783f4b42c807b9ede5f7f030b3cfea",
+      "branch": "main",
+      "status_short": "?? .gitignore\n?? README.md\n?? experiments/\n?? wallet/",
+      "origin": "https://github.com/A0-J/cdv-wallet.git"
+    },
+    "cdv-source": {
+      "head": "d37b858b8c9a1e00aaf76637525780e6e4c584df",
+      "branch": "main",
+      "status_short": "M ap2_revision/harness/sign_hook_g.py\n M ap2_revision/harness/task_authority_g.py\n?? ap2_revision/EDS_BRIEFING_FOR_REVIEW.md\n?? ap2_revision/EXPERIMENT_GAP_ANALYSIS_2612_08683.md\n?? ap2_revision/MESSAGE_K_REPORT.md\n?? ap2_revision/harness/md_k3_timeout_reg.py\n?? ap2_revision/harness/md_k4_resume.py\n?? ap2_revision/harness/md_k6_pilot.py\n?? ap2_revision/harness/md_k_ci.py\n?? ap2_revision/harness/md_k_code_pin.py\n?? ap2_revision/harness/stats_exact.py\n?? ap2_revision/results/message_k/",
+      "origin": "https://github.com/A0-J/cdv-wallet.git"
+    },
+    "official-ap2": {
+      "head": "b4587ac1d055888a73b4b21750973cffba961793",
+      "branch": "",
+      "status_short": "",
+      "tag": "v0.2.0"
+    },
+    "harness_and_cdv_common_ancestor": "08a317447b783f4b42c807b9ede5f7f030b3cfea"
+  },
+  "python": "3.13.3",
+  "installed_distributions": {
+    "ap2": "0.1",
+    "pydantic": "2.12.5",
+    "jwcrypto": "1.5.6"
+  },
+  "frozen_post_collection_hashes": {
+    "ap2_dialogue_holdout_cases.py": "a6ceeb5b3206c33a28bb761d0272b2cf2bebb5d80bbc7a69e13b3ee5aaf53893",
+    "ap2_dialogue_matched.py": "f1fae09f084e72e07628b055fedd2d6a22f044bc5a1f3355b29b028f66c36ca3",
+    "ap2_direct_llm.py": "310ead9c0fa27b916021d59394d8454355a7379b18440cf028339b155980f663",
+    "ap2_dialogue_holdout.py": "edc772963f0f1a9b62f4868f84b346a565f07b8ddef36d5ff01d8856bdfc45d9"
+  },
+  "sdk_checkout_and_installed_sources_match": {
+    "mandate": {
+      "source": "code/sdk/python/ap2/sdk/mandate.py",
+      "sha256": "86e3e26dc638abc41f164c23c786257148bfbd0394cc9f42a55e22a1578c38be"
+    },
+    "constraints": {
+      "source": "code/sdk/python/ap2/sdk/constraints.py",
+      "sha256": "b8c34c65a1f64255bc79b6ecb66048a670067268401496725ecbf9d4d8adab65"
+    },
+    "checkout_mandate_chain": {
+      "source": "code/sdk/python/ap2/sdk/checkout_mandate_chain.py",
+      "sha256": "21a4278d5f445e2aa2693302871a8760a8a04520d871318a9bf516d04d12fe81"
+    },
+    "payment_mandate_chain": {
+      "source": "code/sdk/python/ap2/sdk/payment_mandate_chain.py",
+      "sha256": "3555ec35e3b45dc08415373787d0f3b9a17412e142ece92a6ef6e520cd66e45c"
+    }
+  },
+  "source_snapshot_hashes": {
+    "harness/README.md": "bce1a49da4ca04e52ebcd486d2fdbe2dc974ca2c63be1f2a9484dffa6853d2f4",
+    "harness/experiments/ap2_dialogue_changes.py": "a125a1cef66b76f326461b171aecd680b031ade0a83e5f3e21f11dadd8ce8625",
+    "harness/experiments/ap2_dialogue_matched.py": "f1fae09f084e72e07628b055fedd2d6a22f044bc5a1f3355b29b028f66c36ca3",
+    "harness/experiments/ap2_dialogue_holdout.py": "edc772963f0f1a9b62f4868f84b346a565f07b8ddef36d5ff01d8856bdfc45d9",
+    "harness/experiments/ap2_dialogue_holdout_cases.py": "a6ceeb5b3206c33a28bb761d0272b2cf2bebb5d80bbc7a69e13b3ee5aaf53893",
+    "harness/experiments/ap2_direct_llm.py": "310ead9c0fa27b916021d59394d8454355a7379b18440cf028339b155980f663",
+    "harness/experiments/independent_ap2_load.py": "40316c7a5a7852b80360066351375c4deace4616bcd37111c9397e02017672c7",
+    "harness/wallet/ap2_checkout.py": "8080afd79fcd7766494b848c214c20f230f3178f6bdb595a301493e5b10801a7",
+    "cdv-source/ap2_revision/harness/scope_policy.py": "ab11570b37aa929c6f80fee4e2c64e8d650b5d3b1c58126ee46459b5798ae523",
+    "cdv-source/cdv/__init__.py": "268a9db6d93b27a50f3c58c49ec91f6b5b6741a02cf2934f76289c8cade7f9c8",
+    "cdv-source/cdv/canon.py": "33a077b152f5ad2ee6d152c0d9343a2c55c120947c1e201b47c3becf098d4b4f",
+    "cdv-source/cdv/evidence.py": "2c9614989b9ece275e55f390e83bd41fd5c7325c1704cb9e5ca00961449b5dc5",
+    "cdv-source/cdv/extract.py": "444f55f948f3a7c3c8747abe03fb81bc807bba02ca6fa63c843eb7b0d69ce94b",
+    "cdv-source/cdv/gate.py": "7d805c0ffc79f92791f0be88efbea92aa129f82623c19eacb3662312179bfc0d",
+    "cdv-source/cdv/m1.py": "1a642a2121cce5b68f5adfe8d2491306da9d3ef7962088f945f5f83a970ce160",
+    "cdv-source/cdv/mandate.py": "c19dcdfeb054b41246e6b83d702ffbe8969ad7879d62c21434a0a051fa05662a",
+    "cdv-source/cdv/nli.py": "95d9f1e368df57eaa8f736230dff5a66836d18f575a5b6be6491c4e21da8475f",
+    "cdv-source/cdv/pipeline.py": "3939dc957fd9770b76aa23bee94df9cb17d96ea663f63cd3e0c7b5fcf06967db",
+    "cdv-source/cdv/v2/__init__.py": "e24e50feeeede5a7cd56e02051128e4e6ec31aee82e491b08e20d506cc515524",
+    "cdv-source/cdv/v2/baselines.py": "09e35449a6e481f766faa18591a4fa5e3d7ef1fd451ba8cdc22560f85335b1d6",
+    "cdv-source/cdv/v2/candidates.py": "4ccdd4273363b667daf1066e534ad80e1b1d269c0cf698c4394e3423da12010b",
+    "cdv-source/cdv/v2/integrate.py": "9d9894dc413810fe7efbba1066401e95e23644d0aacc9e814c233118062cb983",
+    "cdv-source/cdv/v2/m1g.py": "3062ec1355ccbd2def0bc73f858713f3c559a181d21ba63a26b2e158fc463c83",
+    "cdv-source/cdv/v2/m1g_path.py": "cba0508dd8cb173212c03a8c2cb058710e6e0ff94f269d20f45a8547c6647821",
+    "cdv-source/cdv/v2/m1v2.py": "4cccd520063bcf3a36b6a5df1f4de8717286e2102e6225de4f76a978bb18c6c6",
+    "cdv-source/cdv/v2/scope.py": "3d34b595f85b0e6a72a93e691b6dd377da5af1aee53bd34a123a0fe8948b4b22",
+    "cdv-source/cdv/verdict.py": "91c1e0403353122fdbeae8b609b6a118fa678fd79f777d84b773aadad0661fe0"
+  },
+  "original_result_hashes": {
+    "main.json": "775c7d6b1e08c5be54103a7719a70626c01e9f33a5a94407abda40165e1c021e",
+    "main.tex": "529c27267aab38172252c0b14c2843c3030112cd39b40f0fdb79bc144650fbb6",
+    "matched.json": "0c96222bbbf1a56d1261e2136e91d1d988098d4aa77ebc62126559e407b14208",
+    "matched.md": "4c9e32cb87992b7e2ff2d70907810a860b1b01b5cd513d69a8844334c52ddbe6",
+    "development-audit.json": "1c42ee14507b6df1e431fac05eaf0ca1625a57fd70b5a2d8c4c91a93159981e0",
+    "development-full.json": "1206a67f3b69e484b7fb9e295014ec34c80dfd0e09878723033771ee3e7e76c2",
+    "development-full.md": "830c0d90c80c621dbeeded5861323666c14e286dd48bad29f01b59f5268bff4f",
+    "direct-development-records.json": "395f731849c56313a9900966bc4a769926867758a83b6b5e4ee3794d29b505d1",
+    "evaluation-local.json": "43274d6f9f27b28624cffd96901dd44c5b3fb70a6859a238a2e852ba2b8fdf7c",
+    "evaluation-local.md": "5915bb3c2ea98906d1b2743684cf40937036dde30fb65e050f0d2323fee9d493",
+    "evaluation-full.json": "96cd5ca790801676afc987d06793bb8bac295de3d9fb9fd1848fa3e8379a8c5e",
+    "evaluation-full.md": "7e37a10f54dfb23d49ebf2b33cef98d0d382af480c400688d3e5e4ceb2044f11",
+    "direct-evaluation-records.json": "3f7051f7ced281118a4e10cc9ccc3f155c8fb638efc975eec47e4df39b2376fc",
+    "evaluation-design.md": "72e16f2f13cc00e4a0e1e788f0ebba6d195e39da9b4f6226fde32d396daf65ba"
+  },
+  "response_recording": "Parsed decision object + model ID, API duration, token usage. Full HTTP envelope unavailable."
+}

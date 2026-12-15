@@ -1,0 +1,67 @@
+
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                                                                             │
+│                                                                             │
+│                        ▄▀▀ ▄▀█ █▀▀ ▀█▀ █▀▄▀█ █▀▀ █▀█                        │
+│                        █▀  █▀█ ▄▄█  █  █ ▀ █ █▄▄ █▀▀                        │
+│                                                                             │
+│                                                                             │
+│                                                                             │
+│                                FastMCP 3.1.0                                │
+│                            https://gofastmcp.com                            │
+│                                                                             │
+│                 🖥  Server:      Merchant MCP Server, 3.1.0                  │
+│                 🚀 Deploy free: https://fastmcp.cloud                       │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+
+[12/11/26 12:49:13] INFO     Starting MCP server 'Merchant MCP transport.py:183
+                             Server' with transport 'stdio'                    
+
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                                                                             │
+│                                                                             │
+│                        ▄▀▀ ▄▀█ █▀▀ ▀█▀ █▀▄▀█ █▀▀ █▀█                        │
+│                        █▀  █▀█ ▄▄█  █  █ ▀ █ █▄▄ █▀▀                        │
+│                                                                             │
+│                                                                             │
+│                                                                             │
+│                                FastMCP 3.1.0                                │
+│                            https://gofastmcp.com                            │
+│                                                                             │
+│            🖥  Server:      Credential Provider MCP Server, 3.1.0            │
+│            🚀 Deploy free: https://fastmcp.cloud                            │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+
+[12/11/26 12:49:13] INFO     Starting MCP server 'Credential   transport.py:183
+                             Provider MCP Server' with                         
+                             transport 'stdio'                                 
+WARNING:root:Failed to write to mandate log file: [Errno 13] Permission denied: 'C:\\ct\\external\\ap2_upstream\\AP2\\code\\sdk\\.logs\\mandate_operations.log'
+WARNING:root:Failed to write to mandate log file: [Errno 13] Permission denied: 'C:\\ct\\external\\ap2_upstream\\AP2\\code\\sdk\\.logs\\mandate_operations.log'
+WARNING:root:Failed to write to mandate log file: [Errno 13] Permission denied: 'C:\\ct\\external\\ap2_upstream\\AP2\\code\\sdk\\.logs\\mandate_operations.log'
+WARNING:root:Failed to write to mandate log file: [Errno 13] Permission denied: 'C:\\ct\\external\\ap2_upstream\\AP2\\code\\sdk\\.logs\\mandate_operations.log'
+INFO:shopping_agent:DEBUG: open_checkout_sdjwt=eyJhbGciOiAiRVMyNTYiLCAidHlwIjogImV4YW1wbGUrc2Qtand0IiwgImtpZCI6ICJhZ2VudC1wcm92aWRlci1rZXktMSJ9.eyJkZWxlZ2F0ZV9wYXlsb2FkIjogW3siLi4uIjogIlQ3TU45TUlNMXlZRXJlTTlYUnpZNldGSFhMNndVTnJScHBkVUdCcUZEa00ifV0sICJfc2RfYWxnIjogInNoYS0yNTYifQ.bfnyiUAV90U7XiCiqkiX7kz4evzuDmn_VogaTInOfGNbAjhbrsRfk44CYUHsa97e1VR4heHIybDQOygRDLTA5w~WyJXakZSejJIWi1GZXNlWmVaR2ZYV3hnIiwgeyJpZCI6ICJzdXBlcnNob2VfbGltaXRlZF9lZGl0aW9uX2dvbGRfc25lYWtlcl93b21lbnNfOV8wIiwgInRpdGxlIjogInN1cGVyc2hvZV9saW1pdGVkX2VkaXRpb25fZ29sZF9zbmVha2VyX3dvbWVuc185XzAifV0~WyJHRFNpUzJyMkFlckI5UUI2UDRTWkVBIiwgeyJpZCI6ICJtZXJjaGFudF8xIiwgIm5hbWUiOiAiRGVtbyBNZXJjaGFudCIsICJ3ZWJzaXRlIjogImh0dHBzOi8vZGVtby1tZXJjaGFudC5leGFtcGxlIn1d~WyItbjJQcXJXNjlvSUpHYmd1VkVyR25RIiwgeyJ2Y3QiOiAibWFuZGF0ZS5jaGVja291dC5vcGVuLjEiLCAiY29uc3RyYWludHMiOiBbeyJ0eXBlIjogImNoZWNrb3V0LmxpbmVfaXRlbXMiLCAiaXRlbXMiOiBbeyJpZCI6ICJsaW5lXzEiLCAiYWNjZXB0YWJsZV9pdGVtcyI6IFt7Ii4uLiI6ICJkX0U0azdBc2N5OVVLVHgwTE4xbUZxZWN3Skk1SG9yUVd2dDdraVFBVFZZIn1dLCAicXVhbnRpdHkiOiAxfV19LCB7InR5cGUiOiAiY2hlY2tvdXQuYWxsb3dlZF9tZXJjaGFudHMiLCAiYWxsb3dlZCI6IFt7Ii4uLiI6ICJQTm94dEFRMGt6czZxXzI4QkZscjBMenJzVlREU243OWZqNjdJWk5rclBjIn1dfV0sICJjbmYiOiB7Imp3ayI6IHsiY3J2IjogIlAtMjU2IiwgImt0eSI6ICJFQyIsICJ4IjogImhob0N3di1oV1A0dThNTmo1bHkyWEFCbUhLWmdydjZjcUxVMFdiTGVNUkUiLCAieSI6ICJXU0dVSV9Lb1Q5MEFNSHNwUTZkM1VQLUpXejh6R0hZVFhGR000TUFiLUEwIn19LCAiaWF0IjogMTc5Njk2MDk1MywgImV4cCI6IDE3OTY5NjQ1NTN9XQ~
+INFO:shopping_agent:DEBUG: computed checkout_reference=0yEuCCoogwdpdZ3ekJVFlZAAlR9Me4CjhAkWkCkuwzs
+INFO:shopping_agent:DEBUG: created payment_ref=type='payment.reference' conditional_transaction_id='0yEuCCoogwdpdZ3ekJVFlZAAlR9Me4CjhAkWkCkuwzs'
+WARNING:root:Failed to write to mandate log file: [Errno 13] Permission denied: 'C:\\ct\\external\\ap2_upstream\\AP2\\code\\sdk\\.logs\\mandate_operations.log'
+WARNING:root:Failed to write to mandate log file: [Errno 13] Permission denied: 'C:\\ct\\external\\ap2_upstream\\AP2\\code\\sdk\\.logs\\mandate_operations.log'
+WARNING:root:Failed to write to mandate log file: [Errno 13] Permission denied: 'C:\\ct\\external\\ap2_upstream\\AP2\\code\\sdk\\.logs\\mandate_operations.log'
+WARNING:root:Failed to write to mandate log file: [Errno 13] Permission denied: 'C:\\ct\\external\\ap2_upstream\\AP2\\code\\sdk\\.logs\\mandate_operations.log'
+WARNING:root:Failed to write to mandate log file: [Errno 13] Permission denied: 'C:\\ct\\external\\ap2_upstream\\AP2\\code\\sdk\\.logs\\mandate_operations.log'
+WARNING:root:Failed to write to mandate log file: [Errno 13] Permission denied: 'C:\\ct\\external\\ap2_upstream\\AP2\\code\\sdk\\.logs\\mandate_operations.log'
+WARNING:root:Failed to write to mandate log file: [Errno 13] Permission denied: 'C:\\ct\\external\\ap2_upstream\\AP2\\code\\sdk\\.logs\\mandate_operations.log'
+WARNING:root:Failed to write to mandate log file: [Errno 13] Permission denied: 'C:\\ct\\external\\ap2_upstream\\AP2\\code\\sdk\\.logs\\mandate_operations.log'
+INFO:shopping_agent:DEBUG: check_constraints: open_checkout_hash=7kf73E16ZdcXZJUoSsTTUJlSvLPYbwkEcHpuMlwXwso
+INFO:shopping_agent:DEBUG: check_constraints result: meets_constraints=True, violations=[]
+WARNING:root:Failed to write to mandate log file: [Errno 13] Permission denied: 'C:\\ct\\external\\ap2_upstream\\AP2\\code\\sdk\\.logs\\mandate_operations.log'
+WARNING:root:Failed to write to mandate log file: [Errno 13] Permission denied: 'C:\\ct\\external\\ap2_upstream\\AP2\\code\\sdk\\.logs\\mandate_operations.log'
+INFO:merchant-mcp:create_checkout result: checkout_jwt=eyJhbGciOiAiRVMyNTYiLCAi..., total=18000
+INFO:merchant-mcp:event=request_success method=tools/call source=client duration_ms=15.34
+INFO:shopping_agent:create_payment_presentation called: amount_cents=18000
+WARNING:root:Failed to write to mandate log file: [Errno 13] Permission denied: 'C:\\ct\\external\\ap2_upstream\\AP2\\code\\sdk\\.logs\\mandate_operations.log'
+WARNING:root:Failed to write to mandate log file: [Errno 13] Permission denied: 'C:\\ct\\external\\ap2_upstream\\AP2\\code\\sdk\\.logs\\mandate_operations.log'

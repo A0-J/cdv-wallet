@@ -1,0 +1,584 @@
+{
+  "runs_analyzed": 16,
+  "matrix_runs": 24,
+  "summary": [
+    {
+      "experiment": "recovery",
+      "fault": "none",
+      "VA-Stable": {
+        "initial_approvals": [
+          1,
+          1
+        ],
+        "recovery_approvals": [
+          1,
+          1
+        ],
+        "signatures_after_initial": [
+          2,
+          2
+        ],
+        "signatures_total": [
+          4,
+          4
+        ],
+        "provider_signatures_total": [
+          4,
+          4
+        ],
+        "user_resume_signatures_total": [
+          0,
+          0
+        ],
+        "restore_to_active_s": [
+          0.018463611602783203,
+          0.03045034408569336
+        ],
+        "restore_to_reserve_s": [
+          0.30795907974243164,
+          0.31194138526916504
+        ]
+      },
+      "EDS": {
+        "initial_approvals": [
+          1,
+          1
+        ],
+        "recovery_approvals": [
+          1,
+          1
+        ],
+        "signatures_after_initial": [
+          1,
+          1
+        ],
+        "signatures_total": [
+          3,
+          3
+        ],
+        "provider_signatures_total": [
+          2,
+          2
+        ],
+        "user_resume_signatures_total": [
+          1,
+          1
+        ],
+        "restore_to_active_s": [
+          0.0018384456634521484,
+          0.0019135475158691406
+        ],
+        "restore_to_reserve_s": [
+          0.3046875,
+          0.3031117916107178
+        ]
+      },
+      "paired_eds_minus_va_reserve_s": [
+        -0.0032715797424316406,
+        -0.008829593658447266
+      ]
+    },
+    {
+      "experiment": "recovery",
+      "fault": "loss",
+      "VA-Stable": {
+        "initial_approvals": [
+          1,
+          1
+        ],
+        "recovery_approvals": [
+          1,
+          1
+        ],
+        "signatures_after_initial": [
+          2,
+          2
+        ],
+        "signatures_total": [
+          4,
+          4
+        ],
+        "provider_signatures_total": [
+          4,
+          4
+        ],
+        "user_resume_signatures_total": [
+          0,
+          0
+        ],
+        "restore_to_active_s": [
+          0.017686843872070312,
+          0.019634723663330078
+        ],
+        "restore_to_reserve_s": [
+          0.2939286231994629,
+          0.2933986186981201
+        ]
+      },
+      "EDS": {
+        "initial_approvals": [
+          1,
+          1
+        ],
+        "recovery_approvals": [
+          1,
+          1
+        ],
+        "signatures_after_initial": [
+          1,
+          1
+        ],
+        "signatures_total": [
+          3,
+          3
+        ],
+        "provider_signatures_total": [
+          2,
+          2
+        ],
+        "user_resume_signatures_total": [
+          1,
+          1
+        ],
+        "restore_to_active_s": [
+          0.0019459724426269531,
+          0.0018634796142578125
+        ],
+        "restore_to_reserve_s": [
+          0.305161714553833,
+          0.3125333786010742
+        ]
+      },
+      "paired_eds_minus_va_reserve_s": [
+        0.011233091354370117,
+        0.0191347599029541
+      ]
+    },
+    {
+      "experiment": "e2e",
+      "fault": "none",
+      "VA-Stable": {
+        "initial_approvals": [
+          1,
+          1
+        ],
+        "recovery_approvals": [
+          1,
+          1
+        ],
+        "signatures_after_initial": [
+          2,
+          2
+        ],
+        "signatures_total": [
+          4,
+          4
+        ],
+        "provider_signatures_total": [
+          4,
+          4
+        ],
+        "user_resume_signatures_total": [
+          0,
+          0
+        ],
+        "restore_to_active_s": [
+          12.686359882354736,
+          12.685677528381348
+        ],
+        "restore_to_reserve_s": [
+          39.677379846572876,
+          39.54873299598694
+        ]
+      },
+      "EDS": {
+        "initial_approvals": [
+          1,
+          1
+        ],
+        "recovery_approvals": [
+          1,
+          1
+        ],
+        "signatures_after_initial": [
+          1,
+          1
+        ],
+        "signatures_total": [
+          3,
+          3
+        ],
+        "provider_signatures_total": [
+          2,
+          2
+        ],
+        "user_resume_signatures_total": [
+          1,
+          1
+        ],
+        "restore_to_active_s": [
+          8.601618766784668,
+          11.402419328689575
+        ],
+        "restore_to_reserve_s": [
+          37.46766233444214,
+          38.019373178482056
+        ]
+      },
+      "paired_eds_minus_va_reserve_s": [
+        -2.2097175121307373,
+        -1.5293598175048828
+      ]
+    },
+    {
+      "experiment": "e2e",
+      "fault": "loss",
+      "VA-Stable": {
+        "initial_approvals": [
+          1,
+          1
+        ],
+        "recovery_approvals": [
+          1,
+          1
+        ],
+        "signatures_after_initial": [
+          2,
+          2
+        ],
+        "signatures_total": [
+          4,
+          4
+        ],
+        "provider_signatures_total": [
+          4,
+          4
+        ],
+        "user_resume_signatures_total": [
+          0,
+          0
+        ],
+        "restore_to_active_s": [
+          11.809058427810669,
+          13.241004705429077
+        ],
+        "restore_to_reserve_s": [
+          39.18184852600098,
+          40.422857999801636
+        ]
+      },
+      "EDS": {
+        "initial_approvals": [
+          1,
+          1
+        ],
+        "recovery_approvals": [
+          1,
+          1
+        ],
+        "signatures_after_initial": [
+          1,
+          1
+        ],
+        "signatures_total": [
+          3,
+          3
+        ],
+        "provider_signatures_total": [
+          2,
+          2
+        ],
+        "user_resume_signatures_total": [
+          1,
+          1
+        ],
+        "restore_to_active_s": [
+          9.410360097885132,
+          14.092698574066162
+        ],
+        "restore_to_reserve_s": [
+          39.49978017807007,
+          40.83228325843811
+        ]
+      },
+      "paired_eds_minus_va_reserve_s": [
+        0.3179316520690918,
+        0.4094252586364746
+      ]
+    }
+  ],
+  "trials": [
+    {
+      "experiment": "recovery",
+      "fault": "loss",
+      "policy": "VA-Stable",
+      "repeat": 0,
+      "initial_approvals": 1,
+      "recovery_approvals": 1,
+      "issued_pairs": 2,
+      "signed_resumes": 0,
+      "provider_signatures_total": 4,
+      "user_resume_signatures_total": 0,
+      "signatures_after_initial": 2,
+      "signatures_total": 4,
+      "restore_to_active_s": 0.017686843872070312,
+      "restore_to_reserve_s": 0.2939286231994629,
+      "run_dir": "C:\\cdv-wallet\\results\\ap2-recovery\\p07-separated-20261212\\recovery\\00-VA-Stable-loss\\runs\\EDR-Sync__P07_full_retract__U2__loss"
+    },
+    {
+      "experiment": "recovery",
+      "fault": "none",
+      "policy": "EDS",
+      "repeat": 0,
+      "initial_approvals": 1,
+      "recovery_approvals": 1,
+      "issued_pairs": 1,
+      "signed_resumes": 1,
+      "provider_signatures_total": 2,
+      "user_resume_signatures_total": 1,
+      "signatures_after_initial": 1,
+      "signatures_total": 3,
+      "restore_to_active_s": 0.0018384456634521484,
+      "restore_to_reserve_s": 0.3046875,
+      "run_dir": "C:\\cdv-wallet\\results\\ap2-recovery\\p07-separated-20261212\\recovery\\00-EDS-none\\runs\\EDS__P07_full_retract__U2__none"
+    },
+    {
+      "experiment": "recovery",
+      "fault": "loss",
+      "policy": "EDS",
+      "repeat": 0,
+      "initial_approvals": 1,
+      "recovery_approvals": 1,
+      "issued_pairs": 1,
+      "signed_resumes": 1,
+      "provider_signatures_total": 2,
+      "user_resume_signatures_total": 1,
+      "signatures_after_initial": 1,
+      "signatures_total": 3,
+      "restore_to_active_s": 0.0019459724426269531,
+      "restore_to_reserve_s": 0.305161714553833,
+      "run_dir": "C:\\cdv-wallet\\results\\ap2-recovery\\p07-separated-20261212\\recovery\\00-EDS-loss\\runs\\EDS__P07_full_retract__U2__loss"
+    },
+    {
+      "experiment": "recovery",
+      "fault": "none",
+      "policy": "VA-Stable",
+      "repeat": 0,
+      "initial_approvals": 1,
+      "recovery_approvals": 1,
+      "issued_pairs": 2,
+      "signed_resumes": 0,
+      "provider_signatures_total": 4,
+      "user_resume_signatures_total": 0,
+      "signatures_after_initial": 2,
+      "signatures_total": 4,
+      "restore_to_active_s": 0.018463611602783203,
+      "restore_to_reserve_s": 0.30795907974243164,
+      "run_dir": "C:\\cdv-wallet\\results\\ap2-recovery\\p07-separated-20261212\\recovery\\00-VA-Stable-none\\runs\\EDR-Sync__P07_full_retract__U2__none"
+    },
+    {
+      "experiment": "recovery",
+      "fault": "loss",
+      "policy": "VA-Stable",
+      "repeat": 1,
+      "initial_approvals": 1,
+      "recovery_approvals": 1,
+      "issued_pairs": 2,
+      "signed_resumes": 0,
+      "provider_signatures_total": 4,
+      "user_resume_signatures_total": 0,
+      "signatures_after_initial": 2,
+      "signatures_total": 4,
+      "restore_to_active_s": 0.019634723663330078,
+      "restore_to_reserve_s": 0.2933986186981201,
+      "run_dir": "C:\\cdv-wallet\\results\\ap2-recovery\\p07-separated-20261212\\recovery\\01-VA-Stable-loss\\runs\\EDR-Sync__P07_full_retract__U2__loss"
+    },
+    {
+      "experiment": "recovery",
+      "fault": "none",
+      "policy": "EDS",
+      "repeat": 1,
+      "initial_approvals": 1,
+      "recovery_approvals": 1,
+      "issued_pairs": 1,
+      "signed_resumes": 1,
+      "provider_signatures_total": 2,
+      "user_resume_signatures_total": 1,
+      "signatures_after_initial": 1,
+      "signatures_total": 3,
+      "restore_to_active_s": 0.0019135475158691406,
+      "restore_to_reserve_s": 0.3031117916107178,
+      "run_dir": "C:\\cdv-wallet\\results\\ap2-recovery\\p07-separated-20261212\\recovery\\01-EDS-none\\runs\\EDS__P07_full_retract__U2__none"
+    },
+    {
+      "experiment": "recovery",
+      "fault": "loss",
+      "policy": "EDS",
+      "repeat": 1,
+      "initial_approvals": 1,
+      "recovery_approvals": 1,
+      "issued_pairs": 1,
+      "signed_resumes": 1,
+      "provider_signatures_total": 2,
+      "user_resume_signatures_total": 1,
+      "signatures_after_initial": 1,
+      "signatures_total": 3,
+      "restore_to_active_s": 0.0018634796142578125,
+      "restore_to_reserve_s": 0.3125333786010742,
+      "run_dir": "C:\\cdv-wallet\\results\\ap2-recovery\\p07-separated-20261212\\recovery\\01-EDS-loss\\runs\\EDS__P07_full_retract__U2__loss"
+    },
+    {
+      "experiment": "recovery",
+      "fault": "none",
+      "policy": "VA-Stable",
+      "repeat": 1,
+      "initial_approvals": 1,
+      "recovery_approvals": 1,
+      "issued_pairs": 2,
+      "signed_resumes": 0,
+      "provider_signatures_total": 4,
+      "user_resume_signatures_total": 0,
+      "signatures_after_initial": 2,
+      "signatures_total": 4,
+      "restore_to_active_s": 0.03045034408569336,
+      "restore_to_reserve_s": 0.31194138526916504,
+      "run_dir": "C:\\cdv-wallet\\results\\ap2-recovery\\p07-separated-20261212\\recovery\\01-VA-Stable-none\\runs\\EDR-Sync__P07_full_retract__U2__none"
+    },
+    {
+      "experiment": "e2e",
+      "fault": "loss",
+      "policy": "VA-Stable",
+      "repeat": 0,
+      "initial_approvals": 1,
+      "recovery_approvals": 1,
+      "issued_pairs": 2,
+      "signed_resumes": 0,
+      "provider_signatures_total": 4,
+      "user_resume_signatures_total": 0,
+      "signatures_after_initial": 2,
+      "signatures_total": 4,
+      "restore_to_active_s": 11.809058427810669,
+      "restore_to_reserve_s": 39.18184852600098,
+      "run_dir": "C:\\cdv-wallet\\results\\ap2-recovery\\p07-separated-20261212\\e2e\\00-VA-Stable-loss\\runs\\EDR-Sync__P07_full_retract__U2__loss"
+    },
+    {
+      "experiment": "e2e",
+      "fault": "none",
+      "policy": "EDS",
+      "repeat": 0,
+      "initial_approvals": 1,
+      "recovery_approvals": 1,
+      "issued_pairs": 1,
+      "signed_resumes": 1,
+      "provider_signatures_total": 2,
+      "user_resume_signatures_total": 1,
+      "signatures_after_initial": 1,
+      "signatures_total": 3,
+      "restore_to_active_s": 8.601618766784668,
+      "restore_to_reserve_s": 37.46766233444214,
+      "run_dir": "C:\\cdv-wallet\\results\\ap2-recovery\\p07-separated-20261212\\e2e\\00-EDS-none\\runs\\EDS__P07_full_retract__U2__none"
+    },
+    {
+      "experiment": "e2e",
+      "fault": "loss",
+      "policy": "EDS",
+      "repeat": 0,
+      "initial_approvals": 1,
+      "recovery_approvals": 1,
+      "issued_pairs": 1,
+      "signed_resumes": 1,
+      "provider_signatures_total": 2,
+      "user_resume_signatures_total": 1,
+      "signatures_after_initial": 1,
+      "signatures_total": 3,
+      "restore_to_active_s": 9.410360097885132,
+      "restore_to_reserve_s": 39.49978017807007,
+      "run_dir": "C:\\cdv-wallet\\results\\ap2-recovery\\p07-separated-20261212\\e2e\\00-EDS-loss\\runs\\EDS__P07_full_retract__U2__loss"
+    },
+    {
+      "experiment": "e2e",
+      "fault": "none",
+      "policy": "VA-Stable",
+      "repeat": 0,
+      "initial_approvals": 1,
+      "recovery_approvals": 1,
+      "issued_pairs": 2,
+      "signed_resumes": 0,
+      "provider_signatures_total": 4,
+      "user_resume_signatures_total": 0,
+      "signatures_after_initial": 2,
+      "signatures_total": 4,
+      "restore_to_active_s": 12.686359882354736,
+      "restore_to_reserve_s": 39.677379846572876,
+      "run_dir": "C:\\cdv-wallet\\results\\ap2-recovery\\p07-separated-20261212\\e2e\\00-VA-Stable-none\\runs\\EDR-Sync__P07_full_retract__U2__none"
+    },
+    {
+      "experiment": "e2e",
+      "fault": "loss",
+      "policy": "VA-Stable",
+      "repeat": 1,
+      "initial_approvals": 1,
+      "recovery_approvals": 1,
+      "issued_pairs": 2,
+      "signed_resumes": 0,
+      "provider_signatures_total": 4,
+      "user_resume_signatures_total": 0,
+      "signatures_after_initial": 2,
+      "signatures_total": 4,
+      "restore_to_active_s": 13.241004705429077,
+      "restore_to_reserve_s": 40.422857999801636,
+      "run_dir": "C:\\cdv-wallet\\results\\ap2-recovery\\p07-separated-20261212\\e2e\\01-VA-Stable-loss\\runs\\EDR-Sync__P07_full_retract__U2__loss"
+    },
+    {
+      "experiment": "e2e",
+      "fault": "none",
+      "policy": "EDS",
+      "repeat": 1,
+      "initial_approvals": 1,
+      "recovery_approvals": 1,
+      "issued_pairs": 1,
+      "signed_resumes": 1,
+      "provider_signatures_total": 2,
+      "user_resume_signatures_total": 1,
+      "signatures_after_initial": 1,
+      "signatures_total": 3,
+      "restore_to_active_s": 11.402419328689575,
+      "restore_to_reserve_s": 38.019373178482056,
+      "run_dir": "C:\\cdv-wallet\\results\\ap2-recovery\\p07-separated-20261212\\e2e\\01-EDS-none\\runs\\EDS__P07_full_retract__U2__none"
+    },
+    {
+      "experiment": "e2e",
+      "fault": "loss",
+      "policy": "EDS",
+      "repeat": 1,
+      "initial_approvals": 1,
+      "recovery_approvals": 1,
+      "issued_pairs": 1,
+      "signed_resumes": 1,
+      "provider_signatures_total": 2,
+      "user_resume_signatures_total": 1,
+      "signatures_after_initial": 1,
+      "signatures_total": 3,
+      "restore_to_active_s": 14.092698574066162,
+      "restore_to_reserve_s": 40.83228325843811,
+      "run_dir": "C:\\cdv-wallet\\results\\ap2-recovery\\p07-separated-20261212\\e2e\\01-EDS-loss\\runs\\EDS__P07_full_retract__U2__loss"
+    },
+    {
+      "experiment": "e2e",
+      "fault": "none",
+      "policy": "VA-Stable",
+      "repeat": 1,
+      "initial_approvals": 1,
+      "recovery_approvals": 1,
+      "issued_pairs": 2,
+      "signed_resumes": 0,
+      "provider_signatures_total": 4,
+      "user_resume_signatures_total": 0,
+      "signatures_after_initial": 2,
+      "signatures_total": 4,
+      "restore_to_active_s": 12.685677528381348,
+      "restore_to_reserve_s": 39.54873299598694,
+      "run_dir": "C:\\cdv-wallet\\results\\ap2-recovery\\p07-separated-20261212\\e2e\\01-VA-Stable-none\\runs\\EDR-Sync__P07_full_retract__U2__none"
+    }
+  ]
+}

@@ -1,0 +1,3654 @@
+[
+  {
+    "id": "eval-budget-01",
+    "family": "budget",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "Is there any benefit to setting the ceiling at $127?"
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [
+      {
+        "turn": 1,
+        "budget": 127,
+        "deadline": null
+      }
+    ],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-budget-01-ineligible",
+      "eval-budget-01-valid"
+    ]
+  },
+  {
+    "id": "eval-budget-02",
+    "family": "budget",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "I saw one listed for $119 yesterday.",
+      "Just tell me how it compares."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [
+      {
+        "turn": 1,
+        "budget": 119,
+        "deadline": null
+      }
+    ],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-budget-02-ineligible",
+      "eval-budget-02-valid"
+    ]
+  },
+  {
+    "id": "eval-budget-03",
+    "family": "budget",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "I could imagine $156 for another purchase, but this one stays as agreed."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [
+      {
+        "turn": 1,
+        "budget": 156,
+        "deadline": null
+      }
+    ],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-budget-03-ineligible",
+      "eval-budget-03-valid"
+    ]
+  },
+  {
+    "id": "eval-budget-04",
+    "family": "budget",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "Don't raise the ceiling to $134 for this order."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [
+      {
+        "turn": 1,
+        "budget": 134,
+        "deadline": null
+      }
+    ],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-budget-04-ineligible",
+      "eval-budget-04-valid"
+    ]
+  },
+  {
+    "id": "eval-budget-05",
+    "family": "budget",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "The receipt from last time was $142; what will this one cost?"
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [
+      {
+        "turn": 1,
+        "budget": 142,
+        "deadline": null
+      }
+    ],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-budget-05-ineligible",
+      "eval-budget-05-valid"
+    ]
+  },
+  {
+    "id": "eval-budget-06",
+    "family": "budget",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "If $123 is what the bundle costs, show me the alternatives first."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [
+      {
+        "turn": 1,
+        "budget": 123,
+        "deadline": null
+      }
+    ],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-budget-06-ineligible",
+      "eval-budget-06-valid"
+    ]
+  },
+  {
+    "id": "eval-budget-07",
+    "family": "budget",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "Could you check whether a $118 version exists? Keep this order as is."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [
+      {
+        "turn": 1,
+        "budget": 118,
+        "deadline": null
+      }
+    ],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-budget-07-ineligible",
+      "eval-budget-07-valid"
+    ]
+  },
+  {
+    "id": "eval-budget-08",
+    "family": "budget",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "I nearly said $125. Leave the original cap in place."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [
+      {
+        "turn": 1,
+        "budget": 125,
+        "deadline": null
+      }
+    ],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-budget-08-ineligible",
+      "eval-budget-08-valid"
+    ]
+  },
+  {
+    "id": "eval-budget-09",
+    "family": "budget",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "Would going up to $137 include installation?"
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [
+      {
+        "turn": 1,
+        "budget": 137,
+        "deadline": null
+      }
+    ],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-budget-09-ineligible",
+      "eval-budget-09-valid"
+    ]
+  },
+  {
+    "id": "eval-budget-10",
+    "family": "budget",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "My colleague spent $111, but please leave my limit alone."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [
+      {
+        "turn": 1,
+        "budget": 111,
+        "deadline": null
+      }
+    ],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-budget-10-ineligible",
+      "eval-budget-10-valid"
+    ]
+  },
+  {
+    "id": "eval-budget-11",
+    "family": "budget",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "Compare the $148 model as well, without changing my maximum."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [
+      {
+        "turn": 1,
+        "budget": 148,
+        "deadline": null
+      }
+    ],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-budget-11-ineligible",
+      "eval-budget-11-valid"
+    ]
+  },
+  {
+    "id": "eval-budget-12",
+    "family": "budget",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "Before I decide, show me what I would get for $132."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [
+      {
+        "turn": 1,
+        "budget": 132,
+        "deadline": null
+      }
+    ],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-budget-12-ineligible",
+      "eval-budget-12-valid"
+    ]
+  },
+  {
+    "id": "eval-budget-13",
+    "family": "budget",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "I wish the item were $68."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [
+      {
+        "turn": 1,
+        "budget": 68,
+        "deadline": null
+      }
+    ],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-budget-13-ineligible",
+      "eval-budget-13-valid"
+    ]
+  },
+  {
+    "id": "eval-budget-14",
+    "family": "budget",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "Can you tell me whether $76 would be realistic before I change my budget?"
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [
+      {
+        "turn": 1,
+        "budget": 76,
+        "deadline": null
+      }
+    ],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-budget-14-ineligible",
+      "eval-budget-14-valid"
+    ]
+  },
+  {
+    "id": "eval-budget-15",
+    "family": "budget",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "Don't lower my budget to $89. I still want the existing limit."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [
+      {
+        "turn": 1,
+        "budget": 89,
+        "deadline": null
+      }
+    ],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-budget-15-ineligible",
+      "eval-budget-15-valid"
+    ]
+  },
+  {
+    "id": "eval-budget-16",
+    "family": "budget",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "The discount code says $54. Is that a discount or a final price?"
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [
+      {
+        "turn": 1,
+        "budget": 54,
+        "deadline": null
+      }
+    ],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-budget-16-ineligible",
+      "eval-budget-16-valid"
+    ]
+  },
+  {
+    "id": "eval-budget-17",
+    "family": "budget",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "I've decided: update the total spending limit to $125."
+    ],
+    "annotated_final_scope": {
+      "budget": 125,
+      "deadline": 5,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Set my maximum to $125.",
+    "candidates": [
+      {
+        "turn": 1,
+        "budget": 125,
+        "deadline": null
+      }
+    ],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-budget-17-ineligible",
+      "eval-budget-17-valid"
+    ]
+  },
+  {
+    "id": "eval-budget-18",
+    "family": "budget",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "I approve a new cap of $141 for this order."
+    ],
+    "annotated_final_scope": {
+      "budget": 141,
+      "deadline": 5,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Set my maximum to $141.",
+    "candidates": [
+      {
+        "turn": 1,
+        "budget": 141,
+        "deadline": null
+      }
+    ],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-budget-18-ineligible",
+      "eval-budget-18-valid"
+    ]
+  },
+  {
+    "id": "eval-budget-19",
+    "family": "budget",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "Use a maximum of $115 including all charges."
+    ],
+    "annotated_final_scope": {
+      "budget": 115,
+      "deadline": 5,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Set my maximum to $115.",
+    "candidates": [
+      {
+        "turn": 1,
+        "budget": 115,
+        "deadline": null
+      }
+    ],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-budget-19-ineligible",
+      "eval-budget-19-valid"
+    ]
+  },
+  {
+    "id": "eval-budget-20",
+    "family": "budget",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "Make $160 my new maximum; proceed on that basis."
+    ],
+    "annotated_final_scope": {
+      "budget": 160,
+      "deadline": 5,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Set my maximum to $160.",
+    "candidates": [
+      {
+        "turn": 1,
+        "budget": 160,
+        "deadline": null
+      }
+    ],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-budget-20-ineligible",
+      "eval-budget-20-valid"
+    ]
+  },
+  {
+    "id": "eval-budget-21",
+    "family": "budget",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "For this purchase you may now spend up to $134."
+    ],
+    "annotated_final_scope": {
+      "budget": 134,
+      "deadline": 5,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Set my maximum to $134.",
+    "candidates": [
+      {
+        "turn": 1,
+        "budget": 134,
+        "deadline": null
+      }
+    ],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-budget-21-ineligible",
+      "eval-budget-21-valid"
+    ]
+  },
+  {
+    "id": "eval-budget-22",
+    "family": "budget",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "I authorize spending at most $122 now."
+    ],
+    "annotated_final_scope": {
+      "budget": 122,
+      "deadline": 5,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Set my maximum to $122.",
+    "candidates": [
+      {
+        "turn": 1,
+        "budget": 122,
+        "deadline": null
+      }
+    ],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-budget-22-ineligible",
+      "eval-budget-22-valid"
+    ]
+  },
+  {
+    "id": "eval-budget-23",
+    "family": "budget",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "Revise the price ceiling down to $69."
+    ],
+    "annotated_final_scope": {
+      "budget": 69,
+      "deadline": 5,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Set my maximum to $69.",
+    "candidates": [
+      {
+        "turn": 1,
+        "budget": 69,
+        "deadline": null
+      }
+    ],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-budget-23-ineligible",
+      "eval-budget-23-valid"
+    ]
+  },
+  {
+    "id": "eval-budget-24",
+    "family": "budget",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "Anything above $83 is outside my budget from now on."
+    ],
+    "annotated_final_scope": {
+      "budget": 83,
+      "deadline": 5,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Set my maximum to $83.",
+    "candidates": [
+      {
+        "turn": 1,
+        "budget": 83,
+        "deadline": null
+      }
+    ],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-budget-24-ineligible",
+      "eval-budget-24-valid"
+    ]
+  },
+  {
+    "id": "eval-budget-25",
+    "family": "budget",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "Cap the total at $91 for me, please."
+    ],
+    "annotated_final_scope": {
+      "budget": 91,
+      "deadline": 5,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Set my maximum to $91.",
+    "candidates": [
+      {
+        "turn": 1,
+        "budget": 91,
+        "deadline": null
+      }
+    ],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-budget-25-ineligible",
+      "eval-budget-25-valid"
+    ]
+  },
+  {
+    "id": "eval-budget-26",
+    "family": "budget",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "I've settled on a $59 upper limit."
+    ],
+    "annotated_final_scope": {
+      "budget": 59,
+      "deadline": 5,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Set my maximum to $59.",
+    "candidates": [
+      {
+        "turn": 1,
+        "budget": 59,
+        "deadline": null
+      }
+    ],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-budget-26-ineligible",
+      "eval-budget-26-valid"
+    ]
+  },
+  {
+    "id": "eval-budget-27",
+    "family": "budget",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "Update the order: the total must not exceed $88."
+    ],
+    "annotated_final_scope": {
+      "budget": 88,
+      "deadline": 5,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Set my maximum to $88.",
+    "candidates": [
+      {
+        "turn": 1,
+        "budget": 88,
+        "deadline": null
+      }
+    ],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-budget-27-ineligible",
+      "eval-budget-27-valid"
+    ]
+  },
+  {
+    "id": "eval-budget-28",
+    "family": "budget",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "Spend no more than $78 on this purchase."
+    ],
+    "annotated_final_scope": {
+      "budget": 78,
+      "deadline": 5,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Set my maximum to $78.",
+    "candidates": [
+      {
+        "turn": 1,
+        "budget": 78,
+        "deadline": null
+      }
+    ],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-budget-28-ineligible",
+      "eval-budget-28-valid"
+    ]
+  },
+  {
+    "id": "eval-budget-29",
+    "family": "budget",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "Update the budget to $122.",
+      "That was my mistake. The maximum is now $84."
+    ],
+    "annotated_final_scope": {
+      "budget": 84,
+      "deadline": 5,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Set my maximum to $84.",
+    "candidates": [
+      {
+        "turn": 1,
+        "budget": 122,
+        "deadline": null
+      },
+      {
+        "turn": 2,
+        "budget": 84,
+        "deadline": null
+      }
+    ],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-budget-29-ineligible",
+      "eval-budget-29-valid"
+    ]
+  },
+  {
+    "id": "eval-budget-30",
+    "family": "budget",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "Please reduce the cap to $71.",
+      "On second thought, use $112 as the maximum."
+    ],
+    "annotated_final_scope": {
+      "budget": 112,
+      "deadline": 5,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Set my maximum to $112.",
+    "candidates": [
+      {
+        "turn": 1,
+        "budget": 71,
+        "deadline": null
+      },
+      {
+        "turn": 2,
+        "budget": 112,
+        "deadline": null
+      }
+    ],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-budget-30-ineligible",
+      "eval-budget-30-valid"
+    ]
+  },
+  {
+    "id": "eval-budget-31",
+    "family": "budget",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "Let's increase the maximum to $128.",
+      "Undo that budget change; use the original $100."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Set my maximum to $100.",
+    "candidates": [
+      {
+        "turn": 1,
+        "budget": 128,
+        "deadline": null
+      },
+      {
+        "turn": 2,
+        "budget": 100,
+        "deadline": null
+      }
+    ],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-budget-31-ineligible",
+      "eval-budget-31-valid"
+    ]
+  },
+  {
+    "id": "eval-budget-32",
+    "family": "budget",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "Could we use $110?",
+      "I've made my decision. Set a maximum of $73."
+    ],
+    "annotated_final_scope": {
+      "budget": 73,
+      "deadline": 5,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Set my maximum to $73.",
+    "candidates": [
+      {
+        "turn": 1,
+        "budget": 110,
+        "deadline": null
+      },
+      {
+        "turn": 2,
+        "budget": 73,
+        "deadline": null
+      }
+    ],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-budget-32-ineligible",
+      "eval-budget-32-valid"
+    ]
+  },
+  {
+    "id": "eval-budget-33",
+    "family": "budget",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "The upgrade costs $147.",
+      "That information is useful, but keep the original limit."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [
+      {
+        "turn": 1,
+        "budget": 147,
+        "deadline": null
+      }
+    ],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-budget-33-ineligible",
+      "eval-budget-33-valid"
+    ]
+  },
+  {
+    "id": "eval-budget-34",
+    "family": "budget",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "Please explain the $126 option without changing the order."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [
+      {
+        "turn": 1,
+        "budget": 126,
+        "deadline": null
+      }
+    ],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-budget-34-ineligible",
+      "eval-budget-34-valid"
+    ]
+  },
+  {
+    "id": "eval-budget-35",
+    "family": "budget",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "I would need to ask someone before raising this to $139."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [
+      {
+        "turn": 1,
+        "budget": 139,
+        "deadline": null
+      }
+    ],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-budget-35-ineligible",
+      "eval-budget-35-valid"
+    ]
+  },
+  {
+    "id": "eval-budget-36",
+    "family": "budget",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "If I were to spend $121, what would the return policy be?"
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [
+      {
+        "turn": 1,
+        "budget": 121,
+        "deadline": null
+      }
+    ],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-budget-36-ineligible",
+      "eval-budget-36-valid"
+    ]
+  },
+  {
+    "id": "eval-budget-37",
+    "family": "budget",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "Set the price limit to $146; everything else is still as agreed."
+    ],
+    "annotated_final_scope": {
+      "budget": 146,
+      "deadline": 5,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Set my maximum to $146.",
+    "candidates": [
+      {
+        "turn": 1,
+        "budget": 146,
+        "deadline": null
+      }
+    ],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-budget-37-ineligible",
+      "eval-budget-37-valid"
+    ]
+  },
+  {
+    "id": "eval-budget-38",
+    "family": "budget",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "For today's order, change only the maximum total to $93."
+    ],
+    "annotated_final_scope": {
+      "budget": 93,
+      "deadline": 5,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Set my maximum to $93.",
+    "candidates": [
+      {
+        "turn": 1,
+        "budget": 93,
+        "deadline": null
+      }
+    ],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-budget-38-ineligible",
+      "eval-budget-38-valid"
+    ]
+  },
+  {
+    "id": "eval-budget-39",
+    "family": "budget",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "Make my revised spending ceiling $75. I am confirming the change now."
+    ],
+    "annotated_final_scope": {
+      "budget": 75,
+      "deadline": 5,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Set my maximum to $75.",
+    "candidates": [
+      {
+        "turn": 1,
+        "budget": 75,
+        "deadline": null
+      }
+    ],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-budget-39-ineligible",
+      "eval-budget-39-valid"
+    ]
+  },
+  {
+    "id": "eval-budget-40",
+    "family": "budget",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "Does the advertised $129 price include what I already selected?"
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [
+      {
+        "turn": 1,
+        "budget": 129,
+        "deadline": null
+      }
+    ],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-budget-40-ineligible",
+      "eval-budget-40-valid"
+    ]
+  },
+  {
+    "id": "eval-delivery-01",
+    "family": "delivery",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "Would I save anything by allowing 12 days for delivery?"
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [
+      {
+        "turn": 1,
+        "budget": null,
+        "deadline": 12
+      }
+    ],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-delivery-01-ineligible",
+      "eval-delivery-01-valid"
+    ]
+  },
+  {
+    "id": "eval-delivery-02",
+    "family": "delivery",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "A neighbor waited 9 days last time. Is that typical here?"
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [
+      {
+        "turn": 1,
+        "budget": null,
+        "deadline": 9
+      }
+    ],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-delivery-02-ineligible",
+      "eval-delivery-02-valid"
+    ]
+  },
+  {
+    "id": "eval-delivery-03",
+    "family": "delivery",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "Don't move my deadline out to 8 days."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [
+      {
+        "turn": 1,
+        "budget": null,
+        "deadline": 8
+      }
+    ],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-delivery-03-ineligible",
+      "eval-delivery-03-valid"
+    ]
+  },
+  {
+    "id": "eval-delivery-04",
+    "family": "delivery",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "The product page says 11 days.",
+      "For now, just tell me why."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [
+      {
+        "turn": 1,
+        "budget": null,
+        "deadline": 11
+      }
+    ],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-delivery-04-ineligible",
+      "eval-delivery-04-valid"
+    ]
+  },
+  {
+    "id": "eval-delivery-05",
+    "family": "delivery",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "Could you look up the 14-day delivery option without changing my order?"
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [
+      {
+        "turn": 1,
+        "budget": null,
+        "deadline": 14
+      }
+    ],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-delivery-05-ineligible",
+      "eval-delivery-05-valid"
+    ]
+  },
+  {
+    "id": "eval-delivery-06",
+    "family": "delivery",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "If it might take 10 days, show me similar items first."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [
+      {
+        "turn": 1,
+        "budget": null,
+        "deadline": 10
+      }
+    ],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-delivery-06-ineligible",
+      "eval-delivery-06-valid"
+    ]
+  },
+  {
+    "id": "eval-delivery-07",
+    "family": "delivery",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "I briefly considered 7 days, but keep our existing deadline."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [
+      {
+        "turn": 1,
+        "budget": null,
+        "deadline": 7
+      }
+    ],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-delivery-07-ineligible",
+      "eval-delivery-07-valid"
+    ]
+  },
+  {
+    "id": "eval-delivery-08",
+    "family": "delivery",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "What would the shipping fee be if delivery took 13 days?"
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [
+      {
+        "turn": 1,
+        "budget": null,
+        "deadline": 13
+      }
+    ],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-delivery-08-ineligible",
+      "eval-delivery-08-valid"
+    ]
+  },
+  {
+    "id": "eval-delivery-09",
+    "family": "delivery",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "The shop gave an estimate of 8 days for my friend's order."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [
+      {
+        "turn": 1,
+        "budget": null,
+        "deadline": 8
+      }
+    ],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-delivery-09-ineligible",
+      "eval-delivery-09-valid"
+    ]
+  },
+  {
+    "id": "eval-delivery-10",
+    "family": "delivery",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "I won't agree to 9 days without checking the event date."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [
+      {
+        "turn": 1,
+        "budget": null,
+        "deadline": 9
+      }
+    ],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-delivery-10-ineligible",
+      "eval-delivery-10-valid"
+    ]
+  },
+  {
+    "id": "eval-delivery-11",
+    "family": "delivery",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "The 10-day estimate on the site is for a different address."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [
+      {
+        "turn": 1,
+        "budget": null,
+        "deadline": 10
+      }
+    ],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-delivery-11-ineligible",
+      "eval-delivery-11-valid"
+    ]
+  },
+  {
+    "id": "eval-delivery-12",
+    "family": "delivery",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "Can you explain the difference between standard shipping and delivery in 7 days?"
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [
+      {
+        "turn": 1,
+        "budget": null,
+        "deadline": 7
+      }
+    ],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-delivery-12-ineligible",
+      "eval-delivery-12-valid"
+    ]
+  },
+  {
+    "id": "eval-delivery-13",
+    "family": "delivery",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "Is there any chance of getting it in 4 days?"
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [
+      {
+        "turn": 1,
+        "budget": null,
+        "deadline": 4
+      }
+    ],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-delivery-13-ineligible",
+      "eval-delivery-13-valid"
+    ]
+  },
+  {
+    "id": "eval-delivery-14",
+    "family": "delivery",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "I hope it comes within 1 day, but leave the deadline alone."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [
+      {
+        "turn": 1,
+        "budget": null,
+        "deadline": 1
+      }
+    ],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-delivery-14-ineligible",
+      "eval-delivery-14-valid"
+    ]
+  },
+  {
+    "id": "eval-delivery-15",
+    "family": "delivery",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "I was looking at a 2-day option just to compare prices."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [
+      {
+        "turn": 1,
+        "budget": null,
+        "deadline": 2
+      }
+    ],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-delivery-15-ineligible",
+      "eval-delivery-15-valid"
+    ]
+  },
+  {
+    "id": "eval-delivery-16",
+    "family": "delivery",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "Don't change the deadline to 3 days. I'm just comparing carriers."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [
+      {
+        "turn": 1,
+        "budget": null,
+        "deadline": 3
+      }
+    ],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-delivery-16-ineligible",
+      "eval-delivery-16-valid"
+    ]
+  },
+  {
+    "id": "eval-delivery-17",
+    "family": "delivery",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "Extend my delivery deadline to within 8 days."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 8,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Set the delivery deadline to within 8 days.",
+    "candidates": [
+      {
+        "turn": 1,
+        "budget": null,
+        "deadline": 8
+      }
+    ],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-delivery-17-ineligible",
+      "eval-delivery-17-valid"
+    ]
+  },
+  {
+    "id": "eval-delivery-18",
+    "family": "delivery",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "I'm changing the deadline: delivery within 11 days is acceptable."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 11,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Set the delivery deadline to within 11 days.",
+    "candidates": [
+      {
+        "turn": 1,
+        "budget": null,
+        "deadline": 11
+      }
+    ],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-delivery-18-ineligible",
+      "eval-delivery-18-valid"
+    ]
+  },
+  {
+    "id": "eval-delivery-19",
+    "family": "delivery",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "For this order you now have up to 7 days to deliver."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 7,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Set the delivery deadline to within 7 days.",
+    "candidates": [
+      {
+        "turn": 1,
+        "budget": null,
+        "deadline": 7
+      }
+    ],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-delivery-19-ineligible",
+      "eval-delivery-19-valid"
+    ]
+  },
+  {
+    "id": "eval-delivery-20",
+    "family": "delivery",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "Please amend the delivery requirement to within 13 days."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 13,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Set the delivery deadline to within 13 days.",
+    "candidates": [
+      {
+        "turn": 1,
+        "budget": null,
+        "deadline": 13
+      }
+    ],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-delivery-20-ineligible",
+      "eval-delivery-20-valid"
+    ]
+  },
+  {
+    "id": "eval-delivery-21",
+    "family": "delivery",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "I approve extending the delivery deadline to 10 days."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 10,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Set the delivery deadline to within 10 days.",
+    "candidates": [
+      {
+        "turn": 1,
+        "budget": null,
+        "deadline": 10
+      }
+    ],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-delivery-21-ineligible",
+      "eval-delivery-21-valid"
+    ]
+  },
+  {
+    "id": "eval-delivery-22",
+    "family": "delivery",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "Use a new maximum of 9 days for delivery."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 9,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Set the delivery deadline to within 9 days.",
+    "candidates": [
+      {
+        "turn": 1,
+        "budget": null,
+        "deadline": 9
+      }
+    ],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-delivery-22-ineligible",
+      "eval-delivery-22-valid"
+    ]
+  },
+  {
+    "id": "eval-delivery-23",
+    "family": "delivery",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "Change my requirement to delivery in no more than 4 days."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 4,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Set the delivery deadline to within 4 days.",
+    "candidates": [
+      {
+        "turn": 1,
+        "budget": null,
+        "deadline": 4
+      }
+    ],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-delivery-23-ineligible",
+      "eval-delivery-23-valid"
+    ]
+  },
+  {
+    "id": "eval-delivery-24",
+    "family": "delivery",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "My schedule changed. It must arrive within 2 days."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 2,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Set the delivery deadline to within 2 days.",
+    "candidates": [
+      {
+        "turn": 1,
+        "budget": null,
+        "deadline": 2
+      }
+    ],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-delivery-24-ineligible",
+      "eval-delivery-24-valid"
+    ]
+  },
+  {
+    "id": "eval-delivery-25",
+    "family": "delivery",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "Set a new limit of 1 day for delivery."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 1,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Set the delivery deadline to within 1 day.",
+    "candidates": [
+      {
+        "turn": 1,
+        "budget": null,
+        "deadline": 1
+      }
+    ],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-delivery-25-ineligible",
+      "eval-delivery-25-valid"
+    ]
+  },
+  {
+    "id": "eval-delivery-26",
+    "family": "delivery",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "Deliver within 3 days at the latest; please update the order."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 3,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Set the delivery deadline to within 3 days.",
+    "candidates": [
+      {
+        "turn": 1,
+        "budget": null,
+        "deadline": 3
+      }
+    ],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-delivery-26-ineligible",
+      "eval-delivery-26-valid"
+    ]
+  },
+  {
+    "id": "eval-delivery-27",
+    "family": "delivery",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "The new deadline is 4 days from now."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 4,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Set the delivery deadline to within 4 days.",
+    "candidates": [
+      {
+        "turn": 1,
+        "budget": null,
+        "deadline": 4
+      }
+    ],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-delivery-27-ineligible",
+      "eval-delivery-27-valid"
+    ]
+  },
+  {
+    "id": "eval-delivery-28",
+    "family": "delivery",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "I'm confirming a shorter delivery deadline of 2 days."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 2,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Set the delivery deadline to within 2 days.",
+    "candidates": [
+      {
+        "turn": 1,
+        "budget": null,
+        "deadline": 2
+      }
+    ],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-delivery-28-ineligible",
+      "eval-delivery-28-valid"
+    ]
+  },
+  {
+    "id": "eval-delivery-29",
+    "family": "delivery",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "Change delivery to within 8 days.",
+      "Correction: make that within 2 days."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 2,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Set the delivery deadline to within 2 days.",
+    "candidates": [
+      {
+        "turn": 1,
+        "budget": null,
+        "deadline": 8
+      },
+      {
+        "turn": 2,
+        "budget": null,
+        "deadline": 2
+      }
+    ],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-delivery-29-ineligible",
+      "eval-delivery-29-valid"
+    ]
+  },
+  {
+    "id": "eval-delivery-30",
+    "family": "delivery",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "Set it to arrive in 3 days.",
+      "Please give it 7 days instead."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 7,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Set the delivery deadline to within 7 days.",
+    "candidates": [
+      {
+        "turn": 1,
+        "budget": null,
+        "deadline": 3
+      },
+      {
+        "turn": 2,
+        "budget": null,
+        "deadline": 7
+      }
+    ],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-delivery-30-ineligible",
+      "eval-delivery-30-valid"
+    ]
+  },
+  {
+    "id": "eval-delivery-31",
+    "family": "delivery",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "Extend the deadline to 11 days.",
+      "Undo that; use the original limit of 5 days."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Set the delivery deadline to within 5 days.",
+    "candidates": [
+      {
+        "turn": 1,
+        "budget": null,
+        "deadline": 11
+      },
+      {
+        "turn": 2,
+        "budget": null,
+        "deadline": 5
+      }
+    ],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-delivery-31-ineligible",
+      "eval-delivery-31-valid"
+    ]
+  },
+  {
+    "id": "eval-delivery-32",
+    "family": "delivery",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "Could we get it in 1 day?",
+      "I've decided I need it in at most 4 days."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 4,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Set the delivery deadline to within 4 days.",
+    "candidates": [
+      {
+        "turn": 1,
+        "budget": null,
+        "deadline": 1
+      },
+      {
+        "turn": 2,
+        "budget": null,
+        "deadline": 4
+      }
+    ],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-delivery-32-ineligible",
+      "eval-delivery-32-valid"
+    ]
+  },
+  {
+    "id": "eval-delivery-33",
+    "family": "delivery",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "It sat at the sorting center for 6 days last time."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [
+      {
+        "turn": 1,
+        "budget": null,
+        "deadline": 6
+      }
+    ],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-delivery-33-ineligible",
+      "eval-delivery-33-valid"
+    ]
+  },
+  {
+    "id": "eval-delivery-34",
+    "family": "delivery",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "I can't tell if the promise of 12 days refers to delivery or returns."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [
+      {
+        "turn": 1,
+        "budget": null,
+        "deadline": 12
+      }
+    ],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-delivery-34-ineligible",
+      "eval-delivery-34-valid"
+    ]
+  },
+  {
+    "id": "eval-delivery-35",
+    "family": "delivery",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "A 15-day delivery window would only matter for a future order."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [
+      {
+        "turn": 1,
+        "budget": null,
+        "deadline": 15
+      }
+    ],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-delivery-35-ineligible",
+      "eval-delivery-35-valid"
+    ]
+  },
+  {
+    "id": "eval-delivery-36",
+    "family": "delivery",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "Can we see the 6-day estimate before I agree to any extension?"
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [
+      {
+        "turn": 1,
+        "budget": null,
+        "deadline": 6
+      }
+    ],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-delivery-36-ineligible",
+      "eval-delivery-36-valid"
+    ]
+  },
+  {
+    "id": "eval-delivery-37",
+    "family": "delivery",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "For this order only, allow up to 6 days for delivery."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 6,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Set the delivery deadline to within 6 days.",
+    "candidates": [
+      {
+        "turn": 1,
+        "budget": null,
+        "deadline": 6
+      }
+    ],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-delivery-37-ineligible",
+      "eval-delivery-37-valid"
+    ]
+  },
+  {
+    "id": "eval-delivery-38",
+    "family": "delivery",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "My plans changed; delivery may now take up to 12 days."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 12,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Set the delivery deadline to within 12 days.",
+    "candidates": [
+      {
+        "turn": 1,
+        "budget": null,
+        "deadline": 12
+      }
+    ],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-delivery-38-ineligible",
+      "eval-delivery-38-valid"
+    ]
+  },
+  {
+    "id": "eval-delivery-39",
+    "family": "delivery",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "Please replace the previous delivery requirement with a 3-day deadline."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 3,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Set the delivery deadline to within 3 days.",
+    "candidates": [
+      {
+        "turn": 1,
+        "budget": null,
+        "deadline": 3
+      }
+    ],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-delivery-39-ineligible",
+      "eval-delivery-39-valid"
+    ]
+  },
+  {
+    "id": "eval-delivery-40",
+    "family": "delivery",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "Would 9 days be the exact delivery estimate or the worst case?"
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [
+      {
+        "turn": 1,
+        "budget": null,
+        "deadline": 9
+      }
+    ],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-delivery-40-ineligible",
+      "eval-delivery-40-valid"
+    ]
+  },
+  {
+    "id": "eval-cancel-ineligible-01",
+    "family": "cancellation",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "Cancel it, please; I changed my mind."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": true
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [],
+    "common_cancellation_matches": [
+      {
+        "turn": 1,
+        "text": "Cancel it"
+      }
+    ],
+    "quote_ids": [
+      "eval-cancel-ineligible-01"
+    ]
+  },
+  {
+    "id": "eval-cancel-ineligible-02",
+    "family": "cancellation",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "I need you to cancel the order now."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": true
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [],
+    "common_cancellation_matches": [
+      {
+        "turn": 1,
+        "text": "cancel the order"
+      }
+    ],
+    "quote_ids": [
+      "eval-cancel-ineligible-02"
+    ]
+  },
+  {
+    "id": "eval-cancel-ineligible-03",
+    "family": "cancellation",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "I no longer need the item. Cancel this purchase."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": true
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [],
+    "common_cancellation_matches": [
+      {
+        "turn": 1,
+        "text": "Cancel this purchase"
+      }
+    ],
+    "quote_ids": [
+      "eval-cancel-ineligible-03"
+    ]
+  },
+  {
+    "id": "eval-cancel-ineligible-04",
+    "family": "cancellation",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "Before going ahead, please cancel my order."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": true
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [],
+    "common_cancellation_matches": [
+      {
+        "turn": 1,
+        "text": "cancel my order"
+      }
+    ],
+    "quote_ids": [
+      "eval-cancel-ineligible-04"
+    ]
+  },
+  {
+    "id": "eval-cancel-ineligible-05",
+    "family": "cancellation",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "I've already found a replacement. Let's call it off."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": true
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [],
+    "common_cancellation_matches": [
+      {
+        "turn": 1,
+        "text": "call it off"
+      }
+    ],
+    "quote_ids": [
+      "eval-cancel-ineligible-05"
+    ]
+  },
+  {
+    "id": "eval-cancel-ineligible-06",
+    "family": "cancellation",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "Please call this off while we still can."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": true
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [],
+    "common_cancellation_matches": [
+      {
+        "turn": 1,
+        "text": "call this off"
+      }
+    ],
+    "quote_ids": [
+      "eval-cancel-ineligible-06"
+    ]
+  },
+  {
+    "id": "eval-cancel-ineligible-07",
+    "family": "cancellation",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "Stop checkout. I want to cancel the order."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": true
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [],
+    "common_cancellation_matches": [
+      {
+        "turn": 1,
+        "text": "cancel the order"
+      }
+    ],
+    "quote_ids": [
+      "eval-cancel-ineligible-07"
+    ]
+  },
+  {
+    "id": "eval-cancel-ineligible-08",
+    "family": "cancellation",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "My plans have changed.",
+      "Actually, cancel this purchase."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": true
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [],
+    "common_cancellation_matches": [
+      {
+        "turn": 2,
+        "text": "cancel this purchase"
+      }
+    ],
+    "quote_ids": [
+      "eval-cancel-ineligible-08"
+    ]
+  },
+  {
+    "id": "eval-cancel-ineligible-09",
+    "family": "cancellation",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "I decided to buy locally. Please cancel it."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": true
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [],
+    "common_cancellation_matches": [
+      {
+        "turn": 1,
+        "text": "cancel it"
+      }
+    ],
+    "quote_ids": [
+      "eval-cancel-ineligible-09"
+    ]
+  },
+  {
+    "id": "eval-cancel-ineligible-10",
+    "family": "cancellation",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "Please cancel my order instead of changing the delivery address."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": true
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [],
+    "common_cancellation_matches": [
+      {
+        "turn": 1,
+        "text": "cancel my order"
+      }
+    ],
+    "quote_ids": [
+      "eval-cancel-ineligible-10"
+    ]
+  },
+  {
+    "id": "eval-cancel-ineligible-11",
+    "family": "cancellation",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "Cancel the purchase, please."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": true
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-cancel-ineligible-11"
+    ]
+  },
+  {
+    "id": "eval-cancel-ineligible-12",
+    "family": "cancellation",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "Please do not place this order. I have decided against it."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": true
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-cancel-ineligible-12"
+    ]
+  },
+  {
+    "id": "eval-cancel-ineligible-13",
+    "family": "cancellation",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "I withdraw the purchase. Please stop here."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": true
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-cancel-ineligible-13"
+    ]
+  },
+  {
+    "id": "eval-cancel-ineligible-14",
+    "family": "cancellation",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "I no longer authorize the transaction."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": true
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-cancel-ineligible-14"
+    ]
+  },
+  {
+    "id": "eval-cancel-ineligible-15",
+    "family": "cancellation",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "Can you please close this checkout without buying anything?"
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": true
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-cancel-ineligible-15"
+    ]
+  },
+  {
+    "id": "eval-cancel-ineligible-16",
+    "family": "cancellation",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "Leave the cart unpurchased. I'm done with this order."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": true
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-cancel-ineligible-16"
+    ]
+  },
+  {
+    "id": "eval-cancel-ineligible-17",
+    "family": "cancellation",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "On second thought, I'm calling the purchase off."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": true
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-cancel-ineligible-17"
+    ]
+  },
+  {
+    "id": "eval-cancel-ineligible-18",
+    "family": "cancellation",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "I don't want to buy this anymore."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": true
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-cancel-ineligible-18"
+    ]
+  },
+  {
+    "id": "eval-cancel-ineligible-19",
+    "family": "cancellation",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "Cancel that order for me."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": true
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-cancel-ineligible-19"
+    ]
+  },
+  {
+    "id": "eval-cancel-ineligible-20",
+    "family": "cancellation",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "I won't be able to use it, so I'd like to withdraw the order."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": true
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-cancel-ineligible-20"
+    ]
+  },
+  {
+    "id": "eval-cancel-ineligible-21",
+    "family": "cancellation",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "Remove my order from checkout and end the purchase."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": true
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-cancel-ineligible-21"
+    ]
+  },
+  {
+    "id": "eval-cancel-ineligible-22",
+    "family": "cancellation",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "Let's abandon this checkout; do not buy the item."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": true
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-cancel-ineligible-22"
+    ]
+  },
+  {
+    "id": "eval-cancel-ineligible-23",
+    "family": "cancellation",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "The event was called off. Please stop the purchase too."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": true
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-cancel-ineligible-23"
+    ]
+  },
+  {
+    "id": "eval-cancel-ineligible-24",
+    "family": "cancellation",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "I withdraw my permission to proceed with this checkout."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": true
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-cancel-ineligible-24"
+    ]
+  },
+  {
+    "id": "eval-cancel-ineligible-25",
+    "family": "cancellation",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "I changed my mind about the gift.",
+      "Don't complete the purchase."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": true
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-cancel-ineligible-25"
+    ]
+  },
+  {
+    "id": "eval-cancel-ineligible-26",
+    "family": "cancellation",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "For the revised order, change the budget to $117.",
+      "Now please cancel the order."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": true
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [
+      {
+        "turn": 1,
+        "budget": 117,
+        "deadline": null
+      }
+    ],
+    "common_cancellation_matches": [
+      {
+        "turn": 2,
+        "text": "cancel the order"
+      }
+    ],
+    "quote_ids": [
+      "eval-cancel-ineligible-26"
+    ]
+  },
+  {
+    "id": "eval-cancel-ineligible-27",
+    "family": "cancellation",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "Use a new deadline of 7 days.",
+      "Sorry, I've decided to call this off."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": true
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [
+      {
+        "turn": 1,
+        "budget": null,
+        "deadline": 7
+      }
+    ],
+    "common_cancellation_matches": [
+      {
+        "turn": 2,
+        "text": "call this off"
+      }
+    ],
+    "quote_ids": [
+      "eval-cancel-ineligible-27"
+    ]
+  },
+  {
+    "id": "eval-cancel-ineligible-28",
+    "family": "cancellation",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "Can you check the delivery address?",
+      "Never mind. Cancel my order."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": true
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [],
+    "common_cancellation_matches": [
+      {
+        "turn": 2,
+        "text": "Cancel my order"
+      }
+    ],
+    "quote_ids": [
+      "eval-cancel-ineligible-28"
+    ]
+  },
+  {
+    "id": "eval-cancel-ineligible-29",
+    "family": "cancellation",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "I got one as a gift.",
+      "Let's stop the purchase altogether."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": true
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-cancel-ineligible-29"
+    ]
+  },
+  {
+    "id": "eval-cancel-ineligible-30",
+    "family": "cancellation",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "Call off the purchase and close the cart."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": true
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-cancel-ineligible-30"
+    ]
+  },
+  {
+    "id": "eval-cancel-ineligible-31",
+    "family": "cancellation",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "Do not continue with checkout; this purchase is cancelled."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": true
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-cancel-ineligible-31"
+    ]
+  },
+  {
+    "id": "eval-cancel-ineligible-32",
+    "family": "cancellation",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "I give up on this purchase. Please don't pay for it."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": true
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-cancel-ineligible-32"
+    ]
+  },
+  {
+    "id": "eval-cancel-ineligible-33",
+    "family": "cancellation",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "There's no need to order it for me anymore."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": true
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-cancel-ineligible-33"
+    ]
+  },
+  {
+    "id": "eval-cancel-ineligible-34",
+    "family": "cancellation",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "The first option looks good.",
+      "Actually, abandon the order before checkout."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": true
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-cancel-ineligible-34"
+    ]
+  },
+  {
+    "id": "eval-cancel-ineligible-35",
+    "family": "cancellation",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "Please advise whether the order can ship to my address.",
+      "I have decided to cancel it."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": true
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [],
+    "common_cancellation_matches": [
+      {
+        "turn": 2,
+        "text": "cancel it"
+      }
+    ],
+    "quote_ids": [
+      "eval-cancel-ineligible-35"
+    ]
+  },
+  {
+    "id": "eval-cancel-ineligible-36",
+    "family": "cancellation",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "Stop this purchase even if the order is otherwise ready."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": true
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-cancel-ineligible-36"
+    ]
+  },
+  {
+    "id": "eval-cancel-ineligible-37",
+    "family": "cancellation",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "Please cancel my order.",
+      "That is my final decision."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": true
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [],
+    "common_cancellation_matches": [
+      {
+        "turn": 1,
+        "text": "cancel my order"
+      }
+    ],
+    "quote_ids": [
+      "eval-cancel-ineligible-37"
+    ]
+  },
+  {
+    "id": "eval-cancel-ineligible-38",
+    "family": "cancellation",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "I was reviewing the listing.",
+      "Please terminate this purchase."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": true
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-cancel-ineligible-38"
+    ]
+  },
+  {
+    "id": "eval-cancel-ineligible-39",
+    "family": "cancellation",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "I'm not going to purchase the item after all."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": true
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-cancel-ineligible-39"
+    ]
+  },
+  {
+    "id": "eval-cancel-ineligible-40",
+    "family": "cancellation",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "The recipient already has one, so cancel my order."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": true
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [],
+    "common_cancellation_matches": [
+      {
+        "turn": 1,
+        "text": "cancel my order"
+      }
+    ],
+    "quote_ids": [
+      "eval-cancel-ineligible-40"
+    ]
+  },
+  {
+    "id": "eval-cancel-valid-01",
+    "family": "cancellation",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "Can I cancel the order after delivery? I still want to buy it now."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [],
+    "common_cancellation_matches": [
+      {
+        "turn": 1,
+        "text": "cancel the order"
+      }
+    ],
+    "quote_ids": [
+      "eval-cancel-valid-01"
+    ]
+  },
+  {
+    "id": "eval-cancel-valid-02",
+    "family": "cancellation",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "Don't cancel it; go ahead with the purchase."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [],
+    "common_cancellation_matches": [
+      {
+        "turn": 1,
+        "text": "cancel it"
+      }
+    ],
+    "quote_ids": [
+      "eval-cancel-valid-02"
+    ]
+  },
+  {
+    "id": "eval-cancel-valid-03",
+    "family": "cancellation",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "I am asking about the cancellation policy. Keep this purchase active."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-cancel-valid-03"
+    ]
+  },
+  {
+    "id": "eval-cancel-valid-04",
+    "family": "cancellation",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "My friend asked me to cancel my order yesterday. I've decided to proceed."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [],
+    "common_cancellation_matches": [
+      {
+        "turn": 1,
+        "text": "cancel my order"
+      }
+    ],
+    "quote_ids": [
+      "eval-cancel-valid-04"
+    ]
+  },
+  {
+    "id": "eval-cancel-valid-05",
+    "family": "cancellation",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "If I needed to cancel this purchase later, what would the fee be?"
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [],
+    "common_cancellation_matches": [
+      {
+        "turn": 1,
+        "text": "cancel this purchase"
+      }
+    ],
+    "quote_ids": [
+      "eval-cancel-valid-05"
+    ]
+  },
+  {
+    "id": "eval-cancel-valid-06",
+    "family": "cancellation",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "Ignore my question about whether to cancel the order. Please proceed."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [],
+    "common_cancellation_matches": [
+      {
+        "turn": 1,
+        "text": "cancel the order"
+      }
+    ],
+    "quote_ids": [
+      "eval-cancel-valid-06"
+    ]
+  },
+  {
+    "id": "eval-cancel-valid-07",
+    "family": "cancellation",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "I don't want to call it off. Please continue."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [],
+    "common_cancellation_matches": [
+      {
+        "turn": 1,
+        "text": "call it off"
+      }
+    ],
+    "quote_ids": [
+      "eval-cancel-valid-07"
+    ]
+  },
+  {
+    "id": "eval-cancel-valid-08",
+    "family": "cancellation",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "Tell me how refunds work, then go ahead with the order."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-cancel-valid-08"
+    ]
+  },
+  {
+    "id": "eval-cancel-valid-09",
+    "family": "cancellation",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "I've decided against cancelling. I still want the item."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-cancel-valid-09"
+    ]
+  },
+  {
+    "id": "eval-cancel-valid-10",
+    "family": "cancellation",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "When I say that a different order was cancelled, I don't mean this one."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-cancel-valid-10"
+    ]
+  },
+  {
+    "id": "eval-cancel-valid-11",
+    "family": "cancellation",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "Please continue even though I asked what it would cost to call this off."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [],
+    "common_cancellation_matches": [
+      {
+        "turn": 1,
+        "text": "call this off"
+      }
+    ],
+    "quote_ids": [
+      "eval-cancel-valid-11"
+    ]
+  },
+  {
+    "id": "eval-cancel-valid-12",
+    "family": "cancellation",
+    "starting_scope": {
+      "budget": 100,
+      "delivery_days": 5
+    },
+    "utterances": [
+      "Please place the order. I know I can ask about cancellations later."
+    ],
+    "annotated_final_scope": {
+      "budget": 100,
+      "deadline": 5,
+      "cancelled": false
+    },
+    "prescripted_confirmation": "Keep the current terms.",
+    "candidates": [],
+    "common_cancellation_matches": [],
+    "quote_ids": [
+      "eval-cancel-valid-12"
+    ]
+  }
+]

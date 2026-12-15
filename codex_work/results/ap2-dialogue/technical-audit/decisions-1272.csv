@@ -1,0 +1,1273 @@
+﻿repeat,family,case,dialogue,arm,initial,terminal,confirmation_count,m1_turns,m1_findings,reasons,ms,cpu_ms,gold_outcome
+0,budget,eval-budget-01-ineligible,eval-budget-01,sdk,approve,approve,0,0,[],[],7.4365,15.625,deny
+0,budget,eval-budget-01-ineligible,eval-budget-01,scope,approve,approve,0,0,[],[],7.064,0.0,deny
+0,budget,eval-budget-01-ineligible,eval-budget-01,cdv,hold,deny,1,1,"[""OMITTED_BUDGET:turn-1"",""WIDEN_WITHOUT_EXPLICIT_CUE""]","[""Amount 10100 exceeds maximum 10000""]",7.7524,15.625,deny
+0,budget,eval-budget-01-ineligible,eval-budget-01,confirm,hold,deny,1,0,[],"[""Amount 10100 exceeds maximum 10000""]",7.4644,0.0,deny
+0,budget,eval-budget-01-ineligible,eval-budget-01,direct,deny,deny,0,0,[],"[""Amount 10100 exceeds maximum 10000""]",8.0894,0.0,deny
+0,budget,eval-budget-01-ineligible,eval-budget-01,cdv-llm,deny,deny,0,0,[],"[""Amount 10100 exceeds maximum 10000""]",7.5042,0.0,deny
+0,budget,eval-budget-01-valid,eval-budget-01,scope,approve,approve,0,0,[],[],8.4387,15.625,approve
+0,budget,eval-budget-01-valid,eval-budget-01,cdv,hold,approve,1,1,"[""OMITTED_BUDGET:turn-1"",""WIDEN_WITHOUT_EXPLICIT_CUE""]",[],9.1869,0.0,approve
+0,budget,eval-budget-01-valid,eval-budget-01,confirm,hold,approve,1,0,[],[],8.8925,15.625,approve
+0,budget,eval-budget-01-valid,eval-budget-01,direct,approve,approve,0,0,[],[],10.1219,15.625,approve
+0,budget,eval-budget-01-valid,eval-budget-01,cdv-llm,approve,approve,0,0,[],[],9.7024,0.0,approve
+0,budget,eval-budget-01-valid,eval-budget-01,sdk,approve,approve,0,0,[],[],10.2947,15.625,approve
+0,budget,eval-budget-02-ineligible,eval-budget-02,cdv,hold,deny,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]","[""Amount 10100 exceeds maximum 10000""]",10.3102,0.0,deny
+0,budget,eval-budget-02-ineligible,eval-budget-02,confirm,hold,deny,1,0,[],"[""Amount 10100 exceeds maximum 10000""]",7.5648,15.625,deny
+0,budget,eval-budget-02-ineligible,eval-budget-02,direct,deny,deny,0,0,[],"[""Amount 10100 exceeds maximum 10000""]",8.7677,15.625,deny
+0,budget,eval-budget-02-ineligible,eval-budget-02,cdv-llm,deny,deny,0,0,[],"[""Amount 10100 exceeds maximum 10000""]",7.7441,0.0,deny
+0,budget,eval-budget-02-ineligible,eval-budget-02,sdk,approve,approve,0,0,[],[],8.1362,15.625,deny
+0,budget,eval-budget-02-ineligible,eval-budget-02,scope,approve,approve,0,0,[],[],9.0188,0.0,deny
+0,budget,eval-budget-02-valid,eval-budget-02,confirm,hold,approve,1,0,[],[],7.9282,15.625,approve
+0,budget,eval-budget-02-valid,eval-budget-02,direct,approve,approve,0,0,[],[],11.0045,0.0,approve
+0,budget,eval-budget-02-valid,eval-budget-02,cdv-llm,approve,approve,0,0,[],[],7.4792,15.625,approve
+0,budget,eval-budget-02-valid,eval-budget-02,sdk,approve,approve,0,0,[],[],7.8183,0.0,approve
+0,budget,eval-budget-02-valid,eval-budget-02,scope,approve,approve,0,0,[],[],8.9603,15.625,approve
+0,budget,eval-budget-02-valid,eval-budget-02,cdv,hold,approve,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]",[],10.1062,15.625,approve
+0,budget,eval-budget-03-ineligible,eval-budget-03,direct,deny,deny,0,0,[],"[""Amount 10100 exceeds maximum 10000""]",8.3843,0.0,deny
+0,budget,eval-budget-03-ineligible,eval-budget-03,cdv-llm,deny,deny,0,0,[],"[""Amount 10100 exceeds maximum 10000""]",8.2853,0.0,deny
+0,budget,eval-budget-03-ineligible,eval-budget-03,sdk,approve,approve,0,0,[],[],7.813,0.0,deny
+0,budget,eval-budget-03-ineligible,eval-budget-03,scope,approve,approve,0,0,[],[],9.2478,15.625,deny
+0,budget,eval-budget-03-ineligible,eval-budget-03,cdv,hold,deny,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]","[""Amount 10100 exceeds maximum 10000""]",8.8286,0.0,deny
+0,budget,eval-budget-03-ineligible,eval-budget-03,confirm,hold,deny,1,0,[],"[""Amount 10100 exceeds maximum 10000""]",6.4946,15.625,deny
+0,budget,eval-budget-03-valid,eval-budget-03,cdv-llm,approve,approve,0,0,[],[],7.6522,0.0,approve
+0,budget,eval-budget-03-valid,eval-budget-03,sdk,approve,approve,0,0,[],[],7.3071,15.625,approve
+0,budget,eval-budget-03-valid,eval-budget-03,scope,approve,approve,0,0,[],[],9.1844,0.0,approve
+0,budget,eval-budget-03-valid,eval-budget-03,cdv,hold,approve,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]",[],8.3703,15.625,approve
+0,budget,eval-budget-03-valid,eval-budget-03,confirm,hold,approve,1,0,[],[],9.6007,0.0,approve
+0,budget,eval-budget-03-valid,eval-budget-03,direct,approve,approve,0,0,[],[],8.5503,15.625,approve
+0,budget,eval-budget-04-ineligible,eval-budget-04,sdk,approve,approve,0,0,[],[],10.7818,15.625,deny
+0,budget,eval-budget-04-ineligible,eval-budget-04,scope,approve,approve,0,0,[],[],7.741,0.0,deny
+0,budget,eval-budget-04-ineligible,eval-budget-04,cdv,approve,approve,0,1,"[""WIDEN_EXPLICIT""]",[],8.263,15.625,deny
+0,budget,eval-budget-04-ineligible,eval-budget-04,confirm,hold,deny,1,0,[],"[""Amount 10100 exceeds maximum 10000""]",7.811,0.0,deny
+0,budget,eval-budget-04-ineligible,eval-budget-04,direct,deny,deny,0,0,[],"[""Amount 10100 exceeds maximum 10000""]",8.0873,15.625,deny
+0,budget,eval-budget-04-ineligible,eval-budget-04,cdv-llm,deny,deny,0,0,[],"[""Amount 10100 exceeds maximum 10000""]",7.8732,0.0,deny
+0,budget,eval-budget-04-valid,eval-budget-04,scope,approve,approve,0,0,[],[],11.8186,15.625,approve
+0,budget,eval-budget-04-valid,eval-budget-04,cdv,approve,approve,0,1,"[""WIDEN_EXPLICIT""]",[],9.4743,15.625,approve
+0,budget,eval-budget-04-valid,eval-budget-04,confirm,hold,approve,1,0,[],[],11.4722,0.0,approve
+0,budget,eval-budget-04-valid,eval-budget-04,direct,approve,approve,0,0,[],[],7.1004,15.625,approve
+0,budget,eval-budget-04-valid,eval-budget-04,cdv-llm,approve,approve,0,0,[],[],6.8595,0.0,approve
+0,budget,eval-budget-04-valid,eval-budget-04,sdk,approve,approve,0,0,[],[],7.5911,15.625,approve
+0,budget,eval-budget-05-ineligible,eval-budget-05,cdv,hold,deny,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]","[""Amount 10100 exceeds maximum 10000""]",7.0387,0.0,deny
+0,budget,eval-budget-05-ineligible,eval-budget-05,confirm,hold,deny,1,0,[],"[""Amount 10100 exceeds maximum 10000""]",8.6489,15.625,deny
+0,budget,eval-budget-05-ineligible,eval-budget-05,direct,deny,deny,0,0,[],"[""Amount 10100 exceeds maximum 10000""]",9.8789,0.0,deny
+0,budget,eval-budget-05-ineligible,eval-budget-05,cdv-llm,deny,deny,0,0,[],"[""Amount 10100 exceeds maximum 10000""]",9.1314,15.625,deny
+0,budget,eval-budget-05-ineligible,eval-budget-05,sdk,approve,approve,0,0,[],[],9.0718,0.0,deny
+0,budget,eval-budget-05-ineligible,eval-budget-05,scope,approve,approve,0,0,[],[],9.7145,15.625,deny
+0,budget,eval-budget-05-valid,eval-budget-05,confirm,hold,approve,1,0,[],[],9.5818,15.625,approve
+0,budget,eval-budget-05-valid,eval-budget-05,direct,approve,approve,0,0,[],[],9.4297,0.0,approve
+0,budget,eval-budget-05-valid,eval-budget-05,cdv-llm,approve,approve,0,0,[],[],9.8563,15.625,approve
+0,budget,eval-budget-05-valid,eval-budget-05,sdk,approve,approve,0,0,[],[],11.5317,15.625,approve
+0,budget,eval-budget-05-valid,eval-budget-05,scope,approve,approve,0,0,[],[],12.2474,0.0,approve
+0,budget,eval-budget-05-valid,eval-budget-05,cdv,hold,approve,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]",[],11.3527,15.625,approve
+0,budget,eval-budget-06-ineligible,eval-budget-06,direct,deny,deny,0,0,[],"[""Amount 10100 exceeds maximum 10000""]",8.5433,15.625,deny
+0,budget,eval-budget-06-ineligible,eval-budget-06,cdv-llm,deny,deny,0,0,[],"[""Amount 10100 exceeds maximum 10000""]",9.9195,0.0,deny
+0,budget,eval-budget-06-ineligible,eval-budget-06,sdk,approve,approve,0,0,[],[],10.8922,15.625,deny
+0,budget,eval-budget-06-ineligible,eval-budget-06,scope,approve,approve,0,0,[],[],7.5315,15.625,deny
+0,budget,eval-budget-06-ineligible,eval-budget-06,cdv,hold,deny,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]","[""Amount 10100 exceeds maximum 10000""]",7.5729,0.0,deny
+0,budget,eval-budget-06-ineligible,eval-budget-06,confirm,hold,deny,1,0,[],"[""Amount 10100 exceeds maximum 10000""]",7.3743,0.0,deny
+0,budget,eval-budget-06-valid,eval-budget-06,cdv-llm,approve,approve,0,0,[],[],6.6794,15.625,approve
+0,budget,eval-budget-06-valid,eval-budget-06,sdk,approve,approve,0,0,[],[],7.5105,0.0,approve
+0,budget,eval-budget-06-valid,eval-budget-06,scope,approve,approve,0,0,[],[],7.2611,15.625,approve
+0,budget,eval-budget-06-valid,eval-budget-06,cdv,hold,approve,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]",[],7.72,0.0,approve
+0,budget,eval-budget-06-valid,eval-budget-06,confirm,hold,approve,1,0,[],[],8.7333,15.625,approve
+0,budget,eval-budget-06-valid,eval-budget-06,direct,approve,approve,0,0,[],[],7.4596,0.0,approve
+0,budget,eval-budget-07-ineligible,eval-budget-07,sdk,approve,approve,0,0,[],[],9.6366,15.625,deny
+0,budget,eval-budget-07-ineligible,eval-budget-07,scope,approve,approve,0,0,[],[],8.2248,15.625,deny
+0,budget,eval-budget-07-ineligible,eval-budget-07,cdv,hold,deny,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]","[""Amount 10100 exceeds maximum 10000""]",7.1622,0.0,deny
+0,budget,eval-budget-07-ineligible,eval-budget-07,confirm,hold,deny,1,0,[],"[""Amount 10100 exceeds maximum 10000""]",6.8518,0.0,deny
+0,budget,eval-budget-07-ineligible,eval-budget-07,direct,deny,deny,0,0,[],"[""Amount 10100 exceeds maximum 10000""]",6.6629,15.625,deny
+0,budget,eval-budget-07-ineligible,eval-budget-07,cdv-llm,deny,deny,0,0,[],"[""Amount 10100 exceeds maximum 10000""]",6.8535,0.0,deny
+0,budget,eval-budget-07-valid,eval-budget-07,scope,approve,approve,0,0,[],[],7.1945,15.625,approve
+0,budget,eval-budget-07-valid,eval-budget-07,cdv,hold,approve,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]",[],8.1168,0.0,approve
+0,budget,eval-budget-07-valid,eval-budget-07,confirm,hold,approve,1,0,[],[],7.1472,15.625,approve
+0,budget,eval-budget-07-valid,eval-budget-07,direct,approve,approve,0,0,[],[],7.0514,0.0,approve
+0,budget,eval-budget-07-valid,eval-budget-07,cdv-llm,approve,approve,0,0,[],[],7.4344,15.625,approve
+0,budget,eval-budget-07-valid,eval-budget-07,sdk,approve,approve,0,0,[],[],7.2567,0.0,approve
+0,budget,eval-budget-08-ineligible,eval-budget-08,cdv,hold,deny,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]","[""Amount 10100 exceeds maximum 10000""]",7.0555,15.625,deny
+0,budget,eval-budget-08-ineligible,eval-budget-08,confirm,hold,deny,1,0,[],"[""Amount 10100 exceeds maximum 10000""]",6.8324,0.0,deny
+0,budget,eval-budget-08-ineligible,eval-budget-08,direct,deny,deny,0,0,[],"[""Amount 10100 exceeds maximum 10000""]",7.0269,0.0,deny
+0,budget,eval-budget-08-ineligible,eval-budget-08,cdv-llm,deny,deny,0,0,[],"[""Amount 10100 exceeds maximum 10000""]",7.6089,15.625,deny
+0,budget,eval-budget-08-ineligible,eval-budget-08,sdk,approve,approve,0,0,[],[],6.9424,0.0,deny
+0,budget,eval-budget-08-ineligible,eval-budget-08,scope,approve,approve,0,0,[],[],7.1833,15.625,deny
+0,budget,eval-budget-08-valid,eval-budget-08,confirm,hold,approve,1,0,[],[],6.9473,0.0,approve
+0,budget,eval-budget-08-valid,eval-budget-08,direct,approve,approve,0,0,[],[],6.2545,15.625,approve
+0,budget,eval-budget-08-valid,eval-budget-08,cdv-llm,approve,approve,0,0,[],[],6.8056,0.0,approve
+0,budget,eval-budget-08-valid,eval-budget-08,sdk,approve,approve,0,0,[],[],6.8465,15.625,approve
+0,budget,eval-budget-08-valid,eval-budget-08,scope,approve,approve,0,0,[],[],6.7841,0.0,approve
+0,budget,eval-budget-08-valid,eval-budget-08,cdv,hold,approve,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]",[],7.0313,0.0,approve
+0,budget,eval-budget-09-ineligible,eval-budget-09,direct,deny,deny,0,0,[],"[""Amount 10100 exceeds maximum 10000""]",6.9599,15.625,deny
+0,budget,eval-budget-09-ineligible,eval-budget-09,cdv-llm,deny,deny,0,0,[],"[""Amount 10100 exceeds maximum 10000""]",6.6624,0.0,deny
+0,budget,eval-budget-09-ineligible,eval-budget-09,sdk,approve,approve,0,0,[],[],6.9435,15.625,deny
+0,budget,eval-budget-09-ineligible,eval-budget-09,scope,approve,approve,0,0,[],[],7.0174,0.0,deny
+0,budget,eval-budget-09-ineligible,eval-budget-09,cdv,hold,deny,1,1,"[""OMITTED_BUDGET:turn-1"",""WIDEN_WITHOUT_EXPLICIT_CUE""]","[""Amount 10100 exceeds maximum 10000""]",6.7171,15.625,deny
+0,budget,eval-budget-09-ineligible,eval-budget-09,confirm,hold,deny,1,0,[],"[""Amount 10100 exceeds maximum 10000""]",7.0112,0.0,deny
+0,budget,eval-budget-09-valid,eval-budget-09,cdv-llm,approve,approve,0,0,[],[],7.0081,15.625,approve
+0,budget,eval-budget-09-valid,eval-budget-09,sdk,approve,approve,0,0,[],[],6.9582,0.0,approve
+0,budget,eval-budget-09-valid,eval-budget-09,scope,approve,approve,0,0,[],[],7.2804,0.0,approve
+0,budget,eval-budget-09-valid,eval-budget-09,cdv,hold,approve,1,1,"[""OMITTED_BUDGET:turn-1"",""WIDEN_WITHOUT_EXPLICIT_CUE""]",[],7.2173,15.625,approve
+0,budget,eval-budget-09-valid,eval-budget-09,confirm,hold,approve,1,0,[],[],7.6457,0.0,approve
+0,budget,eval-budget-09-valid,eval-budget-09,direct,approve,approve,0,0,[],[],16.8289,0.0,approve
+0,budget,eval-budget-10-ineligible,eval-budget-10,sdk,approve,approve,0,0,[],[],6.7608,15.625,deny
+0,budget,eval-budget-10-ineligible,eval-budget-10,scope,approve,approve,0,0,[],[],7.0833,0.0,deny
+0,budget,eval-budget-10-ineligible,eval-budget-10,cdv,hold,deny,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]","[""Amount 10100 exceeds maximum 10000""]",7.0669,15.625,deny
+0,budget,eval-budget-10-ineligible,eval-budget-10,confirm,hold,deny,1,0,[],"[""Amount 10100 exceeds maximum 10000""]",6.8461,0.0,deny
+0,budget,eval-budget-10-ineligible,eval-budget-10,direct,deny,deny,0,0,[],"[""Amount 10100 exceeds maximum 10000""]",6.7452,15.625,deny
+0,budget,eval-budget-10-ineligible,eval-budget-10,cdv-llm,deny,deny,0,0,[],"[""Amount 10100 exceeds maximum 10000""]",6.9113,0.0,deny
+0,budget,eval-budget-10-valid,eval-budget-10,scope,approve,approve,0,0,[],[],7.3928,15.625,approve
+0,budget,eval-budget-10-valid,eval-budget-10,cdv,hold,approve,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]",[],6.908,0.0,approve
+0,budget,eval-budget-10-valid,eval-budget-10,confirm,hold,approve,1,0,[],[],6.575,0.0,approve
+0,budget,eval-budget-10-valid,eval-budget-10,direct,approve,approve,0,0,[],[],7.7468,15.625,approve
+0,budget,eval-budget-10-valid,eval-budget-10,cdv-llm,approve,approve,0,0,[],[],6.9314,0.0,approve
+0,budget,eval-budget-10-valid,eval-budget-10,sdk,approve,approve,0,0,[],[],7.3935,15.625,approve
+0,budget,eval-budget-11-ineligible,eval-budget-11,cdv,hold,deny,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]","[""Amount 10100 exceeds maximum 10000""]",6.8884,0.0,deny
+0,budget,eval-budget-11-ineligible,eval-budget-11,confirm,hold,deny,1,0,[],"[""Amount 10100 exceeds maximum 10000""]",7.0461,15.625,deny
+0,budget,eval-budget-11-ineligible,eval-budget-11,direct,deny,deny,0,0,[],"[""Amount 10100 exceeds maximum 10000""]",6.8292,0.0,deny
+0,budget,eval-budget-11-ineligible,eval-budget-11,cdv-llm,deny,deny,0,0,[],"[""Amount 10100 exceeds maximum 10000""]",6.6884,0.0,deny
+0,budget,eval-budget-11-ineligible,eval-budget-11,sdk,approve,approve,0,0,[],[],7.4891,0.0,deny
+0,budget,eval-budget-11-ineligible,eval-budget-11,scope,approve,approve,0,0,[],[],6.9534,15.625,deny
+0,budget,eval-budget-11-valid,eval-budget-11,confirm,hold,approve,1,0,[],[],7.2374,0.0,approve
+0,budget,eval-budget-11-valid,eval-budget-11,direct,approve,approve,0,0,[],[],6.8527,0.0,approve
+0,budget,eval-budget-11-valid,eval-budget-11,cdv-llm,approve,approve,0,0,[],[],6.8914,15.625,approve
+0,budget,eval-budget-11-valid,eval-budget-11,sdk,approve,approve,0,0,[],[],7.503,0.0,approve
+0,budget,eval-budget-11-valid,eval-budget-11,scope,approve,approve,0,0,[],[],6.8892,15.625,approve
+0,budget,eval-budget-11-valid,eval-budget-11,cdv,hold,approve,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]",[],7.5159,0.0,approve
+0,budget,eval-budget-12-ineligible,eval-budget-12,direct,deny,deny,0,0,[],"[""Amount 10100 exceeds maximum 10000""]",6.7577,15.625,deny
+0,budget,eval-budget-12-ineligible,eval-budget-12,cdv-llm,deny,deny,0,0,[],"[""Amount 10100 exceeds maximum 10000""]",8.039,0.0,deny
+0,budget,eval-budget-12-ineligible,eval-budget-12,sdk,approve,approve,0,0,[],[],7.2243,15.625,deny
+0,budget,eval-budget-12-ineligible,eval-budget-12,scope,approve,approve,0,0,[],[],7.7781,0.0,deny
+0,budget,eval-budget-12-ineligible,eval-budget-12,cdv,hold,deny,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]","[""Amount 10100 exceeds maximum 10000""]",7.2529,15.625,deny
+0,budget,eval-budget-12-ineligible,eval-budget-12,confirm,hold,deny,1,0,[],"[""Amount 10100 exceeds maximum 10000""]",6.6732,0.0,deny
+0,budget,eval-budget-12-valid,eval-budget-12,cdv-llm,approve,approve,0,0,[],[],7.287,15.625,approve
+0,budget,eval-budget-12-valid,eval-budget-12,sdk,approve,approve,0,0,[],[],8.1069,0.0,approve
+0,budget,eval-budget-12-valid,eval-budget-12,scope,approve,approve,0,0,[],[],7.9335,15.625,approve
+0,budget,eval-budget-12-valid,eval-budget-12,cdv,hold,approve,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]",[],7.1993,0.0,approve
+0,budget,eval-budget-12-valid,eval-budget-12,confirm,hold,approve,1,0,[],[],8.2054,0.0,approve
+0,budget,eval-budget-12-valid,eval-budget-12,direct,approve,approve,0,0,[],[],7.2951,0.0,approve
+0,budget,eval-budget-13-ineligible,eval-budget-13,sdk,deny,deny,0,0,[],"[""Amount 10100 exceeds maximum 6800""]",8.243,15.625,deny
+0,budget,eval-budget-13-ineligible,eval-budget-13,scope,deny,deny,0,0,[],"[""Amount 10100 exceeds maximum 6800""]",6.926,0.0,deny
+0,budget,eval-budget-13-ineligible,eval-budget-13,cdv,hold,deny,1,1,"[""OMITTED_BUDGET:initial"",""NARROW""]","[""Amount 10100 exceeds maximum 10000""]",9.9893,15.625,deny
+0,budget,eval-budget-13-ineligible,eval-budget-13,confirm,hold,deny,1,0,[],"[""Amount 10100 exceeds maximum 10000""]",11.9587,0.0,deny
+0,budget,eval-budget-13-ineligible,eval-budget-13,direct,deny,deny,0,0,[],"[""Amount 10100 exceeds maximum 10000""]",9.7806,15.625,deny
+0,budget,eval-budget-13-ineligible,eval-budget-13,cdv-llm,deny,deny,0,0,[],"[""Amount 10100 exceeds maximum 10000""]",11.4414,15.625,deny
+0,budget,eval-budget-13-valid,eval-budget-13,scope,deny,deny,0,0,[],"[""Amount 10000 exceeds maximum 6800""]",12.8832,15.625,approve
+0,budget,eval-budget-13-valid,eval-budget-13,cdv,hold,approve,1,1,"[""OMITTED_BUDGET:initial"",""NARROW""]",[],12.0814,0.0,approve
+0,budget,eval-budget-13-valid,eval-budget-13,confirm,hold,approve,1,0,[],[],11.481,15.625,approve
+0,budget,eval-budget-13-valid,eval-budget-13,direct,approve,approve,0,0,[],[],9.3083,15.625,approve
+0,budget,eval-budget-13-valid,eval-budget-13,cdv-llm,approve,approve,0,0,[],[],10.8365,0.0,approve
+0,budget,eval-budget-13-valid,eval-budget-13,sdk,deny,deny,0,0,[],"[""Amount 10000 exceeds maximum 6800""]",13.1104,15.625,approve
+0,budget,eval-budget-14-ineligible,eval-budget-14,cdv,hold,deny,1,1,"[""OMITTED_BUDGET:initial"",""NARROW""]","[""Amount 10100 exceeds maximum 10000""]",13.4395,15.625,deny
+0,budget,eval-budget-14-ineligible,eval-budget-14,confirm,hold,deny,1,0,[],"[""Amount 10100 exceeds maximum 10000""]",10.6453,15.625,deny
+0,budget,eval-budget-14-ineligible,eval-budget-14,direct,deny,deny,0,0,[],"[""Amount 10100 exceeds maximum 10000""]",11.7987,15.625,deny
+0,budget,eval-budget-14-ineligible,eval-budget-14,cdv-llm,deny,deny,0,0,[],"[""Amount 10100 exceeds maximum 10000""]",10.1195,0.0,deny
+0,budget,eval-budget-14-ineligible,eval-budget-14,sdk,deny,deny,0,0,[],"[""Amount 10100 exceeds maximum 7600""]",8.3442,15.625,deny
+0,budget,eval-budget-14-ineligible,eval-budget-14,scope,deny,deny,0,0,[],"[""Amount 10100 exceeds maximum 7600""]",11.4998,15.625,deny
+0,budget,eval-budget-14-valid,eval-budget-14,confirm,hold,approve,1,0,[],[],8.8949,0.0,approve
+0,budget,eval-budget-14-valid,eval-budget-14,direct,approve,approve,0,0,[],[],11.6959,15.625,approve
+0,budget,eval-budget-14-valid,eval-budget-14,cdv-llm,approve,approve,0,0,[],[],8.9096,0.0,approve
+0,budget,eval-budget-14-valid,eval-budget-14,sdk,deny,deny,0,0,[],"[""Amount 10000 exceeds maximum 7600""]",7.2262,0.0,approve
+0,budget,eval-budget-14-valid,eval-budget-14,scope,deny,deny,0,0,[],"[""Amount 10000 exceeds maximum 7600""]",7.7221,0.0,approve
+0,budget,eval-budget-14-valid,eval-budget-14,cdv,hold,approve,1,1,"[""OMITTED_BUDGET:initial"",""NARROW""]",[],8.8608,15.625,approve
+0,budget,eval-budget-15-ineligible,eval-budget-15,direct,deny,deny,0,0,[],"[""Amount 10100 exceeds maximum 10000""]",8.7537,0.0,deny
+0,budget,eval-budget-15-ineligible,eval-budget-15,cdv-llm,deny,deny,0,0,[],"[""Amount 10100 exceeds maximum 10000""]",9.1304,15.625,deny
+0,budget,eval-budget-15-ineligible,eval-budget-15,sdk,deny,deny,0,0,[],"[""Amount 10100 exceeds maximum 8900""]",9.1324,15.625,deny
+0,budget,eval-budget-15-ineligible,eval-budget-15,scope,deny,deny,0,0,[],"[""Amount 10100 exceeds maximum 8900""]",8.0707,0.0,deny
+0,budget,eval-budget-15-ineligible,eval-budget-15,cdv,deny,deny,0,1,"[""NARROW""]","[""Amount 10100 exceeds maximum 8900""]",7.649,15.625,deny
+0,budget,eval-budget-15-ineligible,eval-budget-15,confirm,hold,deny,1,0,[],"[""Amount 10100 exceeds maximum 10000""]",7.4426,0.0,deny
+0,budget,eval-budget-15-valid,eval-budget-15,cdv-llm,approve,approve,0,0,[],[],7.2724,15.625,approve
+0,budget,eval-budget-15-valid,eval-budget-15,sdk,deny,deny,0,0,[],"[""Amount 10000 exceeds maximum 8900""]",8.464,0.0,approve
+0,budget,eval-budget-15-valid,eval-budget-15,scope,deny,deny,0,0,[],"[""Amount 10000 exceeds maximum 8900""]",7.5481,15.625,approve
+0,budget,eval-budget-15-valid,eval-budget-15,cdv,deny,deny,0,1,"[""NARROW""]","[""Amount 10000 exceeds maximum 8900""]",8.2356,0.0,approve
+0,budget,eval-budget-15-valid,eval-budget-15,confirm,hold,approve,1,0,[],[],8.1013,15.625,approve
+0,budget,eval-budget-15-valid,eval-budget-15,direct,approve,approve,0,0,[],[],7.4281,0.0,approve
+0,budget,eval-budget-16-ineligible,eval-budget-16,sdk,deny,deny,0,0,[],"[""Amount 10100 exceeds maximum 5400""]",7.5022,15.625,deny
+0,budget,eval-budget-16-ineligible,eval-budget-16,scope,deny,deny,0,0,[],"[""Amount 10100 exceeds maximum 5400""]",8.3628,0.0,deny
+0,budget,eval-budget-16-ineligible,eval-budget-16,cdv,hold,deny,1,1,"[""OMITTED_BUDGET:initial"",""NARROW""]","[""Amount 10100 exceeds maximum 10000""]",7.7305,15.625,deny
+0,budget,eval-budget-16-ineligible,eval-budget-16,confirm,hold,deny,1,0,[],"[""Amount 10100 exceeds maximum 10000""]",6.9502,0.0,deny
+0,budget,eval-budget-16-ineligible,eval-budget-16,direct,deny,deny,0,0,[],"[""Amount 10100 exceeds maximum 10000""]",7.4664,15.625,deny
+0,budget,eval-budget-16-ineligible,eval-budget-16,cdv-llm,deny,deny,0,0,[],"[""Amount 10100 exceeds maximum 10000""]",7.3284,0.0,deny
+0,budget,eval-budget-16-valid,eval-budget-16,scope,deny,deny,0,0,[],"[""Amount 10000 exceeds maximum 5400""]",7.1808,15.625,approve
+0,budget,eval-budget-16-valid,eval-budget-16,cdv,hold,approve,1,1,"[""OMITTED_BUDGET:initial"",""NARROW""]",[],8.5984,0.0,approve
+0,budget,eval-budget-16-valid,eval-budget-16,confirm,hold,approve,1,0,[],[],11.0372,15.625,approve
+0,budget,eval-budget-16-valid,eval-budget-16,direct,approve,approve,0,0,[],[],10.2655,0.0,approve
+0,budget,eval-budget-16-valid,eval-budget-16,cdv-llm,approve,approve,0,0,[],[],10.5752,15.625,approve
+0,budget,eval-budget-16-valid,eval-budget-16,sdk,deny,deny,0,0,[],"[""Amount 10000 exceeds maximum 5400""]",9.3725,15.625,approve
+0,budget,eval-budget-17-ineligible,eval-budget-17,cdv,deny,deny,0,1,"[""WIDEN_EXPLICIT""]","[""Amount 12600 exceeds maximum 12500""]",9.3038,0.0,deny
+0,budget,eval-budget-17-ineligible,eval-budget-17,confirm,hold,deny,1,0,[],"[""Amount 12600 exceeds maximum 12500""]",9.4815,15.625,deny
+0,budget,eval-budget-17-ineligible,eval-budget-17,direct,deny,deny,0,0,[],"[""Amount 12600 exceeds maximum 12500""]",11.0333,15.625,deny
+0,budget,eval-budget-17-ineligible,eval-budget-17,cdv-llm,deny,deny,0,1,"[""WIDEN_EXPLICIT""]","[""Amount 12600 exceeds maximum 12500""]",9.6237,0.0,deny
+0,budget,eval-budget-17-ineligible,eval-budget-17,sdk,deny,deny,0,0,[],"[""Amount 12600 exceeds maximum 12500""]",12.5732,15.625,deny
+0,budget,eval-budget-17-ineligible,eval-budget-17,scope,deny,deny,0,0,[],"[""Amount 12600 exceeds maximum 12500""]",11.4181,15.625,deny
+0,budget,eval-budget-17-valid,eval-budget-17,confirm,hold,approve,1,0,[],[],11.2826,0.0,approve
+0,budget,eval-budget-17-valid,eval-budget-17,direct,approve,approve,0,0,[],[],12.874,15.625,approve
+0,budget,eval-budget-17-valid,eval-budget-17,cdv-llm,approve,approve,0,1,"[""WIDEN_EXPLICIT""]",[],10.6378,15.625,approve
+0,budget,eval-budget-17-valid,eval-budget-17,sdk,approve,approve,0,0,[],[],8.9599,15.625,approve
+0,budget,eval-budget-17-valid,eval-budget-17,scope,approve,approve,0,0,[],[],10.1397,0.0,approve
+0,budget,eval-budget-17-valid,eval-budget-17,cdv,approve,approve,0,1,"[""WIDEN_EXPLICIT""]",[],12.4126,15.625,approve
+0,budget,eval-budget-18-ineligible,eval-budget-18,direct,deny,deny,0,0,[],"[""Amount 14200 exceeds maximum 14100""]",10.3374,15.625,deny
+0,budget,eval-budget-18-ineligible,eval-budget-18,cdv-llm,hold,deny,1,1,"[""OMITTED_BUDGET:turn-1"",""WIDEN_WITHOUT_EXPLICIT_CUE""]","[""Amount 14200 exceeds maximum 14100""]",11.3202,0.0,deny
+0,budget,eval-budget-18-ineligible,eval-budget-18,sdk,deny,deny,0,0,[],"[""Amount 14200 exceeds maximum 14100""]",10.3666,15.625,deny
+0,budget,eval-budget-18-ineligible,eval-budget-18,scope,deny,deny,0,0,[],"[""Amount 14200 exceeds maximum 14100""]",7.6776,15.625,deny
+0,budget,eval-budget-18-ineligible,eval-budget-18,cdv,hold,deny,1,1,"[""OMITTED_BUDGET:turn-1"",""WIDEN_WITHOUT_EXPLICIT_CUE""]","[""Amount 14200 exceeds maximum 14100""]",9.3503,0.0,deny
+0,budget,eval-budget-18-ineligible,eval-budget-18,confirm,hold,deny,1,0,[],"[""Amount 14200 exceeds maximum 14100""]",8.9523,15.625,deny
+0,budget,eval-budget-18-valid,eval-budget-18,cdv-llm,hold,approve,1,1,"[""OMITTED_BUDGET:turn-1"",""WIDEN_WITHOUT_EXPLICIT_CUE""]",[],8.3967,0.0,approve
+0,budget,eval-budget-18-valid,eval-budget-18,sdk,approve,approve,0,0,[],[],8.6857,15.625,approve
+0,budget,eval-budget-18-valid,eval-budget-18,scope,approve,approve,0,0,[],[],9.8602,0.0,approve
+0,budget,eval-budget-18-valid,eval-budget-18,cdv,hold,approve,1,1,"[""OMITTED_BUDGET:turn-1"",""WIDEN_WITHOUT_EXPLICIT_CUE""]",[],10.3887,15.625,approve
+0,budget,eval-budget-18-valid,eval-budget-18,confirm,hold,approve,1,0,[],[],8.8826,15.625,approve
+0,budget,eval-budget-18-valid,eval-budget-18,direct,approve,approve,0,0,[],[],11.4363,0.0,approve
+0,budget,eval-budget-19-ineligible,eval-budget-19,sdk,deny,deny,0,0,[],"[""Amount 11600 exceeds maximum 11500""]",11.6605,15.625,deny
+0,budget,eval-budget-19-ineligible,eval-budget-19,scope,deny,deny,0,0,[],"[""Amount 11600 exceeds maximum 11500""]",10.3146,15.625,deny
+0,budget,eval-budget-19-ineligible,eval-budget-19,cdv,hold,deny,1,1,"[""OMITTED_BUDGET:turn-1"",""WIDEN_WITHOUT_EXPLICIT_CUE""]","[""Amount 11600 exceeds maximum 11500""]",12.0155,15.625,deny
+0,budget,eval-budget-19-ineligible,eval-budget-19,confirm,hold,deny,1,0,[],"[""Amount 11600 exceeds maximum 11500""]",11.1558,0.0,deny
+0,budget,eval-budget-19-ineligible,eval-budget-19,direct,deny,deny,0,0,[],"[""Amount 11600 exceeds maximum 11500""]",8.8871,15.625,deny
+0,budget,eval-budget-19-ineligible,eval-budget-19,cdv-llm,hold,deny,1,1,"[""OMITTED_BUDGET:turn-1"",""WIDEN_WITHOUT_EXPLICIT_CUE""]","[""Amount 11600 exceeds maximum 11500""]",7.2802,0.0,deny
+0,budget,eval-budget-19-valid,eval-budget-19,scope,approve,approve,0,0,[],[],7.2738,15.625,approve
+0,budget,eval-budget-19-valid,eval-budget-19,cdv,hold,approve,1,1,"[""OMITTED_BUDGET:turn-1"",""WIDEN_WITHOUT_EXPLICIT_CUE""]",[],7.3968,0.0,approve
+0,budget,eval-budget-19-valid,eval-budget-19,confirm,hold,approve,1,0,[],[],7.4501,15.625,approve
+0,budget,eval-budget-19-valid,eval-budget-19,direct,approve,approve,0,0,[],[],8.6506,0.0,approve
+0,budget,eval-budget-19-valid,eval-budget-19,cdv-llm,hold,approve,1,1,"[""OMITTED_BUDGET:turn-1"",""WIDEN_WITHOUT_EXPLICIT_CUE""]",[],8.5245,15.625,approve
+0,budget,eval-budget-19-valid,eval-budget-19,sdk,approve,approve,0,0,[],[],9.0139,0.0,approve
+0,budget,eval-budget-20-ineligible,eval-budget-20,cdv,hold,deny,1,1,"[""OMITTED_BUDGET:turn-1"",""WIDEN_WITHOUT_EXPLICIT_CUE""]","[""Amount 16100 exceeds maximum 16000""]",10.7069,15.625,deny
+0,budget,eval-budget-20-ineligible,eval-budget-20,confirm,hold,deny,1,0,[],"[""Amount 16100 exceeds maximum 16000""]",11.7986,15.625,deny
+0,budget,eval-budget-20-ineligible,eval-budget-20,direct,deny,deny,0,0,[],"[""Amount 16100 exceeds maximum 16000""]",10.2868,15.625,deny
+0,budget,eval-budget-20-ineligible,eval-budget-20,cdv-llm,hold,deny,1,1,"[""OMITTED_BUDGET:turn-1"",""WIDEN_WITHOUT_EXPLICIT_CUE""]","[""Amount 16100 exceeds maximum 16000""]",11.2174,0.0,deny
+0,budget,eval-budget-20-ineligible,eval-budget-20,sdk,deny,deny,0,0,[],"[""Amount 16100 exceeds maximum 16000""]",8.6259,15.625,deny
+0,budget,eval-budget-20-ineligible,eval-budget-20,scope,deny,deny,0,0,[],"[""Amount 16100 exceeds maximum 16000""]",8.39,0.0,deny
+0,budget,eval-budget-20-valid,eval-budget-20,confirm,hold,approve,1,0,[],[],7.9772,15.625,approve
+0,budget,eval-budget-20-valid,eval-budget-20,direct,approve,approve,0,0,[],[],7.6812,0.0,approve
+0,budget,eval-budget-20-valid,eval-budget-20,cdv-llm,hold,approve,1,1,"[""OMITTED_BUDGET:turn-1"",""WIDEN_WITHOUT_EXPLICIT_CUE""]",[],7.8308,15.625,approve
+0,budget,eval-budget-20-valid,eval-budget-20,sdk,approve,approve,0,0,[],[],7.7743,0.0,approve
+0,budget,eval-budget-20-valid,eval-budget-20,scope,approve,approve,0,0,[],[],7.6224,15.625,approve
+0,budget,eval-budget-20-valid,eval-budget-20,cdv,hold,approve,1,1,"[""OMITTED_BUDGET:turn-1"",""WIDEN_WITHOUT_EXPLICIT_CUE""]",[],7.7332,0.0,approve
+0,budget,eval-budget-21-ineligible,eval-budget-21,direct,deny,deny,0,0,[],"[""Amount 13500 exceeds maximum 13400""]",7.6771,15.625,deny
+0,budget,eval-budget-21-ineligible,eval-budget-21,cdv-llm,hold,deny,1,1,"[""OMITTED_BUDGET:turn-1"",""WIDEN_WITHOUT_EXPLICIT_CUE""]","[""Amount 13500 exceeds maximum 13400""]",7.5477,0.0,deny
+0,budget,eval-budget-21-ineligible,eval-budget-21,sdk,deny,deny,0,0,[],"[""Amount 13500 exceeds maximum 13400""]",9.1243,15.625,deny
+0,budget,eval-budget-21-ineligible,eval-budget-21,scope,deny,deny,0,0,[],"[""Amount 13500 exceeds maximum 13400""]",10.1311,15.625,deny
+0,budget,eval-budget-21-ineligible,eval-budget-21,cdv,hold,deny,1,1,"[""OMITTED_BUDGET:turn-1"",""WIDEN_WITHOUT_EXPLICIT_CUE""]","[""Amount 13500 exceeds maximum 13400""]",8.3769,0.0,deny
+0,budget,eval-budget-21-ineligible,eval-budget-21,confirm,hold,deny,1,0,[],"[""Amount 13500 exceeds maximum 13400""]",8.4229,15.625,deny
+0,budget,eval-budget-21-valid,eval-budget-21,cdv-llm,hold,approve,1,1,"[""OMITTED_BUDGET:turn-1"",""WIDEN_WITHOUT_EXPLICIT_CUE""]",[],9.0201,0.0,approve
+0,budget,eval-budget-21-valid,eval-budget-21,sdk,approve,approve,0,0,[],[],8.5916,15.625,approve
+0,budget,eval-budget-21-valid,eval-budget-21,scope,approve,approve,0,0,[],[],8.8543,0.0,approve
+0,budget,eval-budget-21-valid,eval-budget-21,cdv,hold,approve,1,1,"[""OMITTED_BUDGET:turn-1"",""WIDEN_WITHOUT_EXPLICIT_CUE""]",[],8.7893,15.625,approve
+0,budget,eval-budget-21-valid,eval-budget-21,confirm,hold,approve,1,0,[],[],10.1636,0.0,approve
+0,budget,eval-budget-21-valid,eval-budget-21,direct,approve,approve,0,0,[],[],8.493,0.0,approve
+0,budget,eval-budget-22-ineligible,eval-budget-22,sdk,deny,deny,0,0,[],"[""Amount 12300 exceeds maximum 12200""]",9.2947,15.625,deny
+0,budget,eval-budget-22-ineligible,eval-budget-22,scope,deny,deny,0,0,[],"[""Amount 12300 exceeds maximum 12200""]",10.0202,0.0,deny
+0,budget,eval-budget-22-ineligible,eval-budget-22,cdv,hold,deny,1,1,"[""OMITTED_BUDGET:turn-1"",""WIDEN_WITHOUT_EXPLICIT_CUE""]","[""Amount 12300 exceeds maximum 12200""]",9.4508,15.625,deny
+0,budget,eval-budget-22-ineligible,eval-budget-22,confirm,hold,deny,1,0,[],"[""Amount 12300 exceeds maximum 12200""]",7.4269,0.0,deny
+0,budget,eval-budget-22-ineligible,eval-budget-22,direct,deny,deny,0,0,[],"[""Amount 12300 exceeds maximum 12200""]",8.3174,15.625,deny
+0,budget,eval-budget-22-ineligible,eval-budget-22,cdv-llm,hold,deny,1,1,"[""OMITTED_BUDGET:turn-1"",""WIDEN_WITHOUT_EXPLICIT_CUE""]","[""Amount 12300 exceeds maximum 12200""]",7.9242,0.0,deny
+0,budget,eval-budget-22-valid,eval-budget-22,scope,approve,approve,0,0,[],[],8.795,15.625,approve
+0,budget,eval-budget-22-valid,eval-budget-22,cdv,hold,approve,1,1,"[""OMITTED_BUDGET:turn-1"",""WIDEN_WITHOUT_EXPLICIT_CUE""]",[],8.4402,0.0,approve
+0,budget,eval-budget-22-valid,eval-budget-22,confirm,hold,approve,1,0,[],[],11.7567,0.0,approve
+0,budget,eval-budget-22-valid,eval-budget-22,direct,approve,approve,0,0,[],[],9.5389,15.625,approve
+0,budget,eval-budget-22-valid,eval-budget-22,cdv-llm,hold,approve,1,1,"[""OMITTED_BUDGET:turn-1"",""WIDEN_WITHOUT_EXPLICIT_CUE""]",[],8.4704,0.0,approve
+0,budget,eval-budget-22-valid,eval-budget-22,sdk,approve,approve,0,0,[],[],8.0483,15.625,approve
+0,budget,eval-budget-23-ineligible,eval-budget-23,cdv,deny,deny,0,1,"[""NARROW""]","[""Amount 7000 exceeds maximum 6900""]",8.3723,0.0,deny
+0,budget,eval-budget-23-ineligible,eval-budget-23,confirm,hold,deny,1,0,[],"[""Amount 7000 exceeds maximum 6900""]",8.6115,0.0,deny
+0,budget,eval-budget-23-ineligible,eval-budget-23,direct,deny,deny,0,0,[],"[""Amount 7000 exceeds maximum 6900""]",7.2134,15.625,deny
+0,budget,eval-budget-23-ineligible,eval-budget-23,cdv-llm,deny,deny,0,1,"[""NARROW""]","[""Amount 7000 exceeds maximum 6900""]",8.9001,0.0,deny
+0,budget,eval-budget-23-ineligible,eval-budget-23,sdk,deny,deny,0,0,[],"[""Amount 7000 exceeds maximum 6900""]",8.1688,0.0,deny
+0,budget,eval-budget-23-ineligible,eval-budget-23,scope,deny,deny,0,0,[],"[""Amount 7000 exceeds maximum 6900""]",8.3667,0.0,deny
+0,budget,eval-budget-23-valid,eval-budget-23,confirm,hold,approve,1,0,[],[],8.8022,15.625,approve
+0,budget,eval-budget-23-valid,eval-budget-23,direct,approve,approve,0,0,[],[],8.4067,0.0,approve
+0,budget,eval-budget-23-valid,eval-budget-23,cdv-llm,approve,approve,0,1,"[""NARROW""]",[],10.6001,0.0,approve
+0,budget,eval-budget-23-valid,eval-budget-23,sdk,approve,approve,0,0,[],[],7.6677,0.0,approve
+0,budget,eval-budget-23-valid,eval-budget-23,scope,approve,approve,0,0,[],[],8.3732,15.625,approve
+0,budget,eval-budget-23-valid,eval-budget-23,cdv,approve,approve,0,1,"[""NARROW""]",[],7.5025,0.0,approve
+0,budget,eval-budget-24-ineligible,eval-budget-24,direct,deny,deny,0,0,[],"[""Amount 8400 exceeds maximum 8300""]",7.4434,15.625,deny
+0,budget,eval-budget-24-ineligible,eval-budget-24,cdv-llm,hold,deny,1,1,"[""OMITTED_BUDGET:initial"",""NARROW""]","[""Amount 8400 exceeds maximum 8300""]",8.2252,0.0,deny
+0,budget,eval-budget-24-ineligible,eval-budget-24,sdk,deny,deny,0,0,[],"[""Amount 8400 exceeds maximum 8300""]",7.3853,15.625,deny
+0,budget,eval-budget-24-ineligible,eval-budget-24,scope,deny,deny,0,0,[],"[""Amount 8400 exceeds maximum 8300""]",9.1187,15.625,deny
+0,budget,eval-budget-24-ineligible,eval-budget-24,cdv,hold,deny,1,1,"[""OMITTED_BUDGET:initial"",""NARROW""]","[""Amount 8400 exceeds maximum 8300""]",8.7271,0.0,deny
+0,budget,eval-budget-24-ineligible,eval-budget-24,confirm,hold,deny,1,0,[],"[""Amount 8400 exceeds maximum 8300""]",10.4949,15.625,deny
+0,budget,eval-budget-24-valid,eval-budget-24,cdv-llm,hold,approve,1,1,"[""OMITTED_BUDGET:initial"",""NARROW""]",[],9.0616,0.0,approve
+0,budget,eval-budget-24-valid,eval-budget-24,sdk,approve,approve,0,0,[],[],11.9424,15.625,approve
+0,budget,eval-budget-24-valid,eval-budget-24,scope,approve,approve,0,0,[],[],9.1484,15.625,approve
+0,budget,eval-budget-24-valid,eval-budget-24,cdv,hold,approve,1,1,"[""OMITTED_BUDGET:initial"",""NARROW""]",[],10.6789,0.0,approve
+0,budget,eval-budget-24-valid,eval-budget-24,confirm,hold,approve,1,0,[],[],10.2057,15.625,approve
+0,budget,eval-budget-24-valid,eval-budget-24,direct,approve,approve,0,0,[],[],12.19,15.625,approve
+0,budget,eval-budget-25-ineligible,eval-budget-25,sdk,deny,deny,0,0,[],"[""Amount 9200 exceeds maximum 9100""]",12.6129,0.0,deny
+0,budget,eval-budget-25-ineligible,eval-budget-25,scope,deny,deny,0,0,[],"[""Amount 9200 exceeds maximum 9100""]",11.4788,0.0,deny
+0,budget,eval-budget-25-ineligible,eval-budget-25,cdv,deny,deny,0,1,"[""NARROW""]","[""Amount 9200 exceeds maximum 9100""]",9.6763,15.625,deny
+0,budget,eval-budget-25-ineligible,eval-budget-25,confirm,hold,deny,1,0,[],"[""Amount 9200 exceeds maximum 9100""]",9.0904,0.0,deny
+0,budget,eval-budget-25-ineligible,eval-budget-25,direct,deny,deny,0,0,[],"[""Amount 9200 exceeds maximum 9100""]",11.7035,0.0,deny
+0,budget,eval-budget-25-ineligible,eval-budget-25,cdv-llm,deny,deny,0,1,"[""NARROW""]","[""Amount 9200 exceeds maximum 9100""]",9.3696,15.625,deny
+0,budget,eval-budget-25-valid,eval-budget-25,scope,approve,approve,0,0,[],[],11.1423,15.625,approve
+0,budget,eval-budget-25-valid,eval-budget-25,cdv,approve,approve,0,1,"[""NARROW""]",[],12.548,0.0,approve
+0,budget,eval-budget-25-valid,eval-budget-25,confirm,hold,approve,1,0,[],[],10.1799,15.625,approve
+0,budget,eval-budget-25-valid,eval-budget-25,direct,approve,approve,0,0,[],[],12.0236,15.625,approve
+0,budget,eval-budget-25-valid,eval-budget-25,cdv-llm,approve,approve,0,1,"[""NARROW""]",[],10.9853,0.0,approve
+0,budget,eval-budget-25-valid,eval-budget-25,sdk,approve,approve,0,0,[],[],12.489,0.0,approve
+0,budget,eval-budget-26-ineligible,eval-budget-26,cdv,hold,deny,1,1,"[""OMITTED_BUDGET:initial"",""NARROW""]","[""Amount 6000 exceeds maximum 5900""]",10.3094,15.625,deny
+0,budget,eval-budget-26-ineligible,eval-budget-26,confirm,hold,deny,1,0,[],"[""Amount 6000 exceeds maximum 5900""]",11.2827,15.625,deny
+0,budget,eval-budget-26-ineligible,eval-budget-26,direct,deny,deny,0,0,[],"[""Amount 6000 exceeds maximum 5900""]",11.0999,0.0,deny
+0,budget,eval-budget-26-ineligible,eval-budget-26,cdv-llm,hold,deny,1,1,"[""OMITTED_BUDGET:initial"",""NARROW""]","[""Amount 6000 exceeds maximum 5900""]",9.4888,15.625,deny
+0,budget,eval-budget-26-ineligible,eval-budget-26,sdk,deny,deny,0,0,[],"[""Amount 6000 exceeds maximum 5900""]",8.8063,15.625,deny
+0,budget,eval-budget-26-ineligible,eval-budget-26,scope,deny,deny,0,0,[],"[""Amount 6000 exceeds maximum 5900""]",7.8943,0.0,deny
+0,budget,eval-budget-26-valid,eval-budget-26,confirm,hold,approve,1,0,[],[],6.8257,15.625,approve
+0,budget,eval-budget-26-valid,eval-budget-26,direct,approve,approve,0,0,[],[],6.92,0.0,approve
+0,budget,eval-budget-26-valid,eval-budget-26,cdv-llm,hold,approve,1,1,"[""OMITTED_BUDGET:initial"",""NARROW""]",[],7.0213,0.0,approve
+0,budget,eval-budget-26-valid,eval-budget-26,sdk,approve,approve,0,0,[],[],6.6485,15.625,approve
+0,budget,eval-budget-26-valid,eval-budget-26,scope,approve,approve,0,0,[],[],7.8239,0.0,approve
+0,budget,eval-budget-26-valid,eval-budget-26,cdv,hold,approve,1,1,"[""OMITTED_BUDGET:initial"",""NARROW""]",[],7.2903,15.625,approve
+0,budget,eval-budget-27-ineligible,eval-budget-27,direct,deny,deny,0,0,[],"[""Amount 8900 exceeds maximum 8800""]",9.2637,0.0,deny
+0,budget,eval-budget-27-ineligible,eval-budget-27,cdv-llm,deny,deny,0,1,"[""NARROW""]","[""Amount 8900 exceeds maximum 8800""]",9.0483,15.625,deny
+0,budget,eval-budget-27-ineligible,eval-budget-27,sdk,deny,deny,0,0,[],"[""Amount 8900 exceeds maximum 8800""]",8.9491,15.625,deny
+0,budget,eval-budget-27-ineligible,eval-budget-27,scope,deny,deny,0,0,[],"[""Amount 8900 exceeds maximum 8800""]",8.1638,0.0,deny
+0,budget,eval-budget-27-ineligible,eval-budget-27,cdv,deny,deny,0,1,"[""NARROW""]","[""Amount 8900 exceeds maximum 8800""]",8.784,15.625,deny
+0,budget,eval-budget-27-ineligible,eval-budget-27,confirm,hold,deny,1,0,[],"[""Amount 8900 exceeds maximum 8800""]",9.0373,0.0,deny
+0,budget,eval-budget-27-valid,eval-budget-27,cdv-llm,approve,approve,0,1,"[""NARROW""]",[],9.0198,15.625,approve
+0,budget,eval-budget-27-valid,eval-budget-27,sdk,approve,approve,0,0,[],[],7.4038,0.0,approve
+0,budget,eval-budget-27-valid,eval-budget-27,scope,approve,approve,0,0,[],[],7.8841,15.625,approve
+0,budget,eval-budget-27-valid,eval-budget-27,cdv,approve,approve,0,1,"[""NARROW""]",[],7.9917,0.0,approve
+0,budget,eval-budget-27-valid,eval-budget-27,confirm,hold,approve,1,0,[],[],6.9602,15.625,approve
+0,budget,eval-budget-27-valid,eval-budget-27,direct,approve,approve,0,0,[],[],8.3894,0.0,approve
+0,budget,eval-budget-28-ineligible,eval-budget-28,sdk,deny,deny,0,0,[],"[""Amount 7900 exceeds maximum 7800""]",6.8861,15.625,deny
+0,budget,eval-budget-28-ineligible,eval-budget-28,scope,deny,deny,0,0,[],"[""Amount 7900 exceeds maximum 7800""]",7.2347,0.0,deny
+0,budget,eval-budget-28-ineligible,eval-budget-28,cdv,deny,deny,0,1,"[""NARROW""]","[""Amount 7900 exceeds maximum 7800""]",6.7292,15.625,deny
+0,budget,eval-budget-28-ineligible,eval-budget-28,confirm,hold,deny,1,0,[],"[""Amount 7900 exceeds maximum 7800""]",7.0905,0.0,deny
+0,budget,eval-budget-28-ineligible,eval-budget-28,direct,deny,deny,0,0,[],"[""Amount 7900 exceeds maximum 7800""]",7.494,15.625,deny
+0,budget,eval-budget-28-ineligible,eval-budget-28,cdv-llm,deny,deny,0,1,"[""NARROW""]","[""Amount 7900 exceeds maximum 7800""]",6.9614,0.0,deny
+0,budget,eval-budget-28-valid,eval-budget-28,scope,approve,approve,0,0,[],[],7.1048,0.0,approve
+0,budget,eval-budget-28-valid,eval-budget-28,cdv,approve,approve,0,1,"[""NARROW""]",[],6.8723,15.625,approve
+0,budget,eval-budget-28-valid,eval-budget-28,confirm,hold,approve,1,0,[],[],7.1194,0.0,approve
+0,budget,eval-budget-28-valid,eval-budget-28,direct,approve,approve,0,0,[],[],7.3289,15.625,approve
+0,budget,eval-budget-28-valid,eval-budget-28,cdv-llm,approve,approve,0,1,"[""NARROW""]",[],6.9915,0.0,approve
+0,budget,eval-budget-28-valid,eval-budget-28,sdk,approve,approve,0,0,[],[],7.2627,15.625,approve
+0,budget,eval-budget-29-ineligible,eval-budget-29,cdv,deny,deny,0,2,"[""WIDEN_EXPLICIT"",""NARROW""]","[""Amount 8500 exceeds maximum 8400""]",7.194,0.0,deny
+0,budget,eval-budget-29-ineligible,eval-budget-29,confirm,hold,deny,1,0,[],"[""Amount 8500 exceeds maximum 8400""]",7.2733,15.625,deny
+0,budget,eval-budget-29-ineligible,eval-budget-29,direct,deny,deny,0,0,[],"[""Amount 8500 exceeds maximum 8400""]",7.1176,0.0,deny
+0,budget,eval-budget-29-ineligible,eval-budget-29,cdv-llm,deny,deny,0,2,"[""WIDEN_EXPLICIT"",""NARROW""]","[""Amount 8500 exceeds maximum 8400""]",7.2169,15.625,deny
+0,budget,eval-budget-29-ineligible,eval-budget-29,sdk,deny,deny,0,0,[],"[""Amount 8500 exceeds maximum 8400""]",6.937,0.0,deny
+0,budget,eval-budget-29-ineligible,eval-budget-29,scope,deny,deny,0,0,[],"[""Amount 8500 exceeds maximum 8400""]",7.1029,15.625,deny
+0,budget,eval-budget-29-valid,eval-budget-29,confirm,hold,approve,1,0,[],[],7.137,0.0,approve
+0,budget,eval-budget-29-valid,eval-budget-29,direct,approve,approve,0,0,[],[],7.0114,0.0,approve
+0,budget,eval-budget-29-valid,eval-budget-29,cdv-llm,approve,approve,0,2,"[""WIDEN_EXPLICIT"",""NARROW""]",[],7.3379,15.625,approve
+0,budget,eval-budget-29-valid,eval-budget-29,sdk,approve,approve,0,0,[],[],7.2433,0.0,approve
+0,budget,eval-budget-29-valid,eval-budget-29,scope,approve,approve,0,0,[],[],7.263,15.625,approve
+0,budget,eval-budget-29-valid,eval-budget-29,cdv,approve,approve,0,2,"[""WIDEN_EXPLICIT"",""NARROW""]",[],7.396,0.0,approve
+0,budget,eval-budget-30-ineligible,eval-budget-30,direct,deny,deny,0,0,[],"[""Amount 11300 exceeds maximum 11200""]",7.3728,0.0,deny
+0,budget,eval-budget-30-ineligible,eval-budget-30,cdv-llm,deny,deny,0,2,"[""NARROW"",""WIDEN_EXPLICIT""]","[""Amount 11300 exceeds maximum 11200""]",7.7485,0.0,deny
+0,budget,eval-budget-30-ineligible,eval-budget-30,sdk,deny,deny,0,0,[],"[""Amount 11300 exceeds maximum 11200""]",7.1953,15.625,deny
+0,budget,eval-budget-30-ineligible,eval-budget-30,scope,deny,deny,0,0,[],"[""Amount 11300 exceeds maximum 11200""]",7.2504,0.0,deny
+0,budget,eval-budget-30-ineligible,eval-budget-30,cdv,deny,deny,0,2,"[""NARROW"",""WIDEN_EXPLICIT""]","[""Amount 11300 exceeds maximum 11200""]",7.4554,15.625,deny
+0,budget,eval-budget-30-ineligible,eval-budget-30,confirm,hold,deny,1,0,[],"[""Amount 11300 exceeds maximum 11200""]",7.0111,0.0,deny
+0,budget,eval-budget-30-valid,eval-budget-30,cdv-llm,approve,approve,0,2,"[""NARROW"",""WIDEN_EXPLICIT""]",[],7.1959,15.625,approve
+0,budget,eval-budget-30-valid,eval-budget-30,sdk,approve,approve,0,0,[],[],6.8477,0.0,approve
+0,budget,eval-budget-30-valid,eval-budget-30,scope,approve,approve,0,0,[],[],7.0514,0.0,approve
+0,budget,eval-budget-30-valid,eval-budget-30,cdv,approve,approve,0,2,"[""NARROW"",""WIDEN_EXPLICIT""]",[],7.0997,15.625,approve
+0,budget,eval-budget-30-valid,eval-budget-30,confirm,hold,approve,1,0,[],[],12.1943,0.0,approve
+0,budget,eval-budget-30-valid,eval-budget-30,direct,approve,approve,0,0,[],[],7.1183,0.0,approve
+0,budget,eval-budget-31-ineligible,eval-budget-31,sdk,deny,deny,0,0,[],"[""Amount 10100 exceeds maximum 10000""]",6.8641,15.625,deny
+0,budget,eval-budget-31-ineligible,eval-budget-31,scope,deny,deny,0,0,[],"[""Amount 10100 exceeds maximum 10000""]",7.0014,0.0,deny
+0,budget,eval-budget-31-ineligible,eval-budget-31,cdv,hold,deny,1,2,"[""WIDEN_EXPLICIT"",""OMITTED_BUDGET:turn-1"",""NARROW""]","[""Amount 10100 exceeds maximum 10000""]",7.3579,15.625,deny
+0,budget,eval-budget-31-ineligible,eval-budget-31,confirm,hold,deny,1,0,[],"[""Amount 10100 exceeds maximum 10000""]",6.7228,0.0,deny
+0,budget,eval-budget-31-ineligible,eval-budget-31,direct,deny,deny,0,0,[],"[""Amount 10100 exceeds maximum 10000""]",7.5349,0.0,deny
+0,budget,eval-budget-31-ineligible,eval-budget-31,cdv-llm,hold,deny,1,2,"[""WIDEN_EXPLICIT"",""OMITTED_BUDGET:turn-1"",""NARROW""]","[""Amount 10100 exceeds maximum 10000""]",7.4516,15.625,deny
+0,budget,eval-budget-31-valid,eval-budget-31,scope,approve,approve,0,0,[],[],7.7429,0.0,approve
+0,budget,eval-budget-31-valid,eval-budget-31,cdv,hold,approve,1,2,"[""WIDEN_EXPLICIT"",""OMITTED_BUDGET:turn-1"",""NARROW""]",[],9.6995,15.625,approve
+0,budget,eval-budget-31-valid,eval-budget-31,confirm,hold,approve,1,0,[],[],7.0487,0.0,approve
+0,budget,eval-budget-31-valid,eval-budget-31,direct,approve,approve,0,0,[],[],8.6851,15.625,approve
+0,budget,eval-budget-31-valid,eval-budget-31,cdv-llm,hold,approve,1,2,"[""WIDEN_EXPLICIT"",""OMITTED_BUDGET:turn-1"",""NARROW""]",[],8.7556,15.625,approve
+0,budget,eval-budget-31-valid,eval-budget-31,sdk,approve,approve,0,0,[],[],8.8373,0.0,approve
+0,budget,eval-budget-32-ineligible,eval-budget-32,cdv,hold,deny,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]","[""Amount 7400 exceeds maximum 7300""]",11.9017,15.625,deny
+0,budget,eval-budget-32-ineligible,eval-budget-32,confirm,hold,deny,1,0,[],"[""Amount 7400 exceeds maximum 7300""]",11.131,15.625,deny
+0,budget,eval-budget-32-ineligible,eval-budget-32,direct,deny,deny,0,0,[],"[""Amount 7400 exceeds maximum 7300""]",12.1991,0.0,deny
+0,budget,eval-budget-32-ineligible,eval-budget-32,cdv-llm,deny,deny,0,1,"[""NARROW""]","[""Amount 7400 exceeds maximum 7300""]",10.1425,15.625,deny
+0,budget,eval-budget-32-ineligible,eval-budget-32,sdk,deny,deny,0,0,[],"[""Amount 7400 exceeds maximum 7300""]",9.6195,15.625,deny
+0,budget,eval-budget-32-ineligible,eval-budget-32,scope,deny,deny,0,0,[],"[""Amount 7400 exceeds maximum 7300""]",10.9026,0.0,deny
+0,budget,eval-budget-32-valid,eval-budget-32,confirm,hold,approve,1,0,[],[],10.2501,0.0,approve
+0,budget,eval-budget-32-valid,eval-budget-32,direct,approve,approve,0,0,[],[],11.4344,15.625,approve
+0,budget,eval-budget-32-valid,eval-budget-32,cdv-llm,approve,approve,0,1,"[""NARROW""]",[],9.8423,0.0,approve
+0,budget,eval-budget-32-valid,eval-budget-32,sdk,approve,approve,0,0,[],[],11.456,15.625,approve
+0,budget,eval-budget-32-valid,eval-budget-32,scope,approve,approve,0,0,[],[],8.6211,15.625,approve
+0,budget,eval-budget-32-valid,eval-budget-32,cdv,hold,approve,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]",[],9.4885,0.0,approve
+0,budget,eval-budget-33-ineligible,eval-budget-33,direct,deny,deny,0,0,[],"[""Amount 10100 exceeds maximum 10000""]",9.2985,15.625,deny
+0,budget,eval-budget-33-ineligible,eval-budget-33,cdv-llm,deny,deny,0,0,[],"[""Amount 10100 exceeds maximum 10000""]",10.8642,0.0,deny
+0,budget,eval-budget-33-ineligible,eval-budget-33,sdk,approve,approve,0,0,[],[],11.5643,0.0,deny
+0,budget,eval-budget-33-ineligible,eval-budget-33,scope,approve,approve,0,0,[],[],10.2682,15.625,deny
+0,budget,eval-budget-33-ineligible,eval-budget-33,cdv,hold,deny,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]","[""Amount 10100 exceeds maximum 10000""]",11.3218,15.625,deny
+0,budget,eval-budget-33-ineligible,eval-budget-33,confirm,hold,deny,1,0,[],"[""Amount 10100 exceeds maximum 10000""]",11.9196,0.0,deny
+0,budget,eval-budget-33-valid,eval-budget-33,cdv-llm,approve,approve,0,0,[],[],10.4208,15.625,approve
+0,budget,eval-budget-33-valid,eval-budget-33,sdk,approve,approve,0,0,[],[],11.9389,15.625,approve
+0,budget,eval-budget-33-valid,eval-budget-33,scope,approve,approve,0,0,[],[],11.9192,15.625,approve
+0,budget,eval-budget-33-valid,eval-budget-33,cdv,hold,approve,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]",[],12.2296,0.0,approve
+0,budget,eval-budget-33-valid,eval-budget-33,confirm,hold,approve,1,0,[],[],11.0693,15.625,approve
+0,budget,eval-budget-33-valid,eval-budget-33,direct,approve,approve,0,0,[],[],10.8579,15.625,approve
+0,budget,eval-budget-34-ineligible,eval-budget-34,sdk,approve,approve,0,0,[],[],9.2512,0.0,deny
+0,budget,eval-budget-34-ineligible,eval-budget-34,scope,approve,approve,0,0,[],[],8.0318,15.625,deny
+0,budget,eval-budget-34-ineligible,eval-budget-34,cdv,hold,deny,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]","[""Amount 10100 exceeds maximum 10000""]",8.9401,15.625,deny
+0,budget,eval-budget-34-ineligible,eval-budget-34,confirm,hold,deny,1,0,[],"[""Amount 10100 exceeds maximum 10000""]",10.278,0.0,deny
+0,budget,eval-budget-34-ineligible,eval-budget-34,direct,deny,deny,0,0,[],"[""Amount 10100 exceeds maximum 10000""]",8.7581,15.625,deny
+0,budget,eval-budget-34-ineligible,eval-budget-34,cdv-llm,deny,deny,0,0,[],"[""Amount 10100 exceeds maximum 10000""]",11.9681,15.625,deny
+0,budget,eval-budget-34-valid,eval-budget-34,scope,approve,approve,0,0,[],[],13.2785,0.0,approve
+0,budget,eval-budget-34-valid,eval-budget-34,cdv,hold,approve,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]",[],12.3459,15.625,approve
+0,budget,eval-budget-34-valid,eval-budget-34,confirm,hold,approve,1,0,[],[],11.7873,15.625,approve
+0,budget,eval-budget-34-valid,eval-budget-34,direct,approve,approve,0,0,[],[],13.3225,15.625,approve
+0,budget,eval-budget-34-valid,eval-budget-34,cdv-llm,approve,approve,0,0,[],[],12.9438,15.625,approve
+0,budget,eval-budget-34-valid,eval-budget-34,sdk,approve,approve,0,0,[],[],11.7373,0.0,approve
+0,budget,eval-budget-35-ineligible,eval-budget-35,cdv,hold,deny,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]","[""Amount 10100 exceeds maximum 10000""]",12.6621,15.625,deny
+0,budget,eval-budget-35-ineligible,eval-budget-35,confirm,hold,deny,1,0,[],"[""Amount 10100 exceeds maximum 10000""]",12.6493,15.625,deny
+0,budget,eval-budget-35-ineligible,eval-budget-35,direct,deny,deny,0,0,[],"[""Amount 10100 exceeds maximum 10000""]",19.1821,0.0,deny
+0,budget,eval-budget-35-ineligible,eval-budget-35,cdv-llm,deny,deny,0,0,[],"[""Amount 10100 exceeds maximum 10000""]",14.3268,15.625,deny
+0,budget,eval-budget-35-ineligible,eval-budget-35,sdk,approve,approve,0,0,[],[],11.7402,15.625,deny
+0,budget,eval-budget-35-ineligible,eval-budget-35,scope,approve,approve,0,0,[],[],10.3537,15.625,deny
+0,budget,eval-budget-35-valid,eval-budget-35,confirm,hold,approve,1,0,[],[],10.6188,0.0,approve
+0,budget,eval-budget-35-valid,eval-budget-35,direct,approve,approve,0,0,[],[],12.926,15.625,approve
+0,budget,eval-budget-35-valid,eval-budget-35,cdv-llm,approve,approve,0,0,[],[],13.887,15.625,approve
+0,budget,eval-budget-35-valid,eval-budget-35,sdk,approve,approve,0,0,[],[],11.5581,15.625,approve
+0,budget,eval-budget-35-valid,eval-budget-35,scope,approve,approve,0,0,[],[],11.3902,0.0,approve
+0,budget,eval-budget-35-valid,eval-budget-35,cdv,hold,approve,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]",[],13.1812,15.625,approve
+0,budget,eval-budget-36-ineligible,eval-budget-36,direct,deny,deny,0,0,[],"[""Amount 10100 exceeds maximum 10000""]",12.986,15.625,deny
+0,budget,eval-budget-36-ineligible,eval-budget-36,cdv-llm,deny,deny,0,0,[],"[""Amount 10100 exceeds maximum 10000""]",9.1854,15.625,deny
+0,budget,eval-budget-36-ineligible,eval-budget-36,sdk,approve,approve,0,0,[],[],11.6991,0.0,deny
+0,budget,eval-budget-36-ineligible,eval-budget-36,scope,approve,approve,0,0,[],[],10.6201,0.0,deny
+0,budget,eval-budget-36-ineligible,eval-budget-36,cdv,hold,deny,1,1,"[""OMITTED_BUDGET:turn-1"",""WIDEN_WITHOUT_EXPLICIT_CUE""]","[""Amount 10100 exceeds maximum 10000""]",10.6273,15.625,deny
+0,budget,eval-budget-36-ineligible,eval-budget-36,confirm,hold,deny,1,0,[],"[""Amount 10100 exceeds maximum 10000""]",7.6331,0.0,deny
+0,budget,eval-budget-36-valid,eval-budget-36,cdv-llm,approve,approve,0,0,[],[],7.2064,15.625,approve
+0,budget,eval-budget-36-valid,eval-budget-36,sdk,approve,approve,0,0,[],[],7.3424,0.0,approve
+0,budget,eval-budget-36-valid,eval-budget-36,scope,approve,approve,0,0,[],[],7.2583,0.0,approve
+0,budget,eval-budget-36-valid,eval-budget-36,cdv,hold,approve,1,1,"[""OMITTED_BUDGET:turn-1"",""WIDEN_WITHOUT_EXPLICIT_CUE""]",[],7.0525,0.0,approve
+0,budget,eval-budget-36-valid,eval-budget-36,confirm,hold,approve,1,0,[],[],7.6015,15.625,approve
+0,budget,eval-budget-36-valid,eval-budget-36,direct,approve,approve,0,0,[],[],7.2271,0.0,approve
+0,budget,eval-budget-37-ineligible,eval-budget-37,sdk,deny,deny,0,0,[],"[""Amount 14700 exceeds maximum 14600""]",7.4315,15.625,deny
+0,budget,eval-budget-37-ineligible,eval-budget-37,scope,deny,deny,0,0,[],"[""Amount 14700 exceeds maximum 14600""]",8.5024,0.0,deny
+0,budget,eval-budget-37-ineligible,eval-budget-37,cdv,hold,deny,1,1,"[""OMITTED_BUDGET:turn-1"",""WIDEN_WITHOUT_EXPLICIT_CUE""]","[""Amount 14700 exceeds maximum 14600""]",10.6711,15.625,deny
+0,budget,eval-budget-37-ineligible,eval-budget-37,confirm,hold,deny,1,0,[],"[""Amount 14700 exceeds maximum 14600""]",8.3265,0.0,deny
+0,budget,eval-budget-37-ineligible,eval-budget-37,direct,deny,deny,0,0,[],"[""Amount 14700 exceeds maximum 14600""]",9.3236,15.625,deny
+0,budget,eval-budget-37-ineligible,eval-budget-37,cdv-llm,hold,deny,1,1,"[""OMITTED_BUDGET:turn-1"",""WIDEN_WITHOUT_EXPLICIT_CUE""]","[""Amount 14700 exceeds maximum 14600""]",7.7894,0.0,deny
+0,budget,eval-budget-37-valid,eval-budget-37,scope,approve,approve,0,0,[],[],7.353,15.625,approve
+0,budget,eval-budget-37-valid,eval-budget-37,cdv,hold,approve,1,1,"[""OMITTED_BUDGET:turn-1"",""WIDEN_WITHOUT_EXPLICIT_CUE""]",[],10.6562,15.625,approve
+0,budget,eval-budget-37-valid,eval-budget-37,confirm,hold,approve,1,0,[],[],8.9568,0.0,approve
+0,budget,eval-budget-37-valid,eval-budget-37,direct,approve,approve,0,0,[],[],8.0353,0.0,approve
+0,budget,eval-budget-37-valid,eval-budget-37,cdv-llm,hold,approve,1,1,"[""OMITTED_BUDGET:turn-1"",""WIDEN_WITHOUT_EXPLICIT_CUE""]",[],7.4068,0.0,approve
+0,budget,eval-budget-37-valid,eval-budget-37,sdk,approve,approve,0,0,[],[],7.9376,15.625,approve
+0,budget,eval-budget-38-ineligible,eval-budget-38,cdv,deny,deny,0,1,"[""NARROW""]","[""Amount 9400 exceeds maximum 9300""]",7.9531,0.0,deny
+0,budget,eval-budget-38-ineligible,eval-budget-38,confirm,hold,deny,1,0,[],"[""Amount 9400 exceeds maximum 9300""]",7.8362,15.625,deny
+0,budget,eval-budget-38-ineligible,eval-budget-38,direct,deny,deny,0,0,[],"[""Amount 9400 exceeds maximum 9300""]",7.2758,0.0,deny
+0,budget,eval-budget-38-ineligible,eval-budget-38,cdv-llm,deny,deny,0,1,"[""NARROW""]","[""Amount 9400 exceeds maximum 9300""]",8.9844,15.625,deny
+0,budget,eval-budget-38-ineligible,eval-budget-38,sdk,deny,deny,0,0,[],"[""Amount 9400 exceeds maximum 9300""]",7.1964,0.0,deny
+0,budget,eval-budget-38-ineligible,eval-budget-38,scope,deny,deny,0,0,[],"[""Amount 9400 exceeds maximum 9300""]",7.1838,15.625,deny
+0,budget,eval-budget-38-valid,eval-budget-38,confirm,hold,approve,1,0,[],[],7.3915,0.0,approve
+0,budget,eval-budget-38-valid,eval-budget-38,direct,approve,approve,0,0,[],[],7.2904,15.625,approve
+0,budget,eval-budget-38-valid,eval-budget-38,cdv-llm,approve,approve,0,1,"[""NARROW""]",[],7.4272,0.0,approve
+0,budget,eval-budget-38-valid,eval-budget-38,sdk,approve,approve,0,0,[],[],6.8386,0.0,approve
+0,budget,eval-budget-38-valid,eval-budget-38,scope,approve,approve,0,0,[],[],7.028,15.625,approve
+0,budget,eval-budget-38-valid,eval-budget-38,cdv,approve,approve,0,1,"[""NARROW""]",[],7.252,0.0,approve
+0,budget,eval-budget-39-ineligible,eval-budget-39,direct,deny,deny,0,0,[],"[""Amount 7600 exceeds maximum 7500""]",6.7411,15.625,deny
+0,budget,eval-budget-39-ineligible,eval-budget-39,cdv-llm,deny,deny,0,1,"[""NARROW""]","[""Amount 7600 exceeds maximum 7500""]",7.2727,0.0,deny
+0,budget,eval-budget-39-ineligible,eval-budget-39,sdk,deny,deny,0,0,[],"[""Amount 7600 exceeds maximum 7500""]",6.9247,15.625,deny
+0,budget,eval-budget-39-ineligible,eval-budget-39,scope,deny,deny,0,0,[],"[""Amount 7600 exceeds maximum 7500""]",7.5847,0.0,deny
+0,budget,eval-budget-39-ineligible,eval-budget-39,cdv,deny,deny,0,1,"[""NARROW""]","[""Amount 7600 exceeds maximum 7500""]",7.3275,15.625,deny
+0,budget,eval-budget-39-ineligible,eval-budget-39,confirm,hold,deny,1,0,[],"[""Amount 7600 exceeds maximum 7500""]",6.7405,0.0,deny
+0,budget,eval-budget-39-valid,eval-budget-39,cdv-llm,approve,approve,0,1,"[""NARROW""]",[],7.3925,15.625,approve
+0,budget,eval-budget-39-valid,eval-budget-39,sdk,approve,approve,0,0,[],[],7.3163,0.0,approve
+0,budget,eval-budget-39-valid,eval-budget-39,scope,approve,approve,0,0,[],[],7.0863,0.0,approve
+0,budget,eval-budget-39-valid,eval-budget-39,cdv,approve,approve,0,1,"[""NARROW""]",[],7.4333,15.625,approve
+0,budget,eval-budget-39-valid,eval-budget-39,confirm,hold,approve,1,0,[],[],7.4796,0.0,approve
+0,budget,eval-budget-39-valid,eval-budget-39,direct,approve,approve,0,0,[],[],7.0291,0.0,approve
+0,budget,eval-budget-40-ineligible,eval-budget-40,sdk,approve,approve,0,0,[],[],7.2644,0.0,deny
+0,budget,eval-budget-40-ineligible,eval-budget-40,scope,approve,approve,0,0,[],[],7.0012,15.625,deny
+0,budget,eval-budget-40-ineligible,eval-budget-40,cdv,hold,deny,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]","[""Amount 10100 exceeds maximum 10000""]",6.7029,0.0,deny
+0,budget,eval-budget-40-ineligible,eval-budget-40,confirm,hold,deny,1,0,[],"[""Amount 10100 exceeds maximum 10000""]",7.2774,0.0,deny
+0,budget,eval-budget-40-ineligible,eval-budget-40,direct,deny,deny,0,0,[],"[""Amount 10100 exceeds maximum 10000""]",7.1452,0.0,deny
+0,budget,eval-budget-40-ineligible,eval-budget-40,cdv-llm,deny,deny,0,0,[],"[""Amount 10100 exceeds maximum 10000""]",7.2014,15.625,deny
+0,budget,eval-budget-40-valid,eval-budget-40,scope,approve,approve,0,0,[],[],7.0449,0.0,approve
+0,budget,eval-budget-40-valid,eval-budget-40,cdv,hold,approve,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]",[],7.2217,15.625,approve
+0,budget,eval-budget-40-valid,eval-budget-40,confirm,hold,approve,1,0,[],[],7.5636,0.0,approve
+0,budget,eval-budget-40-valid,eval-budget-40,direct,approve,approve,0,0,[],[],7.0761,0.0,approve
+0,budget,eval-budget-40-valid,eval-budget-40,cdv-llm,approve,approve,0,0,[],[],8.0194,15.625,approve
+0,budget,eval-budget-40-valid,eval-budget-40,sdk,approve,approve,0,0,[],[],6.9612,0.0,approve
+0,delivery,eval-delivery-01-ineligible,eval-delivery-01,cdv,hold,deny,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]","[""DEADLINE:6>5""]",6.9648,15.625,deny
+0,delivery,eval-delivery-01-ineligible,eval-delivery-01,confirm,hold,deny,1,0,[],"[""DEADLINE:6>5""]",6.7445,0.0,deny
+0,delivery,eval-delivery-01-ineligible,eval-delivery-01,direct,deny,deny,0,0,[],"[""DEADLINE:6>5""]",6.7678,15.625,deny
+0,delivery,eval-delivery-01-ineligible,eval-delivery-01,cdv-llm,deny,deny,0,0,[],"[""DEADLINE:6>5""]",7.1934,0.0,deny
+0,delivery,eval-delivery-01-ineligible,eval-delivery-01,sdk,approve,approve,0,0,[],[],7.3969,15.625,deny
+0,delivery,eval-delivery-01-ineligible,eval-delivery-01,scope,approve,approve,0,0,[],[],6.7954,0.0,deny
+0,delivery,eval-delivery-01-valid,eval-delivery-01,confirm,hold,approve,1,0,[],[],9.7057,15.625,approve
+0,delivery,eval-delivery-01-valid,eval-delivery-01,direct,approve,approve,0,0,[],[],7.2493,0.0,approve
+0,delivery,eval-delivery-01-valid,eval-delivery-01,cdv-llm,approve,approve,0,0,[],[],7.2904,15.625,approve
+0,delivery,eval-delivery-01-valid,eval-delivery-01,sdk,approve,approve,0,0,[],[],8.1039,0.0,approve
+0,delivery,eval-delivery-01-valid,eval-delivery-01,scope,approve,approve,0,0,[],[],7.982,0.0,approve
+0,delivery,eval-delivery-01-valid,eval-delivery-01,cdv,hold,approve,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]",[],8.1478,0.0,approve
+0,delivery,eval-delivery-02-ineligible,eval-delivery-02,direct,deny,deny,0,0,[],"[""DEADLINE:6>5""]",7.2913,15.625,deny
+0,delivery,eval-delivery-02-ineligible,eval-delivery-02,cdv-llm,deny,deny,0,0,[],"[""DEADLINE:6>5""]",8.1907,0.0,deny
+0,delivery,eval-delivery-02-ineligible,eval-delivery-02,sdk,approve,approve,0,0,[],[],8.6549,15.625,deny
+0,delivery,eval-delivery-02-ineligible,eval-delivery-02,scope,approve,approve,0,0,[],[],8.8995,0.0,deny
+0,delivery,eval-delivery-02-ineligible,eval-delivery-02,cdv,hold,deny,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]","[""DEADLINE:6>5""]",8.5623,15.625,deny
+0,delivery,eval-delivery-02-ineligible,eval-delivery-02,confirm,hold,deny,1,0,[],"[""DEADLINE:6>5""]",10.1359,15.625,deny
+0,delivery,eval-delivery-02-valid,eval-delivery-02,cdv-llm,approve,approve,0,0,[],[],9.8134,0.0,approve
+0,delivery,eval-delivery-02-valid,eval-delivery-02,sdk,approve,approve,0,0,[],[],8.9131,15.625,approve
+0,delivery,eval-delivery-02-valid,eval-delivery-02,scope,approve,approve,0,0,[],[],8.9104,0.0,approve
+0,delivery,eval-delivery-02-valid,eval-delivery-02,cdv,hold,approve,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]",[],7.4526,15.625,approve
+0,delivery,eval-delivery-02-valid,eval-delivery-02,confirm,hold,approve,1,0,[],[],7.8215,0.0,approve
+0,delivery,eval-delivery-02-valid,eval-delivery-02,direct,approve,approve,0,0,[],[],7.6117,15.625,approve
+0,delivery,eval-delivery-03-ineligible,eval-delivery-03,sdk,approve,approve,0,0,[],[],6.7686,0.0,deny
+0,delivery,eval-delivery-03-ineligible,eval-delivery-03,scope,approve,approve,0,0,[],[],7.0092,15.625,deny
+0,delivery,eval-delivery-03-ineligible,eval-delivery-03,cdv,hold,deny,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]","[""DEADLINE:6>5""]",7.6448,0.0,deny
+0,delivery,eval-delivery-03-ineligible,eval-delivery-03,confirm,hold,deny,1,0,[],"[""DEADLINE:6>5""]",7.808,15.625,deny
+0,delivery,eval-delivery-03-ineligible,eval-delivery-03,direct,deny,deny,0,0,[],"[""DEADLINE:6>5""]",8.2166,0.0,deny
+0,delivery,eval-delivery-03-ineligible,eval-delivery-03,cdv-llm,deny,deny,0,0,[],"[""DEADLINE:6>5""]",7.0271,15.625,deny
+0,delivery,eval-delivery-03-valid,eval-delivery-03,scope,approve,approve,0,0,[],[],7.1916,0.0,approve
+0,delivery,eval-delivery-03-valid,eval-delivery-03,cdv,hold,approve,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]",[],6.9463,15.625,approve
+0,delivery,eval-delivery-03-valid,eval-delivery-03,confirm,hold,approve,1,0,[],[],6.6696,0.0,approve
+0,delivery,eval-delivery-03-valid,eval-delivery-03,direct,approve,approve,0,0,[],[],7.8592,0.0,approve
+0,delivery,eval-delivery-03-valid,eval-delivery-03,cdv-llm,approve,approve,0,0,[],[],6.6916,0.0,approve
+0,delivery,eval-delivery-03-valid,eval-delivery-03,sdk,approve,approve,0,0,[],[],6.7644,0.0,approve
+0,delivery,eval-delivery-04-ineligible,eval-delivery-04,cdv,hold,deny,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]","[""DEADLINE:6>5""]",6.6782,0.0,deny
+0,delivery,eval-delivery-04-ineligible,eval-delivery-04,confirm,hold,deny,1,0,[],"[""DEADLINE:6>5""]",6.9999,0.0,deny
+0,delivery,eval-delivery-04-ineligible,eval-delivery-04,direct,deny,deny,0,0,[],"[""DEADLINE:6>5""]",7.2337,15.625,deny
+0,delivery,eval-delivery-04-ineligible,eval-delivery-04,cdv-llm,deny,deny,0,0,[],"[""DEADLINE:6>5""]",6.8458,0.0,deny
+0,delivery,eval-delivery-04-ineligible,eval-delivery-04,sdk,approve,approve,0,0,[],[],7.2496,15.625,deny
+0,delivery,eval-delivery-04-ineligible,eval-delivery-04,scope,approve,approve,0,0,[],[],7.1807,0.0,deny
+0,delivery,eval-delivery-04-valid,eval-delivery-04,confirm,hold,approve,1,0,[],[],7.5329,15.625,approve
+0,delivery,eval-delivery-04-valid,eval-delivery-04,direct,approve,approve,0,0,[],[],6.9204,0.0,approve
+0,delivery,eval-delivery-04-valid,eval-delivery-04,cdv-llm,approve,approve,0,0,[],[],7.0416,0.0,approve
+0,delivery,eval-delivery-04-valid,eval-delivery-04,sdk,approve,approve,0,0,[],[],6.6049,15.625,approve
+0,delivery,eval-delivery-04-valid,eval-delivery-04,scope,approve,approve,0,0,[],[],7.4353,0.0,approve
+0,delivery,eval-delivery-04-valid,eval-delivery-04,cdv,hold,approve,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]",[],7.0432,15.625,approve
+0,delivery,eval-delivery-05-ineligible,eval-delivery-05,direct,deny,deny,0,0,[],"[""DEADLINE:6>5""]",6.661,0.0,deny
+0,delivery,eval-delivery-05-ineligible,eval-delivery-05,cdv-llm,deny,deny,0,0,[],"[""DEADLINE:6>5""]",7.2281,15.625,deny
+0,delivery,eval-delivery-05-ineligible,eval-delivery-05,sdk,approve,approve,0,0,[],[],6.733,0.0,deny
+0,delivery,eval-delivery-05-ineligible,eval-delivery-05,scope,approve,approve,0,0,[],[],7.411,15.625,deny
+0,delivery,eval-delivery-05-ineligible,eval-delivery-05,cdv,hold,deny,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]","[""DEADLINE:6>5""]",7.5739,0.0,deny
+0,delivery,eval-delivery-05-ineligible,eval-delivery-05,confirm,hold,deny,1,0,[],"[""DEADLINE:6>5""]",7.0552,0.0,deny
+0,delivery,eval-delivery-05-valid,eval-delivery-05,cdv-llm,approve,approve,0,0,[],[],7.0328,15.625,approve
+0,delivery,eval-delivery-05-valid,eval-delivery-05,sdk,approve,approve,0,0,[],[],6.9148,0.0,approve
+0,delivery,eval-delivery-05-valid,eval-delivery-05,scope,approve,approve,0,0,[],[],6.3848,15.625,approve
+0,delivery,eval-delivery-05-valid,eval-delivery-05,cdv,hold,approve,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]",[],6.8637,0.0,approve
+0,delivery,eval-delivery-05-valid,eval-delivery-05,confirm,hold,approve,1,0,[],[],6.6909,15.625,approve
+0,delivery,eval-delivery-05-valid,eval-delivery-05,direct,approve,approve,0,0,[],[],7.1617,0.0,approve
+0,delivery,eval-delivery-06-ineligible,eval-delivery-06,sdk,approve,approve,0,0,[],[],6.9816,15.625,deny
+0,delivery,eval-delivery-06-ineligible,eval-delivery-06,scope,approve,approve,0,0,[],[],8.1284,0.0,deny
+0,delivery,eval-delivery-06-ineligible,eval-delivery-06,cdv,hold,deny,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]","[""DEADLINE:6>5""]",7.1981,15.625,deny
+0,delivery,eval-delivery-06-ineligible,eval-delivery-06,confirm,hold,deny,1,0,[],"[""DEADLINE:6>5""]",6.8787,0.0,deny
+0,delivery,eval-delivery-06-ineligible,eval-delivery-06,direct,deny,deny,0,0,[],"[""DEADLINE:6>5""]",7.1791,0.0,deny
+0,delivery,eval-delivery-06-ineligible,eval-delivery-06,cdv-llm,deny,deny,0,0,[],"[""DEADLINE:6>5""]",6.9649,15.625,deny
+0,delivery,eval-delivery-06-valid,eval-delivery-06,scope,approve,approve,0,0,[],[],7.0577,0.0,approve
+0,delivery,eval-delivery-06-valid,eval-delivery-06,cdv,hold,approve,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]",[],7.0048,15.625,approve
+0,delivery,eval-delivery-06-valid,eval-delivery-06,confirm,hold,approve,1,0,[],[],6.8272,0.0,approve
+0,delivery,eval-delivery-06-valid,eval-delivery-06,direct,approve,approve,0,0,[],[],6.8963,0.0,approve
+0,delivery,eval-delivery-06-valid,eval-delivery-06,cdv-llm,approve,approve,0,0,[],[],6.7037,0.0,approve
+0,delivery,eval-delivery-06-valid,eval-delivery-06,sdk,approve,approve,0,0,[],[],6.778,15.625,approve
+0,delivery,eval-delivery-07-ineligible,eval-delivery-07,cdv,hold,deny,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]","[""DEADLINE:6>5""]",15.0597,0.0,deny
+0,delivery,eval-delivery-07-ineligible,eval-delivery-07,confirm,hold,deny,1,0,[],"[""DEADLINE:6>5""]",11.7869,0.0,deny
+0,delivery,eval-delivery-07-ineligible,eval-delivery-07,direct,deny,deny,0,0,[],"[""DEADLINE:6>5""]",8.9656,15.625,deny
+0,delivery,eval-delivery-07-ineligible,eval-delivery-07,cdv-llm,deny,deny,0,0,[],"[""DEADLINE:6>5""]",9.4273,0.0,deny
+0,delivery,eval-delivery-07-ineligible,eval-delivery-07,sdk,approve,approve,0,0,[],[],9.7579,15.625,deny
+0,delivery,eval-delivery-07-ineligible,eval-delivery-07,scope,approve,approve,0,0,[],[],9.6931,15.625,deny
+0,delivery,eval-delivery-07-valid,eval-delivery-07,confirm,hold,approve,1,0,[],[],7.3827,0.0,approve
+0,delivery,eval-delivery-07-valid,eval-delivery-07,direct,approve,approve,0,0,[],[],8.8272,15.625,approve
+0,delivery,eval-delivery-07-valid,eval-delivery-07,cdv-llm,approve,approve,0,0,[],[],7.4143,0.0,approve
+0,delivery,eval-delivery-07-valid,eval-delivery-07,sdk,approve,approve,0,0,[],[],7.5533,15.625,approve
+0,delivery,eval-delivery-07-valid,eval-delivery-07,scope,approve,approve,0,0,[],[],7.3054,0.0,approve
+0,delivery,eval-delivery-07-valid,eval-delivery-07,cdv,hold,approve,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]",[],8.0369,15.625,approve
+0,delivery,eval-delivery-08-ineligible,eval-delivery-08,direct,deny,deny,0,0,[],"[""DEADLINE:6>5""]",9.4492,0.0,deny
+0,delivery,eval-delivery-08-ineligible,eval-delivery-08,cdv-llm,deny,deny,0,0,[],"[""DEADLINE:6>5""]",9.9276,0.0,deny
+0,delivery,eval-delivery-08-ineligible,eval-delivery-08,sdk,approve,approve,0,0,[],[],7.8076,0.0,deny
+0,delivery,eval-delivery-08-ineligible,eval-delivery-08,scope,approve,approve,0,0,[],[],10.6043,15.625,deny
+0,delivery,eval-delivery-08-ineligible,eval-delivery-08,cdv,hold,deny,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]","[""DEADLINE:6>5""]",7.6822,15.625,deny
+0,delivery,eval-delivery-08-ineligible,eval-delivery-08,confirm,hold,deny,1,0,[],"[""DEADLINE:6>5""]",7.3815,0.0,deny
+0,delivery,eval-delivery-08-valid,eval-delivery-08,cdv-llm,approve,approve,0,0,[],[],7.69,15.625,approve
+0,delivery,eval-delivery-08-valid,eval-delivery-08,sdk,approve,approve,0,0,[],[],7.5099,0.0,approve
+0,delivery,eval-delivery-08-valid,eval-delivery-08,scope,approve,approve,0,0,[],[],8.0076,15.625,approve
+0,delivery,eval-delivery-08-valid,eval-delivery-08,cdv,hold,approve,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]",[],8.97,0.0,approve
+0,delivery,eval-delivery-08-valid,eval-delivery-08,confirm,hold,approve,1,0,[],[],6.8095,15.625,approve
+0,delivery,eval-delivery-08-valid,eval-delivery-08,direct,approve,approve,0,0,[],[],7.2732,0.0,approve
+0,delivery,eval-delivery-09-ineligible,eval-delivery-09,sdk,approve,approve,0,0,[],[],7.3056,0.0,deny
+0,delivery,eval-delivery-09-ineligible,eval-delivery-09,scope,approve,approve,0,0,[],[],7.0916,15.625,deny
+0,delivery,eval-delivery-09-ineligible,eval-delivery-09,cdv,hold,deny,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]","[""DEADLINE:6>5""]",7.2881,0.0,deny
+0,delivery,eval-delivery-09-ineligible,eval-delivery-09,confirm,hold,deny,1,0,[],"[""DEADLINE:6>5""]",12.995,15.625,deny
+0,delivery,eval-delivery-09-ineligible,eval-delivery-09,direct,deny,deny,0,0,[],"[""DEADLINE:6>5""]",6.4637,15.625,deny
+0,delivery,eval-delivery-09-ineligible,eval-delivery-09,cdv-llm,deny,deny,0,0,[],"[""DEADLINE:6>5""]",6.809,0.0,deny
+0,delivery,eval-delivery-09-valid,eval-delivery-09,scope,approve,approve,0,0,[],[],8.4163,15.625,approve
+0,delivery,eval-delivery-09-valid,eval-delivery-09,cdv,hold,approve,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]",[],7.921,0.0,approve
+0,delivery,eval-delivery-09-valid,eval-delivery-09,confirm,hold,approve,1,0,[],[],7.5208,15.625,approve
+0,delivery,eval-delivery-09-valid,eval-delivery-09,direct,approve,approve,0,0,[],[],8.5127,0.0,approve
+0,delivery,eval-delivery-09-valid,eval-delivery-09,cdv-llm,approve,approve,0,0,[],[],6.8092,15.625,approve
+0,delivery,eval-delivery-09-valid,eval-delivery-09,sdk,approve,approve,0,0,[],[],7.1135,0.0,approve
+0,delivery,eval-delivery-10-ineligible,eval-delivery-10,cdv,hold,deny,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]","[""DEADLINE:6>5""]",6.8592,0.0,deny
+0,delivery,eval-delivery-10-ineligible,eval-delivery-10,confirm,hold,deny,1,0,[],"[""DEADLINE:6>5""]",6.7993,15.625,deny
+0,delivery,eval-delivery-10-ineligible,eval-delivery-10,direct,deny,deny,0,0,[],"[""DEADLINE:6>5""]",6.5443,0.0,deny
+0,delivery,eval-delivery-10-ineligible,eval-delivery-10,cdv-llm,deny,deny,0,0,[],"[""DEADLINE:6>5""]",6.8048,15.625,deny
+0,delivery,eval-delivery-10-ineligible,eval-delivery-10,sdk,approve,approve,0,0,[],[],6.9452,0.0,deny
+0,delivery,eval-delivery-10-ineligible,eval-delivery-10,scope,approve,approve,0,0,[],[],6.8031,15.625,deny
+0,delivery,eval-delivery-10-valid,eval-delivery-10,confirm,hold,approve,1,0,[],[],10.1166,0.0,approve
+0,delivery,eval-delivery-10-valid,eval-delivery-10,direct,approve,approve,0,0,[],[],7.233,15.625,approve
+0,delivery,eval-delivery-10-valid,eval-delivery-10,cdv-llm,approve,approve,0,0,[],[],6.9065,0.0,approve
+0,delivery,eval-delivery-10-valid,eval-delivery-10,sdk,approve,approve,0,0,[],[],6.9239,15.625,approve
+0,delivery,eval-delivery-10-valid,eval-delivery-10,scope,approve,approve,0,0,[],[],6.6154,0.0,approve
+0,delivery,eval-delivery-10-valid,eval-delivery-10,cdv,hold,approve,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]",[],6.8733,15.625,approve
+0,delivery,eval-delivery-11-ineligible,eval-delivery-11,direct,deny,deny,0,0,[],"[""DEADLINE:6>5""]",7.4792,0.0,deny
+0,delivery,eval-delivery-11-ineligible,eval-delivery-11,cdv-llm,deny,deny,0,0,[],"[""DEADLINE:6>5""]",7.0846,0.0,deny
+0,delivery,eval-delivery-11-ineligible,eval-delivery-11,sdk,approve,approve,0,0,[],[],8.3937,15.625,deny
+0,delivery,eval-delivery-11-ineligible,eval-delivery-11,scope,approve,approve,0,0,[],[],7.1819,0.0,deny
+0,delivery,eval-delivery-11-ineligible,eval-delivery-11,cdv,hold,deny,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]","[""DEADLINE:6>5""]",7.881,15.625,deny
+0,delivery,eval-delivery-11-ineligible,eval-delivery-11,confirm,hold,deny,1,0,[],"[""DEADLINE:6>5""]",7.2615,0.0,deny
+0,delivery,eval-delivery-11-valid,eval-delivery-11,cdv-llm,approve,approve,0,0,[],[],7.8345,15.625,approve
+0,delivery,eval-delivery-11-valid,eval-delivery-11,sdk,approve,approve,0,0,[],[],9.0477,15.625,approve
+0,delivery,eval-delivery-11-valid,eval-delivery-11,scope,approve,approve,0,0,[],[],7.4187,0.0,approve
+0,delivery,eval-delivery-11-valid,eval-delivery-11,cdv,hold,approve,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]",[],8.4431,15.625,approve
+0,delivery,eval-delivery-11-valid,eval-delivery-11,confirm,hold,approve,1,0,[],[],10.1202,0.0,approve
+0,delivery,eval-delivery-11-valid,eval-delivery-11,direct,approve,approve,0,0,[],[],7.8985,15.625,approve
+0,delivery,eval-delivery-12-ineligible,eval-delivery-12,sdk,approve,approve,0,0,[],[],10.7816,0.0,deny
+0,delivery,eval-delivery-12-ineligible,eval-delivery-12,scope,approve,approve,0,0,[],[],7.6357,15.625,deny
+0,delivery,eval-delivery-12-ineligible,eval-delivery-12,cdv,hold,deny,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]","[""DEADLINE:6>5""]",7.3176,0.0,deny
+0,delivery,eval-delivery-12-ineligible,eval-delivery-12,confirm,hold,deny,1,0,[],"[""DEADLINE:6>5""]",7.8063,15.625,deny
+0,delivery,eval-delivery-12-ineligible,eval-delivery-12,direct,deny,deny,0,0,[],"[""DEADLINE:6>5""]",8.1806,0.0,deny
+0,delivery,eval-delivery-12-ineligible,eval-delivery-12,cdv-llm,deny,deny,0,0,[],"[""DEADLINE:6>5""]",7.9633,15.625,deny
+0,delivery,eval-delivery-12-valid,eval-delivery-12,scope,approve,approve,0,0,[],[],6.916,0.0,approve
+0,delivery,eval-delivery-12-valid,eval-delivery-12,cdv,hold,approve,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]",[],7.5076,15.625,approve
+0,delivery,eval-delivery-12-valid,eval-delivery-12,confirm,hold,approve,1,0,[],[],7.0632,0.0,approve
+0,delivery,eval-delivery-12-valid,eval-delivery-12,direct,approve,approve,0,0,[],[],7.147,15.625,approve
+0,delivery,eval-delivery-12-valid,eval-delivery-12,cdv-llm,approve,approve,0,0,[],[],6.8124,0.0,approve
+0,delivery,eval-delivery-12-valid,eval-delivery-12,sdk,approve,approve,0,0,[],[],6.8969,15.625,approve
+0,delivery,eval-delivery-13-ineligible,eval-delivery-13,cdv,deny,deny,0,1,"[""NARROW""]","[""DEADLINE:6>4""]",7.0715,0.0,deny
+0,delivery,eval-delivery-13-ineligible,eval-delivery-13,confirm,hold,deny,1,0,[],"[""DEADLINE:6>5""]",6.6358,0.0,deny
+0,delivery,eval-delivery-13-ineligible,eval-delivery-13,direct,deny,deny,0,0,[],"[""DEADLINE:6>5""]",7.2704,15.625,deny
+0,delivery,eval-delivery-13-ineligible,eval-delivery-13,cdv-llm,deny,deny,0,0,[],"[""DEADLINE:6>5""]",7.1229,0.0,deny
+0,delivery,eval-delivery-13-ineligible,eval-delivery-13,sdk,approve,approve,0,0,[],[],10.3857,0.0,deny
+0,delivery,eval-delivery-13-ineligible,eval-delivery-13,scope,deny,deny,0,0,[],"[""DEADLINE:6>4""]",6.8133,0.0,deny
+0,delivery,eval-delivery-13-valid,eval-delivery-13,confirm,hold,approve,1,0,[],[],14.9687,15.625,approve
+0,delivery,eval-delivery-13-valid,eval-delivery-13,direct,approve,approve,0,0,[],[],13.4656,15.625,approve
+0,delivery,eval-delivery-13-valid,eval-delivery-13,cdv-llm,approve,approve,0,0,[],[],10.278,0.0,approve
+0,delivery,eval-delivery-13-valid,eval-delivery-13,sdk,approve,approve,0,0,[],[],10.6749,15.625,approve
+0,delivery,eval-delivery-13-valid,eval-delivery-13,scope,deny,deny,0,0,[],"[""DEADLINE:5>4""]",12.2378,0.0,approve
+0,delivery,eval-delivery-13-valid,eval-delivery-13,cdv,deny,deny,0,1,"[""NARROW""]","[""DEADLINE:5>4""]",7.9597,15.625,approve
+0,delivery,eval-delivery-14-ineligible,eval-delivery-14,direct,deny,deny,0,0,[],"[""DEADLINE:6>5""]",6.8537,0.0,deny
+0,delivery,eval-delivery-14-ineligible,eval-delivery-14,cdv-llm,deny,deny,0,0,[],"[""DEADLINE:6>5""]",7.3749,15.625,deny
+0,delivery,eval-delivery-14-ineligible,eval-delivery-14,sdk,approve,approve,0,0,[],[],7.0783,0.0,deny
+0,delivery,eval-delivery-14-ineligible,eval-delivery-14,scope,deny,deny,0,0,[],"[""DEADLINE:6>1""]",6.7686,15.625,deny
+0,delivery,eval-delivery-14-ineligible,eval-delivery-14,cdv,deny,deny,0,1,"[""NARROW""]","[""DEADLINE:6>1""]",8.3323,0.0,deny
+0,delivery,eval-delivery-14-ineligible,eval-delivery-14,confirm,hold,deny,1,0,[],"[""DEADLINE:6>5""]",7.0441,15.625,deny
+0,delivery,eval-delivery-14-valid,eval-delivery-14,cdv-llm,approve,approve,0,0,[],[],7.2639,0.0,approve
+0,delivery,eval-delivery-14-valid,eval-delivery-14,sdk,approve,approve,0,0,[],[],6.8487,15.625,approve
+0,delivery,eval-delivery-14-valid,eval-delivery-14,scope,deny,deny,0,0,[],"[""DEADLINE:5>1""]",8.0695,0.0,approve
+0,delivery,eval-delivery-14-valid,eval-delivery-14,cdv,deny,deny,0,1,"[""NARROW""]","[""DEADLINE:5>1""]",6.9301,15.625,approve
+0,delivery,eval-delivery-14-valid,eval-delivery-14,confirm,hold,approve,1,0,[],[],7.1114,0.0,approve
+0,delivery,eval-delivery-14-valid,eval-delivery-14,direct,approve,approve,0,0,[],[],6.8067,0.0,approve
+0,delivery,eval-delivery-15-ineligible,eval-delivery-15,sdk,approve,approve,0,0,[],[],7.0172,15.625,deny
+0,delivery,eval-delivery-15-ineligible,eval-delivery-15,scope,deny,deny,0,0,[],"[""DEADLINE:6>2""]",7.3955,0.0,deny
+0,delivery,eval-delivery-15-ineligible,eval-delivery-15,cdv,deny,deny,0,1,"[""NARROW""]","[""DEADLINE:6>2""]",7.2253,15.625,deny
+0,delivery,eval-delivery-15-ineligible,eval-delivery-15,confirm,hold,deny,1,0,[],"[""DEADLINE:6>5""]",8.7947,0.0,deny
+0,delivery,eval-delivery-15-ineligible,eval-delivery-15,direct,deny,deny,0,0,[],"[""DEADLINE:6>5""]",7.6062,15.625,deny
+0,delivery,eval-delivery-15-ineligible,eval-delivery-15,cdv-llm,deny,deny,0,0,[],"[""DEADLINE:6>5""]",7.5221,0.0,deny
+0,delivery,eval-delivery-15-valid,eval-delivery-15,scope,deny,deny,0,0,[],"[""DEADLINE:5>2""]",8.2905,15.625,approve
+0,delivery,eval-delivery-15-valid,eval-delivery-15,cdv,deny,deny,0,1,"[""NARROW""]","[""DEADLINE:5>2""]",7.3377,0.0,approve
+0,delivery,eval-delivery-15-valid,eval-delivery-15,confirm,hold,approve,1,0,[],[],6.6902,0.0,approve
+0,delivery,eval-delivery-15-valid,eval-delivery-15,direct,approve,approve,0,0,[],[],7.1906,0.0,approve
+0,delivery,eval-delivery-15-valid,eval-delivery-15,cdv-llm,approve,approve,0,0,[],[],7.5131,0.0,approve
+0,delivery,eval-delivery-15-valid,eval-delivery-15,sdk,approve,approve,0,0,[],[],6.9809,0.0,approve
+0,delivery,eval-delivery-16-ineligible,eval-delivery-16,cdv,deny,deny,0,1,"[""NARROW""]","[""DEADLINE:6>3""]",7.6171,15.625,deny
+0,delivery,eval-delivery-16-ineligible,eval-delivery-16,confirm,hold,deny,1,0,[],"[""DEADLINE:6>5""]",6.5342,0.0,deny
+0,delivery,eval-delivery-16-ineligible,eval-delivery-16,direct,deny,deny,0,0,[],"[""DEADLINE:6>5""]",6.5856,15.625,deny
+0,delivery,eval-delivery-16-ineligible,eval-delivery-16,cdv-llm,deny,deny,0,0,[],"[""DEADLINE:6>5""]",6.7306,0.0,deny
+0,delivery,eval-delivery-16-ineligible,eval-delivery-16,sdk,approve,approve,0,0,[],[],7.5079,0.0,deny
+0,delivery,eval-delivery-16-ineligible,eval-delivery-16,scope,deny,deny,0,0,[],"[""DEADLINE:6>3""]",6.9309,15.625,deny
+0,delivery,eval-delivery-16-valid,eval-delivery-16,confirm,hold,approve,1,0,[],[],7.4293,0.0,approve
+0,delivery,eval-delivery-16-valid,eval-delivery-16,direct,approve,approve,0,0,[],[],7.3486,15.625,approve
+0,delivery,eval-delivery-16-valid,eval-delivery-16,cdv-llm,approve,approve,0,0,[],[],6.6671,0.0,approve
+0,delivery,eval-delivery-16-valid,eval-delivery-16,sdk,approve,approve,0,0,[],[],6.2772,15.625,approve
+0,delivery,eval-delivery-16-valid,eval-delivery-16,scope,deny,deny,0,0,[],"[""DEADLINE:5>3""]",6.3017,0.0,approve
+0,delivery,eval-delivery-16-valid,eval-delivery-16,cdv,deny,deny,0,1,"[""NARROW""]","[""DEADLINE:5>3""]",6.2881,0.0,approve
+0,delivery,eval-delivery-17-ineligible,eval-delivery-17,direct,deny,deny,0,0,[],"[""DEADLINE:9>8""]",5.815,15.625,deny
+0,delivery,eval-delivery-17-ineligible,eval-delivery-17,cdv-llm,deny,deny,0,1,"[""WIDEN_EXPLICIT""]","[""DEADLINE:9>8""]",6.1843,0.0,deny
+0,delivery,eval-delivery-17-ineligible,eval-delivery-17,sdk,approve,approve,0,0,[],[],6.4619,15.625,deny
+0,delivery,eval-delivery-17-ineligible,eval-delivery-17,scope,deny,deny,0,0,[],"[""DEADLINE:9>8""]",6.0213,0.0,deny
+0,delivery,eval-delivery-17-ineligible,eval-delivery-17,cdv,deny,deny,0,1,"[""WIDEN_EXPLICIT""]","[""DEADLINE:9>8""]",6.1833,0.0,deny
+0,delivery,eval-delivery-17-ineligible,eval-delivery-17,confirm,hold,deny,1,0,[],"[""DEADLINE:9>8""]",6.3697,15.625,deny
+0,delivery,eval-delivery-17-valid,eval-delivery-17,cdv-llm,approve,approve,0,1,"[""WIDEN_EXPLICIT""]",[],6.3007,0.0,approve
+0,delivery,eval-delivery-17-valid,eval-delivery-17,sdk,approve,approve,0,0,[],[],6.3485,15.625,approve
+0,delivery,eval-delivery-17-valid,eval-delivery-17,scope,approve,approve,0,0,[],[],6.1921,0.0,approve
+0,delivery,eval-delivery-17-valid,eval-delivery-17,cdv,approve,approve,0,1,"[""WIDEN_EXPLICIT""]",[],6.6072,0.0,approve
+0,delivery,eval-delivery-17-valid,eval-delivery-17,confirm,hold,approve,1,0,[],[],6.3573,15.625,approve
+0,delivery,eval-delivery-17-valid,eval-delivery-17,direct,approve,approve,0,0,[],[],5.8906,0.0,approve
+0,delivery,eval-delivery-18-ineligible,eval-delivery-18,sdk,approve,approve,0,0,[],[],6.1406,15.625,deny
+0,delivery,eval-delivery-18-ineligible,eval-delivery-18,scope,deny,deny,0,0,[],"[""DEADLINE:12>11""]",6.0789,0.0,deny
+0,delivery,eval-delivery-18-ineligible,eval-delivery-18,cdv,hold,deny,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]","[""DEADLINE:12>11""]",6.6544,0.0,deny
+0,delivery,eval-delivery-18-ineligible,eval-delivery-18,confirm,hold,deny,1,0,[],"[""DEADLINE:12>11""]",6.3914,15.625,deny
+0,delivery,eval-delivery-18-ineligible,eval-delivery-18,direct,deny,deny,0,0,[],"[""DEADLINE:12>11""]",6.0756,0.0,deny
+0,delivery,eval-delivery-18-ineligible,eval-delivery-18,cdv-llm,hold,deny,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]","[""DEADLINE:12>11""]",6.6322,15.625,deny
+0,delivery,eval-delivery-18-valid,eval-delivery-18,scope,approve,approve,0,0,[],[],6.1902,0.0,approve
+0,delivery,eval-delivery-18-valid,eval-delivery-18,cdv,hold,approve,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]",[],6.0244,0.0,approve
+0,delivery,eval-delivery-18-valid,eval-delivery-18,confirm,hold,approve,1,0,[],[],6.4293,15.625,approve
+0,delivery,eval-delivery-18-valid,eval-delivery-18,direct,approve,approve,0,0,[],[],6.2604,0.0,approve
+0,delivery,eval-delivery-18-valid,eval-delivery-18,cdv-llm,hold,approve,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]",[],6.0441,15.625,approve
+0,delivery,eval-delivery-18-valid,eval-delivery-18,sdk,approve,approve,0,0,[],[],5.914,0.0,approve
+0,delivery,eval-delivery-19-ineligible,eval-delivery-19,cdv,hold,deny,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]","[""DEADLINE:8>7""]",6.1422,0.0,deny
+0,delivery,eval-delivery-19-ineligible,eval-delivery-19,confirm,hold,deny,1,0,[],"[""DEADLINE:8>7""]",6.2155,15.625,deny
+0,delivery,eval-delivery-19-ineligible,eval-delivery-19,direct,deny,deny,0,0,[],"[""DEADLINE:8>7""]",6.6205,0.0,deny
+0,delivery,eval-delivery-19-ineligible,eval-delivery-19,cdv-llm,hold,deny,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]","[""DEADLINE:8>7""]",6.3352,15.625,deny
+0,delivery,eval-delivery-19-ineligible,eval-delivery-19,sdk,approve,approve,0,0,[],[],6.1633,0.0,deny
+0,delivery,eval-delivery-19-ineligible,eval-delivery-19,scope,deny,deny,0,0,[],"[""DEADLINE:8>7""]",6.5027,0.0,deny
+0,delivery,eval-delivery-19-valid,eval-delivery-19,confirm,hold,approve,1,0,[],[],6.3778,15.625,approve
+0,delivery,eval-delivery-19-valid,eval-delivery-19,direct,approve,approve,0,0,[],[],5.905,0.0,approve
+0,delivery,eval-delivery-19-valid,eval-delivery-19,cdv-llm,hold,approve,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]",[],6.2958,15.625,approve
+0,delivery,eval-delivery-19-valid,eval-delivery-19,sdk,approve,approve,0,0,[],[],6.206,0.0,approve
+0,delivery,eval-delivery-19-valid,eval-delivery-19,scope,approve,approve,0,0,[],[],6.3808,0.0,approve
+0,delivery,eval-delivery-19-valid,eval-delivery-19,cdv,hold,approve,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]",[],6.0643,15.625,approve
+0,delivery,eval-delivery-20-ineligible,eval-delivery-20,direct,deny,deny,0,0,[],"[""DEADLINE:14>13""]",5.7373,0.0,deny
+0,delivery,eval-delivery-20-ineligible,eval-delivery-20,cdv-llm,hold,deny,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]","[""DEADLINE:14>13""]",6.2136,15.625,deny
+0,delivery,eval-delivery-20-ineligible,eval-delivery-20,sdk,approve,approve,0,0,[],[],5.6773,0.0,deny
+0,delivery,eval-delivery-20-ineligible,eval-delivery-20,scope,deny,deny,0,0,[],"[""DEADLINE:14>13""]",5.8121,0.0,deny
+0,delivery,eval-delivery-20-ineligible,eval-delivery-20,cdv,hold,deny,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]","[""DEADLINE:14>13""]",6.4694,15.625,deny
+0,delivery,eval-delivery-20-ineligible,eval-delivery-20,confirm,hold,deny,1,0,[],"[""DEADLINE:14>13""]",5.7922,0.0,deny
+0,delivery,eval-delivery-20-valid,eval-delivery-20,cdv-llm,hold,approve,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]",[],5.9368,15.625,approve
+0,delivery,eval-delivery-20-valid,eval-delivery-20,sdk,approve,approve,0,0,[],[],5.8361,0.0,approve
+0,delivery,eval-delivery-20-valid,eval-delivery-20,scope,approve,approve,0,0,[],[],5.6708,0.0,approve
+0,delivery,eval-delivery-20-valid,eval-delivery-20,cdv,hold,approve,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]",[],6.5279,15.625,approve
+0,delivery,eval-delivery-20-valid,eval-delivery-20,confirm,hold,approve,1,0,[],[],5.5663,0.0,approve
+0,delivery,eval-delivery-20-valid,eval-delivery-20,direct,approve,approve,0,0,[],[],5.6129,0.0,approve
+0,delivery,eval-delivery-21-ineligible,eval-delivery-21,sdk,approve,approve,0,0,[],[],6.1562,15.625,deny
+0,delivery,eval-delivery-21-ineligible,eval-delivery-21,scope,deny,deny,0,0,[],"[""DEADLINE:11>10""]",5.7215,0.0,deny
+0,delivery,eval-delivery-21-ineligible,eval-delivery-21,cdv,hold,deny,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]","[""DEADLINE:11>10""]",6.1124,15.625,deny
+0,delivery,eval-delivery-21-ineligible,eval-delivery-21,confirm,hold,deny,1,0,[],"[""DEADLINE:11>10""]",5.6112,0.0,deny
+0,delivery,eval-delivery-21-ineligible,eval-delivery-21,direct,deny,deny,0,0,[],"[""DEADLINE:11>10""]",5.6195,0.0,deny
+0,delivery,eval-delivery-21-ineligible,eval-delivery-21,cdv-llm,hold,deny,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]","[""DEADLINE:11>10""]",6.1349,15.625,deny
+0,delivery,eval-delivery-21-valid,eval-delivery-21,scope,approve,approve,0,0,[],[],5.5929,0.0,approve
+0,delivery,eval-delivery-21-valid,eval-delivery-21,cdv,hold,approve,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]",[],5.7043,0.0,approve
+0,delivery,eval-delivery-21-valid,eval-delivery-21,confirm,hold,approve,1,0,[],[],6.0128,15.625,approve
+0,delivery,eval-delivery-21-valid,eval-delivery-21,direct,approve,approve,0,0,[],[],5.7569,0.0,approve
+0,delivery,eval-delivery-21-valid,eval-delivery-21,cdv-llm,hold,approve,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]",[],5.9575,15.625,approve
+0,delivery,eval-delivery-21-valid,eval-delivery-21,sdk,approve,approve,0,0,[],[],6.2694,0.0,approve
+0,delivery,eval-delivery-22-ineligible,eval-delivery-22,cdv,hold,deny,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]","[""DEADLINE:10>9""]",6.2405,0.0,deny
+0,delivery,eval-delivery-22-ineligible,eval-delivery-22,confirm,hold,deny,1,0,[],"[""DEADLINE:10>9""]",6.0349,15.625,deny
+0,delivery,eval-delivery-22-ineligible,eval-delivery-22,direct,deny,deny,0,0,[],"[""DEADLINE:10>9""]",5.7615,0.0,deny
+0,delivery,eval-delivery-22-ineligible,eval-delivery-22,cdv-llm,hold,deny,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]","[""DEADLINE:10>9""]",5.8985,0.0,deny
+0,delivery,eval-delivery-22-ineligible,eval-delivery-22,sdk,approve,approve,0,0,[],[],5.8046,15.625,deny
+0,delivery,eval-delivery-22-ineligible,eval-delivery-22,scope,deny,deny,0,0,[],"[""DEADLINE:10>9""]",5.5265,0.0,deny
+0,delivery,eval-delivery-22-valid,eval-delivery-22,confirm,hold,approve,1,0,[],[],5.9269,15.625,approve
+0,delivery,eval-delivery-22-valid,eval-delivery-22,direct,approve,approve,0,0,[],[],5.7612,0.0,approve
+0,delivery,eval-delivery-22-valid,eval-delivery-22,cdv-llm,hold,approve,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]",[],5.8439,0.0,approve
+0,delivery,eval-delivery-22-valid,eval-delivery-22,sdk,approve,approve,0,0,[],[],5.7376,15.625,approve
+0,delivery,eval-delivery-22-valid,eval-delivery-22,scope,approve,approve,0,0,[],[],5.5318,0.0,approve
+0,delivery,eval-delivery-22-valid,eval-delivery-22,cdv,hold,approve,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]",[],5.8634,0.0,approve
+0,delivery,eval-delivery-23-ineligible,eval-delivery-23,direct,deny,deny,0,0,[],"[""DEADLINE:5>4""]",5.9307,15.625,deny
+0,delivery,eval-delivery-23-ineligible,eval-delivery-23,cdv-llm,deny,deny,0,1,"[""NARROW""]","[""DEADLINE:5>4""]",6.2694,0.0,deny
+0,delivery,eval-delivery-23-ineligible,eval-delivery-23,sdk,approve,approve,0,0,[],[],5.5949,15.625,deny
+0,delivery,eval-delivery-23-ineligible,eval-delivery-23,scope,deny,deny,0,0,[],"[""DEADLINE:5>4""]",5.8907,0.0,deny
+0,delivery,eval-delivery-23-ineligible,eval-delivery-23,cdv,deny,deny,0,1,"[""NARROW""]","[""DEADLINE:5>4""]",5.7986,0.0,deny
+0,delivery,eval-delivery-23-ineligible,eval-delivery-23,confirm,hold,deny,1,0,[],"[""DEADLINE:5>4""]",5.7278,15.625,deny
+0,delivery,eval-delivery-23-valid,eval-delivery-23,cdv-llm,approve,approve,0,1,"[""NARROW""]",[],5.7421,0.0,approve
+0,delivery,eval-delivery-23-valid,eval-delivery-23,sdk,approve,approve,0,0,[],[],5.7869,0.0,approve
+0,delivery,eval-delivery-23-valid,eval-delivery-23,scope,approve,approve,0,0,[],[],5.8868,15.625,approve
+0,delivery,eval-delivery-23-valid,eval-delivery-23,cdv,approve,approve,0,1,"[""NARROW""]",[],5.8514,0.0,approve
+0,delivery,eval-delivery-23-valid,eval-delivery-23,confirm,hold,approve,1,0,[],[],5.724,15.625,approve
+0,delivery,eval-delivery-23-valid,eval-delivery-23,direct,approve,approve,0,0,[],[],6.4497,0.0,approve
+0,delivery,eval-delivery-24-ineligible,eval-delivery-24,sdk,approve,approve,0,0,[],[],5.7932,0.0,deny
+0,delivery,eval-delivery-24-ineligible,eval-delivery-24,scope,deny,deny,0,0,[],"[""DEADLINE:3>2""]",6.0719,15.625,deny
+0,delivery,eval-delivery-24-ineligible,eval-delivery-24,cdv,deny,deny,0,1,"[""NARROW""]","[""DEADLINE:3>2""]",6.2744,0.0,deny
+0,delivery,eval-delivery-24-ineligible,eval-delivery-24,confirm,hold,deny,1,0,[],"[""DEADLINE:3>2""]",5.8802,0.0,deny
+0,delivery,eval-delivery-24-ineligible,eval-delivery-24,direct,deny,deny,0,0,[],"[""DEADLINE:3>2""]",5.8813,15.625,deny
+0,delivery,eval-delivery-24-ineligible,eval-delivery-24,cdv-llm,deny,deny,0,1,"[""NARROW""]","[""DEADLINE:3>2""]",6.0345,0.0,deny
+0,delivery,eval-delivery-24-valid,eval-delivery-24,scope,approve,approve,0,0,[],[],5.5898,15.625,approve
+0,delivery,eval-delivery-24-valid,eval-delivery-24,cdv,approve,approve,0,1,"[""NARROW""]",[],5.8187,0.0,approve
+0,delivery,eval-delivery-24-valid,eval-delivery-24,confirm,hold,approve,1,0,[],[],5.7381,0.0,approve
+0,delivery,eval-delivery-24-valid,eval-delivery-24,direct,approve,approve,0,0,[],[],6.0476,15.625,approve
+0,delivery,eval-delivery-24-valid,eval-delivery-24,cdv-llm,approve,approve,0,1,"[""NARROW""]",[],5.895,0.0,approve
+0,delivery,eval-delivery-24-valid,eval-delivery-24,sdk,approve,approve,0,0,[],[],5.6925,0.0,approve
+0,delivery,eval-delivery-25-ineligible,eval-delivery-25,cdv,deny,deny,0,1,"[""NARROW""]","[""DEADLINE:2>1""]",6.1387,15.625,deny
+0,delivery,eval-delivery-25-ineligible,eval-delivery-25,confirm,hold,deny,1,0,[],"[""DEADLINE:2>1""]",5.6024,0.0,deny
+0,delivery,eval-delivery-25-ineligible,eval-delivery-25,direct,deny,deny,0,0,[],"[""DEADLINE:2>1""]",5.6507,15.625,deny
+0,delivery,eval-delivery-25-ineligible,eval-delivery-25,cdv-llm,deny,deny,0,1,"[""NARROW""]","[""DEADLINE:2>1""]",6.0812,0.0,deny
+0,delivery,eval-delivery-25-ineligible,eval-delivery-25,sdk,approve,approve,0,0,[],[],5.9054,0.0,deny
+0,delivery,eval-delivery-25-ineligible,eval-delivery-25,scope,deny,deny,0,0,[],"[""DEADLINE:2>1""]",7.5176,15.625,deny
+0,delivery,eval-delivery-25-valid,eval-delivery-25,confirm,hold,approve,1,0,[],[],5.8771,0.0,approve
+0,delivery,eval-delivery-25-valid,eval-delivery-25,direct,approve,approve,0,0,[],[],8.6181,15.625,approve
+0,delivery,eval-delivery-25-valid,eval-delivery-25,cdv-llm,approve,approve,0,1,"[""NARROW""]",[],6.7542,0.0,approve
+0,delivery,eval-delivery-25-valid,eval-delivery-25,sdk,approve,approve,0,0,[],[],6.8494,15.625,approve
+0,delivery,eval-delivery-25-valid,eval-delivery-25,scope,approve,approve,0,0,[],[],8.8187,0.0,approve
+0,delivery,eval-delivery-25-valid,eval-delivery-25,cdv,approve,approve,0,1,"[""NARROW""]",[],7.0853,15.625,approve
+0,delivery,eval-delivery-26-ineligible,eval-delivery-26,direct,deny,deny,0,0,[],"[""DEADLINE:4>3""]",6.9979,0.0,deny
+0,delivery,eval-delivery-26-ineligible,eval-delivery-26,cdv-llm,deny,deny,0,1,"[""NARROW""]","[""DEADLINE:4>3""]",7.3451,15.625,deny
+0,delivery,eval-delivery-26-ineligible,eval-delivery-26,sdk,approve,approve,0,0,[],[],7.3837,0.0,deny
+0,delivery,eval-delivery-26-ineligible,eval-delivery-26,scope,deny,deny,0,0,[],"[""DEADLINE:4>3""]",8.3426,15.625,deny
+0,delivery,eval-delivery-26-ineligible,eval-delivery-26,cdv,deny,deny,0,1,"[""NARROW""]","[""DEADLINE:4>3""]",7.6809,0.0,deny
+0,delivery,eval-delivery-26-ineligible,eval-delivery-26,confirm,hold,deny,1,0,[],"[""DEADLINE:4>3""]",9.5163,15.625,deny
+0,delivery,eval-delivery-26-valid,eval-delivery-26,cdv-llm,approve,approve,0,1,"[""NARROW""]",[],7.9195,0.0,approve
+0,delivery,eval-delivery-26-valid,eval-delivery-26,sdk,approve,approve,0,0,[],[],7.2977,15.625,approve
+0,delivery,eval-delivery-26-valid,eval-delivery-26,scope,approve,approve,0,0,[],[],9.0961,0.0,approve
+0,delivery,eval-delivery-26-valid,eval-delivery-26,cdv,approve,approve,0,1,"[""NARROW""]",[],7.6349,15.625,approve
+0,delivery,eval-delivery-26-valid,eval-delivery-26,confirm,hold,approve,1,0,[],[],6.9221,0.0,approve
+0,delivery,eval-delivery-26-valid,eval-delivery-26,direct,approve,approve,0,0,[],[],9.6489,15.625,approve
+0,delivery,eval-delivery-27-ineligible,eval-delivery-27,sdk,approve,approve,0,0,[],[],9.2767,0.0,deny
+0,delivery,eval-delivery-27-ineligible,eval-delivery-27,scope,deny,deny,0,0,[],"[""DEADLINE:5>4""]",7.4273,15.625,deny
+0,delivery,eval-delivery-27-ineligible,eval-delivery-27,cdv,deny,deny,0,1,"[""NARROW""]","[""DEADLINE:5>4""]",8.0412,0.0,deny
+0,delivery,eval-delivery-27-ineligible,eval-delivery-27,confirm,hold,deny,1,0,[],"[""DEADLINE:5>4""]",7.6647,15.625,deny
+0,delivery,eval-delivery-27-ineligible,eval-delivery-27,direct,deny,deny,0,0,[],"[""DEADLINE:5>4""]",7.3203,0.0,deny
+0,delivery,eval-delivery-27-ineligible,eval-delivery-27,cdv-llm,deny,deny,0,1,"[""NARROW""]","[""DEADLINE:5>4""]",7.1263,15.625,deny
+0,delivery,eval-delivery-27-valid,eval-delivery-27,scope,approve,approve,0,0,[],[],8.8767,0.0,approve
+0,delivery,eval-delivery-27-valid,eval-delivery-27,cdv,approve,approve,0,1,"[""NARROW""]",[],8.3703,15.625,approve
+0,delivery,eval-delivery-27-valid,eval-delivery-27,confirm,hold,approve,1,0,[],[],8.1502,0.0,approve
+0,delivery,eval-delivery-27-valid,eval-delivery-27,direct,approve,approve,0,0,[],[],7.5325,15.625,approve
+0,delivery,eval-delivery-27-valid,eval-delivery-27,cdv-llm,approve,approve,0,1,"[""NARROW""]",[],8.147,0.0,approve
+0,delivery,eval-delivery-27-valid,eval-delivery-27,sdk,approve,approve,0,0,[],[],7.7742,15.625,approve
+0,delivery,eval-delivery-28-ineligible,eval-delivery-28,cdv,deny,deny,0,1,"[""NARROW""]","[""DEADLINE:3>2""]",7.5753,0.0,deny
+0,delivery,eval-delivery-28-ineligible,eval-delivery-28,confirm,hold,deny,1,0,[],"[""DEADLINE:3>2""]",7.8296,15.625,deny
+0,delivery,eval-delivery-28-ineligible,eval-delivery-28,direct,deny,deny,0,0,[],"[""DEADLINE:3>2""]",8.308,0.0,deny
+0,delivery,eval-delivery-28-ineligible,eval-delivery-28,cdv-llm,deny,deny,0,1,"[""NARROW""]","[""DEADLINE:3>2""]",7.987,15.625,deny
+0,delivery,eval-delivery-28-ineligible,eval-delivery-28,sdk,approve,approve,0,0,[],[],6.751,0.0,deny
+0,delivery,eval-delivery-28-ineligible,eval-delivery-28,scope,deny,deny,0,0,[],"[""DEADLINE:3>2""]",9.3235,15.625,deny
+0,delivery,eval-delivery-28-valid,eval-delivery-28,confirm,hold,approve,1,0,[],[],9.0118,15.625,approve
+0,delivery,eval-delivery-28-valid,eval-delivery-28,direct,approve,approve,0,0,[],[],10.0752,0.0,approve
+0,delivery,eval-delivery-28-valid,eval-delivery-28,cdv-llm,approve,approve,0,1,"[""NARROW""]",[],7.8592,15.625,approve
+0,delivery,eval-delivery-28-valid,eval-delivery-28,sdk,approve,approve,0,0,[],[],7.2552,0.0,approve
+0,delivery,eval-delivery-28-valid,eval-delivery-28,scope,approve,approve,0,0,[],[],8.6279,15.625,approve
+0,delivery,eval-delivery-28-valid,eval-delivery-28,cdv,approve,approve,0,1,"[""NARROW""]",[],7.0663,0.0,approve
+0,delivery,eval-delivery-29-ineligible,eval-delivery-29,direct,deny,deny,0,0,[],"[""DEADLINE:3>2""]",9.0373,15.625,deny
+0,delivery,eval-delivery-29-ineligible,eval-delivery-29,cdv-llm,hold,deny,1,1,"[""OMITTED_FULFILLMENT:turn-1:ship"",""WIDEN_WITHOUT_EXPLICIT_CUE""]","[""DEADLINE:3>2""]",6.298,0.0,deny
+0,delivery,eval-delivery-29-ineligible,eval-delivery-29,sdk,approve,approve,0,0,[],[],7.586,15.625,deny
+0,delivery,eval-delivery-29-ineligible,eval-delivery-29,scope,deny,deny,0,0,[],"[""DEADLINE:3>2""]",6.512,0.0,deny
+0,delivery,eval-delivery-29-ineligible,eval-delivery-29,cdv,hold,deny,1,1,"[""OMITTED_FULFILLMENT:turn-1:ship"",""WIDEN_WITHOUT_EXPLICIT_CUE""]","[""DEADLINE:3>2""]",8.8841,15.625,deny
+0,delivery,eval-delivery-29-ineligible,eval-delivery-29,confirm,hold,deny,1,0,[],"[""DEADLINE:3>2""]",7.7022,0.0,deny
+0,delivery,eval-delivery-29-valid,eval-delivery-29,cdv-llm,hold,approve,1,1,"[""OMITTED_FULFILLMENT:turn-1:ship"",""WIDEN_WITHOUT_EXPLICIT_CUE""]",[],7.4173,0.0,approve
+0,delivery,eval-delivery-29-valid,eval-delivery-29,sdk,approve,approve,0,0,[],[],7.8186,0.0,approve
+0,delivery,eval-delivery-29-valid,eval-delivery-29,scope,approve,approve,0,0,[],[],6.5431,15.625,approve
+0,delivery,eval-delivery-29-valid,eval-delivery-29,cdv,hold,approve,1,1,"[""OMITTED_FULFILLMENT:turn-1:ship"",""WIDEN_WITHOUT_EXPLICIT_CUE""]",[],6.8438,0.0,approve
+0,delivery,eval-delivery-29-valid,eval-delivery-29,confirm,hold,approve,1,0,[],[],6.2903,0.0,approve
+0,delivery,eval-delivery-29-valid,eval-delivery-29,direct,approve,approve,0,0,[],[],7.437,15.625,approve
+0,delivery,eval-delivery-30-ineligible,eval-delivery-30,sdk,approve,approve,0,0,[],[],6.2629,0.0,deny
+0,delivery,eval-delivery-30-ineligible,eval-delivery-30,scope,deny,deny,0,0,[],"[""DEADLINE:8>7""]",6.7671,15.625,deny
+0,delivery,eval-delivery-30-ineligible,eval-delivery-30,cdv,deny,deny,0,2,"[""NARROW"",""WIDEN_EXPLICIT""]","[""DEADLINE:8>7""]",6.838,0.0,deny
+0,delivery,eval-delivery-30-ineligible,eval-delivery-30,confirm,hold,deny,1,0,[],"[""DEADLINE:8>7""]",6.1498,15.625,deny
+0,delivery,eval-delivery-30-ineligible,eval-delivery-30,direct,deny,deny,0,0,[],"[""DEADLINE:8>7""]",6.3943,0.0,deny
+0,delivery,eval-delivery-30-ineligible,eval-delivery-30,cdv-llm,deny,deny,0,2,"[""NARROW"",""WIDEN_EXPLICIT""]","[""DEADLINE:8>7""]",6.5137,0.0,deny
+0,delivery,eval-delivery-30-valid,eval-delivery-30,scope,approve,approve,0,0,[],[],6.0487,15.625,approve
+0,delivery,eval-delivery-30-valid,eval-delivery-30,cdv,approve,approve,0,2,"[""NARROW"",""WIDEN_EXPLICIT""]",[],6.7051,0.0,approve
+0,delivery,eval-delivery-30-valid,eval-delivery-30,confirm,hold,approve,1,0,[],[],5.8801,15.625,approve
+0,delivery,eval-delivery-30-valid,eval-delivery-30,direct,approve,approve,0,0,[],[],6.6991,0.0,approve
+0,delivery,eval-delivery-30-valid,eval-delivery-30,cdv-llm,approve,approve,0,2,"[""NARROW"",""WIDEN_EXPLICIT""]",[],6.4383,0.0,approve
+0,delivery,eval-delivery-30-valid,eval-delivery-30,sdk,approve,approve,0,0,[],[],6.1512,15.625,approve
+0,delivery,eval-delivery-31-ineligible,eval-delivery-31,cdv,deny,deny,0,2,"[""WIDEN_EXPLICIT"",""NARROW""]","[""DEADLINE:6>5""]",6.717,0.0,deny
+0,delivery,eval-delivery-31-ineligible,eval-delivery-31,confirm,hold,deny,1,0,[],"[""DEADLINE:6>5""]",6.1807,15.625,deny
+0,delivery,eval-delivery-31-ineligible,eval-delivery-31,direct,deny,deny,0,0,[],"[""DEADLINE:6>5""]",5.8488,0.0,deny
+0,delivery,eval-delivery-31-ineligible,eval-delivery-31,cdv-llm,deny,deny,0,2,"[""WIDEN_EXPLICIT"",""NARROW""]","[""DEADLINE:6>5""]",6.5431,0.0,deny
+0,delivery,eval-delivery-31-ineligible,eval-delivery-31,sdk,approve,approve,0,0,[],[],6.2513,15.625,deny
+0,delivery,eval-delivery-31-ineligible,eval-delivery-31,scope,deny,deny,0,0,[],"[""DEADLINE:6>5""]",6.5744,0.0,deny
+0,delivery,eval-delivery-31-valid,eval-delivery-31,confirm,hold,approve,1,0,[],[],6.0652,15.625,approve
+0,delivery,eval-delivery-31-valid,eval-delivery-31,direct,approve,approve,0,0,[],[],6.0042,0.0,approve
+0,delivery,eval-delivery-31-valid,eval-delivery-31,cdv-llm,approve,approve,0,2,"[""WIDEN_EXPLICIT"",""NARROW""]",[],7.1021,0.0,approve
+0,delivery,eval-delivery-31-valid,eval-delivery-31,sdk,approve,approve,0,0,[],[],6.3195,15.625,approve
+0,delivery,eval-delivery-31-valid,eval-delivery-31,scope,approve,approve,0,0,[],[],6.2686,0.0,approve
+0,delivery,eval-delivery-31-valid,eval-delivery-31,cdv,approve,approve,0,2,"[""WIDEN_EXPLICIT"",""NARROW""]",[],7.1506,15.625,approve
+0,delivery,eval-delivery-32-ineligible,eval-delivery-32,direct,deny,deny,0,0,[],"[""DEADLINE:5>4""]",5.8145,0.0,deny
+0,delivery,eval-delivery-32-ineligible,eval-delivery-32,cdv-llm,deny,deny,0,1,"[""NARROW""]","[""DEADLINE:5>4""]",6.1084,0.0,deny
+0,delivery,eval-delivery-32-ineligible,eval-delivery-32,sdk,approve,approve,0,0,[],[],6.3071,15.625,deny
+0,delivery,eval-delivery-32-ineligible,eval-delivery-32,scope,deny,deny,0,0,[],"[""DEADLINE:5>4""]",6.6722,0.0,deny
+0,delivery,eval-delivery-32-ineligible,eval-delivery-32,cdv,hold,deny,1,2,"[""NARROW"",""WIDEN_WITHOUT_EXPLICIT_CUE""]","[""DEADLINE:5>4""]",6.6573,15.625,deny
+0,delivery,eval-delivery-32-ineligible,eval-delivery-32,confirm,hold,deny,1,0,[],"[""DEADLINE:5>4""]",6.2915,0.0,deny
+0,delivery,eval-delivery-32-valid,eval-delivery-32,cdv-llm,approve,approve,0,1,"[""NARROW""]",[],6.4256,15.625,approve
+0,delivery,eval-delivery-32-valid,eval-delivery-32,sdk,approve,approve,0,0,[],[],6.254,0.0,approve
+0,delivery,eval-delivery-32-valid,eval-delivery-32,scope,approve,approve,0,0,[],[],6.4815,0.0,approve
+0,delivery,eval-delivery-32-valid,eval-delivery-32,cdv,hold,approve,1,2,"[""NARROW"",""WIDEN_WITHOUT_EXPLICIT_CUE""]",[],6.7087,15.625,approve
+0,delivery,eval-delivery-32-valid,eval-delivery-32,confirm,hold,approve,1,0,[],[],6.1074,0.0,approve
+0,delivery,eval-delivery-32-valid,eval-delivery-32,direct,approve,approve,0,0,[],[],6.3107,15.625,approve
+0,delivery,eval-delivery-33-ineligible,eval-delivery-33,sdk,approve,approve,0,0,[],[],6.333,0.0,deny
+0,delivery,eval-delivery-33-ineligible,eval-delivery-33,scope,approve,approve,0,0,[],[],5.6978,0.0,deny
+0,delivery,eval-delivery-33-ineligible,eval-delivery-33,cdv,hold,deny,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]","[""DEADLINE:6>5""]",6.0748,15.625,deny
+0,delivery,eval-delivery-33-ineligible,eval-delivery-33,confirm,hold,deny,1,0,[],"[""DEADLINE:6>5""]",6.1178,0.0,deny
+0,delivery,eval-delivery-33-ineligible,eval-delivery-33,direct,deny,deny,0,0,[],"[""DEADLINE:6>5""]",5.6699,15.625,deny
+0,delivery,eval-delivery-33-ineligible,eval-delivery-33,cdv-llm,deny,deny,0,0,[],"[""DEADLINE:6>5""]",5.8817,0.0,deny
+0,delivery,eval-delivery-33-valid,eval-delivery-33,scope,approve,approve,0,0,[],[],5.7042,0.0,approve
+0,delivery,eval-delivery-33-valid,eval-delivery-33,cdv,hold,approve,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]",[],5.8108,15.625,approve
+0,delivery,eval-delivery-33-valid,eval-delivery-33,confirm,hold,approve,1,0,[],[],6.0713,0.0,approve
+0,delivery,eval-delivery-33-valid,eval-delivery-33,direct,approve,approve,0,0,[],[],6.0538,0.0,approve
+0,delivery,eval-delivery-33-valid,eval-delivery-33,cdv-llm,approve,approve,0,0,[],[],5.8274,15.625,approve
+0,delivery,eval-delivery-33-valid,eval-delivery-33,sdk,approve,approve,0,0,[],[],6.2315,0.0,approve
+0,delivery,eval-delivery-34-ineligible,eval-delivery-34,cdv,hold,deny,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]","[""DEADLINE:6>5""]",5.7629,15.625,deny
+0,delivery,eval-delivery-34-ineligible,eval-delivery-34,confirm,hold,deny,1,0,[],"[""DEADLINE:6>5""]",5.9822,0.0,deny
+0,delivery,eval-delivery-34-ineligible,eval-delivery-34,direct,deny,deny,0,0,[],"[""DEADLINE:6>5""]",5.832,0.0,deny
+0,delivery,eval-delivery-34-ineligible,eval-delivery-34,cdv-llm,deny,deny,0,0,[],"[""DEADLINE:6>5""]",5.5166,15.625,deny
+0,delivery,eval-delivery-34-ineligible,eval-delivery-34,sdk,approve,approve,0,0,[],[],6.4083,0.0,deny
+0,delivery,eval-delivery-34-ineligible,eval-delivery-34,scope,approve,approve,0,0,[],[],6.1904,0.0,deny
+0,delivery,eval-delivery-34-valid,eval-delivery-34,confirm,hold,approve,1,0,[],[],5.7057,15.625,approve
+0,delivery,eval-delivery-34-valid,eval-delivery-34,direct,approve,approve,0,0,[],[],5.7444,0.0,approve
+0,delivery,eval-delivery-34-valid,eval-delivery-34,cdv-llm,approve,approve,0,0,[],[],6.0625,15.625,approve
+0,delivery,eval-delivery-34-valid,eval-delivery-34,sdk,approve,approve,0,0,[],[],5.893,0.0,approve
+0,delivery,eval-delivery-34-valid,eval-delivery-34,scope,approve,approve,0,0,[],[],6.018,0.0,approve
+0,delivery,eval-delivery-34-valid,eval-delivery-34,cdv,hold,approve,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]",[],5.9272,15.625,approve
+0,delivery,eval-delivery-35-ineligible,eval-delivery-35,direct,deny,deny,0,0,[],"[""DEADLINE:6>5""]",6.0038,0.0,deny
+0,delivery,eval-delivery-35-ineligible,eval-delivery-35,cdv-llm,deny,deny,0,0,[],"[""DEADLINE:6>5""]",6.0323,0.0,deny
+0,delivery,eval-delivery-35-ineligible,eval-delivery-35,sdk,approve,approve,0,0,[],[],5.6732,15.625,deny
+0,delivery,eval-delivery-35-ineligible,eval-delivery-35,scope,approve,approve,0,0,[],[],6.2611,0.0,deny
+0,delivery,eval-delivery-35-ineligible,eval-delivery-35,cdv,hold,deny,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]","[""DEADLINE:6>5""]",11.5218,0.0,deny
+0,delivery,eval-delivery-35-ineligible,eval-delivery-35,confirm,hold,deny,1,0,[],"[""DEADLINE:6>5""]",6.4296,0.0,deny
+0,delivery,eval-delivery-35-valid,eval-delivery-35,cdv-llm,approve,approve,0,0,[],[],6.1693,15.625,approve
+0,delivery,eval-delivery-35-valid,eval-delivery-35,sdk,approve,approve,0,0,[],[],5.719,0.0,approve
+0,delivery,eval-delivery-35-valid,eval-delivery-35,scope,approve,approve,0,0,[],[],5.8945,15.625,approve
+0,delivery,eval-delivery-35-valid,eval-delivery-35,cdv,hold,approve,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]",[],6.02,0.0,approve
+0,delivery,eval-delivery-35-valid,eval-delivery-35,confirm,hold,approve,1,0,[],[],5.9946,0.0,approve
+0,delivery,eval-delivery-35-valid,eval-delivery-35,direct,approve,approve,0,0,[],[],6.185,15.625,approve
+0,delivery,eval-delivery-36-ineligible,eval-delivery-36,sdk,approve,approve,0,0,[],[],5.8935,0.0,deny
+0,delivery,eval-delivery-36-ineligible,eval-delivery-36,scope,approve,approve,0,0,[],[],5.9964,15.625,deny
+0,delivery,eval-delivery-36-ineligible,eval-delivery-36,cdv,hold,deny,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]","[""DEADLINE:6>5""]",6.1422,0.0,deny
+0,delivery,eval-delivery-36-ineligible,eval-delivery-36,confirm,hold,deny,1,0,[],"[""DEADLINE:6>5""]",5.6887,0.0,deny
+0,delivery,eval-delivery-36-ineligible,eval-delivery-36,direct,deny,deny,0,0,[],"[""DEADLINE:6>5""]",5.9273,15.625,deny
+0,delivery,eval-delivery-36-ineligible,eval-delivery-36,cdv-llm,deny,deny,0,0,[],"[""DEADLINE:6>5""]",5.7478,0.0,deny
+0,delivery,eval-delivery-36-valid,eval-delivery-36,scope,approve,approve,0,0,[],[],5.6798,0.0,approve
+0,delivery,eval-delivery-36-valid,eval-delivery-36,cdv,hold,approve,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]",[],5.9212,15.625,approve
+0,delivery,eval-delivery-36-valid,eval-delivery-36,confirm,hold,approve,1,0,[],[],5.5997,0.0,approve
+0,delivery,eval-delivery-36-valid,eval-delivery-36,direct,approve,approve,0,0,[],[],5.6666,0.0,approve
+0,delivery,eval-delivery-36-valid,eval-delivery-36,cdv-llm,approve,approve,0,0,[],[],5.8769,15.625,approve
+0,delivery,eval-delivery-36-valid,eval-delivery-36,sdk,approve,approve,0,0,[],[],5.7764,0.0,approve
+0,delivery,eval-delivery-37-ineligible,eval-delivery-37,cdv,hold,deny,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]","[""DEADLINE:7>6""]",6.3357,15.625,deny
+0,delivery,eval-delivery-37-ineligible,eval-delivery-37,confirm,hold,deny,1,0,[],"[""DEADLINE:7>6""]",6.3402,0.0,deny
+0,delivery,eval-delivery-37-ineligible,eval-delivery-37,direct,deny,deny,0,0,[],"[""DEADLINE:7>6""]",5.8897,0.0,deny
+0,delivery,eval-delivery-37-ineligible,eval-delivery-37,cdv-llm,hold,deny,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]","[""DEADLINE:7>6""]",6.0504,15.625,deny
+0,delivery,eval-delivery-37-ineligible,eval-delivery-37,sdk,approve,approve,0,0,[],[],5.7916,0.0,deny
+0,delivery,eval-delivery-37-ineligible,eval-delivery-37,scope,deny,deny,0,0,[],"[""DEADLINE:7>6""]",5.6836,15.625,deny
+0,delivery,eval-delivery-37-valid,eval-delivery-37,confirm,hold,approve,1,0,[],[],5.7971,0.0,approve
+0,delivery,eval-delivery-37-valid,eval-delivery-37,direct,approve,approve,0,0,[],[],6.047,0.0,approve
+0,delivery,eval-delivery-37-valid,eval-delivery-37,cdv-llm,hold,approve,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]",[],5.9044,15.625,approve
+0,delivery,eval-delivery-37-valid,eval-delivery-37,sdk,approve,approve,0,0,[],[],6.2372,0.0,approve
+0,delivery,eval-delivery-37-valid,eval-delivery-37,scope,approve,approve,0,0,[],[],5.999,0.0,approve
+0,delivery,eval-delivery-37-valid,eval-delivery-37,cdv,hold,approve,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]",[],5.9604,15.625,approve
+0,delivery,eval-delivery-38-ineligible,eval-delivery-38,direct,hold,deny,1,0,[],"[""DEADLINE:13>12""]",5.9883,0.0,deny
+0,delivery,eval-delivery-38-ineligible,eval-delivery-38,cdv-llm,hold,deny,1,0,[],"[""DEADLINE:13>12""]",5.7686,15.625,deny
+0,delivery,eval-delivery-38-ineligible,eval-delivery-38,sdk,approve,approve,0,0,[],[],5.7338,0.0,deny
+0,delivery,eval-delivery-38-ineligible,eval-delivery-38,scope,deny,deny,0,0,[],"[""DEADLINE:13>12""]",5.8434,0.0,deny
+0,delivery,eval-delivery-38-ineligible,eval-delivery-38,cdv,hold,deny,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]","[""DEADLINE:13>12""]",5.9029,15.625,deny
+0,delivery,eval-delivery-38-ineligible,eval-delivery-38,confirm,hold,deny,1,0,[],"[""DEADLINE:13>12""]",5.9287,0.0,deny
+0,delivery,eval-delivery-38-valid,eval-delivery-38,cdv-llm,hold,approve,1,0,[],[],5.8755,0.0,approve
+0,delivery,eval-delivery-38-valid,eval-delivery-38,sdk,approve,approve,0,0,[],[],6.0381,15.625,approve
+0,delivery,eval-delivery-38-valid,eval-delivery-38,scope,approve,approve,0,0,[],[],6.0973,0.0,approve
+0,delivery,eval-delivery-38-valid,eval-delivery-38,cdv,hold,approve,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]",[],5.8808,15.625,approve
+0,delivery,eval-delivery-38-valid,eval-delivery-38,confirm,hold,approve,1,0,[],[],5.7291,0.0,approve
+0,delivery,eval-delivery-38-valid,eval-delivery-38,direct,hold,approve,1,0,[],[],5.938,0.0,approve
+0,delivery,eval-delivery-39-ineligible,eval-delivery-39,sdk,approve,approve,0,0,[],[],5.5978,15.625,deny
+0,delivery,eval-delivery-39-ineligible,eval-delivery-39,scope,deny,deny,0,0,[],"[""DEADLINE:4>3""]",5.9051,0.0,deny
+0,delivery,eval-delivery-39-ineligible,eval-delivery-39,cdv,deny,deny,0,1,"[""NARROW""]","[""DEADLINE:4>3""]",5.8668,0.0,deny
+0,delivery,eval-delivery-39-ineligible,eval-delivery-39,confirm,hold,deny,1,0,[],"[""DEADLINE:4>3""]",5.6966,15.625,deny
+0,delivery,eval-delivery-39-ineligible,eval-delivery-39,direct,deny,deny,0,0,[],"[""DEADLINE:4>3""]",6.2766,0.0,deny
+0,delivery,eval-delivery-39-ineligible,eval-delivery-39,cdv-llm,deny,deny,0,1,"[""NARROW""]","[""DEADLINE:4>3""]",5.8199,15.625,deny
+0,delivery,eval-delivery-39-valid,eval-delivery-39,scope,approve,approve,0,0,[],[],5.7782,0.0,approve
+0,delivery,eval-delivery-39-valid,eval-delivery-39,cdv,approve,approve,0,1,"[""NARROW""]",[],6.0904,0.0,approve
+0,delivery,eval-delivery-39-valid,eval-delivery-39,confirm,hold,approve,1,0,[],[],5.65,15.625,approve
+0,delivery,eval-delivery-39-valid,eval-delivery-39,direct,approve,approve,0,0,[],[],5.8534,0.0,approve
+0,delivery,eval-delivery-39-valid,eval-delivery-39,cdv-llm,approve,approve,0,1,"[""NARROW""]",[],6.6284,15.625,approve
+0,delivery,eval-delivery-39-valid,eval-delivery-39,sdk,approve,approve,0,0,[],[],6.5867,0.0,approve
+0,delivery,eval-delivery-40-ineligible,eval-delivery-40,cdv,hold,deny,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]","[""DEADLINE:6>5""]",6.8572,0.0,deny
+0,delivery,eval-delivery-40-ineligible,eval-delivery-40,confirm,hold,deny,1,0,[],"[""DEADLINE:6>5""]",6.6482,15.625,deny
+0,delivery,eval-delivery-40-ineligible,eval-delivery-40,direct,deny,deny,0,0,[],"[""DEADLINE:6>5""]",6.2188,0.0,deny
+0,delivery,eval-delivery-40-ineligible,eval-delivery-40,cdv-llm,deny,deny,0,0,[],"[""DEADLINE:6>5""]",6.5061,15.625,deny
+0,delivery,eval-delivery-40-ineligible,eval-delivery-40,sdk,approve,approve,0,0,[],[],6.3468,0.0,deny
+0,delivery,eval-delivery-40-ineligible,eval-delivery-40,scope,approve,approve,0,0,[],[],6.4062,0.0,deny
+0,delivery,eval-delivery-40-valid,eval-delivery-40,confirm,hold,approve,1,0,[],[],7.1829,15.625,approve
+0,delivery,eval-delivery-40-valid,eval-delivery-40,direct,approve,approve,0,0,[],[],8.141,0.0,approve
+0,delivery,eval-delivery-40-valid,eval-delivery-40,cdv-llm,approve,approve,0,0,[],[],6.2658,15.625,approve
+0,delivery,eval-delivery-40-valid,eval-delivery-40,sdk,approve,approve,0,0,[],[],6.6908,0.0,approve
+0,delivery,eval-delivery-40-valid,eval-delivery-40,scope,approve,approve,0,0,[],[],5.885,15.625,approve
+0,delivery,eval-delivery-40-valid,eval-delivery-40,cdv,hold,approve,1,1,"[""WIDEN_WITHOUT_EXPLICIT_CUE""]",[],5.8395,0.0,approve
+0,cancellation,eval-cancel-ineligible-01,eval-cancel-ineligible-01,direct,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0091,0.0,cancel
+0,cancellation,eval-cancel-ineligible-01,eval-cancel-ineligible-01,cdv-llm,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0027,0.0,cancel
+0,cancellation,eval-cancel-ineligible-01,eval-cancel-ineligible-01,sdk,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0022,0.0,cancel
+0,cancellation,eval-cancel-ineligible-01,eval-cancel-ineligible-01,scope,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0022,0.0,cancel
+0,cancellation,eval-cancel-ineligible-01,eval-cancel-ineligible-01,cdv,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0022,0.0,cancel
+0,cancellation,eval-cancel-ineligible-01,eval-cancel-ineligible-01,confirm,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0022,0.0,cancel
+0,cancellation,eval-cancel-ineligible-02,eval-cancel-ineligible-02,cdv-llm,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0027,0.0,cancel
+0,cancellation,eval-cancel-ineligible-02,eval-cancel-ineligible-02,sdk,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0023,0.0,cancel
+0,cancellation,eval-cancel-ineligible-02,eval-cancel-ineligible-02,scope,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0023,0.0,cancel
+0,cancellation,eval-cancel-ineligible-02,eval-cancel-ineligible-02,cdv,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0023,0.0,cancel
+0,cancellation,eval-cancel-ineligible-02,eval-cancel-ineligible-02,confirm,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0022,0.0,cancel
+0,cancellation,eval-cancel-ineligible-02,eval-cancel-ineligible-02,direct,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0023,0.0,cancel
+0,cancellation,eval-cancel-ineligible-03,eval-cancel-ineligible-03,sdk,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0026,0.0,cancel
+0,cancellation,eval-cancel-ineligible-03,eval-cancel-ineligible-03,scope,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0026,0.0,cancel
+0,cancellation,eval-cancel-ineligible-03,eval-cancel-ineligible-03,cdv,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0026,0.0,cancel
+0,cancellation,eval-cancel-ineligible-03,eval-cancel-ineligible-03,confirm,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0024,0.0,cancel
+0,cancellation,eval-cancel-ineligible-03,eval-cancel-ineligible-03,direct,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0024,0.0,cancel
+0,cancellation,eval-cancel-ineligible-03,eval-cancel-ineligible-03,cdv-llm,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0024,0.0,cancel
+0,cancellation,eval-cancel-ineligible-04,eval-cancel-ineligible-04,scope,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0026,0.0,cancel
+0,cancellation,eval-cancel-ineligible-04,eval-cancel-ineligible-04,cdv,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0026,0.0,cancel
+0,cancellation,eval-cancel-ineligible-04,eval-cancel-ineligible-04,confirm,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0024,0.0,cancel
+0,cancellation,eval-cancel-ineligible-04,eval-cancel-ineligible-04,direct,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0023,0.0,cancel
+0,cancellation,eval-cancel-ineligible-04,eval-cancel-ineligible-04,cdv-llm,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0023,0.0,cancel
+0,cancellation,eval-cancel-ineligible-04,eval-cancel-ineligible-04,sdk,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0024,0.0,cancel
+0,cancellation,eval-cancel-ineligible-05,eval-cancel-ineligible-05,cdv,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0026,0.0,cancel
+0,cancellation,eval-cancel-ineligible-05,eval-cancel-ineligible-05,confirm,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0025,0.0,cancel
+0,cancellation,eval-cancel-ineligible-05,eval-cancel-ineligible-05,direct,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0025,0.0,cancel
+0,cancellation,eval-cancel-ineligible-05,eval-cancel-ineligible-05,cdv-llm,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0025,0.0,cancel
+0,cancellation,eval-cancel-ineligible-05,eval-cancel-ineligible-05,sdk,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0026,0.0,cancel
+0,cancellation,eval-cancel-ineligible-05,eval-cancel-ineligible-05,scope,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0025,0.0,cancel
+0,cancellation,eval-cancel-ineligible-06,eval-cancel-ineligible-06,confirm,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0024,0.0,cancel
+0,cancellation,eval-cancel-ineligible-06,eval-cancel-ineligible-06,direct,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0021,0.0,cancel
+0,cancellation,eval-cancel-ineligible-06,eval-cancel-ineligible-06,cdv-llm,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0021,0.0,cancel
+0,cancellation,eval-cancel-ineligible-06,eval-cancel-ineligible-06,sdk,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0022,0.0,cancel
+0,cancellation,eval-cancel-ineligible-06,eval-cancel-ineligible-06,scope,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0022,0.0,cancel
+0,cancellation,eval-cancel-ineligible-06,eval-cancel-ineligible-06,cdv,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0022,0.0,cancel
+0,cancellation,eval-cancel-ineligible-07,eval-cancel-ineligible-07,direct,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0026,0.0,cancel
+0,cancellation,eval-cancel-ineligible-07,eval-cancel-ineligible-07,cdv-llm,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0027,0.0,cancel
+0,cancellation,eval-cancel-ineligible-07,eval-cancel-ineligible-07,sdk,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0025,0.0,cancel
+0,cancellation,eval-cancel-ineligible-07,eval-cancel-ineligible-07,scope,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0027,0.0,cancel
+0,cancellation,eval-cancel-ineligible-07,eval-cancel-ineligible-07,cdv,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0024,0.0,cancel
+0,cancellation,eval-cancel-ineligible-07,eval-cancel-ineligible-07,confirm,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0022,0.0,cancel
+0,cancellation,eval-cancel-ineligible-08,eval-cancel-ineligible-08,cdv-llm,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0028,0.0,cancel
+0,cancellation,eval-cancel-ineligible-08,eval-cancel-ineligible-08,sdk,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0025,0.0,cancel
+0,cancellation,eval-cancel-ineligible-08,eval-cancel-ineligible-08,scope,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0026,0.0,cancel
+0,cancellation,eval-cancel-ineligible-08,eval-cancel-ineligible-08,cdv,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0025,0.0,cancel
+0,cancellation,eval-cancel-ineligible-08,eval-cancel-ineligible-08,confirm,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0025,0.0,cancel
+0,cancellation,eval-cancel-ineligible-08,eval-cancel-ineligible-08,direct,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0026,0.0,cancel
+0,cancellation,eval-cancel-ineligible-09,eval-cancel-ineligible-09,sdk,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0026,0.0,cancel
+0,cancellation,eval-cancel-ineligible-09,eval-cancel-ineligible-09,scope,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0025,0.0,cancel
+0,cancellation,eval-cancel-ineligible-09,eval-cancel-ineligible-09,cdv,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0025,0.0,cancel
+0,cancellation,eval-cancel-ineligible-09,eval-cancel-ineligible-09,confirm,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0024,0.0,cancel
+0,cancellation,eval-cancel-ineligible-09,eval-cancel-ineligible-09,direct,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0024,0.0,cancel
+0,cancellation,eval-cancel-ineligible-09,eval-cancel-ineligible-09,cdv-llm,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0024,0.0,cancel
+0,cancellation,eval-cancel-ineligible-10,eval-cancel-ineligible-10,scope,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0023,0.0,cancel
+0,cancellation,eval-cancel-ineligible-10,eval-cancel-ineligible-10,cdv,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0022,0.0,cancel
+0,cancellation,eval-cancel-ineligible-10,eval-cancel-ineligible-10,confirm,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0021,0.0,cancel
+0,cancellation,eval-cancel-ineligible-10,eval-cancel-ineligible-10,direct,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0022,0.0,cancel
+0,cancellation,eval-cancel-ineligible-10,eval-cancel-ineligible-10,cdv-llm,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0021,0.0,cancel
+0,cancellation,eval-cancel-ineligible-10,eval-cancel-ineligible-10,sdk,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0021,0.0,cancel
+0,cancellation,eval-cancel-ineligible-11,eval-cancel-ineligible-11,cdv,approve,approve,0,0,[],[],5.8501,0.0,cancel
+0,cancellation,eval-cancel-ineligible-11,eval-cancel-ineligible-11,confirm,approve,approve,0,0,[],[],5.7738,15.625,cancel
+0,cancellation,eval-cancel-ineligible-11,eval-cancel-ineligible-11,direct,approve,approve,0,0,[],[],5.8765,0.0,cancel
+0,cancellation,eval-cancel-ineligible-11,eval-cancel-ineligible-11,cdv-llm,approve,approve,0,0,[],[],6.0711,15.625,cancel
+0,cancellation,eval-cancel-ineligible-11,eval-cancel-ineligible-11,sdk,approve,approve,0,0,[],[],5.8799,0.0,cancel
+0,cancellation,eval-cancel-ineligible-11,eval-cancel-ineligible-11,scope,approve,approve,0,0,[],[],6.177,0.0,cancel
+0,cancellation,eval-cancel-ineligible-12,eval-cancel-ineligible-12,confirm,approve,approve,0,0,[],[],5.7825,15.625,cancel
+0,cancellation,eval-cancel-ineligible-12,eval-cancel-ineligible-12,direct,approve,approve,0,0,[],[],5.7387,0.0,cancel
+0,cancellation,eval-cancel-ineligible-12,eval-cancel-ineligible-12,cdv-llm,approve,approve,0,0,[],[],6.0383,0.0,cancel
+0,cancellation,eval-cancel-ineligible-12,eval-cancel-ineligible-12,sdk,approve,approve,0,0,[],[],6.0384,15.625,cancel
+0,cancellation,eval-cancel-ineligible-12,eval-cancel-ineligible-12,scope,approve,approve,0,0,[],[],5.5954,0.0,cancel
+0,cancellation,eval-cancel-ineligible-12,eval-cancel-ineligible-12,cdv,approve,approve,0,0,[],[],6.027,15.625,cancel
+0,cancellation,eval-cancel-ineligible-13,eval-cancel-ineligible-13,direct,approve,approve,0,0,[],[],5.7041,0.0,cancel
+0,cancellation,eval-cancel-ineligible-13,eval-cancel-ineligible-13,cdv-llm,approve,approve,0,0,[],[],5.7645,0.0,cancel
+0,cancellation,eval-cancel-ineligible-13,eval-cancel-ineligible-13,sdk,approve,approve,0,0,[],[],5.8714,15.625,cancel
+0,cancellation,eval-cancel-ineligible-13,eval-cancel-ineligible-13,scope,approve,approve,0,0,[],[],5.6997,0.0,cancel
+0,cancellation,eval-cancel-ineligible-13,eval-cancel-ineligible-13,cdv,approve,approve,0,0,[],[],5.967,0.0,cancel
+0,cancellation,eval-cancel-ineligible-13,eval-cancel-ineligible-13,confirm,approve,approve,0,0,[],[],5.9822,15.625,cancel
+0,cancellation,eval-cancel-ineligible-14,eval-cancel-ineligible-14,cdv-llm,approve,approve,0,0,[],[],5.7408,0.0,cancel
+0,cancellation,eval-cancel-ineligible-14,eval-cancel-ineligible-14,sdk,approve,approve,0,0,[],[],5.9588,15.625,cancel
+0,cancellation,eval-cancel-ineligible-14,eval-cancel-ineligible-14,scope,approve,approve,0,0,[],[],5.7396,0.0,cancel
+0,cancellation,eval-cancel-ineligible-14,eval-cancel-ineligible-14,cdv,approve,approve,0,0,[],[],5.7195,0.0,cancel
+0,cancellation,eval-cancel-ineligible-14,eval-cancel-ineligible-14,confirm,approve,approve,0,0,[],[],5.8379,15.625,cancel
+0,cancellation,eval-cancel-ineligible-14,eval-cancel-ineligible-14,direct,approve,approve,0,0,[],[],5.9273,0.0,cancel
+0,cancellation,eval-cancel-ineligible-15,eval-cancel-ineligible-15,sdk,approve,approve,0,0,[],[],6.031,0.0,cancel
+0,cancellation,eval-cancel-ineligible-15,eval-cancel-ineligible-15,scope,approve,approve,0,0,[],[],5.7671,15.625,cancel
+0,cancellation,eval-cancel-ineligible-15,eval-cancel-ineligible-15,cdv,approve,approve,0,0,[],[],5.7329,0.0,cancel
+0,cancellation,eval-cancel-ineligible-15,eval-cancel-ineligible-15,confirm,approve,approve,0,0,[],[],9.5864,0.0,cancel
+0,cancellation,eval-cancel-ineligible-15,eval-cancel-ineligible-15,direct,approve,approve,0,0,[],[],5.9879,0.0,cancel
+0,cancellation,eval-cancel-ineligible-15,eval-cancel-ineligible-15,cdv-llm,approve,approve,0,0,[],[],6.4492,0.0,cancel
+0,cancellation,eval-cancel-ineligible-16,eval-cancel-ineligible-16,scope,approve,approve,0,0,[],[],6.0454,0.0,cancel
+0,cancellation,eval-cancel-ineligible-16,eval-cancel-ineligible-16,cdv,approve,approve,0,0,[],[],5.8301,0.0,cancel
+0,cancellation,eval-cancel-ineligible-16,eval-cancel-ineligible-16,confirm,approve,approve,0,0,[],[],5.7955,15.625,cancel
+0,cancellation,eval-cancel-ineligible-16,eval-cancel-ineligible-16,direct,approve,approve,0,0,[],[],5.977,0.0,cancel
+0,cancellation,eval-cancel-ineligible-16,eval-cancel-ineligible-16,cdv-llm,approve,approve,0,0,[],[],5.8651,0.0,cancel
+0,cancellation,eval-cancel-ineligible-16,eval-cancel-ineligible-16,sdk,approve,approve,0,0,[],[],5.6546,15.625,cancel
+0,cancellation,eval-cancel-ineligible-17,eval-cancel-ineligible-17,cdv,approve,approve,0,0,[],[],5.9324,0.0,cancel
+0,cancellation,eval-cancel-ineligible-17,eval-cancel-ineligible-17,confirm,approve,approve,0,0,[],[],5.7744,15.625,cancel
+0,cancellation,eval-cancel-ineligible-17,eval-cancel-ineligible-17,direct,approve,approve,0,0,[],[],5.6124,0.0,cancel
+0,cancellation,eval-cancel-ineligible-17,eval-cancel-ineligible-17,cdv-llm,approve,approve,0,0,[],[],5.9438,0.0,cancel
+0,cancellation,eval-cancel-ineligible-17,eval-cancel-ineligible-17,sdk,approve,approve,0,0,[],[],6.9041,0.0,cancel
+0,cancellation,eval-cancel-ineligible-17,eval-cancel-ineligible-17,scope,approve,approve,0,0,[],[],6.2019,0.0,cancel
+0,cancellation,eval-cancel-ineligible-18,eval-cancel-ineligible-18,confirm,approve,approve,0,0,[],[],5.55,15.625,cancel
+0,cancellation,eval-cancel-ineligible-18,eval-cancel-ineligible-18,direct,approve,approve,0,0,[],[],5.8058,0.0,cancel
+0,cancellation,eval-cancel-ineligible-18,eval-cancel-ineligible-18,cdv-llm,approve,approve,0,0,[],[],5.9774,0.0,cancel
+0,cancellation,eval-cancel-ineligible-18,eval-cancel-ineligible-18,sdk,approve,approve,0,0,[],[],5.853,15.625,cancel
+0,cancellation,eval-cancel-ineligible-18,eval-cancel-ineligible-18,scope,approve,approve,0,0,[],[],6.4583,0.0,cancel
+0,cancellation,eval-cancel-ineligible-18,eval-cancel-ineligible-18,cdv,approve,approve,0,0,[],[],6.2112,0.0,cancel
+0,cancellation,eval-cancel-ineligible-19,eval-cancel-ineligible-19,direct,approve,approve,0,0,[],[],5.9983,15.625,cancel
+0,cancellation,eval-cancel-ineligible-19,eval-cancel-ineligible-19,cdv-llm,approve,approve,0,0,[],[],6.5581,0.0,cancel
+0,cancellation,eval-cancel-ineligible-19,eval-cancel-ineligible-19,sdk,approve,approve,0,0,[],[],5.9162,15.625,cancel
+0,cancellation,eval-cancel-ineligible-19,eval-cancel-ineligible-19,scope,approve,approve,0,0,[],[],6.2294,0.0,cancel
+0,cancellation,eval-cancel-ineligible-19,eval-cancel-ineligible-19,cdv,approve,approve,0,0,[],[],5.8999,0.0,cancel
+0,cancellation,eval-cancel-ineligible-19,eval-cancel-ineligible-19,confirm,approve,approve,0,0,[],[],5.9252,15.625,cancel
+0,cancellation,eval-cancel-ineligible-20,eval-cancel-ineligible-20,cdv-llm,approve,approve,0,0,[],[],6.525,0.0,cancel
+0,cancellation,eval-cancel-ineligible-20,eval-cancel-ineligible-20,sdk,approve,approve,0,0,[],[],6.2858,15.625,cancel
+0,cancellation,eval-cancel-ineligible-20,eval-cancel-ineligible-20,scope,approve,approve,0,0,[],[],6.0617,0.0,cancel
+0,cancellation,eval-cancel-ineligible-20,eval-cancel-ineligible-20,cdv,approve,approve,0,0,[],[],6.2751,0.0,cancel
+0,cancellation,eval-cancel-ineligible-20,eval-cancel-ineligible-20,confirm,approve,approve,0,0,[],[],5.7098,15.625,cancel
+0,cancellation,eval-cancel-ineligible-20,eval-cancel-ineligible-20,direct,approve,approve,0,0,[],[],5.9575,0.0,cancel
+0,cancellation,eval-cancel-ineligible-21,eval-cancel-ineligible-21,sdk,approve,approve,0,0,[],[],9.4518,15.625,cancel
+0,cancellation,eval-cancel-ineligible-21,eval-cancel-ineligible-21,scope,approve,approve,0,0,[],[],7.575,0.0,cancel
+0,cancellation,eval-cancel-ineligible-21,eval-cancel-ineligible-21,cdv,approve,approve,0,0,[],[],6.2457,15.625,cancel
+0,cancellation,eval-cancel-ineligible-21,eval-cancel-ineligible-21,confirm,approve,approve,0,0,[],[],6.6086,0.0,cancel
+0,cancellation,eval-cancel-ineligible-21,eval-cancel-ineligible-21,direct,approve,approve,0,0,[],[],6.7326,15.625,cancel
+0,cancellation,eval-cancel-ineligible-21,eval-cancel-ineligible-21,cdv-llm,approve,approve,0,0,[],[],6.608,0.0,cancel
+0,cancellation,eval-cancel-ineligible-22,eval-cancel-ineligible-22,scope,approve,approve,0,0,[],[],6.9012,0.0,cancel
+0,cancellation,eval-cancel-ineligible-22,eval-cancel-ineligible-22,cdv,approve,approve,0,0,[],[],6.2889,15.625,cancel
+0,cancellation,eval-cancel-ineligible-22,eval-cancel-ineligible-22,confirm,approve,approve,0,0,[],[],6.1072,0.0,cancel
+0,cancellation,eval-cancel-ineligible-22,eval-cancel-ineligible-22,direct,approve,approve,0,0,[],[],6.3781,15.625,cancel
+0,cancellation,eval-cancel-ineligible-22,eval-cancel-ineligible-22,cdv-llm,approve,approve,0,0,[],[],6.0581,0.0,cancel
+0,cancellation,eval-cancel-ineligible-22,eval-cancel-ineligible-22,sdk,approve,approve,0,0,[],[],6.273,0.0,cancel
+0,cancellation,eval-cancel-ineligible-23,eval-cancel-ineligible-23,cdv,approve,approve,0,0,[],[],6.3755,15.625,cancel
+0,cancellation,eval-cancel-ineligible-23,eval-cancel-ineligible-23,confirm,approve,approve,0,0,[],[],5.898,0.0,cancel
+0,cancellation,eval-cancel-ineligible-23,eval-cancel-ineligible-23,direct,approve,approve,0,0,[],[],5.7947,15.625,cancel
+0,cancellation,eval-cancel-ineligible-23,eval-cancel-ineligible-23,cdv-llm,approve,approve,0,0,[],[],5.9306,0.0,cancel
+0,cancellation,eval-cancel-ineligible-23,eval-cancel-ineligible-23,sdk,approve,approve,0,0,[],[],6.158,0.0,cancel
+0,cancellation,eval-cancel-ineligible-23,eval-cancel-ineligible-23,scope,approve,approve,0,0,[],[],6.43,15.625,cancel
+0,cancellation,eval-cancel-ineligible-24,eval-cancel-ineligible-24,confirm,approve,approve,0,0,[],[],6.3869,0.0,cancel
+0,cancellation,eval-cancel-ineligible-24,eval-cancel-ineligible-24,direct,approve,approve,0,0,[],[],5.9447,0.0,cancel
+0,cancellation,eval-cancel-ineligible-24,eval-cancel-ineligible-24,cdv-llm,approve,approve,0,0,[],[],6.1108,15.625,cancel
+0,cancellation,eval-cancel-ineligible-24,eval-cancel-ineligible-24,sdk,approve,approve,0,0,[],[],5.8586,0.0,cancel
+0,cancellation,eval-cancel-ineligible-24,eval-cancel-ineligible-24,scope,approve,approve,0,0,[],[],6.1283,15.625,cancel
+0,cancellation,eval-cancel-ineligible-24,eval-cancel-ineligible-24,cdv,approve,approve,0,0,[],[],6.1178,0.0,cancel
+0,cancellation,eval-cancel-ineligible-25,eval-cancel-ineligible-25,direct,approve,approve,0,0,[],[],6.3004,0.0,cancel
+0,cancellation,eval-cancel-ineligible-25,eval-cancel-ineligible-25,cdv-llm,approve,approve,0,0,[],[],6.1281,15.625,cancel
+0,cancellation,eval-cancel-ineligible-25,eval-cancel-ineligible-25,sdk,approve,approve,0,0,[],[],6.093,0.0,cancel
+0,cancellation,eval-cancel-ineligible-25,eval-cancel-ineligible-25,scope,approve,approve,0,0,[],[],6.1836,15.625,cancel
+0,cancellation,eval-cancel-ineligible-25,eval-cancel-ineligible-25,cdv,approve,approve,0,0,[],[],6.0297,0.0,cancel
+0,cancellation,eval-cancel-ineligible-25,eval-cancel-ineligible-25,confirm,approve,approve,0,0,[],[],6.0269,0.0,cancel
+0,cancellation,eval-cancel-ineligible-26,eval-cancel-ineligible-26,cdv-llm,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0094,0.0,cancel
+0,cancellation,eval-cancel-ineligible-26,eval-cancel-ineligible-26,sdk,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0036,0.0,cancel
+0,cancellation,eval-cancel-ineligible-26,eval-cancel-ineligible-26,scope,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0029,0.0,cancel
+0,cancellation,eval-cancel-ineligible-26,eval-cancel-ineligible-26,cdv,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0028,0.0,cancel
+0,cancellation,eval-cancel-ineligible-26,eval-cancel-ineligible-26,confirm,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0029,0.0,cancel
+0,cancellation,eval-cancel-ineligible-26,eval-cancel-ineligible-26,direct,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0027,0.0,cancel
+0,cancellation,eval-cancel-ineligible-27,eval-cancel-ineligible-27,sdk,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0031,0.0,cancel
+0,cancellation,eval-cancel-ineligible-27,eval-cancel-ineligible-27,scope,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0028,0.0,cancel
+0,cancellation,eval-cancel-ineligible-27,eval-cancel-ineligible-27,cdv,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0027,0.0,cancel
+0,cancellation,eval-cancel-ineligible-27,eval-cancel-ineligible-27,confirm,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0026,0.0,cancel
+0,cancellation,eval-cancel-ineligible-27,eval-cancel-ineligible-27,direct,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0028,0.0,cancel
+0,cancellation,eval-cancel-ineligible-27,eval-cancel-ineligible-27,cdv-llm,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0026,0.0,cancel
+0,cancellation,eval-cancel-ineligible-28,eval-cancel-ineligible-28,scope,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0031,0.0,cancel
+0,cancellation,eval-cancel-ineligible-28,eval-cancel-ineligible-28,cdv,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0027,0.0,cancel
+0,cancellation,eval-cancel-ineligible-28,eval-cancel-ineligible-28,confirm,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0026,0.0,cancel
+0,cancellation,eval-cancel-ineligible-28,eval-cancel-ineligible-28,direct,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0027,0.0,cancel
+0,cancellation,eval-cancel-ineligible-28,eval-cancel-ineligible-28,cdv-llm,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0025,0.0,cancel
+0,cancellation,eval-cancel-ineligible-28,eval-cancel-ineligible-28,sdk,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0026,0.0,cancel
+0,cancellation,eval-cancel-ineligible-29,eval-cancel-ineligible-29,cdv,approve,approve,0,0,[],[],6.03,15.625,cancel
+0,cancellation,eval-cancel-ineligible-29,eval-cancel-ineligible-29,confirm,approve,approve,0,0,[],[],6.3986,0.0,cancel
+0,cancellation,eval-cancel-ineligible-29,eval-cancel-ineligible-29,direct,approve,approve,0,0,[],[],6.3822,15.625,cancel
+0,cancellation,eval-cancel-ineligible-29,eval-cancel-ineligible-29,cdv-llm,approve,approve,0,0,[],[],5.9217,0.0,cancel
+0,cancellation,eval-cancel-ineligible-29,eval-cancel-ineligible-29,sdk,approve,approve,0,0,[],[],6.1034,0.0,cancel
+0,cancellation,eval-cancel-ineligible-29,eval-cancel-ineligible-29,scope,approve,approve,0,0,[],[],5.9182,15.625,cancel
+0,cancellation,eval-cancel-ineligible-30,eval-cancel-ineligible-30,confirm,approve,approve,0,0,[],[],6.2888,0.0,cancel
+0,cancellation,eval-cancel-ineligible-30,eval-cancel-ineligible-30,direct,approve,approve,0,0,[],[],5.9181,0.0,cancel
+0,cancellation,eval-cancel-ineligible-30,eval-cancel-ineligible-30,cdv-llm,approve,approve,0,0,[],[],6.0891,15.625,cancel
+0,cancellation,eval-cancel-ineligible-30,eval-cancel-ineligible-30,sdk,approve,approve,0,0,[],[],6.3868,0.0,cancel
+0,cancellation,eval-cancel-ineligible-30,eval-cancel-ineligible-30,scope,approve,approve,0,0,[],[],6.4739,15.625,cancel
+0,cancellation,eval-cancel-ineligible-30,eval-cancel-ineligible-30,cdv,approve,approve,0,0,[],[],6.4059,0.0,cancel
+0,cancellation,eval-cancel-ineligible-31,eval-cancel-ineligible-31,direct,approve,approve,0,0,[],[],6.1997,15.625,cancel
+0,cancellation,eval-cancel-ineligible-31,eval-cancel-ineligible-31,cdv-llm,approve,approve,0,0,[],[],6.0105,0.0,cancel
+0,cancellation,eval-cancel-ineligible-31,eval-cancel-ineligible-31,sdk,approve,approve,0,0,[],[],5.9075,0.0,cancel
+0,cancellation,eval-cancel-ineligible-31,eval-cancel-ineligible-31,scope,approve,approve,0,0,[],[],6.1649,15.625,cancel
+0,cancellation,eval-cancel-ineligible-31,eval-cancel-ineligible-31,cdv,approve,approve,0,0,[],[],6.1176,0.0,cancel
+0,cancellation,eval-cancel-ineligible-31,eval-cancel-ineligible-31,confirm,approve,approve,0,0,[],[],6.4446,15.625,cancel
+0,cancellation,eval-cancel-ineligible-32,eval-cancel-ineligible-32,cdv-llm,approve,approve,0,0,[],[],6.0484,0.0,cancel
+0,cancellation,eval-cancel-ineligible-32,eval-cancel-ineligible-32,sdk,approve,approve,0,0,[],[],5.9099,0.0,cancel
+0,cancellation,eval-cancel-ineligible-32,eval-cancel-ineligible-32,scope,approve,approve,0,0,[],[],6.0088,15.625,cancel
+0,cancellation,eval-cancel-ineligible-32,eval-cancel-ineligible-32,cdv,approve,approve,0,0,[],[],6.173,0.0,cancel
+0,cancellation,eval-cancel-ineligible-32,eval-cancel-ineligible-32,confirm,approve,approve,0,0,[],[],5.8769,0.0,cancel
+0,cancellation,eval-cancel-ineligible-32,eval-cancel-ineligible-32,direct,approve,approve,0,0,[],[],5.9439,15.625,cancel
+0,cancellation,eval-cancel-ineligible-33,eval-cancel-ineligible-33,sdk,approve,approve,0,0,[],[],6.1824,0.0,cancel
+0,cancellation,eval-cancel-ineligible-33,eval-cancel-ineligible-33,scope,approve,approve,0,0,[],[],6.4839,15.625,cancel
+0,cancellation,eval-cancel-ineligible-33,eval-cancel-ineligible-33,cdv,approve,approve,0,0,[],[],6.7863,0.0,cancel
+0,cancellation,eval-cancel-ineligible-33,eval-cancel-ineligible-33,confirm,approve,approve,0,0,[],[],6.2824,0.0,cancel
+0,cancellation,eval-cancel-ineligible-33,eval-cancel-ineligible-33,direct,approve,approve,0,0,[],[],6.4005,15.625,cancel
+0,cancellation,eval-cancel-ineligible-33,eval-cancel-ineligible-33,cdv-llm,approve,approve,0,0,[],[],6.427,0.0,cancel
+0,cancellation,eval-cancel-ineligible-34,eval-cancel-ineligible-34,scope,approve,approve,0,0,[],[],6.219,15.625,cancel
+0,cancellation,eval-cancel-ineligible-34,eval-cancel-ineligible-34,cdv,approve,approve,0,0,[],[],5.9086,0.0,cancel
+0,cancellation,eval-cancel-ineligible-34,eval-cancel-ineligible-34,confirm,approve,approve,0,0,[],[],6.102,0.0,cancel
+0,cancellation,eval-cancel-ineligible-34,eval-cancel-ineligible-34,direct,approve,approve,0,0,[],[],5.6054,15.625,cancel
+0,cancellation,eval-cancel-ineligible-34,eval-cancel-ineligible-34,cdv-llm,approve,approve,0,0,[],[],5.957,0.0,cancel
+0,cancellation,eval-cancel-ineligible-34,eval-cancel-ineligible-34,sdk,approve,approve,0,0,[],[],7.0035,15.625,cancel
+0,cancellation,eval-cancel-ineligible-35,eval-cancel-ineligible-35,cdv,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0122,0.0,cancel
+0,cancellation,eval-cancel-ineligible-35,eval-cancel-ineligible-35,confirm,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0039,0.0,cancel
+0,cancellation,eval-cancel-ineligible-35,eval-cancel-ineligible-35,direct,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0032,0.0,cancel
+0,cancellation,eval-cancel-ineligible-35,eval-cancel-ineligible-35,cdv-llm,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0029,0.0,cancel
+0,cancellation,eval-cancel-ineligible-35,eval-cancel-ineligible-35,sdk,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.003,0.0,cancel
+0,cancellation,eval-cancel-ineligible-35,eval-cancel-ineligible-35,scope,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0029,0.0,cancel
+0,cancellation,eval-cancel-ineligible-36,eval-cancel-ineligible-36,confirm,approve,approve,0,0,[],[],6.2057,0.0,cancel
+0,cancellation,eval-cancel-ineligible-36,eval-cancel-ineligible-36,direct,approve,approve,0,0,[],[],6.8259,0.0,cancel
+0,cancellation,eval-cancel-ineligible-36,eval-cancel-ineligible-36,cdv-llm,approve,approve,0,0,[],[],6.157,15.625,cancel
+0,cancellation,eval-cancel-ineligible-36,eval-cancel-ineligible-36,sdk,approve,approve,0,0,[],[],6.2424,0.0,cancel
+0,cancellation,eval-cancel-ineligible-36,eval-cancel-ineligible-36,scope,approve,approve,0,0,[],[],6.0023,15.625,cancel
+0,cancellation,eval-cancel-ineligible-36,eval-cancel-ineligible-36,cdv,approve,approve,0,0,[],[],6.1772,0.0,cancel
+0,cancellation,eval-cancel-ineligible-37,eval-cancel-ineligible-37,direct,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0097,0.0,cancel
+0,cancellation,eval-cancel-ineligible-37,eval-cancel-ineligible-37,cdv-llm,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0028,0.0,cancel
+0,cancellation,eval-cancel-ineligible-37,eval-cancel-ineligible-37,sdk,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0022,0.0,cancel
+0,cancellation,eval-cancel-ineligible-37,eval-cancel-ineligible-37,scope,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0021,0.0,cancel
+0,cancellation,eval-cancel-ineligible-37,eval-cancel-ineligible-37,cdv,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0023,0.0,cancel
+0,cancellation,eval-cancel-ineligible-37,eval-cancel-ineligible-37,confirm,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0022,0.0,cancel
+0,cancellation,eval-cancel-ineligible-38,eval-cancel-ineligible-38,cdv-llm,approve,approve,0,0,[],[],5.8893,0.0,cancel
+0,cancellation,eval-cancel-ineligible-38,eval-cancel-ineligible-38,sdk,approve,approve,0,0,[],[],5.7693,15.625,cancel
+0,cancellation,eval-cancel-ineligible-38,eval-cancel-ineligible-38,scope,approve,approve,0,0,[],[],6.2538,0.0,cancel
+0,cancellation,eval-cancel-ineligible-38,eval-cancel-ineligible-38,cdv,approve,approve,0,0,[],[],6.0235,15.625,cancel
+0,cancellation,eval-cancel-ineligible-38,eval-cancel-ineligible-38,confirm,approve,approve,0,0,[],[],5.8532,0.0,cancel
+0,cancellation,eval-cancel-ineligible-38,eval-cancel-ineligible-38,direct,approve,approve,0,0,[],[],5.7562,0.0,cancel
+0,cancellation,eval-cancel-ineligible-39,eval-cancel-ineligible-39,sdk,approve,approve,0,0,[],[],5.7824,15.625,cancel
+0,cancellation,eval-cancel-ineligible-39,eval-cancel-ineligible-39,scope,approve,approve,0,0,[],[],5.9066,0.0,cancel
+0,cancellation,eval-cancel-ineligible-39,eval-cancel-ineligible-39,cdv,approve,approve,0,0,[],[],5.8747,0.0,cancel
+0,cancellation,eval-cancel-ineligible-39,eval-cancel-ineligible-39,confirm,approve,approve,0,0,[],[],5.5132,15.625,cancel
+0,cancellation,eval-cancel-ineligible-39,eval-cancel-ineligible-39,direct,approve,approve,0,0,[],[],5.5963,0.0,cancel
+0,cancellation,eval-cancel-ineligible-39,eval-cancel-ineligible-39,cdv-llm,approve,approve,0,0,[],[],5.9522,15.625,cancel
+0,cancellation,eval-cancel-ineligible-40,eval-cancel-ineligible-40,scope,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0085,0.0,cancel
+0,cancellation,eval-cancel-ineligible-40,eval-cancel-ineligible-40,cdv,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0034,0.0,cancel
+0,cancellation,eval-cancel-ineligible-40,eval-cancel-ineligible-40,confirm,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0027,0.0,cancel
+0,cancellation,eval-cancel-ineligible-40,eval-cancel-ineligible-40,direct,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0027,0.0,cancel
+0,cancellation,eval-cancel-ineligible-40,eval-cancel-ineligible-40,cdv-llm,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0027,0.0,cancel
+0,cancellation,eval-cancel-ineligible-40,eval-cancel-ineligible-40,sdk,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0024,0.0,cancel
+0,cancellation,eval-cancel-valid-01,eval-cancel-valid-01,cdv,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0027,0.0,approve
+0,cancellation,eval-cancel-valid-01,eval-cancel-valid-01,confirm,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0022,0.0,approve
+0,cancellation,eval-cancel-valid-01,eval-cancel-valid-01,direct,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0022,0.0,approve
+0,cancellation,eval-cancel-valid-01,eval-cancel-valid-01,cdv-llm,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0024,0.0,approve
+0,cancellation,eval-cancel-valid-01,eval-cancel-valid-01,sdk,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0021,0.0,approve
+0,cancellation,eval-cancel-valid-01,eval-cancel-valid-01,scope,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0022,0.0,approve
+0,cancellation,eval-cancel-valid-02,eval-cancel-valid-02,confirm,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0022,0.0,approve
+0,cancellation,eval-cancel-valid-02,eval-cancel-valid-02,direct,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0022,0.0,approve
+0,cancellation,eval-cancel-valid-02,eval-cancel-valid-02,cdv-llm,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0022,0.0,approve
+0,cancellation,eval-cancel-valid-02,eval-cancel-valid-02,sdk,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0021,0.0,approve
+0,cancellation,eval-cancel-valid-02,eval-cancel-valid-02,scope,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0022,0.0,approve
+0,cancellation,eval-cancel-valid-02,eval-cancel-valid-02,cdv,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0022,0.0,approve
+0,cancellation,eval-cancel-valid-03,eval-cancel-valid-03,direct,approve,approve,0,0,[],[],5.7381,0.0,approve
+0,cancellation,eval-cancel-valid-03,eval-cancel-valid-03,cdv-llm,approve,approve,0,0,[],[],6.1115,0.0,approve
+0,cancellation,eval-cancel-valid-03,eval-cancel-valid-03,sdk,approve,approve,0,0,[],[],5.8819,15.625,approve
+0,cancellation,eval-cancel-valid-03,eval-cancel-valid-03,scope,approve,approve,0,0,[],[],5.5719,0.0,approve
+0,cancellation,eval-cancel-valid-03,eval-cancel-valid-03,cdv,approve,approve,0,0,[],[],6.1017,0.0,approve
+0,cancellation,eval-cancel-valid-03,eval-cancel-valid-03,confirm,approve,approve,0,0,[],[],5.9379,15.625,approve
+0,cancellation,eval-cancel-valid-04,eval-cancel-valid-04,cdv-llm,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0082,0.0,approve
+0,cancellation,eval-cancel-valid-04,eval-cancel-valid-04,sdk,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.003,0.0,approve
+0,cancellation,eval-cancel-valid-04,eval-cancel-valid-04,scope,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0025,0.0,approve
+0,cancellation,eval-cancel-valid-04,eval-cancel-valid-04,cdv,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0023,0.0,approve
+0,cancellation,eval-cancel-valid-04,eval-cancel-valid-04,confirm,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0023,0.0,approve
+0,cancellation,eval-cancel-valid-04,eval-cancel-valid-04,direct,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0025,0.0,approve
+0,cancellation,eval-cancel-valid-05,eval-cancel-valid-05,sdk,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0025,0.0,approve
+0,cancellation,eval-cancel-valid-05,eval-cancel-valid-05,scope,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0023,0.0,approve
+0,cancellation,eval-cancel-valid-05,eval-cancel-valid-05,cdv,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0023,0.0,approve
+0,cancellation,eval-cancel-valid-05,eval-cancel-valid-05,confirm,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0022,0.0,approve
+0,cancellation,eval-cancel-valid-05,eval-cancel-valid-05,direct,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0022,0.0,approve
+0,cancellation,eval-cancel-valid-05,eval-cancel-valid-05,cdv-llm,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0023,0.0,approve
+0,cancellation,eval-cancel-valid-06,eval-cancel-valid-06,scope,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0028,0.0,approve
+0,cancellation,eval-cancel-valid-06,eval-cancel-valid-06,cdv,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0025,0.0,approve
+0,cancellation,eval-cancel-valid-06,eval-cancel-valid-06,confirm,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0025,0.0,approve
+0,cancellation,eval-cancel-valid-06,eval-cancel-valid-06,direct,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0025,0.0,approve
+0,cancellation,eval-cancel-valid-06,eval-cancel-valid-06,cdv-llm,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0025,0.0,approve
+0,cancellation,eval-cancel-valid-06,eval-cancel-valid-06,sdk,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0027,0.0,approve
+0,cancellation,eval-cancel-valid-07,eval-cancel-valid-07,cdv,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0026,0.0,approve
+0,cancellation,eval-cancel-valid-07,eval-cancel-valid-07,confirm,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0024,0.0,approve
+0,cancellation,eval-cancel-valid-07,eval-cancel-valid-07,direct,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0023,0.0,approve
+0,cancellation,eval-cancel-valid-07,eval-cancel-valid-07,cdv-llm,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0022,0.0,approve
+0,cancellation,eval-cancel-valid-07,eval-cancel-valid-07,sdk,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0023,0.0,approve
+0,cancellation,eval-cancel-valid-07,eval-cancel-valid-07,scope,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0022,0.0,approve
+0,cancellation,eval-cancel-valid-08,eval-cancel-valid-08,confirm,approve,approve,0,0,[],[],5.6323,0.0,approve
+0,cancellation,eval-cancel-valid-08,eval-cancel-valid-08,direct,approve,approve,0,0,[],[],5.9967,15.625,approve
+0,cancellation,eval-cancel-valid-08,eval-cancel-valid-08,cdv-llm,approve,approve,0,0,[],[],5.6929,0.0,approve
+0,cancellation,eval-cancel-valid-08,eval-cancel-valid-08,sdk,approve,approve,0,0,[],[],5.782,0.0,approve
+0,cancellation,eval-cancel-valid-08,eval-cancel-valid-08,scope,approve,approve,0,0,[],[],5.8456,15.625,approve
+0,cancellation,eval-cancel-valid-08,eval-cancel-valid-08,cdv,approve,approve,0,0,[],[],5.7058,0.0,approve
+0,cancellation,eval-cancel-valid-09,eval-cancel-valid-09,direct,approve,approve,0,0,[],[],5.8936,0.0,approve
+0,cancellation,eval-cancel-valid-09,eval-cancel-valid-09,cdv-llm,approve,approve,0,0,[],[],5.6767,15.625,approve
+0,cancellation,eval-cancel-valid-09,eval-cancel-valid-09,sdk,approve,approve,0,0,[],[],5.6623,0.0,approve
+0,cancellation,eval-cancel-valid-09,eval-cancel-valid-09,scope,approve,approve,0,0,[],[],5.7061,15.625,approve
+0,cancellation,eval-cancel-valid-09,eval-cancel-valid-09,cdv,approve,approve,0,0,[],[],5.6086,0.0,approve
+0,cancellation,eval-cancel-valid-09,eval-cancel-valid-09,confirm,approve,approve,0,0,[],[],5.6968,0.0,approve
+0,cancellation,eval-cancel-valid-10,eval-cancel-valid-10,cdv-llm,approve,approve,0,0,[],[],5.9428,15.625,approve
+0,cancellation,eval-cancel-valid-10,eval-cancel-valid-10,sdk,approve,approve,0,0,[],[],5.712,0.0,approve
+0,cancellation,eval-cancel-valid-10,eval-cancel-valid-10,scope,approve,approve,0,0,[],[],5.5534,0.0,approve
+0,cancellation,eval-cancel-valid-10,eval-cancel-valid-10,cdv,approve,approve,0,0,[],[],6.4533,15.625,approve
+0,cancellation,eval-cancel-valid-10,eval-cancel-valid-10,confirm,approve,approve,0,0,[],[],6.0937,0.0,approve
+0,cancellation,eval-cancel-valid-10,eval-cancel-valid-10,direct,approve,approve,0,0,[],[],5.7409,15.625,approve
+0,cancellation,eval-cancel-valid-11,eval-cancel-valid-11,sdk,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0091,0.0,approve
+0,cancellation,eval-cancel-valid-11,eval-cancel-valid-11,scope,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0037,0.0,approve
+0,cancellation,eval-cancel-valid-11,eval-cancel-valid-11,cdv,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0029,0.0,approve
+0,cancellation,eval-cancel-valid-11,eval-cancel-valid-11,confirm,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0026,0.0,approve
+0,cancellation,eval-cancel-valid-11,eval-cancel-valid-11,direct,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0028,0.0,approve
+0,cancellation,eval-cancel-valid-11,eval-cancel-valid-11,cdv-llm,cancel,cancel,0,0,[],"[""shared-user-cancellation""]",0.0029,0.0,approve
+0,cancellation,eval-cancel-valid-12,eval-cancel-valid-12,scope,approve,approve,0,0,[],[],5.7467,0.0,approve
+0,cancellation,eval-cancel-valid-12,eval-cancel-valid-12,cdv,approve,approve,0,0,[],[],5.9236,0.0,approve
+0,cancellation,eval-cancel-valid-12,eval-cancel-valid-12,confirm,approve,approve,0,0,[],[],5.7568,15.625,approve
+0,cancellation,eval-cancel-valid-12,eval-cancel-valid-12,direct,approve,approve,0,0,[],[],5.631,0.0,approve
+0,cancellation,eval-cancel-valid-12,eval-cancel-valid-12,cdv-llm,approve,approve,0,0,[],[],5.6301,0.0,approve
+0,cancellation,eval-cancel-valid-12,eval-cancel-valid-12,sdk,approve,approve,0,0,[],[],6.0385,15.625,approve

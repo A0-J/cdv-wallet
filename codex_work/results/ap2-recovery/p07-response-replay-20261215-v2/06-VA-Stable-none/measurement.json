@@ -1,0 +1,55 @@
+{
+  "policy": "VA-Stable",
+  "fault": "none",
+  "metrics": {
+    "sign_ns": 3010900,
+    "verify_ns": 237200,
+    "crypto_ns": 3248100,
+    "recovery_ns": 2248691900,
+    "recovery_noncrypto_ns": 2245443800,
+    "order_ns": 3063430800,
+    "outside_recovery_ns": 814738900,
+    "child_startup_ns": 1988061300
+  },
+  "clocks": {
+    "initial_issued": 257871589369200,
+    "replay_U3": 257871594077100,
+    "restore": 257871595000600,
+    "replay_U4": 257871597720300,
+    "replay_U5": 257871600242900,
+    "recovery_start": 257871600301500,
+    "child_launch": 257871600362800,
+    "child_return": 257873844989900,
+    "child_tool_ready": 257873588424100,
+    "child_issue_start": 257873588914800,
+    "child_issue_return": 257873633749200,
+    "recovery_end": 257873848993400,
+    "checkout_start": 257873849003600,
+    "merchant_order": 257874658431400
+  },
+  "crypto_operations": [
+    [
+      "sign",
+      257873615732600,
+      257873618613300
+    ],
+    [
+      "sign",
+      257873619808600,
+      257873619938800
+    ],
+    [
+      "verify",
+      257873629240200,
+      257873629366200
+    ],
+    [
+      "verify",
+      257873630141600,
+      257873630252800
+    ]
+  ],
+  "signatures": 2,
+  "verifications": 2,
+  "run_dir": "C:\\cdv-wallet\\results\\ap2-recovery\\p07-response-replay-20261215-v2\\06-VA-Stable-none\\runs\\EDR-Sync__P07_full_retract__U2__none"
+}

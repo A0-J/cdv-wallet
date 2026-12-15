@@ -1,0 +1,19 @@
+{
+  "source_event": "C:\\agentic-wallet-security\\cdv-wallet\\ap2_revision\\results\\message_k\\pilot\\runs\\EDS__P07_full_retract__U2__loss\\events.jsonl",
+  "event_sha256": "edb1cc30e402ca9a100953a77c08ad2ff32ec1750c0642ce6fd16abb69a25a17",
+  "event_seq": 7,
+  "original_signed_resume": 1,
+  "merchant_checkout_hash": "w0uVnyDB9aNSXY3D21lUPstaG47xbqhjT6fehrHW7_M",
+  "hashes_recomputed_from_available_merchant_jwts": [
+    "w0uVnyDB9aNSXY3D21lUPstaG47xbqhjT6fehrHW7_M"
+  ],
+  "payment_tool_argument": "w0uVnyDB9aNSXY3D21lUPstaH47xbqhjT6fehrHW7_M",
+  "signed_transaction_id": "w0uVnyDB9aNSXY3D21lUPstaH47xbqhjT6fehrHW7_M",
+  "mismatch_positions": [
+    25
+  ],
+  "cp_attempts": 0,
+  "reservation_requests": 0,
+  "completed": false,
+  "error": "checkout_hash_mismatch"
+}

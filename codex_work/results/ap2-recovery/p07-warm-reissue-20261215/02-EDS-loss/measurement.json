@@ -1,0 +1,41 @@
+{
+  "policy": "EDS",
+  "fault": "loss",
+  "warm_reissue": true,
+  "metrics": {
+    "sign_ns": 200900,
+    "verify_ns": 107000,
+    "crypto_ns": 307900,
+    "recovery_ns": 6754100,
+    "recovery_noncrypto_ns": 6446200,
+    "order_ns": 771908500,
+    "outside_recovery_ns": 765154400,
+    "child_startup_ns": null
+  },
+  "clocks": {
+    "initial_issued": 258529736084900,
+    "replay_U3": 258529740638600,
+    "restore": 258529741566700,
+    "replay_U4": 258529743988000,
+    "replay_U5": 258529746479500,
+    "recovery_start": 258529746687500,
+    "recovery_end": 258529753441600,
+    "checkout_start": 258529753450900,
+    "merchant_order": 258530513475200
+  },
+  "crypto_operations": [
+    [
+      "sign",
+      258529746769500,
+      258529746970400
+    ],
+    [
+      "verify",
+      258529747033300,
+      258529747140300
+    ]
+  ],
+  "signatures": 1,
+  "verifications": 1,
+  "run_dir": "C:\\cdv-wallet\\results\\ap2-recovery\\p07-warm-reissue-20261215\\02-EDS-loss\\runs\\EDS__P07_full_retract__U2__loss"
+}

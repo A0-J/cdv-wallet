@@ -1,0 +1,11 @@
+{
+  "runs": 160,
+  "policy_first_per_condition": {
+    "VA-Stable": 20,
+    "EDS": 20
+  },
+  "old_pilot_hashes_match": true,
+  "sdk_source": "C:\\cdv-wallet\\results\\ap2-upstream\\code\\sdk\\python\\ap2\\sdk\\mandate.py",
+  "expected_sdk_revision": "b4587ac1d055888a73b4b21750973cffba961793",
+  "matrix_sha256": "618f0ef13c38a8ad1e9958d9d4dca80c2c943fc176fa82d712bfc550b347991f"
+}

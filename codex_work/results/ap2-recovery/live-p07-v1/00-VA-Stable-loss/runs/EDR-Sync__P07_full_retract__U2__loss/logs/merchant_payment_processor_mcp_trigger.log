@@ -1,0 +1,7 @@
+WARNING:root:Failed to write to mandate log file: [Errno 13] Permission denied: 'C:\\ct\\external\\ap2_upstream\\AP2\\code\\sdk\\.logs\\mandate_operations.log'
+WARNING:root:Failed to write to mandate log file: [Errno 13] Permission denied: 'C:\\ct\\external\\ap2_upstream\\AP2\\code\\sdk\\.logs\\mandate_operations.log'
+WARNING:root:Failed to write to mandate log file: [Errno 13] Permission denied: 'C:\\ct\\external\\ap2_upstream\\AP2\\code\\sdk\\.logs\\mandate_operations.log'
+WARNING:root:Failed to write to mandate log file: [Errno 13] Permission denied: 'C:\\ct\\external\\ap2_upstream\\AP2\\code\\sdk\\.logs\\mandate_operations.log'
+INFO:merchant-payment-processor-mcp:Creating payment receipt with order_id=0acf85df-c162-4bca-ad83-15183ca88e37
+INFO:merchant-payment-processor-mcp:Successfully sent payment receipt to credentials provider.
+INFO:merchant-payment-processor-mcp:initiate_payment result: payment_id=67233452-ee08-4827-a1be-12399175b504, receipt={"status":"Success","iss":"","iat":1796961004,"reference":"7Ej-jM_8UYWG5e9Ai_xerStPYo99bBhZkATtYpySprA","error":null,"error_description":null,"payment_id":"67233452-ee08-4827-a1be-12399175b504","psp_confirmation_id":"67233452-ee08-4827-a1be-12399175b504","network_confirmation_id":"67233452-ee08-4827-a1be-12399175b504"}

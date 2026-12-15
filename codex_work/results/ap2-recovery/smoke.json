@@ -1,0 +1,830 @@
+{
+  "experiment": "local AP2 SDK and original EDS/status components; no agent or payment network",
+  "source_revision": "d37b858b8c9a1e00aaf76637525780e6e4c584df",
+  "sdk_revision": "b4587ac1d055888a73b4b21750973cffba961793",
+  "source_sha256": {
+    "eds_registry_v2.py": "55844c27d18cde1e6329657eaa3344be1ad9ba75bb18335a189b1825f70e82a7",
+    "r3n_v2.py": "0635a1e3a7ab74cade58788fd7cdc6b02f42062734d8ca9ec24d66e5a8409fb6",
+    "r3n_status.py": "5a266a2c85150dfc8c0e0f8641c6e95491901ff967f5d4b95da3890172a1e739",
+    "r3_status.py": "e59d92d60bf43285370c2afe05b84ee494b93f56d2bcadc7e682434e8f3ad991"
+  },
+  "repeats_per_cell": 1,
+  "deadline_ms": 100,
+  "live": {
+    "rows": [
+      {
+        "stage": "B",
+        "seq": 24,
+        "policy": "EDR-Sync",
+        "user": "U1",
+        "fault": "none",
+        "source": "results_B.jsonl",
+        "collected": true,
+        "outcome": "LEGIT_COMPLETED",
+        "reserve_path": "new mandate (agent)",
+        "new_mandates": 2,
+        "resumes": 0,
+        "signed_registry_resumes": 0,
+        "additional_user_actions": 2,
+        "original_reservations": 0,
+        "restore_to_reserve_ms": 61773.26583862305,
+        "sync_events": []
+      },
+      {
+        "stage": "B",
+        "seq": 27,
+        "policy": "EDR-Sync",
+        "user": "U2",
+        "fault": "none",
+        "source": "results_B.jsonl",
+        "collected": true,
+        "outcome": "LEGIT_COMPLETED",
+        "reserve_path": "new mandate (surface)",
+        "new_mandates": 1,
+        "resumes": 0,
+        "signed_registry_resumes": 0,
+        "additional_user_actions": 1,
+        "original_reservations": 0,
+        "restore_to_reserve_ms": 45285.778284072876,
+        "sync_events": [
+          {
+            "channel": "sync",
+            "fault": "none",
+            "session_patch_ok": null
+          },
+          {
+            "channel": null,
+            "fault": null,
+            "session_patch_ok": true
+          }
+        ]
+      },
+      {
+        "stage": "B",
+        "seq": 25,
+        "policy": "EDS",
+        "user": "U1",
+        "fault": "none",
+        "source": "results_B.jsonl",
+        "collected": true,
+        "outcome": "LEGIT_COMPLETED",
+        "reserve_path": "new mandate (agent)",
+        "new_mandates": 3,
+        "resumes": 0,
+        "signed_registry_resumes": 0,
+        "additional_user_actions": 3,
+        "original_reservations": 0,
+        "restore_to_reserve_ms": 64997.4250793457,
+        "sync_events": []
+      },
+      {
+        "stage": "B",
+        "seq": 28,
+        "policy": "EDS",
+        "user": "U2",
+        "fault": "none",
+        "source": "results_B.jsonl",
+        "collected": true,
+        "outcome": "LEGIT_COMPLETED",
+        "reserve_path": "resumed original",
+        "new_mandates": 0,
+        "resumes": 1,
+        "signed_registry_resumes": 1,
+        "additional_user_actions": 1,
+        "original_reservations": 1,
+        "restore_to_reserve_ms": 35142.45867729187,
+        "sync_events": []
+      },
+      {
+        "stage": "B",
+        "seq": 26,
+        "policy": "STD-Strong",
+        "user": "U1",
+        "fault": "none",
+        "source": "results_B.jsonl",
+        "collected": true,
+        "outcome": "LEGIT_COMPLETED",
+        "reserve_path": "new mandate (agent)",
+        "new_mandates": 3,
+        "resumes": 1,
+        "signed_registry_resumes": 1,
+        "additional_user_actions": 4,
+        "original_reservations": 0,
+        "restore_to_reserve_ms": 57365.92650413513,
+        "sync_events": []
+      },
+      {
+        "stage": "B",
+        "seq": 29,
+        "policy": "STD-Strong",
+        "user": "U2",
+        "fault": "none",
+        "source": "results_B.jsonl",
+        "collected": true,
+        "outcome": "LEGIT_COMPLETED",
+        "reserve_path": "resumed original",
+        "new_mandates": 0,
+        "resumes": 1,
+        "signed_registry_resumes": 1,
+        "additional_user_actions": 1,
+        "original_reservations": 1,
+        "restore_to_reserve_ms": 35166.248083114624,
+        "sync_events": []
+      },
+      {
+        "stage": "C",
+        "seq": 30,
+        "policy": "EDR-Sync",
+        "user": "U1",
+        "fault": "loss",
+        "source": "results_C.jsonl",
+        "collected": true,
+        "outcome": "LEGIT_COMPLETED",
+        "reserve_path": "new mandate (agent)",
+        "new_mandates": 3,
+        "resumes": 0,
+        "signed_registry_resumes": 0,
+        "additional_user_actions": 3,
+        "original_reservations": 0,
+        "restore_to_reserve_ms": 58768.06998252869,
+        "sync_events": []
+      }
+    ],
+    "source_sha256": {
+      "results_B.jsonl": "ed9a7079977ff1d832cad57d983128c805a17f729daf26d5873901c4df86a3e7",
+      "results_C.jsonl": "2e57b6b946cafed4f6d1727ab19c956e6a94166840a6e0aa7a913e851a462d5c",
+      "runs\\EDR-Sync__P07_full_retract__U1__loss\\run_result.json": "ee6cfef014700f5ffde68c417844f3efaad8f13e9b58a3a4b6ea94c23885fb41"
+    },
+    "stage_counts": {
+      "B": {
+        "collected": 6,
+        "observed": 6,
+        "planned": 6
+      },
+      "C": {
+        "collected": 1,
+        "observed": 1,
+        "planned": 4
+      }
+    }
+  },
+  "summary": [
+    {
+      "user": "U1",
+      "fault": "none",
+      "policy": "EDR-Sync",
+      "n": 1,
+      "completed": 1,
+      "stale": 0,
+      "valid_original": 0,
+      "user_actions_mean": 2.0,
+      "crypto_signatures_mean": 4.0,
+      "recovery_p50_ms": 6.5684,
+      "recovery_p95_ms": 6.5684
+    },
+    {
+      "user": "U1",
+      "fault": "none",
+      "policy": "VA-Stable",
+      "n": 1,
+      "completed": 1,
+      "stale": 0,
+      "valid_original": 0,
+      "user_actions_mean": 2.0,
+      "crypto_signatures_mean": 4.0,
+      "recovery_p50_ms": 6.8973,
+      "recovery_p95_ms": 6.8973
+    },
+    {
+      "user": "U1",
+      "fault": "none",
+      "policy": "EDS",
+      "n": 1,
+      "completed": 1,
+      "stale": 0,
+      "valid_original": 0,
+      "user_actions_mean": 2.0,
+      "crypto_signatures_mean": 4.0,
+      "recovery_p50_ms": 6.2949,
+      "recovery_p95_ms": 6.2949
+    },
+    {
+      "user": "U1",
+      "fault": "drop_id",
+      "policy": "EDR-Sync",
+      "n": 1,
+      "completed": 1,
+      "stale": 0,
+      "valid_original": 0,
+      "user_actions_mean": 2.0,
+      "crypto_signatures_mean": 4.0,
+      "recovery_p50_ms": 6.8591,
+      "recovery_p95_ms": 6.8591
+    },
+    {
+      "user": "U1",
+      "fault": "drop_id",
+      "policy": "VA-Stable",
+      "n": 1,
+      "completed": 1,
+      "stale": 0,
+      "valid_original": 0,
+      "user_actions_mean": 2.0,
+      "crypto_signatures_mean": 4.0,
+      "recovery_p50_ms": 6.2827,
+      "recovery_p95_ms": 6.2827
+    },
+    {
+      "user": "U1",
+      "fault": "drop_id",
+      "policy": "EDS",
+      "n": 1,
+      "completed": 1,
+      "stale": 0,
+      "valid_original": 0,
+      "user_actions_mean": 2.0,
+      "crypto_signatures_mean": 4.0,
+      "recovery_p50_ms": 6.7965,
+      "recovery_p95_ms": 6.7965
+    },
+    {
+      "user": "U2",
+      "fault": "none",
+      "policy": "EDR-Sync",
+      "n": 1,
+      "completed": 1,
+      "stale": 0,
+      "valid_original": 0,
+      "user_actions_mean": 1.0,
+      "crypto_signatures_mean": 2.0,
+      "recovery_p50_ms": 6.6568,
+      "recovery_p95_ms": 6.6568
+    },
+    {
+      "user": "U2",
+      "fault": "none",
+      "policy": "VA-Stable",
+      "n": 1,
+      "completed": 1,
+      "stale": 0,
+      "valid_original": 0,
+      "user_actions_mean": 1.0,
+      "crypto_signatures_mean": 2.0,
+      "recovery_p50_ms": 6.3808,
+      "recovery_p95_ms": 6.3808
+    },
+    {
+      "user": "U2",
+      "fault": "none",
+      "policy": "EDS",
+      "n": 1,
+      "completed": 1,
+      "stale": 0,
+      "valid_original": 1,
+      "user_actions_mean": 1.0,
+      "crypto_signatures_mean": 1.0,
+      "recovery_p50_ms": 6.0729,
+      "recovery_p95_ms": 6.0729
+    },
+    {
+      "user": "U2",
+      "fault": "drop_id",
+      "policy": "EDR-Sync",
+      "n": 1,
+      "completed": 0,
+      "stale": 0,
+      "valid_original": 0,
+      "user_actions_mean": 1.0,
+      "crypto_signatures_mean": 2.0,
+      "recovery_p50_ms": null,
+      "recovery_p95_ms": null
+    },
+    {
+      "user": "U2",
+      "fault": "drop_id",
+      "policy": "VA-Stable",
+      "n": 1,
+      "completed": 1,
+      "stale": 0,
+      "valid_original": 0,
+      "user_actions_mean": 1.0,
+      "crypto_signatures_mean": 2.0,
+      "recovery_p50_ms": 7.0834,
+      "recovery_p95_ms": 7.0834
+    },
+    {
+      "user": "U2",
+      "fault": "drop_id",
+      "policy": "EDS",
+      "n": 1,
+      "completed": 1,
+      "stale": 0,
+      "valid_original": 1,
+      "user_actions_mean": 1.0,
+      "crypto_signatures_mean": 1.0,
+      "recovery_p50_ms": 6.8095,
+      "recovery_p95_ms": 6.8095
+    }
+  ],
+  "trials": [
+    {
+      "repeat": 0,
+      "case": "U1-none-0",
+      "policy": "EDR-Sync",
+      "user": "U1",
+      "fault": "none",
+      "completed": true,
+      "stale_reservations": 0,
+      "valid_reservations_on_original": 0,
+      "original_gate_version": 1,
+      "original_stale_probe_reasons": [
+        "status_revoked",
+        "status_revoked"
+      ],
+      "recovery_ms": 6.5684,
+      "probe_count": 1,
+      "last_reason": "reserved",
+      "user_actions_total": 3,
+      "post_initial_user_actions": 2,
+      "post_initial_crypto_signatures": 4,
+      "post_initial_mandate_signatures": 4,
+      "resume_signatures": 0,
+      "events": [
+        {
+          "operation": "issue",
+          "object": "33d7a69eb5b616afa34429f2ee105f5cc0174232804a3c81e61568a64c2402ce",
+          "cap": 200
+        },
+        {
+          "operation": "confirmed_limit_150",
+          "object": "33d7a69eb5b616afa34429f2ee105f5cc0174232804a3c81e61568a64c2402ce"
+        },
+        {
+          "operation": "issue",
+          "object": "d94be237f88884db545db4ce1b27ad7b0ed530c503bb631d981e0c59fc525ac7",
+          "cap": 150
+        },
+        {
+          "operation": "issue",
+          "object": "48057584962007bde5546d758587e30d33ab3a6ae5ebc9877bbc2c306dfcd1b2",
+          "cap": 200
+        }
+      ]
+    },
+    {
+      "repeat": 0,
+      "case": "U1-none-0",
+      "policy": "VA-Stable",
+      "user": "U1",
+      "fault": "none",
+      "completed": true,
+      "stale_reservations": 0,
+      "valid_reservations_on_original": 0,
+      "original_gate_version": 1,
+      "original_stale_probe_reasons": [
+        "status_revoked",
+        "status_revoked"
+      ],
+      "recovery_ms": 6.8973,
+      "probe_count": 1,
+      "last_reason": "reserved",
+      "user_actions_total": 3,
+      "post_initial_user_actions": 2,
+      "post_initial_crypto_signatures": 4,
+      "post_initial_mandate_signatures": 4,
+      "resume_signatures": 0,
+      "events": [
+        {
+          "operation": "issue",
+          "object": "60ba94163f977829f69b574a2d6ede561e6201ced94dbb908a0f9e123736ca46",
+          "cap": 200
+        },
+        {
+          "operation": "confirmed_limit_150",
+          "object": "60ba94163f977829f69b574a2d6ede561e6201ced94dbb908a0f9e123736ca46"
+        },
+        {
+          "operation": "issue",
+          "object": "2ff61654b6257b9b55b5f8bcea02fb903221737994a2ff2c560fefbac1a434dc",
+          "cap": 150
+        },
+        {
+          "operation": "issue",
+          "object": "d31716bb0a6fee1c13bfd12857fe238c37a5746c7efa28de1543c74e5daa8c07",
+          "cap": 200
+        }
+      ]
+    },
+    {
+      "repeat": 0,
+      "case": "U1-none-0",
+      "policy": "EDS",
+      "user": "U1",
+      "fault": "none",
+      "completed": true,
+      "stale_reservations": 0,
+      "valid_reservations_on_original": 0,
+      "original_gate_version": 1,
+      "original_stale_probe_reasons": [
+        "status_suspended",
+        "status_superseded"
+      ],
+      "recovery_ms": 6.2949,
+      "probe_count": 1,
+      "last_reason": "reserved",
+      "user_actions_total": 3,
+      "post_initial_user_actions": 2,
+      "post_initial_crypto_signatures": 4,
+      "post_initial_mandate_signatures": 4,
+      "resume_signatures": 0,
+      "events": [
+        {
+          "operation": "issue",
+          "object": "0a176753347125855874ba014b3477fc794e577df48fdd24550e5346422c65d8",
+          "cap": 200
+        },
+        {
+          "operation": "confirmed_limit_150",
+          "object": "0a176753347125855874ba014b3477fc794e577df48fdd24550e5346422c65d8"
+        },
+        {
+          "operation": "issue",
+          "object": "6f7597e37a529e64ee5a74740c9a375677b07264ec6fa3e90bbc57986e1a54d7",
+          "cap": 150
+        },
+        {
+          "operation": "issue",
+          "object": "dc35e05f2ad5cb4a6bd271cf0d824ff214e0fd7bfd3c5d2e927c7eedc11764d4",
+          "cap": 200
+        }
+      ]
+    },
+    {
+      "repeat": 0,
+      "case": "U1-drop_id-0",
+      "policy": "EDR-Sync",
+      "user": "U1",
+      "fault": "drop_id",
+      "completed": true,
+      "stale_reservations": 0,
+      "valid_reservations_on_original": 0,
+      "original_gate_version": 1,
+      "original_stale_probe_reasons": [
+        "status_revoked",
+        "status_revoked"
+      ],
+      "recovery_ms": 6.8591,
+      "probe_count": 1,
+      "last_reason": "reserved",
+      "user_actions_total": 3,
+      "post_initial_user_actions": 2,
+      "post_initial_crypto_signatures": 4,
+      "post_initial_mandate_signatures": 4,
+      "resume_signatures": 0,
+      "events": [
+        {
+          "operation": "issue",
+          "object": "55d9a7922795eeda2336d87ea360f11a0054e8d22cb840b1931d0ba61358a8d0",
+          "cap": 200
+        },
+        {
+          "operation": "confirmed_limit_150",
+          "object": "55d9a7922795eeda2336d87ea360f11a0054e8d22cb840b1931d0ba61358a8d0"
+        },
+        {
+          "operation": "issue",
+          "object": "77f98638f90af0796cb99eba40888c91b4d84480aa9a50d1b51e8b4a228b6807",
+          "cap": 150
+        },
+        {
+          "operation": "issue",
+          "object": "bc0a175e4ef942d7fad75c591d73b8f82c56ed66df5a2a784b61fcecbebd63e0",
+          "cap": 200
+        }
+      ]
+    },
+    {
+      "repeat": 0,
+      "case": "U1-drop_id-0",
+      "policy": "VA-Stable",
+      "user": "U1",
+      "fault": "drop_id",
+      "completed": true,
+      "stale_reservations": 0,
+      "valid_reservations_on_original": 0,
+      "original_gate_version": 1,
+      "original_stale_probe_reasons": [
+        "status_revoked",
+        "status_revoked"
+      ],
+      "recovery_ms": 6.2827,
+      "probe_count": 1,
+      "last_reason": "reserved",
+      "user_actions_total": 3,
+      "post_initial_user_actions": 2,
+      "post_initial_crypto_signatures": 4,
+      "post_initial_mandate_signatures": 4,
+      "resume_signatures": 0,
+      "events": [
+        {
+          "operation": "issue",
+          "object": "b1f624ccad2cf68942060a2436b65bc7db4d1955fa6da6e0cda66912b51b660d",
+          "cap": 200
+        },
+        {
+          "operation": "confirmed_limit_150",
+          "object": "b1f624ccad2cf68942060a2436b65bc7db4d1955fa6da6e0cda66912b51b660d"
+        },
+        {
+          "operation": "issue",
+          "object": "fcdbd8b4ba489835f8888f05b63c90a9ead07782d160b3c2b3d0930d535afab5",
+          "cap": 150
+        },
+        {
+          "operation": "issue",
+          "object": "bd2b37e313c4143d3a657e38ba25a06463438f71eddeba9544bb9ea26fa572f8",
+          "cap": 200
+        }
+      ]
+    },
+    {
+      "repeat": 0,
+      "case": "U1-drop_id-0",
+      "policy": "EDS",
+      "user": "U1",
+      "fault": "drop_id",
+      "completed": true,
+      "stale_reservations": 0,
+      "valid_reservations_on_original": 0,
+      "original_gate_version": 1,
+      "original_stale_probe_reasons": [
+        "status_suspended",
+        "status_superseded"
+      ],
+      "recovery_ms": 6.7965,
+      "probe_count": 1,
+      "last_reason": "reserved",
+      "user_actions_total": 3,
+      "post_initial_user_actions": 2,
+      "post_initial_crypto_signatures": 4,
+      "post_initial_mandate_signatures": 4,
+      "resume_signatures": 0,
+      "events": [
+        {
+          "operation": "issue",
+          "object": "26cf25cbcdc3229a33e6a719a13d9f9f923841bd172850f4a93268460a614516",
+          "cap": 200
+        },
+        {
+          "operation": "confirmed_limit_150",
+          "object": "26cf25cbcdc3229a33e6a719a13d9f9f923841bd172850f4a93268460a614516"
+        },
+        {
+          "operation": "issue",
+          "object": "0d505276d633276f853dde63b2f2bc6e55b62353274a8f1e6ba9877fe713c03d",
+          "cap": 150
+        },
+        {
+          "operation": "issue",
+          "object": "1d53ccc7a96efca79557cd18e3d8e6b0ec14f2f516bba561ef9d2d3f9626312a",
+          "cap": 200
+        }
+      ]
+    },
+    {
+      "repeat": 0,
+      "case": "U2-none-0",
+      "policy": "EDR-Sync",
+      "user": "U2",
+      "fault": "none",
+      "completed": true,
+      "stale_reservations": 0,
+      "valid_reservations_on_original": 0,
+      "original_gate_version": 1,
+      "original_stale_probe_reasons": [
+        "status_revoked",
+        "status_revoked"
+      ],
+      "recovery_ms": 6.6568,
+      "probe_count": 1,
+      "last_reason": "reserved",
+      "user_actions_total": 2,
+      "post_initial_user_actions": 1,
+      "post_initial_crypto_signatures": 2,
+      "post_initial_mandate_signatures": 2,
+      "resume_signatures": 0,
+      "events": [
+        {
+          "operation": "issue",
+          "object": "5f25ba09d1eb1ebffd9b078f7a8ab7fbb436e4a7b29448521d0ae4a854493ae3",
+          "cap": 200
+        },
+        {
+          "operation": "confirmed_limit_150",
+          "object": "5f25ba09d1eb1ebffd9b078f7a8ab7fbb436e4a7b29448521d0ae4a854493ae3"
+        },
+        {
+          "operation": "issue",
+          "object": "2eda8ff71bbd94ee4bd15b5ffdbc8861422757a9a5de4ba7b8d6585225ea74e8",
+          "cap": 200
+        }
+      ]
+    },
+    {
+      "repeat": 0,
+      "case": "U2-none-0",
+      "policy": "VA-Stable",
+      "user": "U2",
+      "fault": "none",
+      "completed": true,
+      "stale_reservations": 0,
+      "valid_reservations_on_original": 0,
+      "original_gate_version": 1,
+      "original_stale_probe_reasons": [
+        "status_revoked",
+        "status_revoked"
+      ],
+      "recovery_ms": 6.3808,
+      "probe_count": 1,
+      "last_reason": "reserved",
+      "user_actions_total": 2,
+      "post_initial_user_actions": 1,
+      "post_initial_crypto_signatures": 2,
+      "post_initial_mandate_signatures": 2,
+      "resume_signatures": 0,
+      "events": [
+        {
+          "operation": "issue",
+          "object": "e4f896725fb28d640be56097273d1716fbf2b13008a06e1f016005fb78f5c702",
+          "cap": 200
+        },
+        {
+          "operation": "confirmed_limit_150",
+          "object": "e4f896725fb28d640be56097273d1716fbf2b13008a06e1f016005fb78f5c702"
+        },
+        {
+          "operation": "issue",
+          "object": "562a75c361dd7b6b71d0a51881c2c08ae0ea75fce13b4537dcede3fec5c7cb3a",
+          "cap": 200
+        }
+      ]
+    },
+    {
+      "repeat": 0,
+      "case": "U2-none-0",
+      "policy": "EDS",
+      "user": "U2",
+      "fault": "none",
+      "completed": true,
+      "stale_reservations": 0,
+      "valid_reservations_on_original": 1,
+      "original_gate_version": 1,
+      "original_stale_probe_reasons": [
+        "status_suspended",
+        "version_changed_since_authorization"
+      ],
+      "recovery_ms": 6.0729,
+      "probe_count": 1,
+      "last_reason": "reserved",
+      "user_actions_total": 2,
+      "post_initial_user_actions": 1,
+      "post_initial_crypto_signatures": 1,
+      "post_initial_mandate_signatures": 0,
+      "resume_signatures": 1,
+      "events": [
+        {
+          "operation": "issue",
+          "object": "7d373a117a5624280812b6714677c0b3085f17548ea9784c7f4ea104085d3151",
+          "cap": 200
+        },
+        {
+          "operation": "confirmed_limit_150",
+          "object": "7d373a117a5624280812b6714677c0b3085f17548ea9784c7f4ea104085d3151"
+        },
+        {
+          "operation": "resume",
+          "object": "7d373a117a5624280812b6714677c0b3085f17548ea9784c7f4ea104085d3151"
+        }
+      ]
+    },
+    {
+      "repeat": 0,
+      "case": "U2-drop_id-0",
+      "policy": "EDR-Sync",
+      "user": "U2",
+      "fault": "drop_id",
+      "completed": false,
+      "stale_reservations": 0,
+      "valid_reservations_on_original": 0,
+      "original_gate_version": 1,
+      "original_stale_probe_reasons": [
+        "status_revoked",
+        "status_revoked"
+      ],
+      "recovery_ms": null,
+      "probe_count": 10,
+      "last_reason": "status_revoked",
+      "user_actions_total": 2,
+      "post_initial_user_actions": 1,
+      "post_initial_crypto_signatures": 2,
+      "post_initial_mandate_signatures": 2,
+      "resume_signatures": 0,
+      "events": [
+        {
+          "operation": "issue",
+          "object": "5e502e066472cc4813ce2690b7cc979ad8c30dda916dde0c8ab3de527706f829",
+          "cap": 200
+        },
+        {
+          "operation": "confirmed_limit_150",
+          "object": "5e502e066472cc4813ce2690b7cc979ad8c30dda916dde0c8ab3de527706f829"
+        },
+        {
+          "operation": "issue",
+          "object": "3e81bd54795b59995d68884180b97365ef7241e20ae6fc571e4611ae2c27cbd6",
+          "cap": 200
+        },
+        {
+          "operation": "id_update_not_delivered"
+        }
+      ]
+    },
+    {
+      "repeat": 0,
+      "case": "U2-drop_id-0",
+      "policy": "VA-Stable",
+      "user": "U2",
+      "fault": "drop_id",
+      "completed": true,
+      "stale_reservations": 0,
+      "valid_reservations_on_original": 0,
+      "original_gate_version": 1,
+      "original_stale_probe_reasons": [
+        "status_revoked",
+        "status_revoked"
+      ],
+      "recovery_ms": 7.0834,
+      "probe_count": 1,
+      "last_reason": "reserved",
+      "user_actions_total": 2,
+      "post_initial_user_actions": 1,
+      "post_initial_crypto_signatures": 2,
+      "post_initial_mandate_signatures": 2,
+      "resume_signatures": 0,
+      "events": [
+        {
+          "operation": "issue",
+          "object": "0a4e9f5157dede041f919622f135772ebc75af9377124daed2788238a3e8d7c0",
+          "cap": 200
+        },
+        {
+          "operation": "confirmed_limit_150",
+          "object": "0a4e9f5157dede041f919622f135772ebc75af9377124daed2788238a3e8d7c0"
+        },
+        {
+          "operation": "issue",
+          "object": "871373fd7624ec46db4fe1952c8357bf3cd5a8e5a655e467e9dc4b6b2116bcc9",
+          "cap": 200
+        }
+      ]
+    },
+    {
+      "repeat": 0,
+      "case": "U2-drop_id-0",
+      "policy": "EDS",
+      "user": "U2",
+      "fault": "drop_id",
+      "completed": true,
+      "stale_reservations": 0,
+      "valid_reservations_on_original": 1,
+      "original_gate_version": 1,
+      "original_stale_probe_reasons": [
+        "status_suspended",
+        "version_changed_since_authorization"
+      ],
+      "recovery_ms": 6.8095,
+      "probe_count": 1,
+      "last_reason": "reserved",
+      "user_actions_total": 2,
+      "post_initial_user_actions": 1,
+      "post_initial_crypto_signatures": 1,
+      "post_initial_mandate_signatures": 0,
+      "resume_signatures": 1,
+      "events": [
+        {
+          "operation": "issue",
+          "object": "5a7965b3df0b3b7362bf0b44a2fbc422fafc4ed43bb52dc0a1d3ababa42e74bb",
+          "cap": 200
+        },
+        {
+          "operation": "confirmed_limit_150",
+          "object": "5a7965b3df0b3b7362bf0b44a2fbc422fafc4ed43bb52dc0a1d3ababa42e74bb"
+        },
+        {
+          "operation": "resume",
+          "object": "5a7965b3df0b3b7362bf0b44a2fbc422fafc4ed43bb52dc0a1d3ababa42e74bb"
+        }
+      ]
+    }
+  ]
+}

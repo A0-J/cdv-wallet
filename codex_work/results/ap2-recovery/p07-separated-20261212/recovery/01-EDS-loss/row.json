@@ -1,0 +1,19 @@
+{
+  "policy": "EDS",
+  "fault": "loss",
+  "repeat": 0,
+  "outcome": "LEGIT_COMPLETED",
+  "stage": "committed",
+  "reserves": 1,
+  "commits": 1,
+  "completed": true,
+  "receipt_present": true,
+  "cp_reasons": [
+    "active"
+  ],
+  "resumes": 1,
+  "reissues": 0,
+  "ledger_rows": 0,
+  "error": null,
+  "run_dir": "C:\\cdv-wallet\\results\\ap2-recovery\\p07-separated-20261212\\recovery\\01-EDS-loss\\runs\\EDS__P07_full_retract__U2__loss"
+}

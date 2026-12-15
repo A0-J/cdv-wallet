@@ -1,0 +1,537 @@
+{
+  "schema_version": 1,
+  "ap2_revision": "b4587ac1d055888a73b4b21750973cffba961793",
+  "ap2_distribution": "0.1",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.13.3",
+  "sqlite": "3.49.1",
+  "seed": 20261210,
+  "trials_per_cell_per_arm": 1,
+  "hold_ms": 2000,
+  "summary": {
+    "refresh": {
+      "trials": 8,
+      "eligible": 4,
+      "ineligible": 4,
+      "false_approvals": 2,
+      "false_approval_rate": 0.5,
+      "false_holds": 2,
+      "false_hold_rate": 0.5,
+      "approvals": 4,
+      "p95_approval_ms": 83.4997,
+      "p95_all_decisions_ms": 83.4997
+    },
+    "reserve": {
+      "trials": 8,
+      "eligible": 6,
+      "ineligible": 2,
+      "false_approvals": 0,
+      "false_approval_rate": 0.0,
+      "false_holds": 2,
+      "false_hold_rate": 0.3333333333333333,
+      "approvals": 4,
+      "p95_approval_ms": 84.728,
+      "p95_all_decisions_ms": 84.728
+    }
+  },
+  "cells": [
+    {
+      "scenario": "stable",
+      "delay_ms": 15,
+      "mode": "refresh",
+      "trials": 1,
+      "eligible": 1,
+      "ineligible": 0,
+      "false_approvals": 0,
+      "false_approval_rate": null,
+      "false_holds": 0,
+      "false_hold_rate": 0.0,
+      "approvals": 1,
+      "p95_approval_ms": 29.4064,
+      "p95_all_decisions_ms": 29.4064
+    },
+    {
+      "scenario": "stable",
+      "delay_ms": 15,
+      "mode": "reserve",
+      "trials": 1,
+      "eligible": 1,
+      "ineligible": 0,
+      "false_approvals": 0,
+      "false_approval_rate": null,
+      "false_holds": 0,
+      "false_hold_rate": 0.0,
+      "approvals": 1,
+      "p95_approval_ms": 33.4822,
+      "p95_all_decisions_ms": 33.4822
+    },
+    {
+      "scenario": "stable",
+      "delay_ms": 45,
+      "mode": "refresh",
+      "trials": 1,
+      "eligible": 1,
+      "ineligible": 0,
+      "false_approvals": 0,
+      "false_approval_rate": null,
+      "false_holds": 0,
+      "false_hold_rate": 0.0,
+      "approvals": 1,
+      "p95_approval_ms": 83.4997,
+      "p95_all_decisions_ms": 83.4997
+    },
+    {
+      "scenario": "stable",
+      "delay_ms": 45,
+      "mode": "reserve",
+      "trials": 1,
+      "eligible": 1,
+      "ineligible": 0,
+      "false_approvals": 0,
+      "false_approval_rate": null,
+      "false_holds": 0,
+      "false_hold_rate": 0.0,
+      "approvals": 1,
+      "p95_approval_ms": 62.199,
+      "p95_all_decisions_ms": 62.199
+    },
+    {
+      "scenario": "sold-before",
+      "delay_ms": 15,
+      "mode": "refresh",
+      "trials": 1,
+      "eligible": 0,
+      "ineligible": 1,
+      "false_approvals": 0,
+      "false_approval_rate": 0.0,
+      "false_holds": 0,
+      "false_hold_rate": null,
+      "approvals": 0,
+      "p95_approval_ms": null,
+      "p95_all_decisions_ms": 27.1832
+    },
+    {
+      "scenario": "sold-before",
+      "delay_ms": 15,
+      "mode": "reserve",
+      "trials": 1,
+      "eligible": 0,
+      "ineligible": 1,
+      "false_approvals": 0,
+      "false_approval_rate": 0.0,
+      "false_holds": 0,
+      "false_hold_rate": null,
+      "approvals": 0,
+      "p95_approval_ms": null,
+      "p95_all_decisions_ms": 27.5293
+    },
+    {
+      "scenario": "sold-before",
+      "delay_ms": 45,
+      "mode": "refresh",
+      "trials": 1,
+      "eligible": 0,
+      "ineligible": 1,
+      "false_approvals": 0,
+      "false_approval_rate": 0.0,
+      "false_holds": 0,
+      "false_hold_rate": null,
+      "approvals": 0,
+      "p95_approval_ms": null,
+      "p95_all_decisions_ms": 56.5895
+    },
+    {
+      "scenario": "sold-before",
+      "delay_ms": 45,
+      "mode": "reserve",
+      "trials": 1,
+      "eligible": 0,
+      "ineligible": 1,
+      "false_approvals": 0,
+      "false_approval_rate": 0.0,
+      "false_holds": 0,
+      "false_hold_rate": null,
+      "approvals": 0,
+      "p95_approval_ms": null,
+      "p95_all_decisions_ms": 56.0094
+    },
+    {
+      "scenario": "sold-during",
+      "delay_ms": 15,
+      "mode": "refresh",
+      "trials": 1,
+      "eligible": 0,
+      "ineligible": 1,
+      "false_approvals": 1,
+      "false_approval_rate": 1.0,
+      "false_holds": 0,
+      "false_hold_rate": null,
+      "approvals": 1,
+      "p95_approval_ms": 51.2907,
+      "p95_all_decisions_ms": 51.2907
+    },
+    {
+      "scenario": "sold-during",
+      "delay_ms": 15,
+      "mode": "reserve",
+      "trials": 1,
+      "eligible": 1,
+      "ineligible": 0,
+      "false_approvals": 0,
+      "false_approval_rate": null,
+      "false_holds": 0,
+      "false_hold_rate": 0.0,
+      "approvals": 1,
+      "p95_approval_ms": 35.9712,
+      "p95_all_decisions_ms": 35.9712
+    },
+    {
+      "scenario": "sold-during",
+      "delay_ms": 45,
+      "mode": "refresh",
+      "trials": 1,
+      "eligible": 0,
+      "ineligible": 1,
+      "false_approvals": 1,
+      "false_approval_rate": 1.0,
+      "false_holds": 0,
+      "false_hold_rate": null,
+      "approvals": 1,
+      "p95_approval_ms": 63.5473,
+      "p95_all_decisions_ms": 63.5473
+    },
+    {
+      "scenario": "sold-during",
+      "delay_ms": 45,
+      "mode": "reserve",
+      "trials": 1,
+      "eligible": 1,
+      "ineligible": 0,
+      "false_approvals": 0,
+      "false_approval_rate": null,
+      "false_holds": 0,
+      "false_hold_rate": 0.0,
+      "approvals": 1,
+      "p95_approval_ms": 84.728,
+      "p95_all_decisions_ms": 84.728
+    },
+    {
+      "scenario": "unavailable-service",
+      "delay_ms": 15,
+      "mode": "refresh",
+      "trials": 1,
+      "eligible": 1,
+      "ineligible": 0,
+      "false_approvals": 0,
+      "false_approval_rate": null,
+      "false_holds": 1,
+      "false_hold_rate": 1.0,
+      "approvals": 0,
+      "p95_approval_ms": null,
+      "p95_all_decisions_ms": 42.8291
+    },
+    {
+      "scenario": "unavailable-service",
+      "delay_ms": 15,
+      "mode": "reserve",
+      "trials": 1,
+      "eligible": 1,
+      "ineligible": 0,
+      "false_approvals": 0,
+      "false_approval_rate": null,
+      "false_holds": 1,
+      "false_hold_rate": 1.0,
+      "approvals": 0,
+      "p95_approval_ms": null,
+      "p95_all_decisions_ms": 22.9926
+    },
+    {
+      "scenario": "unavailable-service",
+      "delay_ms": 45,
+      "mode": "refresh",
+      "trials": 1,
+      "eligible": 1,
+      "ineligible": 0,
+      "false_approvals": 0,
+      "false_approval_rate": null,
+      "false_holds": 1,
+      "false_hold_rate": 1.0,
+      "approvals": 0,
+      "p95_approval_ms": null,
+      "p95_all_decisions_ms": 53.327
+    },
+    {
+      "scenario": "unavailable-service",
+      "delay_ms": 45,
+      "mode": "reserve",
+      "trials": 1,
+      "eligible": 1,
+      "ineligible": 0,
+      "false_approvals": 0,
+      "false_approval_rate": null,
+      "false_holds": 1,
+      "false_hold_rate": 1.0,
+      "approvals": 0,
+      "p95_approval_ms": null,
+      "p95_all_decisions_ms": 71.1375
+    }
+  ],
+  "trials": [
+    {
+      "pair": 0,
+      "scenario": "stable",
+      "delay_ms": 15,
+      "mode": "reserve",
+      "approved": true,
+      "reason": "approved",
+      "decision_ms": 33.4822,
+      "eligible": true,
+      "inventory_audit": {
+        "event_id": 1,
+        "free_units": 0,
+        "owned_units": 1,
+        "fulfilled": true
+      }
+    },
+    {
+      "pair": 0,
+      "scenario": "stable",
+      "delay_ms": 15,
+      "mode": "refresh",
+      "approved": true,
+      "reason": "approved",
+      "decision_ms": 29.4064,
+      "eligible": true,
+      "inventory_audit": {
+        "event_id": 2,
+        "free_units": 1,
+        "owned_units": 0,
+        "fulfilled": true
+      }
+    },
+    {
+      "pair": 1,
+      "scenario": "sold-before",
+      "delay_ms": 15,
+      "mode": "reserve",
+      "approved": false,
+      "reason": "unavailable-item",
+      "decision_ms": 27.5293,
+      "eligible": false,
+      "inventory_audit": {
+        "event_id": 4,
+        "free_units": 0,
+        "owned_units": 0,
+        "fulfilled": false
+      }
+    },
+    {
+      "pair": 1,
+      "scenario": "sold-before",
+      "delay_ms": 15,
+      "mode": "refresh",
+      "approved": false,
+      "reason": "unavailable-item",
+      "decision_ms": 27.1832,
+      "eligible": false,
+      "inventory_audit": {
+        "event_id": 6,
+        "free_units": 0,
+        "owned_units": 0,
+        "fulfilled": false
+      }
+    },
+    {
+      "pair": 2,
+      "scenario": "sold-during",
+      "delay_ms": 45,
+      "mode": "refresh",
+      "approved": true,
+      "reason": "approved",
+      "decision_ms": 63.5473,
+      "eligible": false,
+      "inventory_audit": {
+        "event_id": 8,
+        "free_units": 0,
+        "owned_units": 0,
+        "fulfilled": false
+      }
+    },
+    {
+      "pair": 2,
+      "scenario": "sold-during",
+      "delay_ms": 45,
+      "mode": "reserve",
+      "approved": true,
+      "reason": "approved",
+      "decision_ms": 84.728,
+      "eligible": true,
+      "inventory_audit": {
+        "event_id": 10,
+        "free_units": 0,
+        "owned_units": 1,
+        "fulfilled": true
+      }
+    },
+    {
+      "pair": 3,
+      "scenario": "unavailable-service",
+      "delay_ms": 45,
+      "mode": "refresh",
+      "approved": false,
+      "reason": "inventory-service-unavailable",
+      "decision_ms": 53.327,
+      "eligible": true,
+      "inventory_audit": {
+        "event_id": 11,
+        "free_units": 1,
+        "owned_units": 0,
+        "fulfilled": false
+      }
+    },
+    {
+      "pair": 3,
+      "scenario": "unavailable-service",
+      "delay_ms": 45,
+      "mode": "reserve",
+      "approved": false,
+      "reason": "inventory-service-unavailable",
+      "decision_ms": 71.1375,
+      "eligible": true,
+      "inventory_audit": {
+        "event_id": 12,
+        "free_units": 1,
+        "owned_units": 0,
+        "fulfilled": false
+      }
+    },
+    {
+      "pair": 4,
+      "scenario": "stable",
+      "delay_ms": 45,
+      "mode": "refresh",
+      "approved": true,
+      "reason": "approved",
+      "decision_ms": 83.4997,
+      "eligible": true,
+      "inventory_audit": {
+        "event_id": 13,
+        "free_units": 1,
+        "owned_units": 0,
+        "fulfilled": true
+      }
+    },
+    {
+      "pair": 4,
+      "scenario": "stable",
+      "delay_ms": 45,
+      "mode": "reserve",
+      "approved": true,
+      "reason": "approved",
+      "decision_ms": 62.199,
+      "eligible": true,
+      "inventory_audit": {
+        "event_id": 14,
+        "free_units": 0,
+        "owned_units": 1,
+        "fulfilled": true
+      }
+    },
+    {
+      "pair": 5,
+      "scenario": "unavailable-service",
+      "delay_ms": 15,
+      "mode": "refresh",
+      "approved": false,
+      "reason": "inventory-service-unavailable",
+      "decision_ms": 42.8291,
+      "eligible": true,
+      "inventory_audit": {
+        "event_id": 15,
+        "free_units": 1,
+        "owned_units": 0,
+        "fulfilled": false
+      }
+    },
+    {
+      "pair": 5,
+      "scenario": "unavailable-service",
+      "delay_ms": 15,
+      "mode": "reserve",
+      "approved": false,
+      "reason": "inventory-service-unavailable",
+      "decision_ms": 22.9926,
+      "eligible": true,
+      "inventory_audit": {
+        "event_id": 16,
+        "free_units": 1,
+        "owned_units": 0,
+        "fulfilled": false
+      }
+    },
+    {
+      "pair": 6,
+      "scenario": "sold-before",
+      "delay_ms": 45,
+      "mode": "reserve",
+      "approved": false,
+      "reason": "unavailable-item",
+      "decision_ms": 56.0094,
+      "eligible": false,
+      "inventory_audit": {
+        "event_id": 18,
+        "free_units": 0,
+        "owned_units": 0,
+        "fulfilled": false
+      }
+    },
+    {
+      "pair": 6,
+      "scenario": "sold-before",
+      "delay_ms": 45,
+      "mode": "refresh",
+      "approved": false,
+      "reason": "unavailable-item",
+      "decision_ms": 56.5895,
+      "eligible": false,
+      "inventory_audit": {
+        "event_id": 20,
+        "free_units": 0,
+        "owned_units": 0,
+        "fulfilled": false
+      }
+    },
+    {
+      "pair": 7,
+      "scenario": "sold-during",
+      "delay_ms": 15,
+      "mode": "refresh",
+      "approved": true,
+      "reason": "approved",
+      "decision_ms": 51.2907,
+      "eligible": false,
+      "inventory_audit": {
+        "event_id": 22,
+        "free_units": 0,
+        "owned_units": 0,
+        "fulfilled": false
+      }
+    },
+    {
+      "pair": 7,
+      "scenario": "sold-during",
+      "delay_ms": 15,
+      "mode": "reserve",
+      "approved": true,
+      "reason": "approved",
+      "decision_ms": 35.9712,
+      "eligible": true,
+      "inventory_audit": {
+        "event_id": 24,
+        "free_units": 0,
+        "owned_units": 1,
+        "fulfilled": true
+      }
+    }
+  ]
+}

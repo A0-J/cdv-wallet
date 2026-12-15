@@ -1,0 +1,45 @@
+{
+  "runs": 24,
+  "initial_issued": 24,
+  "not_completed": [
+    {
+      "experiment": "recovery",
+      "policy": "EDR-Sync",
+      "fault": "loss",
+      "repeat": 0,
+      "initial_failure": null,
+      "stage": "credentials_provider:issue_payment_credential"
+    },
+    {
+      "experiment": "recovery",
+      "policy": "EDR-Sync",
+      "fault": "loss",
+      "repeat": 1,
+      "initial_failure": null,
+      "stage": "credentials_provider:issue_payment_credential"
+    },
+    {
+      "experiment": "e2e",
+      "policy": "EDR-Sync",
+      "fault": "loss",
+      "repeat": 0,
+      "initial_failure": null,
+      "stage": "credentials_provider:cp_refused"
+    },
+    {
+      "experiment": "e2e",
+      "policy": "EDR-Sync",
+      "fault": "loss",
+      "repeat": 1,
+      "initial_failure": null,
+      "stage": "credentials_provider:cp_refused"
+    }
+  ],
+  "model_calls": 334,
+  "cost_usd": 0.1596707,
+  "historical_pilot_log_hashes_unchanged": true,
+  "orders_by_experiment": {
+    "recovery": 10,
+    "e2e": 10
+  }
+}

@@ -1,0 +1,3 @@
+2026-12-14 11:13:27,597 - shopping_agent - INFO - Cleared log file for new session: 05ad6bae...
+2026-12-14 11:13:27,597 - shopping_agent - INFO - A2A message/stream received session=05ad6bae... text="When is the SuperShoe limited edition Gold sneaker drop? I need size 9 women's."
+2026-12-14 11:13:33,234 - shopping_agent - INFO - A2A message/stream received session=05ad6bae... text="Thread context (user last 8):\n  U: When is the SuperShoe limited edition Gold sneaker drop? I need size 9 women's.\nAgent"

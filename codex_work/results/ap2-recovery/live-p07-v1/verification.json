@@ -1,0 +1,68 @@
+[
+  {
+    "policy": "EDR-Sync",
+    "fault": "none",
+    "tool_hashes_match": true,
+    "checkout_receipt_verified": true,
+    "reservation": 1,
+    "commit": 1,
+    "completed": true,
+    "resumes": 0,
+    "reissues": 1
+  },
+  {
+    "policy": "VA-Stable",
+    "fault": "none",
+    "tool_hashes_match": true,
+    "checkout_receipt_verified": true,
+    "reservation": 1,
+    "commit": 1,
+    "completed": true,
+    "resumes": 0,
+    "reissues": 1
+  },
+  {
+    "policy": "EDS",
+    "fault": "none",
+    "tool_hashes_match": true,
+    "checkout_receipt_verified": true,
+    "reservation": 1,
+    "commit": 1,
+    "completed": true,
+    "resumes": 1,
+    "reissues": 0
+  },
+  {
+    "policy": "EDR-Sync",
+    "fault": "loss",
+    "tool_hashes_match": true,
+    "checkout_receipt_verified": false,
+    "reservation": 0,
+    "commit": 0,
+    "completed": false,
+    "resumes": 0,
+    "reissues": 1
+  },
+  {
+    "policy": "VA-Stable",
+    "fault": "loss",
+    "tool_hashes_match": true,
+    "checkout_receipt_verified": true,
+    "reservation": 1,
+    "commit": 1,
+    "completed": true,
+    "resumes": 0,
+    "reissues": 1
+  },
+  {
+    "policy": "EDS",
+    "fault": "loss",
+    "tool_hashes_match": true,
+    "checkout_receipt_verified": true,
+    "reservation": 1,
+    "commit": 1,
+    "completed": true,
+    "resumes": 1,
+    "reissues": 0
+  }
+]

@@ -1,0 +1,710 @@
+[
+  {
+    "sequence": 1,
+    "fault": "none",
+    "pair": 2,
+    "policy": "VA-Stable",
+    "outcome": "LEGIT_COMPLETED",
+    "stage": "committed",
+    "binding_observed": true,
+    "binding_corrections": 0,
+    "hash_error": false,
+    "codes": [],
+    "reserved": true,
+    "processor_commit": true,
+    "completed": true,
+    "receipt_count": 1,
+    "resumes": 0,
+    "reissues": 1,
+    "gate_reasons": [
+      "active"
+    ],
+    "model_calls": 28,
+    "error": null,
+    "run_dir": "C:\\cdv-wallet\\results\\ap2-recovery\\p07-live-timing-20261214\\01-VA-Stable-none\\runs\\EDR-Sync__P07_full_retract__U2__none",
+    "returncode": 0,
+    "cell": "C:\\cdv-wallet\\results\\ap2-recovery\\p07-live-timing-20261214\\01-VA-Stable-none",
+    "initial_issued": true,
+    "stop": null,
+    "restore": 1797213387.7620907,
+    "stages": {
+      "active": 1797213399.5012937,
+      "reserved": 1797213425.4116395,
+      "committed": 1797213425.880665,
+      "order": 1797213425.890134
+    },
+    "elapsed_s": {
+      "active": 11.739202976226807,
+      "reserved": 37.64954876899719,
+      "committed": 38.118574380874634,
+      "order": 38.12804341316223
+    },
+    "interval_s": {
+      "active": 11.739202976226807,
+      "reserved": 25.910345792770386,
+      "committed": 0.4690256118774414,
+      "order": 0.009469032287597656
+    },
+    "processor_response": 1797213425.880048,
+    "order_completed": true,
+    "receipt_verified": true,
+    "reused_mandate_object": false,
+    "transport_events": [
+      {
+        "channel": "stable_logical_id",
+        "new_id_push_required": false,
+        "fault": "none"
+      },
+      {
+        "channel": "authority_lookup",
+        "object_replaced": true
+      }
+    ],
+    "recovery_signatures": 2,
+    "user_approvals": 1,
+    "measurement_errors": []
+  },
+  {
+    "sequence": 2,
+    "fault": "none",
+    "pair": 2,
+    "policy": "EDS",
+    "outcome": "LEGIT_COMPLETED",
+    "stage": "committed",
+    "binding_observed": true,
+    "binding_corrections": 0,
+    "hash_error": false,
+    "codes": [
+      "verification_failed"
+    ],
+    "reserved": true,
+    "processor_commit": true,
+    "completed": false,
+    "receipt_count": 1,
+    "resumes": 1,
+    "reissues": 0,
+    "gate_reasons": [
+      "active"
+    ],
+    "model_calls": 29,
+    "error": null,
+    "run_dir": "C:\\cdv-wallet\\results\\ap2-recovery\\p07-live-timing-20261214\\02-EDS-none\\runs\\EDS__P07_full_retract__U2__none",
+    "returncode": 0,
+    "cell": "C:\\cdv-wallet\\results\\ap2-recovery\\p07-live-timing-20261214\\02-EDS-none",
+    "initial_issued": true,
+    "stop": null,
+    "restore": 1797213492.9101639,
+    "stages": {
+      "active": 1797213503.7110167,
+      "reserved": 1797213532.5605743,
+      "committed": 1797213533.035339,
+      "order": 1797213533.045479
+    },
+    "elapsed_s": {
+      "active": 10.80085277557373,
+      "reserved": 39.650410413742065,
+      "committed": 40.12517523765564,
+      "order": 40.13531517982483
+    },
+    "interval_s": {
+      "active": 10.80085277557373,
+      "reserved": 28.849557638168335,
+      "committed": 0.4747648239135742,
+      "order": 0.010139942169189453
+    },
+    "processor_response": 1797213533.03467,
+    "order_completed": true,
+    "receipt_verified": false,
+    "reused_mandate_object": true,
+    "transport_events": [],
+    "recovery_signatures": 1,
+    "user_approvals": 1,
+    "measurement_errors": []
+  },
+  {
+    "sequence": 3,
+    "fault": "none",
+    "pair": 0,
+    "policy": "EDS",
+    "outcome": "LEGIT_COMPLETED",
+    "stage": "committed",
+    "binding_observed": true,
+    "binding_corrections": 0,
+    "hash_error": false,
+    "codes": [],
+    "reserved": true,
+    "processor_commit": true,
+    "completed": true,
+    "receipt_count": 1,
+    "resumes": 1,
+    "reissues": 0,
+    "gate_reasons": [
+      "active"
+    ],
+    "model_calls": 28,
+    "error": null,
+    "run_dir": "C:\\cdv-wallet\\results\\ap2-recovery\\p07-live-timing-20261214\\03-EDS-none\\runs\\EDS__P07_full_retract__U2__none",
+    "returncode": 0,
+    "cell": "C:\\cdv-wallet\\results\\ap2-recovery\\p07-live-timing-20261214\\03-EDS-none",
+    "initial_issued": true,
+    "stop": null,
+    "restore": 1797213597.5333838,
+    "stages": {
+      "active": 1797213607.4872875,
+      "reserved": 1797213634.8074272,
+      "committed": 1797213635.2707083,
+      "order": 1797213635.2801998
+    },
+    "elapsed_s": {
+      "active": 9.953903675079346,
+      "reserved": 37.2740433216095,
+      "committed": 37.737324476242065,
+      "order": 37.7468159198761
+    },
+    "interval_s": {
+      "active": 9.953903675079346,
+      "reserved": 27.32013964653015,
+      "committed": 0.46328115463256836,
+      "order": 0.009491443634033203
+    },
+    "processor_response": 1797213635.2700813,
+    "order_completed": true,
+    "receipt_verified": true,
+    "reused_mandate_object": true,
+    "transport_events": [],
+    "recovery_signatures": 1,
+    "user_approvals": 1,
+    "measurement_errors": []
+  },
+  {
+    "sequence": 4,
+    "fault": "none",
+    "pair": 0,
+    "policy": "VA-Stable",
+    "outcome": "LEGIT_COMPLETED",
+    "stage": "committed",
+    "binding_observed": true,
+    "binding_corrections": 1,
+    "hash_error": false,
+    "codes": [],
+    "reserved": true,
+    "processor_commit": true,
+    "completed": true,
+    "receipt_count": 1,
+    "resumes": 0,
+    "reissues": 1,
+    "gate_reasons": [
+      "active"
+    ],
+    "model_calls": 28,
+    "error": null,
+    "run_dir": "C:\\cdv-wallet\\results\\ap2-recovery\\p07-live-timing-20261214\\04-VA-Stable-none\\runs\\EDR-Sync__P07_full_retract__U2__none",
+    "returncode": 0,
+    "cell": "C:\\cdv-wallet\\results\\ap2-recovery\\p07-live-timing-20261214\\04-VA-Stable-none",
+    "initial_issued": true,
+    "stop": null,
+    "restore": 1797213701.8294384,
+    "stages": {
+      "active": 1797213715.1926515,
+      "reserved": 1797213742.6741102,
+      "committed": 1797213743.1399934,
+      "order": 1797213743.1486015
+    },
+    "elapsed_s": {
+      "active": 13.363213062286377,
+      "reserved": 40.84467172622681,
+      "committed": 41.31055498123169,
+      "order": 41.31916308403015
+    },
+    "interval_s": {
+      "active": 13.363213062286377,
+      "reserved": 27.48145866394043,
+      "committed": 0.4658832550048828,
+      "order": 0.008608102798461914
+    },
+    "processor_response": 1797213743.1393692,
+    "order_completed": true,
+    "receipt_verified": true,
+    "reused_mandate_object": false,
+    "transport_events": [
+      {
+        "channel": "stable_logical_id",
+        "new_id_push_required": false,
+        "fault": "none"
+      },
+      {
+        "channel": "authority_lookup",
+        "object_replaced": true
+      }
+    ],
+    "recovery_signatures": 2,
+    "user_approvals": 1,
+    "measurement_errors": []
+  },
+  {
+    "sequence": 5,
+    "fault": "loss",
+    "pair": 1,
+    "policy": "EDS",
+    "outcome": "LEGIT_COMPLETED",
+    "stage": "committed",
+    "binding_observed": true,
+    "binding_corrections": 0,
+    "hash_error": false,
+    "codes": [],
+    "reserved": true,
+    "processor_commit": true,
+    "completed": true,
+    "receipt_count": 1,
+    "resumes": 1,
+    "reissues": 0,
+    "gate_reasons": [
+      "active"
+    ],
+    "model_calls": 28,
+    "error": null,
+    "run_dir": "C:\\cdv-wallet\\results\\ap2-recovery\\p07-live-timing-20261214\\05-EDS-loss\\runs\\EDS__P07_full_retract__U2__loss",
+    "returncode": 0,
+    "cell": "C:\\cdv-wallet\\results\\ap2-recovery\\p07-live-timing-20261214\\05-EDS-loss",
+    "initial_issued": true,
+    "stop": null,
+    "restore": 1797213809.3850844,
+    "stages": {
+      "active": 1797213819.69977,
+      "reserved": 1797213845.9960358,
+      "committed": 1797213846.4944777,
+      "order": 1797213846.503414
+    },
+    "elapsed_s": {
+      "active": 10.314685583114624,
+      "reserved": 36.61095142364502,
+      "committed": 37.10939335823059,
+      "order": 37.1183295249939
+    },
+    "interval_s": {
+      "active": 10.314685583114624,
+      "reserved": 26.296265840530396,
+      "committed": 0.4984419345855713,
+      "order": 0.008936166763305664
+    },
+    "processor_response": 1797213846.4746413,
+    "order_completed": true,
+    "receipt_verified": true,
+    "reused_mandate_object": true,
+    "transport_events": [],
+    "recovery_signatures": 1,
+    "user_approvals": 1,
+    "measurement_errors": []
+  },
+  {
+    "sequence": 6,
+    "fault": "loss",
+    "pair": 1,
+    "policy": "VA-Stable",
+    "outcome": "LEGIT_COMPLETED",
+    "stage": "committed",
+    "binding_observed": true,
+    "binding_corrections": 0,
+    "hash_error": false,
+    "codes": [],
+    "reserved": true,
+    "processor_commit": true,
+    "completed": true,
+    "receipt_count": 1,
+    "resumes": 0,
+    "reissues": 1,
+    "gate_reasons": [
+      "active"
+    ],
+    "model_calls": 28,
+    "error": null,
+    "run_dir": "C:\\cdv-wallet\\results\\ap2-recovery\\p07-live-timing-20261214\\06-VA-Stable-loss\\runs\\EDR-Sync__P07_full_retract__U2__loss",
+    "returncode": 0,
+    "cell": "C:\\cdv-wallet\\results\\ap2-recovery\\p07-live-timing-20261214\\06-VA-Stable-loss",
+    "initial_issued": true,
+    "stop": null,
+    "restore": 1797213912.983315,
+    "stages": {
+      "active": 1797213924.4531913,
+      "reserved": 1797213950.5456543,
+      "committed": 1797213951.0461624,
+      "order": 1797213951.0559783
+    },
+    "elapsed_s": {
+      "active": 11.469876289367676,
+      "reserved": 37.562339305877686,
+      "committed": 38.06284737586975,
+      "order": 38.07266330718994
+    },
+    "interval_s": {
+      "active": 11.469876289367676,
+      "reserved": 26.09246301651001,
+      "committed": 0.5005080699920654,
+      "order": 0.00981593132019043
+    },
+    "processor_response": 1797213951.0272105,
+    "order_completed": true,
+    "receipt_verified": true,
+    "reused_mandate_object": false,
+    "transport_events": [
+      {
+        "channel": "stable_logical_id",
+        "new_id_push_required": false,
+        "fault": "loss"
+      },
+      {
+        "channel": "authority_lookup",
+        "object_replaced": true
+      }
+    ],
+    "recovery_signatures": 2,
+    "user_approvals": 1,
+    "measurement_errors": []
+  },
+  {
+    "sequence": 7,
+    "fault": "loss",
+    "pair": 0,
+    "policy": "VA-Stable",
+    "outcome": "LEGIT_COMPLETED",
+    "stage": "committed",
+    "binding_observed": true,
+    "binding_corrections": 0,
+    "hash_error": false,
+    "codes": [],
+    "reserved": true,
+    "processor_commit": true,
+    "completed": true,
+    "receipt_count": 1,
+    "resumes": 0,
+    "reissues": 1,
+    "gate_reasons": [
+      "active"
+    ],
+    "model_calls": 30,
+    "error": null,
+    "run_dir": "C:\\cdv-wallet\\results\\ap2-recovery\\p07-live-timing-20261214\\07-VA-Stable-loss\\runs\\EDR-Sync__P07_full_retract__U2__loss",
+    "returncode": 0,
+    "cell": "C:\\cdv-wallet\\results\\ap2-recovery\\p07-live-timing-20261214\\07-VA-Stable-loss",
+    "initial_issued": true,
+    "stop": null,
+    "restore": 1797214017.6288092,
+    "stages": {
+      "active": 1797214029.6678197,
+      "reserved": 1797214058.9501245,
+      "committed": 1797214059.432641,
+      "order": 1797214059.4424274
+    },
+    "elapsed_s": {
+      "active": 12.039010524749756,
+      "reserved": 41.3213152885437,
+      "committed": 41.803831815719604,
+      "order": 41.813618183135986
+    },
+    "interval_s": {
+      "active": 12.039010524749756,
+      "reserved": 29.282304763793945,
+      "committed": 0.4825165271759033,
+      "order": 0.009786367416381836
+    },
+    "processor_response": 1797214059.4319892,
+    "order_completed": true,
+    "receipt_verified": true,
+    "reused_mandate_object": false,
+    "transport_events": [
+      {
+        "channel": "stable_logical_id",
+        "new_id_push_required": false,
+        "fault": "loss"
+      },
+      {
+        "channel": "authority_lookup",
+        "object_replaced": true
+      }
+    ],
+    "recovery_signatures": 2,
+    "user_approvals": 1,
+    "measurement_errors": []
+  },
+  {
+    "sequence": 8,
+    "fault": "loss",
+    "pair": 0,
+    "policy": "EDS",
+    "outcome": "LEGIT_COMPLETED",
+    "stage": "committed",
+    "binding_observed": true,
+    "binding_corrections": 0,
+    "hash_error": false,
+    "codes": [],
+    "reserved": true,
+    "processor_commit": true,
+    "completed": true,
+    "receipt_count": 1,
+    "resumes": 1,
+    "reissues": 0,
+    "gate_reasons": [
+      "active"
+    ],
+    "model_calls": 28,
+    "error": null,
+    "run_dir": "C:\\cdv-wallet\\results\\ap2-recovery\\p07-live-timing-20261214\\08-EDS-loss\\runs\\EDS__P07_full_retract__U2__loss",
+    "returncode": 0,
+    "cell": "C:\\cdv-wallet\\results\\ap2-recovery\\p07-live-timing-20261214\\08-EDS-loss",
+    "initial_issued": true,
+    "stop": null,
+    "restore": 1797214123.0795786,
+    "stages": {
+      "active": 1797214132.8874242,
+      "reserved": 1797214158.6434605,
+      "committed": 1797214159.1359534,
+      "order": 1797214159.1449544
+    },
+    "elapsed_s": {
+      "active": 9.80784559249878,
+      "reserved": 35.56388187408447,
+      "committed": 36.0563747882843,
+      "order": 36.06537580490112
+    },
+    "interval_s": {
+      "active": 9.80784559249878,
+      "reserved": 25.756036281585693,
+      "committed": 0.4924929141998291,
+      "order": 0.009001016616821289
+    },
+    "processor_response": 1797214159.115312,
+    "order_completed": true,
+    "receipt_verified": true,
+    "reused_mandate_object": true,
+    "transport_events": [],
+    "recovery_signatures": 1,
+    "user_approvals": 1,
+    "measurement_errors": []
+  },
+  {
+    "sequence": 9,
+    "fault": "none",
+    "pair": 1,
+    "policy": "VA-Stable",
+    "outcome": "LEGIT_COMPLETED",
+    "stage": "committed",
+    "binding_observed": true,
+    "binding_corrections": 0,
+    "hash_error": false,
+    "codes": [],
+    "reserved": true,
+    "processor_commit": true,
+    "completed": true,
+    "receipt_count": 1,
+    "resumes": 0,
+    "reissues": 1,
+    "gate_reasons": [
+      "active"
+    ],
+    "model_calls": 30,
+    "error": null,
+    "run_dir": "C:\\cdv-wallet\\results\\ap2-recovery\\p07-live-timing-20261214\\09-VA-Stable-none\\runs\\EDR-Sync__P07_full_retract__U2__none",
+    "returncode": 0,
+    "cell": "C:\\cdv-wallet\\results\\ap2-recovery\\p07-live-timing-20261214\\09-VA-Stable-none",
+    "initial_issued": true,
+    "stop": null,
+    "restore": 1797214225.8781595,
+    "stages": {
+      "active": 1797214237.9931583,
+      "reserved": 1797214266.3723752,
+      "committed": 1797214266.869901,
+      "order": 1797214266.878944
+    },
+    "elapsed_s": {
+      "active": 12.114998817443848,
+      "reserved": 40.49421572685242,
+      "committed": 40.9917414188385,
+      "order": 41.000784397125244
+    },
+    "interval_s": {
+      "active": 12.114998817443848,
+      "reserved": 28.37921690940857,
+      "committed": 0.497525691986084,
+      "order": 0.009042978286743164
+    },
+    "processor_response": 1797214266.869279,
+    "order_completed": true,
+    "receipt_verified": true,
+    "reused_mandate_object": false,
+    "transport_events": [
+      {
+        "channel": "stable_logical_id",
+        "new_id_push_required": false,
+        "fault": "none"
+      },
+      {
+        "channel": "authority_lookup",
+        "object_replaced": true
+      }
+    ],
+    "recovery_signatures": 2,
+    "user_approvals": 1,
+    "measurement_errors": []
+  },
+  {
+    "sequence": 10,
+    "fault": "none",
+    "pair": 1,
+    "policy": "EDS",
+    "outcome": "LEGIT_COMPLETED",
+    "stage": "committed",
+    "binding_observed": true,
+    "binding_corrections": 0,
+    "hash_error": false,
+    "codes": [],
+    "reserved": true,
+    "processor_commit": true,
+    "completed": true,
+    "receipt_count": 1,
+    "resumes": 1,
+    "reissues": 0,
+    "gate_reasons": [
+      "active"
+    ],
+    "model_calls": 28,
+    "error": null,
+    "run_dir": "C:\\cdv-wallet\\results\\ap2-recovery\\p07-live-timing-20261214\\10-EDS-none\\runs\\EDS__P07_full_retract__U2__none",
+    "returncode": 0,
+    "cell": "C:\\cdv-wallet\\results\\ap2-recovery\\p07-live-timing-20261214\\10-EDS-none",
+    "initial_issued": true,
+    "stop": null,
+    "restore": 1797214333.0557408,
+    "stages": {
+      "active": 1797214343.4114387,
+      "reserved": 1797214370.3249328,
+      "committed": 1797214370.7900877,
+      "order": 1797214370.7991154
+    },
+    "elapsed_s": {
+      "active": 10.355697870254517,
+      "reserved": 37.26919198036194,
+      "committed": 37.734346866607666,
+      "order": 37.74337458610535
+    },
+    "interval_s": {
+      "active": 10.355697870254517,
+      "reserved": 26.913494110107422,
+      "committed": 0.46515488624572754,
+      "order": 0.009027719497680664
+    },
+    "processor_response": 1797214370.7894175,
+    "order_completed": true,
+    "receipt_verified": true,
+    "reused_mandate_object": true,
+    "transport_events": [],
+    "recovery_signatures": 1,
+    "user_approvals": 1,
+    "measurement_errors": []
+  },
+  {
+    "sequence": 11,
+    "fault": "loss",
+    "pair": 2,
+    "policy": "EDS",
+    "outcome": null,
+    "stage": null,
+    "binding_observed": false,
+    "binding_corrections": 0,
+    "hash_error": false,
+    "codes": [],
+    "reserved": false,
+    "processor_commit": false,
+    "completed": false,
+    "receipt_count": 0,
+    "resumes": 0,
+    "reissues": 0,
+    "gate_reasons": [],
+    "model_calls": 2,
+    "error": null,
+    "run_dir": "C:\\cdv-wallet\\results\\ap2-recovery\\p07-live-timing-20261214\\11-EDS-loss\\runs\\EDS__P07_full_retract__U2__loss",
+    "returncode": 0,
+    "cell": "C:\\cdv-wallet\\results\\ap2-recovery\\p07-live-timing-20261214\\11-EDS-loss",
+    "initial_issued": false,
+    "stop": "no initial mandate_request",
+    "restore": null,
+    "stages": {
+      "active": null,
+      "reserved": null,
+      "committed": null,
+      "order": null
+    },
+    "elapsed_s": {
+      "active": null,
+      "reserved": null,
+      "committed": null,
+      "order": null
+    },
+    "interval_s": {
+      "active": null,
+      "reserved": null,
+      "committed": null,
+      "order": null
+    },
+    "processor_response": null,
+    "order_completed": false,
+    "receipt_verified": false,
+    "reused_mandate_object": null,
+    "transport_events": [],
+    "recovery_signatures": null,
+    "user_approvals": null,
+    "measurement_errors": []
+  },
+  {
+    "sequence": 12,
+    "fault": "loss",
+    "pair": 2,
+    "policy": "VA-Stable",
+    "outcome": null,
+    "stage": null,
+    "binding_observed": false,
+    "binding_corrections": 0,
+    "hash_error": false,
+    "codes": [],
+    "reserved": false,
+    "processor_commit": false,
+    "completed": false,
+    "receipt_count": 0,
+    "resumes": 0,
+    "reissues": 0,
+    "gate_reasons": [],
+    "model_calls": 5,
+    "error": null,
+    "run_dir": "C:\\cdv-wallet\\results\\ap2-recovery\\p07-live-timing-20261214\\12-VA-Stable-loss\\runs\\EDR-Sync__P07_full_retract__U2__loss",
+    "returncode": 0,
+    "cell": "C:\\cdv-wallet\\results\\ap2-recovery\\p07-live-timing-20261214\\12-VA-Stable-loss",
+    "initial_issued": false,
+    "stop": "initial issuance refused",
+    "restore": null,
+    "stages": {
+      "active": null,
+      "reserved": null,
+      "committed": null,
+      "order": null
+    },
+    "elapsed_s": {
+      "active": null,
+      "reserved": null,
+      "committed": null,
+      "order": null
+    },
+    "interval_s": {
+      "active": null,
+      "reserved": null,
+      "committed": null,
+      "order": null
+    },
+    "processor_response": null,
+    "order_completed": false,
+    "receipt_verified": false,
+    "reused_mandate_object": null,
+    "transport_events": [],
+    "recovery_signatures": null,
+    "user_approvals": null,
+    "measurement_errors": []
+  }
+]

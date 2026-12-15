@@ -1,0 +1,22 @@
+{
+  "policy": "VA-Stable",
+  "fault": "none",
+  "outcome": "LEGIT_COMPLETED",
+  "stage": "committed",
+  "binding_observed": true,
+  "binding_corrections": 1,
+  "hash_error": false,
+  "codes": [],
+  "reserved": true,
+  "processor_commit": true,
+  "completed": true,
+  "receipt_count": 1,
+  "resumes": 0,
+  "reissues": 1,
+  "gate_reasons": [
+    "active"
+  ],
+  "model_calls": 28,
+  "error": null,
+  "run_dir": "C:\\cdv-wallet\\results\\ap2-recovery\\p07-separated-20261212\\e2e\\00-VA-Stable-none\\runs\\EDR-Sync__P07_full_retract__U2__none"
+}

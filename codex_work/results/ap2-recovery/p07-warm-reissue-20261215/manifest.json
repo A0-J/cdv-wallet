@@ -1,0 +1,68 @@
+{
+  "seed": 20261215,
+  "trace": "C:\\cdv-wallet\\results\\ap2-recovery\\p07-live-timing-20261214\\01-VA-Stable-none\\runs\\EDR-Sync__P07_full_retract__U2__none\\events.jsonl",
+  "trace_sha256": "99e576c85a262b31b6007e7f605d64d548e07cfbb51eef6046dd90be0f3edd2e",
+  "cells": [
+    [
+      "loss",
+      1,
+      "VA-Stable"
+    ],
+    [
+      "loss",
+      1,
+      "EDS"
+    ],
+    [
+      "loss",
+      2,
+      "EDS"
+    ],
+    [
+      "loss",
+      2,
+      "VA-Stable"
+    ],
+    [
+      "none",
+      1,
+      "EDS"
+    ],
+    [
+      "none",
+      1,
+      "VA-Stable"
+    ],
+    [
+      "loss",
+      0,
+      "EDS"
+    ],
+    [
+      "loss",
+      0,
+      "VA-Stable"
+    ],
+    [
+      "none",
+      0,
+      "VA-Stable"
+    ],
+    [
+      "none",
+      0,
+      "EDS"
+    ],
+    [
+      "none",
+      2,
+      "VA-Stable"
+    ],
+    [
+      "none",
+      2,
+      "EDS"
+    ]
+  ],
+  "warm_reissue": true
+}

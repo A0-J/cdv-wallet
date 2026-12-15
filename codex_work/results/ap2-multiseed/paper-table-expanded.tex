@@ -1,0 +1,23 @@
+\begin{table*}[t]
+\centering
+\small
+\setlength{\tabcolsep}{3pt}
+\caption{Independent AP2 sandbox under concurrent demand. Estimates are shown with pointwise 95\% confidence intervals. False approvals and false holds use unfulfillable and fulfillable orders as their respective denominators. Latency uses 10,000 matched-burst bootstrap draws stratified by seed and condition. The error difference is reservation minus refresh in percentage points. The design fixes this difference at zero for concurrency 1. Total orders 13,664 across 7 seeds.}
+\label{tab:ap2-multiseed}
+\begin{tabular}{rlrrrrr}
+\hline
+Concurrent & Policy & Orders & False approval (\%) & False hold (\%) & Approval p95 (ms) & \shortstack{False approval\\difference (pp)} \\
+\hline
+1 & Refresh & 112 & 0.0 [0.0, 12.3] & 33.3 [20.6, 48.0] & 92.33 [91.49, 104.41] &  \\
+1 & Atomic reservation & 112 & 0.0 [0.0, 12.3] & 33.3 [20.6, 48.0] & 94.85 [91.07, 103.74] & 0.0 [0.0, 0.0] \\
+4 & Refresh & 448 & 33.3 [15.8, 56.5] & 40.0 [24.7, 57.6] & 221.52 [189.06, 295.76] &  \\
+4 & Atomic reservation & 448 & 0.0 [0.0, 8.5] & 40.0 [24.7, 57.6] & 172.81 [167.43, 182.07] & -33.3 [-33.3, -25.1] \\
+8 & Refresh & 896 & 33.3 [15.8, 56.5] & 40.0 [24.7, 57.6] & 533.40 [421.82, 576.45] &  \\
+8 & Atomic reservation & 896 & 0.0 [0.0, 8.5] & 40.0 [24.7, 57.6] & 463.11 [306.58, 506.69] & -33.3 [-33.3, -25.1] \\
+16 & Refresh & 1792 & 33.3 [15.8, 56.5] & 40.0 [24.7, 57.6] & 641.87 [575.63, 929.53] &  \\
+16 & Atomic reservation & 1792 & 0.0 [0.0, 8.5] & 40.0 [24.7, 57.6] & 557.75 [545.16, 578.68] & -33.3 [-33.3, -25.1] \\
+32 & Refresh & 3584 & 33.3 [15.8, 56.5] & 40.0 [24.7, 57.6] & 1992.55 [1722.70, 2074.57] &  \\
+32 & Atomic reservation & 3584 & 0.0 [0.0, 8.5] & 40.0 [24.7, 57.6] & 1831.49 [1099.39, 2042.59] & -33.3 [-33.3, -25.1] \\
+\hline
+\end{tabular}
+\end{table*}

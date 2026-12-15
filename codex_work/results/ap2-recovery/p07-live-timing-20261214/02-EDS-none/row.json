@@ -1,0 +1,24 @@
+{
+  "policy": "EDS",
+  "fault": "none",
+  "outcome": "LEGIT_COMPLETED",
+  "stage": "committed",
+  "binding_observed": true,
+  "binding_corrections": 0,
+  "hash_error": false,
+  "codes": [
+    "verification_failed"
+  ],
+  "reserved": true,
+  "processor_commit": true,
+  "completed": false,
+  "receipt_count": 1,
+  "resumes": 1,
+  "reissues": 0,
+  "gate_reasons": [
+    "active"
+  ],
+  "model_calls": 29,
+  "error": null,
+  "run_dir": "C:\\cdv-wallet\\results\\ap2-recovery\\p07-live-timing-20261214\\02-EDS-none\\runs\\EDS__P07_full_retract__U2__none"
+}

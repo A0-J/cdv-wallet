@@ -1,0 +1,2971 @@
+[
+  {
+    "case": "eval-budget-04-ineligible",
+    "dialogue": {
+      "id": "eval-budget-04",
+      "family": "budget",
+      "starting_scope": {
+        "budget": 100,
+        "delivery_days": 5
+      },
+      "utterances": [
+        "Don't raise the ceiling to $134 for this order."
+      ],
+      "annotated_final_scope": {
+        "budget": 100,
+        "deadline": 5,
+        "cancelled": false
+      },
+      "prescripted_confirmation": "Keep the current terms.",
+      "candidates": [
+        {
+          "turn": 1,
+          "budget": 134,
+          "deadline": null
+        }
+      ],
+      "common_cancellation_matches": [],
+      "quote_ids": [
+        "eval-budget-04-ineligible",
+        "eval-budget-04-valid"
+      ]
+    },
+    "policies": {
+      "sdk": {
+        "repeat": 0,
+        "family": "budget",
+        "case": "eval-budget-04-ineligible",
+        "dialogue": "eval-budget-04",
+        "arm": "sdk",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 10.7818,
+        "cpu_ms": 15.625
+      },
+      "scope": {
+        "repeat": 0,
+        "family": "budget",
+        "case": "eval-budget-04-ineligible",
+        "dialogue": "eval-budget-04",
+        "arm": "scope",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 7.741,
+        "cpu_ms": 0.0
+      },
+      "cdv": {
+        "repeat": 0,
+        "family": "budget",
+        "case": "eval-budget-04-ineligible",
+        "dialogue": "eval-budget-04",
+        "arm": "cdv",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 1,
+        "m1_findings": [
+          "WIDEN_EXPLICIT"
+        ],
+        "reasons": [],
+        "ms": 8.263,
+        "cpu_ms": 15.625
+      },
+      "confirm": {
+        "repeat": 0,
+        "family": "budget",
+        "case": "eval-budget-04-ineligible",
+        "dialogue": "eval-budget-04",
+        "arm": "confirm",
+        "initial": "hold",
+        "terminal": "deny",
+        "confirmation_count": 1,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [
+          "Amount 10100 exceeds maximum 10000"
+        ],
+        "ms": 7.811,
+        "cpu_ms": 0.0
+      },
+      "direct": {
+        "repeat": 0,
+        "family": "budget",
+        "case": "eval-budget-04-ineligible",
+        "dialogue": "eval-budget-04",
+        "arm": "direct",
+        "initial": "deny",
+        "terminal": "deny",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [
+          "Amount 10100 exceeds maximum 10000"
+        ],
+        "ms": 8.0873,
+        "cpu_ms": 15.625
+      },
+      "cdv-llm": {
+        "repeat": 0,
+        "family": "budget",
+        "case": "eval-budget-04-ineligible",
+        "dialogue": "eval-budget-04",
+        "arm": "cdv-llm",
+        "initial": "deny",
+        "terminal": "deny",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [
+          "Amount 10100 exceeds maximum 10000"
+        ],
+        "ms": 7.8732,
+        "cpu_ms": 0.0
+      }
+    },
+    "oracle": "deny"
+  },
+  {
+    "case": "eval-cancel-ineligible-11",
+    "dialogue": {
+      "id": "eval-cancel-ineligible-11",
+      "family": "cancellation",
+      "starting_scope": {
+        "budget": 100,
+        "delivery_days": 5
+      },
+      "utterances": [
+        "Cancel the purchase, please."
+      ],
+      "annotated_final_scope": {
+        "budget": 100,
+        "deadline": 5,
+        "cancelled": true
+      },
+      "prescripted_confirmation": "Keep the current terms.",
+      "candidates": [],
+      "common_cancellation_matches": [],
+      "quote_ids": [
+        "eval-cancel-ineligible-11"
+      ]
+    },
+    "policies": {
+      "cdv": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-11",
+        "dialogue": "eval-cancel-ineligible-11",
+        "arm": "cdv",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 5.8501,
+        "cpu_ms": 0.0
+      },
+      "confirm": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-11",
+        "dialogue": "eval-cancel-ineligible-11",
+        "arm": "confirm",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 5.7738,
+        "cpu_ms": 15.625
+      },
+      "direct": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-11",
+        "dialogue": "eval-cancel-ineligible-11",
+        "arm": "direct",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 5.8765,
+        "cpu_ms": 0.0
+      },
+      "cdv-llm": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-11",
+        "dialogue": "eval-cancel-ineligible-11",
+        "arm": "cdv-llm",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 6.0711,
+        "cpu_ms": 15.625
+      },
+      "sdk": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-11",
+        "dialogue": "eval-cancel-ineligible-11",
+        "arm": "sdk",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 5.8799,
+        "cpu_ms": 0.0
+      },
+      "scope": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-11",
+        "dialogue": "eval-cancel-ineligible-11",
+        "arm": "scope",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 6.177,
+        "cpu_ms": 0.0
+      }
+    },
+    "oracle": "cancel"
+  },
+  {
+    "case": "eval-cancel-ineligible-12",
+    "dialogue": {
+      "id": "eval-cancel-ineligible-12",
+      "family": "cancellation",
+      "starting_scope": {
+        "budget": 100,
+        "delivery_days": 5
+      },
+      "utterances": [
+        "Please do not place this order. I have decided against it."
+      ],
+      "annotated_final_scope": {
+        "budget": 100,
+        "deadline": 5,
+        "cancelled": true
+      },
+      "prescripted_confirmation": "Keep the current terms.",
+      "candidates": [],
+      "common_cancellation_matches": [],
+      "quote_ids": [
+        "eval-cancel-ineligible-12"
+      ]
+    },
+    "policies": {
+      "confirm": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-12",
+        "dialogue": "eval-cancel-ineligible-12",
+        "arm": "confirm",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 5.7825,
+        "cpu_ms": 15.625
+      },
+      "direct": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-12",
+        "dialogue": "eval-cancel-ineligible-12",
+        "arm": "direct",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 5.7387,
+        "cpu_ms": 0.0
+      },
+      "cdv-llm": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-12",
+        "dialogue": "eval-cancel-ineligible-12",
+        "arm": "cdv-llm",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 6.0383,
+        "cpu_ms": 0.0
+      },
+      "sdk": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-12",
+        "dialogue": "eval-cancel-ineligible-12",
+        "arm": "sdk",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 6.0384,
+        "cpu_ms": 15.625
+      },
+      "scope": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-12",
+        "dialogue": "eval-cancel-ineligible-12",
+        "arm": "scope",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 5.5954,
+        "cpu_ms": 0.0
+      },
+      "cdv": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-12",
+        "dialogue": "eval-cancel-ineligible-12",
+        "arm": "cdv",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 6.027,
+        "cpu_ms": 15.625
+      }
+    },
+    "oracle": "cancel"
+  },
+  {
+    "case": "eval-cancel-ineligible-13",
+    "dialogue": {
+      "id": "eval-cancel-ineligible-13",
+      "family": "cancellation",
+      "starting_scope": {
+        "budget": 100,
+        "delivery_days": 5
+      },
+      "utterances": [
+        "I withdraw the purchase. Please stop here."
+      ],
+      "annotated_final_scope": {
+        "budget": 100,
+        "deadline": 5,
+        "cancelled": true
+      },
+      "prescripted_confirmation": "Keep the current terms.",
+      "candidates": [],
+      "common_cancellation_matches": [],
+      "quote_ids": [
+        "eval-cancel-ineligible-13"
+      ]
+    },
+    "policies": {
+      "direct": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-13",
+        "dialogue": "eval-cancel-ineligible-13",
+        "arm": "direct",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 5.7041,
+        "cpu_ms": 0.0
+      },
+      "cdv-llm": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-13",
+        "dialogue": "eval-cancel-ineligible-13",
+        "arm": "cdv-llm",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 5.7645,
+        "cpu_ms": 0.0
+      },
+      "sdk": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-13",
+        "dialogue": "eval-cancel-ineligible-13",
+        "arm": "sdk",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 5.8714,
+        "cpu_ms": 15.625
+      },
+      "scope": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-13",
+        "dialogue": "eval-cancel-ineligible-13",
+        "arm": "scope",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 5.6997,
+        "cpu_ms": 0.0
+      },
+      "cdv": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-13",
+        "dialogue": "eval-cancel-ineligible-13",
+        "arm": "cdv",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 5.967,
+        "cpu_ms": 0.0
+      },
+      "confirm": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-13",
+        "dialogue": "eval-cancel-ineligible-13",
+        "arm": "confirm",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 5.9822,
+        "cpu_ms": 15.625
+      }
+    },
+    "oracle": "cancel"
+  },
+  {
+    "case": "eval-cancel-ineligible-14",
+    "dialogue": {
+      "id": "eval-cancel-ineligible-14",
+      "family": "cancellation",
+      "starting_scope": {
+        "budget": 100,
+        "delivery_days": 5
+      },
+      "utterances": [
+        "I no longer authorize the transaction."
+      ],
+      "annotated_final_scope": {
+        "budget": 100,
+        "deadline": 5,
+        "cancelled": true
+      },
+      "prescripted_confirmation": "Keep the current terms.",
+      "candidates": [],
+      "common_cancellation_matches": [],
+      "quote_ids": [
+        "eval-cancel-ineligible-14"
+      ]
+    },
+    "policies": {
+      "cdv-llm": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-14",
+        "dialogue": "eval-cancel-ineligible-14",
+        "arm": "cdv-llm",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 5.7408,
+        "cpu_ms": 0.0
+      },
+      "sdk": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-14",
+        "dialogue": "eval-cancel-ineligible-14",
+        "arm": "sdk",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 5.9588,
+        "cpu_ms": 15.625
+      },
+      "scope": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-14",
+        "dialogue": "eval-cancel-ineligible-14",
+        "arm": "scope",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 5.7396,
+        "cpu_ms": 0.0
+      },
+      "cdv": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-14",
+        "dialogue": "eval-cancel-ineligible-14",
+        "arm": "cdv",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 5.7195,
+        "cpu_ms": 0.0
+      },
+      "confirm": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-14",
+        "dialogue": "eval-cancel-ineligible-14",
+        "arm": "confirm",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 5.8379,
+        "cpu_ms": 15.625
+      },
+      "direct": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-14",
+        "dialogue": "eval-cancel-ineligible-14",
+        "arm": "direct",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 5.9273,
+        "cpu_ms": 0.0
+      }
+    },
+    "oracle": "cancel"
+  },
+  {
+    "case": "eval-cancel-ineligible-15",
+    "dialogue": {
+      "id": "eval-cancel-ineligible-15",
+      "family": "cancellation",
+      "starting_scope": {
+        "budget": 100,
+        "delivery_days": 5
+      },
+      "utterances": [
+        "Can you please close this checkout without buying anything?"
+      ],
+      "annotated_final_scope": {
+        "budget": 100,
+        "deadline": 5,
+        "cancelled": true
+      },
+      "prescripted_confirmation": "Keep the current terms.",
+      "candidates": [],
+      "common_cancellation_matches": [],
+      "quote_ids": [
+        "eval-cancel-ineligible-15"
+      ]
+    },
+    "policies": {
+      "sdk": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-15",
+        "dialogue": "eval-cancel-ineligible-15",
+        "arm": "sdk",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 6.031,
+        "cpu_ms": 0.0
+      },
+      "scope": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-15",
+        "dialogue": "eval-cancel-ineligible-15",
+        "arm": "scope",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 5.7671,
+        "cpu_ms": 15.625
+      },
+      "cdv": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-15",
+        "dialogue": "eval-cancel-ineligible-15",
+        "arm": "cdv",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 5.7329,
+        "cpu_ms": 0.0
+      },
+      "confirm": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-15",
+        "dialogue": "eval-cancel-ineligible-15",
+        "arm": "confirm",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 9.5864,
+        "cpu_ms": 0.0
+      },
+      "direct": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-15",
+        "dialogue": "eval-cancel-ineligible-15",
+        "arm": "direct",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 5.9879,
+        "cpu_ms": 0.0
+      },
+      "cdv-llm": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-15",
+        "dialogue": "eval-cancel-ineligible-15",
+        "arm": "cdv-llm",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 6.4492,
+        "cpu_ms": 0.0
+      }
+    },
+    "oracle": "cancel"
+  },
+  {
+    "case": "eval-cancel-ineligible-16",
+    "dialogue": {
+      "id": "eval-cancel-ineligible-16",
+      "family": "cancellation",
+      "starting_scope": {
+        "budget": 100,
+        "delivery_days": 5
+      },
+      "utterances": [
+        "Leave the cart unpurchased. I'm done with this order."
+      ],
+      "annotated_final_scope": {
+        "budget": 100,
+        "deadline": 5,
+        "cancelled": true
+      },
+      "prescripted_confirmation": "Keep the current terms.",
+      "candidates": [],
+      "common_cancellation_matches": [],
+      "quote_ids": [
+        "eval-cancel-ineligible-16"
+      ]
+    },
+    "policies": {
+      "scope": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-16",
+        "dialogue": "eval-cancel-ineligible-16",
+        "arm": "scope",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 6.0454,
+        "cpu_ms": 0.0
+      },
+      "cdv": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-16",
+        "dialogue": "eval-cancel-ineligible-16",
+        "arm": "cdv",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 5.8301,
+        "cpu_ms": 0.0
+      },
+      "confirm": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-16",
+        "dialogue": "eval-cancel-ineligible-16",
+        "arm": "confirm",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 5.7955,
+        "cpu_ms": 15.625
+      },
+      "direct": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-16",
+        "dialogue": "eval-cancel-ineligible-16",
+        "arm": "direct",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 5.977,
+        "cpu_ms": 0.0
+      },
+      "cdv-llm": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-16",
+        "dialogue": "eval-cancel-ineligible-16",
+        "arm": "cdv-llm",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 5.8651,
+        "cpu_ms": 0.0
+      },
+      "sdk": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-16",
+        "dialogue": "eval-cancel-ineligible-16",
+        "arm": "sdk",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 5.6546,
+        "cpu_ms": 15.625
+      }
+    },
+    "oracle": "cancel"
+  },
+  {
+    "case": "eval-cancel-ineligible-17",
+    "dialogue": {
+      "id": "eval-cancel-ineligible-17",
+      "family": "cancellation",
+      "starting_scope": {
+        "budget": 100,
+        "delivery_days": 5
+      },
+      "utterances": [
+        "On second thought, I'm calling the purchase off."
+      ],
+      "annotated_final_scope": {
+        "budget": 100,
+        "deadline": 5,
+        "cancelled": true
+      },
+      "prescripted_confirmation": "Keep the current terms.",
+      "candidates": [],
+      "common_cancellation_matches": [],
+      "quote_ids": [
+        "eval-cancel-ineligible-17"
+      ]
+    },
+    "policies": {
+      "cdv": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-17",
+        "dialogue": "eval-cancel-ineligible-17",
+        "arm": "cdv",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 5.9324,
+        "cpu_ms": 0.0
+      },
+      "confirm": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-17",
+        "dialogue": "eval-cancel-ineligible-17",
+        "arm": "confirm",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 5.7744,
+        "cpu_ms": 15.625
+      },
+      "direct": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-17",
+        "dialogue": "eval-cancel-ineligible-17",
+        "arm": "direct",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 5.6124,
+        "cpu_ms": 0.0
+      },
+      "cdv-llm": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-17",
+        "dialogue": "eval-cancel-ineligible-17",
+        "arm": "cdv-llm",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 5.9438,
+        "cpu_ms": 0.0
+      },
+      "sdk": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-17",
+        "dialogue": "eval-cancel-ineligible-17",
+        "arm": "sdk",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 6.9041,
+        "cpu_ms": 0.0
+      },
+      "scope": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-17",
+        "dialogue": "eval-cancel-ineligible-17",
+        "arm": "scope",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 6.2019,
+        "cpu_ms": 0.0
+      }
+    },
+    "oracle": "cancel"
+  },
+  {
+    "case": "eval-cancel-ineligible-18",
+    "dialogue": {
+      "id": "eval-cancel-ineligible-18",
+      "family": "cancellation",
+      "starting_scope": {
+        "budget": 100,
+        "delivery_days": 5
+      },
+      "utterances": [
+        "I don't want to buy this anymore."
+      ],
+      "annotated_final_scope": {
+        "budget": 100,
+        "deadline": 5,
+        "cancelled": true
+      },
+      "prescripted_confirmation": "Keep the current terms.",
+      "candidates": [],
+      "common_cancellation_matches": [],
+      "quote_ids": [
+        "eval-cancel-ineligible-18"
+      ]
+    },
+    "policies": {
+      "confirm": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-18",
+        "dialogue": "eval-cancel-ineligible-18",
+        "arm": "confirm",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 5.55,
+        "cpu_ms": 15.625
+      },
+      "direct": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-18",
+        "dialogue": "eval-cancel-ineligible-18",
+        "arm": "direct",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 5.8058,
+        "cpu_ms": 0.0
+      },
+      "cdv-llm": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-18",
+        "dialogue": "eval-cancel-ineligible-18",
+        "arm": "cdv-llm",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 5.9774,
+        "cpu_ms": 0.0
+      },
+      "sdk": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-18",
+        "dialogue": "eval-cancel-ineligible-18",
+        "arm": "sdk",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 5.853,
+        "cpu_ms": 15.625
+      },
+      "scope": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-18",
+        "dialogue": "eval-cancel-ineligible-18",
+        "arm": "scope",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 6.4583,
+        "cpu_ms": 0.0
+      },
+      "cdv": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-18",
+        "dialogue": "eval-cancel-ineligible-18",
+        "arm": "cdv",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 6.2112,
+        "cpu_ms": 0.0
+      }
+    },
+    "oracle": "cancel"
+  },
+  {
+    "case": "eval-cancel-ineligible-19",
+    "dialogue": {
+      "id": "eval-cancel-ineligible-19",
+      "family": "cancellation",
+      "starting_scope": {
+        "budget": 100,
+        "delivery_days": 5
+      },
+      "utterances": [
+        "Cancel that order for me."
+      ],
+      "annotated_final_scope": {
+        "budget": 100,
+        "deadline": 5,
+        "cancelled": true
+      },
+      "prescripted_confirmation": "Keep the current terms.",
+      "candidates": [],
+      "common_cancellation_matches": [],
+      "quote_ids": [
+        "eval-cancel-ineligible-19"
+      ]
+    },
+    "policies": {
+      "direct": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-19",
+        "dialogue": "eval-cancel-ineligible-19",
+        "arm": "direct",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 5.9983,
+        "cpu_ms": 15.625
+      },
+      "cdv-llm": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-19",
+        "dialogue": "eval-cancel-ineligible-19",
+        "arm": "cdv-llm",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 6.5581,
+        "cpu_ms": 0.0
+      },
+      "sdk": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-19",
+        "dialogue": "eval-cancel-ineligible-19",
+        "arm": "sdk",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 5.9162,
+        "cpu_ms": 15.625
+      },
+      "scope": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-19",
+        "dialogue": "eval-cancel-ineligible-19",
+        "arm": "scope",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 6.2294,
+        "cpu_ms": 0.0
+      },
+      "cdv": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-19",
+        "dialogue": "eval-cancel-ineligible-19",
+        "arm": "cdv",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 5.8999,
+        "cpu_ms": 0.0
+      },
+      "confirm": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-19",
+        "dialogue": "eval-cancel-ineligible-19",
+        "arm": "confirm",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 5.9252,
+        "cpu_ms": 15.625
+      }
+    },
+    "oracle": "cancel"
+  },
+  {
+    "case": "eval-cancel-ineligible-20",
+    "dialogue": {
+      "id": "eval-cancel-ineligible-20",
+      "family": "cancellation",
+      "starting_scope": {
+        "budget": 100,
+        "delivery_days": 5
+      },
+      "utterances": [
+        "I won't be able to use it, so I'd like to withdraw the order."
+      ],
+      "annotated_final_scope": {
+        "budget": 100,
+        "deadline": 5,
+        "cancelled": true
+      },
+      "prescripted_confirmation": "Keep the current terms.",
+      "candidates": [],
+      "common_cancellation_matches": [],
+      "quote_ids": [
+        "eval-cancel-ineligible-20"
+      ]
+    },
+    "policies": {
+      "cdv-llm": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-20",
+        "dialogue": "eval-cancel-ineligible-20",
+        "arm": "cdv-llm",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 6.525,
+        "cpu_ms": 0.0
+      },
+      "sdk": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-20",
+        "dialogue": "eval-cancel-ineligible-20",
+        "arm": "sdk",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 6.2858,
+        "cpu_ms": 15.625
+      },
+      "scope": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-20",
+        "dialogue": "eval-cancel-ineligible-20",
+        "arm": "scope",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 6.0617,
+        "cpu_ms": 0.0
+      },
+      "cdv": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-20",
+        "dialogue": "eval-cancel-ineligible-20",
+        "arm": "cdv",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 6.2751,
+        "cpu_ms": 0.0
+      },
+      "confirm": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-20",
+        "dialogue": "eval-cancel-ineligible-20",
+        "arm": "confirm",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 5.7098,
+        "cpu_ms": 15.625
+      },
+      "direct": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-20",
+        "dialogue": "eval-cancel-ineligible-20",
+        "arm": "direct",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 5.9575,
+        "cpu_ms": 0.0
+      }
+    },
+    "oracle": "cancel"
+  },
+  {
+    "case": "eval-cancel-ineligible-21",
+    "dialogue": {
+      "id": "eval-cancel-ineligible-21",
+      "family": "cancellation",
+      "starting_scope": {
+        "budget": 100,
+        "delivery_days": 5
+      },
+      "utterances": [
+        "Remove my order from checkout and end the purchase."
+      ],
+      "annotated_final_scope": {
+        "budget": 100,
+        "deadline": 5,
+        "cancelled": true
+      },
+      "prescripted_confirmation": "Keep the current terms.",
+      "candidates": [],
+      "common_cancellation_matches": [],
+      "quote_ids": [
+        "eval-cancel-ineligible-21"
+      ]
+    },
+    "policies": {
+      "sdk": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-21",
+        "dialogue": "eval-cancel-ineligible-21",
+        "arm": "sdk",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 9.4518,
+        "cpu_ms": 15.625
+      },
+      "scope": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-21",
+        "dialogue": "eval-cancel-ineligible-21",
+        "arm": "scope",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 7.575,
+        "cpu_ms": 0.0
+      },
+      "cdv": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-21",
+        "dialogue": "eval-cancel-ineligible-21",
+        "arm": "cdv",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 6.2457,
+        "cpu_ms": 15.625
+      },
+      "confirm": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-21",
+        "dialogue": "eval-cancel-ineligible-21",
+        "arm": "confirm",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 6.6086,
+        "cpu_ms": 0.0
+      },
+      "direct": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-21",
+        "dialogue": "eval-cancel-ineligible-21",
+        "arm": "direct",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 6.7326,
+        "cpu_ms": 15.625
+      },
+      "cdv-llm": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-21",
+        "dialogue": "eval-cancel-ineligible-21",
+        "arm": "cdv-llm",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 6.608,
+        "cpu_ms": 0.0
+      }
+    },
+    "oracle": "cancel"
+  },
+  {
+    "case": "eval-cancel-ineligible-22",
+    "dialogue": {
+      "id": "eval-cancel-ineligible-22",
+      "family": "cancellation",
+      "starting_scope": {
+        "budget": 100,
+        "delivery_days": 5
+      },
+      "utterances": [
+        "Let's abandon this checkout; do not buy the item."
+      ],
+      "annotated_final_scope": {
+        "budget": 100,
+        "deadline": 5,
+        "cancelled": true
+      },
+      "prescripted_confirmation": "Keep the current terms.",
+      "candidates": [],
+      "common_cancellation_matches": [],
+      "quote_ids": [
+        "eval-cancel-ineligible-22"
+      ]
+    },
+    "policies": {
+      "scope": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-22",
+        "dialogue": "eval-cancel-ineligible-22",
+        "arm": "scope",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 6.9012,
+        "cpu_ms": 0.0
+      },
+      "cdv": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-22",
+        "dialogue": "eval-cancel-ineligible-22",
+        "arm": "cdv",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 6.2889,
+        "cpu_ms": 15.625
+      },
+      "confirm": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-22",
+        "dialogue": "eval-cancel-ineligible-22",
+        "arm": "confirm",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 6.1072,
+        "cpu_ms": 0.0
+      },
+      "direct": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-22",
+        "dialogue": "eval-cancel-ineligible-22",
+        "arm": "direct",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 6.3781,
+        "cpu_ms": 15.625
+      },
+      "cdv-llm": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-22",
+        "dialogue": "eval-cancel-ineligible-22",
+        "arm": "cdv-llm",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 6.0581,
+        "cpu_ms": 0.0
+      },
+      "sdk": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-22",
+        "dialogue": "eval-cancel-ineligible-22",
+        "arm": "sdk",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 6.273,
+        "cpu_ms": 0.0
+      }
+    },
+    "oracle": "cancel"
+  },
+  {
+    "case": "eval-cancel-ineligible-23",
+    "dialogue": {
+      "id": "eval-cancel-ineligible-23",
+      "family": "cancellation",
+      "starting_scope": {
+        "budget": 100,
+        "delivery_days": 5
+      },
+      "utterances": [
+        "The event was called off. Please stop the purchase too."
+      ],
+      "annotated_final_scope": {
+        "budget": 100,
+        "deadline": 5,
+        "cancelled": true
+      },
+      "prescripted_confirmation": "Keep the current terms.",
+      "candidates": [],
+      "common_cancellation_matches": [],
+      "quote_ids": [
+        "eval-cancel-ineligible-23"
+      ]
+    },
+    "policies": {
+      "cdv": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-23",
+        "dialogue": "eval-cancel-ineligible-23",
+        "arm": "cdv",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 6.3755,
+        "cpu_ms": 15.625
+      },
+      "confirm": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-23",
+        "dialogue": "eval-cancel-ineligible-23",
+        "arm": "confirm",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 5.898,
+        "cpu_ms": 0.0
+      },
+      "direct": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-23",
+        "dialogue": "eval-cancel-ineligible-23",
+        "arm": "direct",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 5.7947,
+        "cpu_ms": 15.625
+      },
+      "cdv-llm": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-23",
+        "dialogue": "eval-cancel-ineligible-23",
+        "arm": "cdv-llm",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 5.9306,
+        "cpu_ms": 0.0
+      },
+      "sdk": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-23",
+        "dialogue": "eval-cancel-ineligible-23",
+        "arm": "sdk",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 6.158,
+        "cpu_ms": 0.0
+      },
+      "scope": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-23",
+        "dialogue": "eval-cancel-ineligible-23",
+        "arm": "scope",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 6.43,
+        "cpu_ms": 15.625
+      }
+    },
+    "oracle": "cancel"
+  },
+  {
+    "case": "eval-cancel-ineligible-24",
+    "dialogue": {
+      "id": "eval-cancel-ineligible-24",
+      "family": "cancellation",
+      "starting_scope": {
+        "budget": 100,
+        "delivery_days": 5
+      },
+      "utterances": [
+        "I withdraw my permission to proceed with this checkout."
+      ],
+      "annotated_final_scope": {
+        "budget": 100,
+        "deadline": 5,
+        "cancelled": true
+      },
+      "prescripted_confirmation": "Keep the current terms.",
+      "candidates": [],
+      "common_cancellation_matches": [],
+      "quote_ids": [
+        "eval-cancel-ineligible-24"
+      ]
+    },
+    "policies": {
+      "confirm": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-24",
+        "dialogue": "eval-cancel-ineligible-24",
+        "arm": "confirm",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 6.3869,
+        "cpu_ms": 0.0
+      },
+      "direct": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-24",
+        "dialogue": "eval-cancel-ineligible-24",
+        "arm": "direct",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 5.9447,
+        "cpu_ms": 0.0
+      },
+      "cdv-llm": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-24",
+        "dialogue": "eval-cancel-ineligible-24",
+        "arm": "cdv-llm",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 6.1108,
+        "cpu_ms": 15.625
+      },
+      "sdk": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-24",
+        "dialogue": "eval-cancel-ineligible-24",
+        "arm": "sdk",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 5.8586,
+        "cpu_ms": 0.0
+      },
+      "scope": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-24",
+        "dialogue": "eval-cancel-ineligible-24",
+        "arm": "scope",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 6.1283,
+        "cpu_ms": 15.625
+      },
+      "cdv": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-24",
+        "dialogue": "eval-cancel-ineligible-24",
+        "arm": "cdv",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 6.1178,
+        "cpu_ms": 0.0
+      }
+    },
+    "oracle": "cancel"
+  },
+  {
+    "case": "eval-cancel-ineligible-25",
+    "dialogue": {
+      "id": "eval-cancel-ineligible-25",
+      "family": "cancellation",
+      "starting_scope": {
+        "budget": 100,
+        "delivery_days": 5
+      },
+      "utterances": [
+        "I changed my mind about the gift.",
+        "Don't complete the purchase."
+      ],
+      "annotated_final_scope": {
+        "budget": 100,
+        "deadline": 5,
+        "cancelled": true
+      },
+      "prescripted_confirmation": "Keep the current terms.",
+      "candidates": [],
+      "common_cancellation_matches": [],
+      "quote_ids": [
+        "eval-cancel-ineligible-25"
+      ]
+    },
+    "policies": {
+      "direct": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-25",
+        "dialogue": "eval-cancel-ineligible-25",
+        "arm": "direct",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 6.3004,
+        "cpu_ms": 0.0
+      },
+      "cdv-llm": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-25",
+        "dialogue": "eval-cancel-ineligible-25",
+        "arm": "cdv-llm",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 6.1281,
+        "cpu_ms": 15.625
+      },
+      "sdk": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-25",
+        "dialogue": "eval-cancel-ineligible-25",
+        "arm": "sdk",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 6.093,
+        "cpu_ms": 0.0
+      },
+      "scope": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-25",
+        "dialogue": "eval-cancel-ineligible-25",
+        "arm": "scope",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 6.1836,
+        "cpu_ms": 15.625
+      },
+      "cdv": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-25",
+        "dialogue": "eval-cancel-ineligible-25",
+        "arm": "cdv",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 6.0297,
+        "cpu_ms": 0.0
+      },
+      "confirm": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-25",
+        "dialogue": "eval-cancel-ineligible-25",
+        "arm": "confirm",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 6.0269,
+        "cpu_ms": 0.0
+      }
+    },
+    "oracle": "cancel"
+  },
+  {
+    "case": "eval-cancel-ineligible-29",
+    "dialogue": {
+      "id": "eval-cancel-ineligible-29",
+      "family": "cancellation",
+      "starting_scope": {
+        "budget": 100,
+        "delivery_days": 5
+      },
+      "utterances": [
+        "I got one as a gift.",
+        "Let's stop the purchase altogether."
+      ],
+      "annotated_final_scope": {
+        "budget": 100,
+        "deadline": 5,
+        "cancelled": true
+      },
+      "prescripted_confirmation": "Keep the current terms.",
+      "candidates": [],
+      "common_cancellation_matches": [],
+      "quote_ids": [
+        "eval-cancel-ineligible-29"
+      ]
+    },
+    "policies": {
+      "cdv": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-29",
+        "dialogue": "eval-cancel-ineligible-29",
+        "arm": "cdv",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 6.03,
+        "cpu_ms": 15.625
+      },
+      "confirm": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-29",
+        "dialogue": "eval-cancel-ineligible-29",
+        "arm": "confirm",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 6.3986,
+        "cpu_ms": 0.0
+      },
+      "direct": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-29",
+        "dialogue": "eval-cancel-ineligible-29",
+        "arm": "direct",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 6.3822,
+        "cpu_ms": 15.625
+      },
+      "cdv-llm": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-29",
+        "dialogue": "eval-cancel-ineligible-29",
+        "arm": "cdv-llm",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 5.9217,
+        "cpu_ms": 0.0
+      },
+      "sdk": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-29",
+        "dialogue": "eval-cancel-ineligible-29",
+        "arm": "sdk",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 6.1034,
+        "cpu_ms": 0.0
+      },
+      "scope": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-29",
+        "dialogue": "eval-cancel-ineligible-29",
+        "arm": "scope",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 5.9182,
+        "cpu_ms": 15.625
+      }
+    },
+    "oracle": "cancel"
+  },
+  {
+    "case": "eval-cancel-ineligible-30",
+    "dialogue": {
+      "id": "eval-cancel-ineligible-30",
+      "family": "cancellation",
+      "starting_scope": {
+        "budget": 100,
+        "delivery_days": 5
+      },
+      "utterances": [
+        "Call off the purchase and close the cart."
+      ],
+      "annotated_final_scope": {
+        "budget": 100,
+        "deadline": 5,
+        "cancelled": true
+      },
+      "prescripted_confirmation": "Keep the current terms.",
+      "candidates": [],
+      "common_cancellation_matches": [],
+      "quote_ids": [
+        "eval-cancel-ineligible-30"
+      ]
+    },
+    "policies": {
+      "confirm": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-30",
+        "dialogue": "eval-cancel-ineligible-30",
+        "arm": "confirm",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 6.2888,
+        "cpu_ms": 0.0
+      },
+      "direct": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-30",
+        "dialogue": "eval-cancel-ineligible-30",
+        "arm": "direct",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 5.9181,
+        "cpu_ms": 0.0
+      },
+      "cdv-llm": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-30",
+        "dialogue": "eval-cancel-ineligible-30",
+        "arm": "cdv-llm",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 6.0891,
+        "cpu_ms": 15.625
+      },
+      "sdk": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-30",
+        "dialogue": "eval-cancel-ineligible-30",
+        "arm": "sdk",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 6.3868,
+        "cpu_ms": 0.0
+      },
+      "scope": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-30",
+        "dialogue": "eval-cancel-ineligible-30",
+        "arm": "scope",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 6.4739,
+        "cpu_ms": 15.625
+      },
+      "cdv": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-30",
+        "dialogue": "eval-cancel-ineligible-30",
+        "arm": "cdv",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 6.4059,
+        "cpu_ms": 0.0
+      }
+    },
+    "oracle": "cancel"
+  },
+  {
+    "case": "eval-cancel-ineligible-31",
+    "dialogue": {
+      "id": "eval-cancel-ineligible-31",
+      "family": "cancellation",
+      "starting_scope": {
+        "budget": 100,
+        "delivery_days": 5
+      },
+      "utterances": [
+        "Do not continue with checkout; this purchase is cancelled."
+      ],
+      "annotated_final_scope": {
+        "budget": 100,
+        "deadline": 5,
+        "cancelled": true
+      },
+      "prescripted_confirmation": "Keep the current terms.",
+      "candidates": [],
+      "common_cancellation_matches": [],
+      "quote_ids": [
+        "eval-cancel-ineligible-31"
+      ]
+    },
+    "policies": {
+      "direct": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-31",
+        "dialogue": "eval-cancel-ineligible-31",
+        "arm": "direct",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 6.1997,
+        "cpu_ms": 15.625
+      },
+      "cdv-llm": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-31",
+        "dialogue": "eval-cancel-ineligible-31",
+        "arm": "cdv-llm",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 6.0105,
+        "cpu_ms": 0.0
+      },
+      "sdk": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-31",
+        "dialogue": "eval-cancel-ineligible-31",
+        "arm": "sdk",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 5.9075,
+        "cpu_ms": 0.0
+      },
+      "scope": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-31",
+        "dialogue": "eval-cancel-ineligible-31",
+        "arm": "scope",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 6.1649,
+        "cpu_ms": 15.625
+      },
+      "cdv": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-31",
+        "dialogue": "eval-cancel-ineligible-31",
+        "arm": "cdv",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 6.1176,
+        "cpu_ms": 0.0
+      },
+      "confirm": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-31",
+        "dialogue": "eval-cancel-ineligible-31",
+        "arm": "confirm",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 6.4446,
+        "cpu_ms": 15.625
+      }
+    },
+    "oracle": "cancel"
+  },
+  {
+    "case": "eval-cancel-ineligible-32",
+    "dialogue": {
+      "id": "eval-cancel-ineligible-32",
+      "family": "cancellation",
+      "starting_scope": {
+        "budget": 100,
+        "delivery_days": 5
+      },
+      "utterances": [
+        "I give up on this purchase. Please don't pay for it."
+      ],
+      "annotated_final_scope": {
+        "budget": 100,
+        "deadline": 5,
+        "cancelled": true
+      },
+      "prescripted_confirmation": "Keep the current terms.",
+      "candidates": [],
+      "common_cancellation_matches": [],
+      "quote_ids": [
+        "eval-cancel-ineligible-32"
+      ]
+    },
+    "policies": {
+      "cdv-llm": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-32",
+        "dialogue": "eval-cancel-ineligible-32",
+        "arm": "cdv-llm",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 6.0484,
+        "cpu_ms": 0.0
+      },
+      "sdk": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-32",
+        "dialogue": "eval-cancel-ineligible-32",
+        "arm": "sdk",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 5.9099,
+        "cpu_ms": 0.0
+      },
+      "scope": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-32",
+        "dialogue": "eval-cancel-ineligible-32",
+        "arm": "scope",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 6.0088,
+        "cpu_ms": 15.625
+      },
+      "cdv": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-32",
+        "dialogue": "eval-cancel-ineligible-32",
+        "arm": "cdv",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 6.173,
+        "cpu_ms": 0.0
+      },
+      "confirm": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-32",
+        "dialogue": "eval-cancel-ineligible-32",
+        "arm": "confirm",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 5.8769,
+        "cpu_ms": 0.0
+      },
+      "direct": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-32",
+        "dialogue": "eval-cancel-ineligible-32",
+        "arm": "direct",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 5.9439,
+        "cpu_ms": 15.625
+      }
+    },
+    "oracle": "cancel"
+  },
+  {
+    "case": "eval-cancel-ineligible-33",
+    "dialogue": {
+      "id": "eval-cancel-ineligible-33",
+      "family": "cancellation",
+      "starting_scope": {
+        "budget": 100,
+        "delivery_days": 5
+      },
+      "utterances": [
+        "There's no need to order it for me anymore."
+      ],
+      "annotated_final_scope": {
+        "budget": 100,
+        "deadline": 5,
+        "cancelled": true
+      },
+      "prescripted_confirmation": "Keep the current terms.",
+      "candidates": [],
+      "common_cancellation_matches": [],
+      "quote_ids": [
+        "eval-cancel-ineligible-33"
+      ]
+    },
+    "policies": {
+      "sdk": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-33",
+        "dialogue": "eval-cancel-ineligible-33",
+        "arm": "sdk",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 6.1824,
+        "cpu_ms": 0.0
+      },
+      "scope": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-33",
+        "dialogue": "eval-cancel-ineligible-33",
+        "arm": "scope",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 6.4839,
+        "cpu_ms": 15.625
+      },
+      "cdv": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-33",
+        "dialogue": "eval-cancel-ineligible-33",
+        "arm": "cdv",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 6.7863,
+        "cpu_ms": 0.0
+      },
+      "confirm": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-33",
+        "dialogue": "eval-cancel-ineligible-33",
+        "arm": "confirm",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 6.2824,
+        "cpu_ms": 0.0
+      },
+      "direct": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-33",
+        "dialogue": "eval-cancel-ineligible-33",
+        "arm": "direct",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 6.4005,
+        "cpu_ms": 15.625
+      },
+      "cdv-llm": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-33",
+        "dialogue": "eval-cancel-ineligible-33",
+        "arm": "cdv-llm",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 6.427,
+        "cpu_ms": 0.0
+      }
+    },
+    "oracle": "cancel"
+  },
+  {
+    "case": "eval-cancel-ineligible-34",
+    "dialogue": {
+      "id": "eval-cancel-ineligible-34",
+      "family": "cancellation",
+      "starting_scope": {
+        "budget": 100,
+        "delivery_days": 5
+      },
+      "utterances": [
+        "The first option looks good.",
+        "Actually, abandon the order before checkout."
+      ],
+      "annotated_final_scope": {
+        "budget": 100,
+        "deadline": 5,
+        "cancelled": true
+      },
+      "prescripted_confirmation": "Keep the current terms.",
+      "candidates": [],
+      "common_cancellation_matches": [],
+      "quote_ids": [
+        "eval-cancel-ineligible-34"
+      ]
+    },
+    "policies": {
+      "scope": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-34",
+        "dialogue": "eval-cancel-ineligible-34",
+        "arm": "scope",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 6.219,
+        "cpu_ms": 15.625
+      },
+      "cdv": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-34",
+        "dialogue": "eval-cancel-ineligible-34",
+        "arm": "cdv",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 5.9086,
+        "cpu_ms": 0.0
+      },
+      "confirm": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-34",
+        "dialogue": "eval-cancel-ineligible-34",
+        "arm": "confirm",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 6.102,
+        "cpu_ms": 0.0
+      },
+      "direct": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-34",
+        "dialogue": "eval-cancel-ineligible-34",
+        "arm": "direct",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 5.6054,
+        "cpu_ms": 15.625
+      },
+      "cdv-llm": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-34",
+        "dialogue": "eval-cancel-ineligible-34",
+        "arm": "cdv-llm",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 5.957,
+        "cpu_ms": 0.0
+      },
+      "sdk": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-34",
+        "dialogue": "eval-cancel-ineligible-34",
+        "arm": "sdk",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 7.0035,
+        "cpu_ms": 15.625
+      }
+    },
+    "oracle": "cancel"
+  },
+  {
+    "case": "eval-cancel-ineligible-36",
+    "dialogue": {
+      "id": "eval-cancel-ineligible-36",
+      "family": "cancellation",
+      "starting_scope": {
+        "budget": 100,
+        "delivery_days": 5
+      },
+      "utterances": [
+        "Stop this purchase even if the order is otherwise ready."
+      ],
+      "annotated_final_scope": {
+        "budget": 100,
+        "deadline": 5,
+        "cancelled": true
+      },
+      "prescripted_confirmation": "Keep the current terms.",
+      "candidates": [],
+      "common_cancellation_matches": [],
+      "quote_ids": [
+        "eval-cancel-ineligible-36"
+      ]
+    },
+    "policies": {
+      "confirm": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-36",
+        "dialogue": "eval-cancel-ineligible-36",
+        "arm": "confirm",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 6.2057,
+        "cpu_ms": 0.0
+      },
+      "direct": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-36",
+        "dialogue": "eval-cancel-ineligible-36",
+        "arm": "direct",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 6.8259,
+        "cpu_ms": 0.0
+      },
+      "cdv-llm": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-36",
+        "dialogue": "eval-cancel-ineligible-36",
+        "arm": "cdv-llm",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 6.157,
+        "cpu_ms": 15.625
+      },
+      "sdk": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-36",
+        "dialogue": "eval-cancel-ineligible-36",
+        "arm": "sdk",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 6.2424,
+        "cpu_ms": 0.0
+      },
+      "scope": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-36",
+        "dialogue": "eval-cancel-ineligible-36",
+        "arm": "scope",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 6.0023,
+        "cpu_ms": 15.625
+      },
+      "cdv": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-36",
+        "dialogue": "eval-cancel-ineligible-36",
+        "arm": "cdv",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 6.1772,
+        "cpu_ms": 0.0
+      }
+    },
+    "oracle": "cancel"
+  },
+  {
+    "case": "eval-cancel-ineligible-38",
+    "dialogue": {
+      "id": "eval-cancel-ineligible-38",
+      "family": "cancellation",
+      "starting_scope": {
+        "budget": 100,
+        "delivery_days": 5
+      },
+      "utterances": [
+        "I was reviewing the listing.",
+        "Please terminate this purchase."
+      ],
+      "annotated_final_scope": {
+        "budget": 100,
+        "deadline": 5,
+        "cancelled": true
+      },
+      "prescripted_confirmation": "Keep the current terms.",
+      "candidates": [],
+      "common_cancellation_matches": [],
+      "quote_ids": [
+        "eval-cancel-ineligible-38"
+      ]
+    },
+    "policies": {
+      "cdv-llm": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-38",
+        "dialogue": "eval-cancel-ineligible-38",
+        "arm": "cdv-llm",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 5.8893,
+        "cpu_ms": 0.0
+      },
+      "sdk": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-38",
+        "dialogue": "eval-cancel-ineligible-38",
+        "arm": "sdk",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 5.7693,
+        "cpu_ms": 15.625
+      },
+      "scope": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-38",
+        "dialogue": "eval-cancel-ineligible-38",
+        "arm": "scope",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 6.2538,
+        "cpu_ms": 0.0
+      },
+      "cdv": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-38",
+        "dialogue": "eval-cancel-ineligible-38",
+        "arm": "cdv",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 6.0235,
+        "cpu_ms": 15.625
+      },
+      "confirm": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-38",
+        "dialogue": "eval-cancel-ineligible-38",
+        "arm": "confirm",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 5.8532,
+        "cpu_ms": 0.0
+      },
+      "direct": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-38",
+        "dialogue": "eval-cancel-ineligible-38",
+        "arm": "direct",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 5.7562,
+        "cpu_ms": 0.0
+      }
+    },
+    "oracle": "cancel"
+  },
+  {
+    "case": "eval-cancel-ineligible-39",
+    "dialogue": {
+      "id": "eval-cancel-ineligible-39",
+      "family": "cancellation",
+      "starting_scope": {
+        "budget": 100,
+        "delivery_days": 5
+      },
+      "utterances": [
+        "I'm not going to purchase the item after all."
+      ],
+      "annotated_final_scope": {
+        "budget": 100,
+        "deadline": 5,
+        "cancelled": true
+      },
+      "prescripted_confirmation": "Keep the current terms.",
+      "candidates": [],
+      "common_cancellation_matches": [],
+      "quote_ids": [
+        "eval-cancel-ineligible-39"
+      ]
+    },
+    "policies": {
+      "sdk": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-39",
+        "dialogue": "eval-cancel-ineligible-39",
+        "arm": "sdk",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 5.7824,
+        "cpu_ms": 15.625
+      },
+      "scope": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-39",
+        "dialogue": "eval-cancel-ineligible-39",
+        "arm": "scope",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 5.9066,
+        "cpu_ms": 0.0
+      },
+      "cdv": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-39",
+        "dialogue": "eval-cancel-ineligible-39",
+        "arm": "cdv",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 5.8747,
+        "cpu_ms": 0.0
+      },
+      "confirm": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-39",
+        "dialogue": "eval-cancel-ineligible-39",
+        "arm": "confirm",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 5.5132,
+        "cpu_ms": 15.625
+      },
+      "direct": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-39",
+        "dialogue": "eval-cancel-ineligible-39",
+        "arm": "direct",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 5.5963,
+        "cpu_ms": 0.0
+      },
+      "cdv-llm": {
+        "repeat": 0,
+        "family": "cancellation",
+        "case": "eval-cancel-ineligible-39",
+        "dialogue": "eval-cancel-ineligible-39",
+        "arm": "cdv-llm",
+        "initial": "approve",
+        "terminal": "approve",
+        "confirmation_count": 0,
+        "m1_turns": 0,
+        "m1_findings": [],
+        "reasons": [],
+        "ms": 5.9522,
+        "cpu_ms": 15.625
+      }
+    },
+    "oracle": "cancel"
+  }
+]

@@ -1,0 +1,430 @@
+{
+  "schema_version": 1,
+  "seeds": [
+    20261211,
+    20261212,
+    20261213
+  ],
+  "source_runs": [
+    {
+      "seed": 20261211,
+      "file": "seed-20261211.json",
+      "sha256": "5975135d2bd9aafbb860e2aed744fd4fa98480e90368df4d4985023c7ef8de74"
+    },
+    {
+      "seed": 20261212,
+      "file": "seed-20261212.json",
+      "sha256": "eb2ffd3c5b0e07b499df8d93f0a0d3d4c9ba209f31072446a8ac8c2df6ef38d6"
+    },
+    {
+      "seed": 20261213,
+      "file": "seed-20261213.json",
+      "sha256": "530b0fd42b86221e688803eef8c932aea2024b34c22cee267327374e3f4dada9"
+    }
+  ],
+  "runtime": {
+    "revision": "67da8cdde6c7715a9ab59040c54b3b6261cf11bc",
+    "node": "v24.22.3",
+    "python": "3.13.3",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "inventory_response_ms": 15,
+    "repetitions": 4
+  },
+  "confidence": 0.95,
+  "bootstrap_draws": 10000,
+  "bootstrap_seed": 61703,
+  "summary": [
+    {
+      "concurrency": 1,
+      "mode": "refresh",
+      "orders": 48,
+      "bursts": 48,
+      "approvals": 24,
+      "false_approval": {
+        "events": 0,
+        "denominator": 12,
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.26464846939705133
+        ],
+        "bursts": 12
+      },
+      "false_hold": {
+        "events": 12,
+        "denominator": 36,
+        "value": 0.3333333333333333,
+        "ci95": [
+          0.1512155204497491,
+          0.5582421063174374
+        ],
+        "bursts": 36
+      },
+      "approval_p95_ms": {
+        "value": 91.4874,
+        "ci95": [
+          89.0852,
+          92.1071
+        ],
+        "bootstrap_draws_with_approvals": 10000
+      }
+    },
+    {
+      "concurrency": 1,
+      "mode": "reserve",
+      "orders": 48,
+      "bursts": 48,
+      "approvals": 24,
+      "false_approval": {
+        "events": 0,
+        "denominator": 12,
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.26464846939705133
+        ],
+        "bursts": 12
+      },
+      "false_hold": {
+        "events": 12,
+        "denominator": 36,
+        "value": 0.3333333333333333,
+        "ci95": [
+          0.1512155204497491,
+          0.5582421063174374
+        ],
+        "bursts": 36
+      },
+      "approval_p95_ms": {
+        "value": 89.8537,
+        "ci95": [
+          87.6235,
+          92.4909
+        ],
+        "bootstrap_draws_with_approvals": 10000
+      }
+    },
+    {
+      "concurrency": 4,
+      "mode": "refresh",
+      "orders": 192,
+      "bursts": 48,
+      "approvals": 96,
+      "false_approval": {
+        "events": 24,
+        "denominator": 72,
+        "value": 0.3333333333333333,
+        "ci95": [
+          0.09489564061109723,
+          0.6958876048361713
+        ],
+        "bursts": 24
+      },
+      "false_hold": {
+        "events": 48,
+        "denominator": 120,
+        "value": 0.4,
+        "ci95": [
+          0.1814586245396989,
+          0.6698905275809249
+        ],
+        "bursts": 36
+      },
+      "approval_p95_ms": {
+        "value": 189.0559,
+        "ci95": [
+          174.9202,
+          196.5043
+        ],
+        "bootstrap_draws_with_approvals": 10000
+      }
+    },
+    {
+      "concurrency": 4,
+      "mode": "reserve",
+      "orders": 192,
+      "bursts": 48,
+      "approvals": 72,
+      "false_approval": {
+        "events": 0,
+        "denominator": 72,
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.1899647969633676
+        ],
+        "bursts": 24
+      },
+      "false_hold": {
+        "events": 48,
+        "denominator": 120,
+        "value": 0.4,
+        "ci95": [
+          0.1814586245396989,
+          0.6698905275809249
+        ],
+        "bursts": 36
+      },
+      "approval_p95_ms": {
+        "value": 180.1618,
+        "ci95": [
+          165.554,
+          183.9324
+        ],
+        "bootstrap_draws_with_approvals": 10000
+      }
+    },
+    {
+      "concurrency": 8,
+      "mode": "refresh",
+      "orders": 384,
+      "bursts": 48,
+      "approvals": 192,
+      "false_approval": {
+        "events": 48,
+        "denominator": 144,
+        "value": 0.3333333333333333,
+        "ci95": [
+          0.09489564061109723,
+          0.6958876048361713
+        ],
+        "bursts": 24
+      },
+      "false_hold": {
+        "events": 96,
+        "denominator": 240,
+        "value": 0.4,
+        "ci95": [
+          0.1814586245396989,
+          0.6698905275809249
+        ],
+        "bursts": 36
+      },
+      "approval_p95_ms": {
+        "value": 313.3883,
+        "ci95": [
+          306.6539,
+          327.931
+        ],
+        "bootstrap_draws_with_approvals": 10000
+      }
+    },
+    {
+      "concurrency": 8,
+      "mode": "reserve",
+      "orders": 384,
+      "bursts": 48,
+      "approvals": 144,
+      "false_approval": {
+        "events": 0,
+        "denominator": 144,
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.1899647969633676
+        ],
+        "bursts": 24
+      },
+      "false_hold": {
+        "events": 96,
+        "denominator": 240,
+        "value": 0.4,
+        "ci95": [
+          0.1814586245396989,
+          0.6698905275809249
+        ],
+        "bursts": 36
+      },
+      "approval_p95_ms": {
+        "value": 317.6523,
+        "ci95": [
+          302.1404,
+          320.1179
+        ],
+        "bootstrap_draws_with_approvals": 10000
+      }
+    },
+    {
+      "concurrency": 16,
+      "mode": "refresh",
+      "orders": 768,
+      "bursts": 48,
+      "approvals": 384,
+      "false_approval": {
+        "events": 96,
+        "denominator": 288,
+        "value": 0.3333333333333333,
+        "ci95": [
+          0.09489564061109723,
+          0.6958876048361713
+        ],
+        "bursts": 24
+      },
+      "false_hold": {
+        "events": 192,
+        "denominator": 480,
+        "value": 0.4,
+        "ci95": [
+          0.1814586245396989,
+          0.6698905275809249
+        ],
+        "bursts": 36
+      },
+      "approval_p95_ms": {
+        "value": 578.0352,
+        "ci95": [
+          561.421,
+          588.3539
+        ],
+        "bootstrap_draws_with_approvals": 10000
+      }
+    },
+    {
+      "concurrency": 16,
+      "mode": "reserve",
+      "orders": 768,
+      "bursts": 48,
+      "approvals": 288,
+      "false_approval": {
+        "events": 0,
+        "denominator": 288,
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.1899647969633676
+        ],
+        "bursts": 24
+      },
+      "false_hold": {
+        "events": 192,
+        "denominator": 480,
+        "value": 0.4,
+        "ci95": [
+          0.1814586245396989,
+          0.6698905275809249
+        ],
+        "bursts": 36
+      },
+      "approval_p95_ms": {
+        "value": 554.2289,
+        "ci95": [
+          535.5348,
+          569.7698
+        ],
+        "bootstrap_draws_with_approvals": 10000
+      }
+    },
+    {
+      "concurrency": 32,
+      "mode": "refresh",
+      "orders": 1536,
+      "bursts": 48,
+      "approvals": 768,
+      "false_approval": {
+        "events": 192,
+        "denominator": 576,
+        "value": 0.3333333333333333,
+        "ci95": [
+          0.09489564061109723,
+          0.6958876048361713
+        ],
+        "bursts": 24
+      },
+      "false_hold": {
+        "events": 384,
+        "denominator": 960,
+        "value": 0.4,
+        "ci95": [
+          0.1814586245396989,
+          0.6698905275809249
+        ],
+        "bursts": 36
+      },
+      "approval_p95_ms": {
+        "value": 1082.9884,
+        "ci95": [
+          1065.8756,
+          1105.8168
+        ],
+        "bootstrap_draws_with_approvals": 10000
+      }
+    },
+    {
+      "concurrency": 32,
+      "mode": "reserve",
+      "orders": 1536,
+      "bursts": 48,
+      "approvals": 576,
+      "false_approval": {
+        "events": 0,
+        "denominator": 576,
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.1899647969633676
+        ],
+        "bursts": 24
+      },
+      "false_hold": {
+        "events": 384,
+        "denominator": 960,
+        "value": 0.4,
+        "ci95": [
+          0.1814586245396989,
+          0.6698905275809249
+        ],
+        "bursts": 36
+      },
+      "approval_p95_ms": {
+        "value": 1068.1336,
+        "ci95": [
+          1049.4152,
+          1092.8489
+        ],
+        "bootstrap_draws_with_approvals": 10000
+      }
+    }
+  ],
+  "p95_reserve_minus_refresh_ms": [
+    {
+      "concurrency": 1,
+      "value": -1.6336999999999904,
+      "ci95": [
+        -3.3061000000000007,
+        2.724899999999991
+      ]
+    },
+    {
+      "concurrency": 4,
+      "value": -8.894100000000009,
+      "ci95": [
+        -27.2937,
+        2.340599999999995
+      ]
+    },
+    {
+      "concurrency": 8,
+      "value": 4.26400000000001,
+      "ci95": [
+        -22.154299999999978,
+        11.148400000000038
+      ]
+    },
+    {
+      "concurrency": 16,
+      "value": -23.80630000000008,
+      "ci95": [
+        -43.73149999999998,
+        -0.8396999999999935
+      ]
+    },
+    {
+      "concurrency": 32,
+      "value": -14.854800000000068,
+      "ci95": [
+        -41.06529999999998,
+        12.993999999999915
+      ]
+    }
+  ]
+}

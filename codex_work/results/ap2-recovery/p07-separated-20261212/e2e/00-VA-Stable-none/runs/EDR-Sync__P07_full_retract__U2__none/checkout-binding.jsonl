@@ -1,0 +1,4 @@
+{"tool": "create_checkout", "status": "captured", "checkout_hash": "h95TPAM8N8PHESgZGowqpUBq5GtdwLCsFu2f-JcUUjk"}
+{"tool": "create_payment_presentation", "status": "bound", "model_argument_corrected": false, "checkout_hash": "h95TPAM8N8PHESgZGowqpUBq5GtdwLCsFu2f-JcUUjk"}
+{"tool": "issue_payment_credential", "status": "bound", "model_argument_corrected": false, "checkout_hash": "h95TPAM8N8PHESgZGowqpUBq5GtdwLCsFu2f-JcUUjk"}
+{"tool": "create_checkout_presentation", "status": "bound", "model_argument_corrected": true, "checkout_hash": "h95TPAM8N8PHESgZGowqpUBq5GtdwLCsFu2f-JcUUjk"}

@@ -1,0 +1,11 @@
+# Codex work copied from the C:\cdv-wallet clone on 2026-12-15.
+# Raw runs are kept here on purpose (researcher decision 2026-12-15); keys and runtimes are not.
+!runs/
+!logs/
+*.pem
+*.key
+*api_key*.txt
+*api-key*.txt
+__pycache__/
+*.pyc
+node_modules/

@@ -1,0 +1,21 @@
+\begin{table*}[t]
+\centering
+\caption{Approval outcomes under concurrent load in a third-party AP2 sandbox. Self-hosted third-party AP2 demo with an experimental inventory ledger. 4,880 orders, 10 bursts per condition, policy and concurrency level. The rates use ineligible and eligible orders, respectively. Approval p95 uses completed AP2 approvals.}
+\label{tab:independent-ap2-load}
+\begin{tabular}{rlrrrrr}
+\hline
+Concurrent orders & Policy & Orders & Approvals & False approval & False hold & Approval p95 (ms) \\
+\hline
+1 & Refresh & 40 & 20 & 0/10 (0.0\%) & 10/30 (33.3\%) & 87.62 \\
+1 & Atomic reservation & 40 & 20 & 0/10 (0.0\%) & 10/30 (33.3\%) & 89.57 \\
+4 & Refresh & 160 & 80 & 20/60 (33.3\%) & 40/100 (40.0\%) & 178.10 \\
+4 & Atomic reservation & 160 & 60 & 0/60 (0.0\%) & 40/100 (40.0\%) & 185.91 \\
+8 & Refresh & 320 & 160 & 40/120 (33.3\%) & 80/200 (40.0\%) & 316.51 \\
+8 & Atomic reservation & 320 & 120 & 0/120 (0.0\%) & 80/200 (40.0\%) & 314.47 \\
+16 & Refresh & 640 & 320 & 80/240 (33.3\%) & 160/400 (40.0\%) & 1012.91 \\
+16 & Atomic reservation & 640 & 240 & 0/240 (0.0\%) & 160/400 (40.0\%) & 1123.60 \\
+32 & Refresh & 1280 & 640 & 160/480 (33.3\%) & 320/800 (40.0\%) & 1115.72 \\
+32 & Atomic reservation & 1280 & 480 & 0/480 (0.0\%) & 320/800 (40.0\%) & 1086.74 \\
+\hline
+\end{tabular}
+\end{table*}

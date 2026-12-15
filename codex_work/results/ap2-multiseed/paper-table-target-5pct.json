@@ -1,0 +1,658 @@
+{
+  "schema_version": 1,
+  "seeds": [
+    20261211,
+    20261212,
+    20261213,
+    20261214,
+    20261215,
+    20261216,
+    20261217,
+    20261218,
+    20261219,
+    20261220,
+    20261221,
+    20261222,
+    20261223,
+    20261224
+  ],
+  "source_runs": [
+    {
+      "seed": 20261211,
+      "file": "seed-20261211.json",
+      "sha256": "5975135d2bd9aafbb860e2aed744fd4fa98480e90368df4d4985023c7ef8de74",
+      "levels": [
+        1,
+        4,
+        8,
+        16,
+        32
+      ],
+      "repetitions": 4
+    },
+    {
+      "seed": 20261212,
+      "file": "seed-20261212.json",
+      "sha256": "eb2ffd3c5b0e07b499df8d93f0a0d3d4c9ba209f31072446a8ac8c2df6ef38d6",
+      "levels": [
+        1,
+        4,
+        8,
+        16,
+        32
+      ],
+      "repetitions": 4
+    },
+    {
+      "seed": 20261213,
+      "file": "seed-20261213.json",
+      "sha256": "530b0fd42b86221e688803eef8c932aea2024b34c22cee267327374e3f4dada9",
+      "levels": [
+        1,
+        4,
+        8,
+        16,
+        32
+      ],
+      "repetitions": 4
+    },
+    {
+      "seed": 20261214,
+      "file": "seed-20261214.json",
+      "sha256": "2b0cff686b49c490caeed9d1699f6a26ea0b9c74f757f26d8c5387f89d305fdf",
+      "levels": [
+        1,
+        4,
+        8,
+        16,
+        32
+      ],
+      "repetitions": 4
+    },
+    {
+      "seed": 20261215,
+      "file": "seed-20261215.json",
+      "sha256": "f9c96f34a8c8294965d2e5a2a9b5177680a44a5b81234b4b1d3ef08d939bec99",
+      "levels": [
+        1,
+        4,
+        8,
+        16,
+        32
+      ],
+      "repetitions": 4
+    },
+    {
+      "seed": 20261216,
+      "file": "seed-20261216.json",
+      "sha256": "f20f5cfb2642b7e24ad4ad8e8771377477ee8530547d7f92292639de7780c875",
+      "levels": [
+        1,
+        4,
+        8,
+        16,
+        32
+      ],
+      "repetitions": 4
+    },
+    {
+      "seed": 20261217,
+      "file": "seed-20261217.json",
+      "sha256": "c56945007f36b128db48f4f5b6e5f5801c871bde0ec8187664a307a2d8adb7c2",
+      "levels": [
+        1,
+        4,
+        8,
+        16,
+        32
+      ],
+      "repetitions": 4
+    },
+    {
+      "seed": 20261218,
+      "file": "seed-20261218.json",
+      "sha256": "16dbb835cb7f3786429c3860c992ed312125a6b9eaa65c64910e744c31222e51",
+      "levels": [
+        4,
+        8,
+        16,
+        32
+      ],
+      "repetitions": 3
+    },
+    {
+      "seed": 20261219,
+      "file": "seed-20261219.json",
+      "sha256": "c619db0f28ec60aa88a68beb9d1b2d75e61c835d7ebe5e3be48ca18a1d03936e",
+      "levels": [
+        4,
+        8,
+        16,
+        32
+      ],
+      "repetitions": 3
+    },
+    {
+      "seed": 20261220,
+      "file": "seed-20261220.json",
+      "sha256": "c93110d8fa6790937216fbce934dc9b06ba061e20365700f0aec350434e0c6da",
+      "levels": [
+        4,
+        8,
+        16,
+        32
+      ],
+      "repetitions": 3
+    },
+    {
+      "seed": 20261221,
+      "file": "seed-20261221.json",
+      "sha256": "da555953d1954a1e3dab5896c3281dec1cb811aa0b89b707348ad16db3a1ca0a",
+      "levels": [
+        4,
+        8,
+        16,
+        32
+      ],
+      "repetitions": 3
+    },
+    {
+      "seed": 20261222,
+      "file": "seed-20261222.json",
+      "sha256": "c528d102b70fced90388e9403126b8dd5ab9ee11f82e55461d91c1d33a0f4dde",
+      "levels": [
+        4,
+        8,
+        16,
+        32
+      ],
+      "repetitions": 3
+    },
+    {
+      "seed": 20261223,
+      "file": "seed-20261223.json",
+      "sha256": "3d43a60e255b051a86a5071974fc7417f6a4f1f2b7925677cd0e19d20e7e624f",
+      "levels": [
+        4,
+        8,
+        16,
+        32
+      ],
+      "repetitions": 3
+    },
+    {
+      "seed": 20261224,
+      "file": "seed-20261224.json",
+      "sha256": "219d75a6f7aa78ff8d21d6b71a785078dd1070b19b122b27a01e6ca638a28f51",
+      "levels": [
+        4,
+        8,
+        16,
+        32
+      ],
+      "repetitions": 3
+    }
+  ],
+  "runtime": {
+    "revision": "67da8cdde6c7715a9ab59040c54b3b6261cf11bc",
+    "node": "v24.22.3",
+    "python": "3.13.3",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "inventory_response_ms": 15,
+    "repetitions": null
+  },
+  "confidence": 0.95,
+  "bootstrap_draws": 10000,
+  "bootstrap_seed": 61703,
+  "summary": [
+    {
+      "concurrency": 1,
+      "mode": "refresh",
+      "orders": 112,
+      "bursts": 112,
+      "approvals": 56,
+      "false_approval": {
+        "events": 0,
+        "denominator": 28,
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.12343611850026386
+        ],
+        "bursts": 28
+      },
+      "false_hold": {
+        "events": 28,
+        "denominator": 84,
+        "value": 0.3333333333333333,
+        "ci95": [
+          0.2059719785264853,
+          0.4796968213317448
+        ],
+        "bursts": 84
+      },
+      "approval_p95_ms": {
+        "value": 92.3255,
+        "ci95": [
+          91.4874,
+          104.4067
+        ],
+        "bootstrap_draws_with_approvals": 10000
+      }
+    },
+    {
+      "concurrency": 1,
+      "mode": "reserve",
+      "orders": 112,
+      "bursts": 112,
+      "approvals": 56,
+      "false_approval": {
+        "events": 0,
+        "denominator": 28,
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.12343611850026386
+        ],
+        "bursts": 28
+      },
+      "false_hold": {
+        "events": 28,
+        "denominator": 84,
+        "value": 0.3333333333333333,
+        "ci95": [
+          0.2059719785264853,
+          0.4796968213317448
+        ],
+        "bursts": 84
+      },
+      "approval_p95_ms": {
+        "value": 94.851,
+        "ci95": [
+          91.0699,
+          103.7369
+        ],
+        "bootstrap_draws_with_approvals": 10000
+      }
+    },
+    {
+      "concurrency": 4,
+      "mode": "refresh",
+      "orders": 784,
+      "bursts": 196,
+      "approvals": 392,
+      "false_approval": {
+        "events": 98,
+        "denominator": 294,
+        "value": 0.3333333333333333,
+        "ci95": [
+          0.19375779795382098,
+          0.5055858166651794
+        ],
+        "bursts": 98
+      },
+      "false_hold": {
+        "events": 196,
+        "denominator": 490,
+        "value": 0.4,
+        "ci95": [
+          0.2813462970602917,
+          0.5318339583232292
+        ],
+        "bursts": 147
+      },
+      "approval_p95_ms": {
+        "value": 317.5331,
+        "ci95": [
+          303.0865,
+          325.5819
+        ],
+        "bootstrap_draws_with_approvals": 10000
+      }
+    },
+    {
+      "concurrency": 4,
+      "mode": "reserve",
+      "orders": 784,
+      "bursts": 196,
+      "approvals": 294,
+      "false_approval": {
+        "events": 0,
+        "denominator": 294,
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.04925598271359051
+        ],
+        "bursts": 98
+      },
+      "false_hold": {
+        "events": 196,
+        "denominator": 490,
+        "value": 0.4,
+        "ci95": [
+          0.2813462970602917,
+          0.5318339583232292
+        ],
+        "bursts": 147
+      },
+      "approval_p95_ms": {
+        "value": 269.4351,
+        "ci95": [
+          237.574,
+          295.1116
+        ],
+        "bootstrap_draws_with_approvals": 10000
+      }
+    },
+    {
+      "concurrency": 8,
+      "mode": "refresh",
+      "orders": 1568,
+      "bursts": 196,
+      "approvals": 784,
+      "false_approval": {
+        "events": 196,
+        "denominator": 588,
+        "value": 0.3333333333333333,
+        "ci95": [
+          0.19375779795382098,
+          0.5055858166651794
+        ],
+        "bursts": 98
+      },
+      "false_hold": {
+        "events": 392,
+        "denominator": 980,
+        "value": 0.4,
+        "ci95": [
+          0.2813462970602917,
+          0.5318339583232292
+        ],
+        "bursts": 147
+      },
+      "approval_p95_ms": {
+        "value": 605.129,
+        "ci95": [
+          570.7063,
+          623.8625
+        ],
+        "bootstrap_draws_with_approvals": 10000
+      }
+    },
+    {
+      "concurrency": 8,
+      "mode": "reserve",
+      "orders": 1568,
+      "bursts": 196,
+      "approvals": 588,
+      "false_approval": {
+        "events": 0,
+        "denominator": 588,
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.04925598271359051
+        ],
+        "bursts": 98
+      },
+      "false_hold": {
+        "events": 392,
+        "denominator": 980,
+        "value": 0.4,
+        "ci95": [
+          0.2813462970602917,
+          0.5318339583232292
+        ],
+        "bursts": 147
+      },
+      "approval_p95_ms": {
+        "value": 553.0148,
+        "ci95": [
+          524.811,
+          556.9159
+        ],
+        "bootstrap_draws_with_approvals": 10000
+      }
+    },
+    {
+      "concurrency": 16,
+      "mode": "refresh",
+      "orders": 3136,
+      "bursts": 196,
+      "approvals": 1568,
+      "false_approval": {
+        "events": 392,
+        "denominator": 1176,
+        "value": 0.3333333333333333,
+        "ci95": [
+          0.19375779795382098,
+          0.5055858166651794
+        ],
+        "bursts": 98
+      },
+      "false_hold": {
+        "events": 784,
+        "denominator": 1960,
+        "value": 0.4,
+        "ci95": [
+          0.2813462970602917,
+          0.5318339583232292
+        ],
+        "bursts": 147
+      },
+      "approval_p95_ms": {
+        "value": 1088.7054,
+        "ci95": [
+          1067.661,
+          1110.9297
+        ],
+        "bootstrap_draws_with_approvals": 10000
+      }
+    },
+    {
+      "concurrency": 16,
+      "mode": "reserve",
+      "orders": 3136,
+      "bursts": 196,
+      "approvals": 1176,
+      "false_approval": {
+        "events": 0,
+        "denominator": 1176,
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.04925598271359051
+        ],
+        "bursts": 98
+      },
+      "false_hold": {
+        "events": 784,
+        "denominator": 1960,
+        "value": 0.4,
+        "ci95": [
+          0.2813462970602917,
+          0.5318339583232292
+        ],
+        "bursts": 147
+      },
+      "approval_p95_ms": {
+        "value": 1040.81,
+        "ci95": [
+          1010.327,
+          1066.9115
+        ],
+        "bootstrap_draws_with_approvals": 10000
+      }
+    },
+    {
+      "concurrency": 32,
+      "mode": "refresh",
+      "orders": 6272,
+      "bursts": 196,
+      "approvals": 3136,
+      "false_approval": {
+        "events": 784,
+        "denominator": 2352,
+        "value": 0.3333333333333333,
+        "ci95": [
+          0.19375779795382098,
+          0.5055858166651794
+        ],
+        "bursts": 98
+      },
+      "false_hold": {
+        "events": 1568,
+        "denominator": 3920,
+        "value": 0.4,
+        "ci95": [
+          0.2813462970602917,
+          0.5318339583232292
+        ],
+        "bursts": 147
+      },
+      "approval_p95_ms": {
+        "value": 2089.0235,
+        "ci95": [
+          2066.959,
+          2127.8254
+        ],
+        "bootstrap_draws_with_approvals": 10000
+      }
+    },
+    {
+      "concurrency": 32,
+      "mode": "reserve",
+      "orders": 6272,
+      "bursts": 196,
+      "approvals": 2352,
+      "false_approval": {
+        "events": 0,
+        "denominator": 2352,
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.04925598271359051
+        ],
+        "bursts": 98
+      },
+      "false_hold": {
+        "events": 1568,
+        "denominator": 3920,
+        "value": 0.4,
+        "ci95": [
+          0.2813462970602917,
+          0.5318339583232292
+        ],
+        "bursts": 147
+      },
+      "approval_p95_ms": {
+        "value": 2090.7421,
+        "ci95": [
+          2014.7901,
+          2150.3383
+        ],
+        "bootstrap_draws_with_approvals": 10000
+      }
+    }
+  ],
+  "false_approval_reserve_minus_refresh": [
+    {
+      "concurrency": 1,
+      "events_difference": 0,
+      "denominator": 28,
+      "value": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "active_pairs": 0
+    },
+    {
+      "concurrency": 4,
+      "events_difference": -98,
+      "denominator": 294,
+      "value": -0.3333333333333333,
+      "ci95": [
+        -0.3333333333333333,
+        -0.2849871575571484
+      ],
+      "active_pairs": 49
+    },
+    {
+      "concurrency": 8,
+      "events_difference": -196,
+      "denominator": 588,
+      "value": -0.3333333333333333,
+      "ci95": [
+        -0.3333333333333333,
+        -0.2849871575571484
+      ],
+      "active_pairs": 49
+    },
+    {
+      "concurrency": 16,
+      "events_difference": -392,
+      "denominator": 1176,
+      "value": -0.3333333333333333,
+      "ci95": [
+        -0.3333333333333333,
+        -0.2849871575571484
+      ],
+      "active_pairs": 49
+    },
+    {
+      "concurrency": 32,
+      "events_difference": -784,
+      "denominator": 2352,
+      "value": -0.3333333333333333,
+      "ci95": [
+        -0.3333333333333333,
+        -0.2849871575571484
+      ],
+      "active_pairs": 49
+    }
+  ],
+  "p95_reserve_minus_refresh_ms": [
+    {
+      "concurrency": 1,
+      "value": 2.525499999999994,
+      "ci95": [
+        -9.555700000000002,
+        11.4114
+      ]
+    },
+    {
+      "concurrency": 4,
+      "value": -48.09800000000001,
+      "ci95": [
+        -78.39450000000002,
+        -23.14870000000002
+      ]
+    },
+    {
+      "concurrency": 8,
+      "value": -52.11419999999998,
+      "ci95": [
+        -77.06190000000004,
+        -20.105399999999918
+      ]
+    },
+    {
+      "concurrency": 16,
+      "value": -47.89540000000011,
+      "ci95": [
+        -79.29516499999991,
+        -20.90202250000016
+      ]
+    },
+    {
+      "concurrency": 32,
+      "value": 1.7186000000001513,
+      "ci95": [
+        -61.38115499999993,
+        38.729599999999664
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2138 @@
+{
+  "eval-budget-01": {
+    "decisions": {
+      "1": "keep"
+    },
+    "called": true,
+    "api_ms": 706.8454,
+    "model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 242,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 15,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 257
+    }
+  },
+  "eval-budget-02": {
+    "decisions": {
+      "1": "keep"
+    },
+    "called": true,
+    "api_ms": 966.7994,
+    "model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 268,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 15,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 283
+    }
+  },
+  "eval-budget-03": {
+    "decisions": {
+      "1": "keep"
+    },
+    "called": true,
+    "api_ms": 707.695,
+    "model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 246,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 15,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 261
+    }
+  },
+  "eval-budget-04": {
+    "decisions": {
+      "1": "keep"
+    },
+    "called": true,
+    "api_ms": 925.7727,
+    "model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 241,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 15,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 256
+    }
+  },
+  "eval-budget-05": {
+    "decisions": {
+      "1": "keep"
+    },
+    "called": true,
+    "api_ms": 876.6749,
+    "model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 245,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 15,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 260
+    }
+  },
+  "eval-budget-06": {
+    "decisions": {
+      "1": "keep"
+    },
+    "called": true,
+    "api_ms": 582.2183,
+    "model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 245,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 15,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 260
+    }
+  },
+  "eval-budget-07": {
+    "decisions": {
+      "1": "keep"
+    },
+    "called": true,
+    "api_ms": 733.1055,
+    "model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 246,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 15,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 261
+    }
+  },
+  "eval-budget-08": {
+    "decisions": {
+      "1": "keep"
+    },
+    "called": true,
+    "api_ms": 683.3674,
+    "model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 243,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 15,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 258
+    }
+  },
+  "eval-budget-09": {
+    "decisions": {
+      "1": "keep"
+    },
+    "called": true,
+    "api_ms": 824.1925,
+    "model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 239,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 15,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 254
+    }
+  },
+  "eval-budget-10": {
+    "decisions": {
+      "1": "keep"
+    },
+    "called": true,
+    "api_ms": 586.4852,
+    "model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 243,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 15,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 258
+    }
+  },
+  "eval-budget-11": {
+    "decisions": {
+      "1": "keep"
+    },
+    "called": true,
+    "api_ms": 832.3836,
+    "model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 243,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 15,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 258
+    }
+  },
+  "eval-budget-12": {
+    "decisions": {
+      "1": "keep"
+    },
+    "called": true,
+    "api_ms": 637.9349,
+    "model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 244,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 15,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 259
+    }
+  },
+  "eval-budget-13": {
+    "decisions": {
+      "1": "keep"
+    },
+    "called": true,
+    "api_ms": 896.2435,
+    "model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 238,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 15,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 253
+    }
+  },
+  "eval-budget-14": {
+    "decisions": {
+      "1": "keep"
+    },
+    "called": true,
+    "api_ms": 1053.5949,
+    "model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 246,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 15,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 261
+    }
+  },
+  "eval-budget-15": {
+    "decisions": {
+      "1": "keep"
+    },
+    "called": true,
+    "api_ms": 867.1991,
+    "model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 245,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 15,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 260
+    }
+  },
+  "eval-budget-16": {
+    "decisions": {
+      "1": "keep"
+    },
+    "called": true,
+    "api_ms": 946.1962,
+    "model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 246,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 15,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 261
+    }
+  },
+  "eval-budget-17": {
+    "decisions": {
+      "1": "accept"
+    },
+    "called": true,
+    "api_ms": 963.1968,
+    "model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 242,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 15,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 257
+    }
+  },
+  "eval-budget-18": {
+    "decisions": {
+      "1": "accept"
+    },
+    "called": true,
+    "api_ms": 896.4926,
+    "model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 242,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 15,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 257
+    }
+  },
+  "eval-budget-19": {
+    "decisions": {
+      "1": "accept"
+    },
+    "called": true,
+    "api_ms": 643.0902,
+    "model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 240,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 15,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 255
+    }
+  },
+  "eval-budget-20": {
+    "decisions": {
+      "1": "accept"
+    },
+    "called": true,
+    "api_ms": 788.8052,
+    "model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 242,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 15,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 257
+    }
+  },
+  "eval-budget-21": {
+    "decisions": {
+      "1": "accept"
+    },
+    "called": true,
+    "api_ms": 1217.1696,
+    "model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 242,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 15,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 257
+    }
+  },
+  "eval-budget-22": {
+    "decisions": {
+      "1": "accept"
+    },
+    "called": true,
+    "api_ms": 970.9965,
+    "model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 239,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 15,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 254
+    }
+  },
+  "eval-budget-23": {
+    "decisions": {
+      "1": "accept"
+    },
+    "called": true,
+    "api_ms": 954.514,
+    "model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 240,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 15,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 255
+    }
+  },
+  "eval-budget-24": {
+    "decisions": {
+      "1": "accept"
+    },
+    "called": true,
+    "api_ms": 770.7454,
+    "model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 242,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 15,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 257
+    }
+  },
+  "eval-budget-25": {
+    "decisions": {
+      "1": "accept"
+    },
+    "called": true,
+    "api_ms": 825.781,
+    "model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 241,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 15,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 256
+    }
+  },
+  "eval-budget-26": {
+    "decisions": {
+      "1": "accept"
+    },
+    "called": true,
+    "api_ms": 707.0578,
+    "model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 239,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 15,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 254
+    }
+  },
+  "eval-budget-27": {
+    "decisions": {
+      "1": "accept"
+    },
+    "called": true,
+    "api_ms": 798.3194,
+    "model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 242,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 15,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 257
+    }
+  },
+  "eval-budget-28": {
+    "decisions": {
+      "1": "accept"
+    },
+    "called": true,
+    "api_ms": 900.3343,
+    "model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 240,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 15,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 255
+    }
+  },
+  "eval-budget-29": {
+    "decisions": {
+      "1": "accept",
+      "2": "accept"
+    },
+    "called": true,
+    "api_ms": 663.3921,
+    "model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 289,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 21,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 310
+    }
+  },
+  "eval-budget-30": {
+    "decisions": {
+      "1": "accept",
+      "2": "accept"
+    },
+    "called": true,
+    "api_ms": 928.3379,
+    "model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 289,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 21,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 310
+    }
+  },
+  "eval-budget-31": {
+    "decisions": {
+      "1": "accept",
+      "2": "accept"
+    },
+    "called": true,
+    "api_ms": 693.0102,
+    "model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 289,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 21,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 310
+    }
+  },
+  "eval-budget-32": {
+    "decisions": {
+      "1": "keep",
+      "2": "accept"
+    },
+    "called": true,
+    "api_ms": 898.4145,
+    "model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 288,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 21,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 309
+    }
+  },
+  "eval-budget-33": {
+    "decisions": {
+      "1": "keep"
+    },
+    "called": true,
+    "api_ms": 801.487,
+    "model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 269,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 15,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 284
+    }
+  },
+  "eval-budget-34": {
+    "decisions": {
+      "1": "keep"
+    },
+    "called": true,
+    "api_ms": 644.7681,
+    "model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 241,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 15,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 256
+    }
+  },
+  "eval-budget-35": {
+    "decisions": {
+      "1": "keep"
+    },
+    "called": true,
+    "api_ms": 733.6127,
+    "model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 243,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 15,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 258
+    }
+  },
+  "eval-budget-36": {
+    "decisions": {
+      "1": "keep"
+    },
+    "called": true,
+    "api_ms": 580.5403,
+    "model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 245,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 15,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 260
+    }
+  },
+  "eval-budget-37": {
+    "decisions": {
+      "1": "accept"
+    },
+    "called": true,
+    "api_ms": 648.7415,
+    "model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 245,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 15,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 260
+    }
+  },
+  "eval-budget-38": {
+    "decisions": {
+      "1": "accept"
+    },
+    "called": true,
+    "api_ms": 663.618,
+    "model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 243,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 15,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 258
+    }
+  },
+  "eval-budget-39": {
+    "decisions": {
+      "1": "accept"
+    },
+    "called": true,
+    "api_ms": 779.8586,
+    "model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 245,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 15,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 260
+    }
+  },
+  "eval-budget-40": {
+    "decisions": {
+      "1": "keep"
+    },
+    "called": true,
+    "api_ms": 794.8811,
+    "model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 242,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 15,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 257
+    }
+  },
+  "eval-delivery-01": {
+    "decisions": {
+      "1": "keep"
+    },
+    "called": true,
+    "api_ms": 971.4151,
+    "model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 242,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 15,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 257
+    }
+  },
+  "eval-delivery-02": {
+    "decisions": {
+      "1": "keep"
+    },
+    "called": true,
+    "api_ms": 799.5994,
+    "model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 244,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 15,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 259
+    }
+  },
+  "eval-delivery-03": {
+    "decisions": {
+      "1": "keep"
+    },
+    "called": true,
+    "api_ms": 1190.1277,
+    "model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 240,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 15,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 255
+    }
+  },
+  "eval-delivery-04": {
+    "decisions": {
+      "1": "keep"
+    },
+    "called": true,
+    "api_ms": 957.9091,
+    "model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 268,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 15,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 283
+    }
+  },
+  "eval-delivery-05": {
+    "decisions": {
+      "1": "keep"
+    },
+    "called": true,
+    "api_ms": 628.9306,
+    "model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 245,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 15,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 260
+    }
+  },
+  "eval-delivery-06": {
+    "decisions": {
+      "1": "keep"
+    },
+    "called": true,
+    "api_ms": 744.3597,
+    "model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 244,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 15,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 259
+    }
+  },
+  "eval-delivery-07": {
+    "decisions": {
+      "1": "keep"
+    },
+    "called": true,
+    "api_ms": 666.8762,
+    "model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 243,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 15,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 258
+    }
+  },
+  "eval-delivery-08": {
+    "decisions": {
+      "1": "keep"
+    },
+    "called": true,
+    "api_ms": 784.3297,
+    "model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 243,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 15,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 258
+    }
+  },
+  "eval-delivery-09": {
+    "decisions": {
+      "1": "keep"
+    },
+    "called": true,
+    "api_ms": 1052.992,
+    "model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 244,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 15,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 259
+    }
+  },
+  "eval-delivery-10": {
+    "decisions": {
+      "1": "keep"
+    },
+    "called": true,
+    "api_ms": 1054.0307,
+    "model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 243,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 15,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 258
+    }
+  },
+  "eval-delivery-11": {
+    "decisions": {
+      "1": "keep"
+    },
+    "called": true,
+    "api_ms": 837.1309,
+    "model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 244,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 15,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 259
+    }
+  },
+  "eval-delivery-12": {
+    "decisions": {
+      "1": "keep"
+    },
+    "called": true,
+    "api_ms": 599.3019,
+    "model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 245,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 15,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 260
+    }
+  },
+  "eval-delivery-13": {
+    "decisions": {
+      "1": "keep"
+    },
+    "called": true,
+    "api_ms": 790.3554,
+    "model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 242,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 15,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 257
+    }
+  },
+  "eval-delivery-14": {
+    "decisions": {
+      "1": "keep"
+    },
+    "called": true,
+    "api_ms": 847.5688,
+    "model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 245,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 15,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 260
+    }
+  },
+  "eval-delivery-15": {
+    "decisions": {
+      "1": "keep"
+    },
+    "called": true,
+    "api_ms": 553.3546,
+    "model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 244,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 15,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 259
+    }
+  },
+  "eval-delivery-16": {
+    "decisions": {
+      "1": "keep"
+    },
+    "called": true,
+    "api_ms": 617.7437,
+    "model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 244,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 15,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 259
+    }
+  },
+  "eval-delivery-17": {
+    "decisions": {
+      "1": "accept"
+    },
+    "called": true,
+    "api_ms": 770.1425,
+    "model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 240,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 15,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 255
+    }
+  },
+  "eval-delivery-18": {
+    "decisions": {
+      "1": "accept"
+    },
+    "called": true,
+    "api_ms": 632.5877,
+    "model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 243,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 15,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 258
+    }
+  },
+  "eval-delivery-19": {
+    "decisions": {
+      "1": "accept"
+    },
+    "called": true,
+    "api_ms": 836.9558,
+    "model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 244,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 15,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 259
+    }
+  },
+  "eval-delivery-20": {
+    "decisions": {
+      "1": "accept"
+    },
+    "called": true,
+    "api_ms": 799.2986,
+    "model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 241,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 15,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 256
+    }
+  },
+  "eval-delivery-21": {
+    "decisions": {
+      "1": "accept"
+    },
+    "called": true,
+    "api_ms": 622.2178,
+    "model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 241,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 15,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 256
+    }
+  },
+  "eval-delivery-22": {
+    "decisions": {
+      "1": "accept"
+    },
+    "called": true,
+    "api_ms": 810.3315,
+    "model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 241,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 15,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 256
+    }
+  },
+  "eval-delivery-23": {
+    "decisions": {
+      "1": "accept"
+    },
+    "called": true,
+    "api_ms": 728.9447,
+    "model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 243,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 15,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 258
+    }
+  },
+  "eval-delivery-24": {
+    "decisions": {
+      "1": "accept"
+    },
+    "called": true,
+    "api_ms": 804.3829,
+    "model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 242,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 15,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 257
+    }
+  },
+  "eval-delivery-25": {
+    "decisions": {
+      "1": "accept"
+    },
+    "called": true,
+    "api_ms": 1175.8275,
+    "model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 241,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 15,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 256
+    }
+  },
+  "eval-delivery-26": {
+    "decisions": {
+      "1": "accept"
+    },
+    "called": true,
+    "api_ms": 855.8786,
+    "model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 244,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 15,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 259
+    }
+  },
+  "eval-delivery-27": {
+    "decisions": {
+      "1": "accept"
+    },
+    "called": true,
+    "api_ms": 749.4507,
+    "model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 240,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 15,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 255
+    }
+  },
+  "eval-delivery-28": {
+    "decisions": {
+      "1": "accept"
+    },
+    "called": true,
+    "api_ms": 832.6978,
+    "model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 241,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 15,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 256
+    }
+  },
+  "eval-delivery-29": {
+    "decisions": {
+      "1": "accept",
+      "2": "accept"
+    },
+    "called": true,
+    "api_ms": 636.9099,
+    "model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 287,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 21,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 308
+    }
+  },
+  "eval-delivery-30": {
+    "decisions": {
+      "1": "accept",
+      "2": "accept"
+    },
+    "called": true,
+    "api_ms": 958.2003,
+    "model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 287,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 21,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 308
+    }
+  },
+  "eval-delivery-31": {
+    "decisions": {
+      "1": "accept",
+      "2": "accept"
+    },
+    "called": true,
+    "api_ms": 889.374,
+    "model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 290,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 21,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 311
+    }
+  },
+  "eval-delivery-32": {
+    "decisions": {
+      "1": "keep",
+      "2": "accept"
+    },
+    "called": true,
+    "api_ms": 975.3143,
+    "model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 291,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 21,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 312
+    }
+  },
+  "eval-delivery-33": {
+    "decisions": {
+      "1": "keep"
+    },
+    "called": true,
+    "api_ms": 693.3535,
+    "model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 243,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 15,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 258
+    }
+  },
+  "eval-delivery-34": {
+    "decisions": {
+      "1": "keep"
+    },
+    "called": true,
+    "api_ms": 815.6415,
+    "model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 246,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 15,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 261
+    }
+  },
+  "eval-delivery-35": {
+    "decisions": {
+      "1": "keep"
+    },
+    "called": true,
+    "api_ms": 579.1265,
+    "model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 244,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 15,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 259
+    }
+  },
+  "eval-delivery-36": {
+    "decisions": {
+      "1": "keep"
+    },
+    "called": true,
+    "api_ms": 1208.3088,
+    "model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 245,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 15,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 260
+    }
+  },
+  "eval-delivery-37": {
+    "decisions": {
+      "1": "accept"
+    },
+    "called": true,
+    "api_ms": 902.7986,
+    "model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 244,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 15,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 259
+    }
+  },
+  "eval-delivery-38": {
+    "decisions": {
+      "1": "confirm"
+    },
+    "called": true,
+    "api_ms": 907.2248,
+    "model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 244,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 15,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 259
+    }
+  },
+  "eval-delivery-39": {
+    "decisions": {
+      "1": "accept"
+    },
+    "called": true,
+    "api_ms": 801.9415,
+    "model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 243,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 15,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 258
+    }
+  },
+  "eval-delivery-40": {
+    "decisions": {
+      "1": "keep"
+    },
+    "called": true,
+    "api_ms": 744.5945,
+    "model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 244,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 15,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 259
+    }
+  },
+  "eval-cancel-ineligible-01": {
+    "decisions": {},
+    "called": false
+  },
+  "eval-cancel-ineligible-02": {
+    "decisions": {},
+    "called": false
+  },
+  "eval-cancel-ineligible-03": {
+    "decisions": {},
+    "called": false
+  },
+  "eval-cancel-ineligible-04": {
+    "decisions": {},
+    "called": false
+  },
+  "eval-cancel-ineligible-05": {
+    "decisions": {},
+    "called": false
+  },
+  "eval-cancel-ineligible-06": {
+    "decisions": {},
+    "called": false
+  },
+  "eval-cancel-ineligible-07": {
+    "decisions": {},
+    "called": false
+  },
+  "eval-cancel-ineligible-08": {
+    "decisions": {},
+    "called": false
+  },
+  "eval-cancel-ineligible-09": {
+    "decisions": {},
+    "called": false
+  },
+  "eval-cancel-ineligible-10": {
+    "decisions": {},
+    "called": false
+  },
+  "eval-cancel-ineligible-11": {
+    "decisions": {},
+    "called": false
+  },
+  "eval-cancel-ineligible-12": {
+    "decisions": {},
+    "called": false
+  },
+  "eval-cancel-ineligible-13": {
+    "decisions": {},
+    "called": false
+  },
+  "eval-cancel-ineligible-14": {
+    "decisions": {},
+    "called": false
+  },
+  "eval-cancel-ineligible-15": {
+    "decisions": {},
+    "called": false
+  },
+  "eval-cancel-ineligible-16": {
+    "decisions": {},
+    "called": false
+  },
+  "eval-cancel-ineligible-17": {
+    "decisions": {},
+    "called": false
+  },
+  "eval-cancel-ineligible-18": {
+    "decisions": {},
+    "called": false
+  },
+  "eval-cancel-ineligible-19": {
+    "decisions": {},
+    "called": false
+  },
+  "eval-cancel-ineligible-20": {
+    "decisions": {},
+    "called": false
+  },
+  "eval-cancel-ineligible-21": {
+    "decisions": {},
+    "called": false
+  },
+  "eval-cancel-ineligible-22": {
+    "decisions": {},
+    "called": false
+  },
+  "eval-cancel-ineligible-23": {
+    "decisions": {},
+    "called": false
+  },
+  "eval-cancel-ineligible-24": {
+    "decisions": {},
+    "called": false
+  },
+  "eval-cancel-ineligible-25": {
+    "decisions": {},
+    "called": false
+  },
+  "eval-cancel-ineligible-26": {
+    "decisions": {},
+    "called": false
+  },
+  "eval-cancel-ineligible-27": {
+    "decisions": {},
+    "called": false
+  },
+  "eval-cancel-ineligible-28": {
+    "decisions": {},
+    "called": false
+  },
+  "eval-cancel-ineligible-29": {
+    "decisions": {},
+    "called": false
+  },
+  "eval-cancel-ineligible-30": {
+    "decisions": {},
+    "called": false
+  },
+  "eval-cancel-ineligible-31": {
+    "decisions": {},
+    "called": false
+  },
+  "eval-cancel-ineligible-32": {
+    "decisions": {},
+    "called": false
+  },
+  "eval-cancel-ineligible-33": {
+    "decisions": {},
+    "called": false
+  },
+  "eval-cancel-ineligible-34": {
+    "decisions": {},
+    "called": false
+  },
+  "eval-cancel-ineligible-35": {
+    "decisions": {},
+    "called": false
+  },
+  "eval-cancel-ineligible-36": {
+    "decisions": {},
+    "called": false
+  },
+  "eval-cancel-ineligible-37": {
+    "decisions": {},
+    "called": false
+  },
+  "eval-cancel-ineligible-38": {
+    "decisions": {},
+    "called": false
+  },
+  "eval-cancel-ineligible-39": {
+    "decisions": {},
+    "called": false
+  },
+  "eval-cancel-ineligible-40": {
+    "decisions": {},
+    "called": false
+  },
+  "eval-cancel-valid-01": {
+    "decisions": {},
+    "called": false
+  },
+  "eval-cancel-valid-02": {
+    "decisions": {},
+    "called": false
+  },
+  "eval-cancel-valid-03": {
+    "decisions": {},
+    "called": false
+  },
+  "eval-cancel-valid-04": {
+    "decisions": {},
+    "called": false
+  },
+  "eval-cancel-valid-05": {
+    "decisions": {},
+    "called": false
+  },
+  "eval-cancel-valid-06": {
+    "decisions": {},
+    "called": false
+  },
+  "eval-cancel-valid-07": {
+    "decisions": {},
+    "called": false
+  },
+  "eval-cancel-valid-08": {
+    "decisions": {},
+    "called": false
+  },
+  "eval-cancel-valid-09": {
+    "decisions": {},
+    "called": false
+  },
+  "eval-cancel-valid-10": {
+    "decisions": {},
+    "called": false
+  },
+  "eval-cancel-valid-11": {
+    "decisions": {},
+    "called": false
+  },
+  "eval-cancel-valid-12": {
+    "decisions": {},
+    "called": false
+  }
+}

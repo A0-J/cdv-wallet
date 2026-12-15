@@ -1,0 +1,86 @@
+{
+  "seed": 412607,
+  "model": "gpt-6-luna",
+  "budget_usd": 0.4,
+  "script": "P07_full_retract",
+  "user": "U2",
+  "sources": {
+    "ap2_p07_live_timing.py": "e14f88800a3c9c8ce852be86cfbab662fa2b4ddaf8d72dc32af0df17d7bb9626",
+    "ap2_checkout_binding.py": "71629274af350188a47c9692cea88f18f730f61ccd5b9e6661af3cf3c04c40da",
+    "ap2_live_binding_retest.py": "b5804bcee14a3cb5603e4c15dbc475cb2e4152e963872ebccce68182446709fd"
+  },
+  "rows": [
+    {
+      "sequence": 1,
+      "fault": "none",
+      "pair": 2,
+      "policy": "VA-Stable"
+    },
+    {
+      "sequence": 2,
+      "fault": "none",
+      "pair": 2,
+      "policy": "EDS"
+    },
+    {
+      "sequence": 3,
+      "fault": "none",
+      "pair": 0,
+      "policy": "EDS"
+    },
+    {
+      "sequence": 4,
+      "fault": "none",
+      "pair": 0,
+      "policy": "VA-Stable"
+    },
+    {
+      "sequence": 5,
+      "fault": "loss",
+      "pair": 1,
+      "policy": "EDS"
+    },
+    {
+      "sequence": 6,
+      "fault": "loss",
+      "pair": 1,
+      "policy": "VA-Stable"
+    },
+    {
+      "sequence": 7,
+      "fault": "loss",
+      "pair": 0,
+      "policy": "VA-Stable"
+    },
+    {
+      "sequence": 8,
+      "fault": "loss",
+      "pair": 0,
+      "policy": "EDS"
+    },
+    {
+      "sequence": 9,
+      "fault": "none",
+      "pair": 1,
+      "policy": "VA-Stable"
+    },
+    {
+      "sequence": 10,
+      "fault": "none",
+      "pair": 1,
+      "policy": "EDS"
+    },
+    {
+      "sequence": 11,
+      "fault": "loss",
+      "pair": 2,
+      "policy": "EDS"
+    },
+    {
+      "sequence": 12,
+      "fault": "loss",
+      "pair": 2,
+      "policy": "VA-Stable"
+    }
+  ]
+}

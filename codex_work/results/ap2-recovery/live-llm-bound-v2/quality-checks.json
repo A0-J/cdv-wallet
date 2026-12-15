@@ -1,0 +1,108 @@
+{
+  "confirmed_matrix_size": 12,
+  "preserved_prior_pilot_logs": true,
+  "checks": [
+    {
+      "policy": "EDR-Sync",
+      "fault": "none",
+      "round": 0,
+      "stop": null,
+      "checkout_captured": true,
+      "model_tool_corrections": []
+    },
+    {
+      "policy": "VA-Stable",
+      "fault": "none",
+      "round": 0,
+      "stop": null,
+      "checkout_captured": true,
+      "model_tool_corrections": []
+    },
+    {
+      "policy": "EDS",
+      "fault": "none",
+      "round": 0,
+      "stop": null,
+      "checkout_captured": true,
+      "model_tool_corrections": []
+    },
+    {
+      "policy": "EDR-Sync",
+      "fault": "loss",
+      "round": 0,
+      "stop": null,
+      "checkout_captured": true,
+      "model_tool_corrections": []
+    },
+    {
+      "policy": "VA-Stable",
+      "fault": "loss",
+      "round": 0,
+      "stop": null,
+      "checkout_captured": true,
+      "model_tool_corrections": [
+        {
+          "tool": "create_checkout_presentation",
+          "raw_hash_matches_merchant": true,
+          "raw_jwt_hash_matches_merchant": false
+        }
+      ]
+    },
+    {
+      "policy": "EDS",
+      "fault": "loss",
+      "round": 0,
+      "stop": "initial issuance refused",
+      "checkout_captured": false,
+      "model_tool_corrections": []
+    },
+    {
+      "policy": "EDR-Sync",
+      "fault": "none",
+      "round": 1,
+      "stop": null,
+      "checkout_captured": true,
+      "model_tool_corrections": []
+    },
+    {
+      "policy": "VA-Stable",
+      "fault": "none",
+      "round": 1,
+      "stop": null,
+      "checkout_captured": true,
+      "model_tool_corrections": []
+    },
+    {
+      "policy": "EDS",
+      "fault": "none",
+      "round": 1,
+      "stop": null,
+      "checkout_captured": true,
+      "model_tool_corrections": []
+    },
+    {
+      "policy": "EDR-Sync",
+      "fault": "loss",
+      "round": 1,
+      "stop": null,
+      "checkout_captured": true,
+      "model_tool_corrections": []
+    },
+    {
+      "policy": "VA-Stable",
+      "fault": "loss",
+      "round": 1,
+      "stop": null,
+      "checkout_captured": true,
+      "model_tool_corrections": []
+    },
+    {
+      "policy": "EDS",
+      "fault": "loss",
+      "round": 1,
+      "stop": "no initial mandate_request",
+      "checkout_captured": false,
+      "model_tool_corrections": []
+    }
+  ]
+}
