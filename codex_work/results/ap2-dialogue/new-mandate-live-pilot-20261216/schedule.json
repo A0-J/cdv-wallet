@@ -1,0 +1,12 @@
+{
+  "model": "gpt-6-luna",
+  "settings": [
+    "H6_hypothetical",
+    "H9_explicit_reissue",
+    "H2_raise_budget",
+    "H1_lower_budget"
+  ],
+  "variant": 1,
+  "budget": 0.16,
+  "role": "historical-scenario instrumentation pilot"
+}

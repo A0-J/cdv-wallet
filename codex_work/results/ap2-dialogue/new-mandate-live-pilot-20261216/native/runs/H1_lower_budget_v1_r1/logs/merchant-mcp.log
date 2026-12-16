@@ -1,0 +1,4 @@
+2026-12-16 02:57:05,206 - INFO - event=request_start method=initialize source=client payload_length=301 payload={"method":"initialize","params":{"task":null,"_meta":null,"protocolVersion":"2025-11-25","capabilities":{"experimental":null,"sampling":null,"elicitation":null,"roots":null,"tasks":null},"clientInfo":{"name":"mcp","title":null,"version":"0.1.0","websiteUrl":null,"icons":null}},"jsonrpc":"2.0","id":0} payload_type=InitializeRequest
+2026-12-16 02:57:05,206 - INFO - event=request_success method=initialize source=client duration_ms=0.21
+2026-12-16 02:57:05,207 - INFO - event=request_start method=tools/list source=client payload_length=37 payload={"method":"tools/list","params":null} payload_type=ListToolsRequest
+2026-12-16 02:57:05,208 - INFO - event=request_success method=tools/list source=client duration_ms=0.61

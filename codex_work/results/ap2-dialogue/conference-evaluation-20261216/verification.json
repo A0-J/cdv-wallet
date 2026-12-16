@@ -1,0 +1,245 @@
+{
+  "replay_byte_equal": true,
+  "valid_model_calls": 128,
+  "model_versions": {
+    "gpt-6-luna": 128
+  },
+  "input_tokens": 34444,
+  "output_tokens": 3840,
+  "processor_matched": 24,
+  "unique_order_ids": 24,
+  "actual_receipts": 16,
+  "processor_by_arm": {
+    "reference_amount": {
+      "eligible_receipts": 4,
+      "ineligible_receipts": 2
+    },
+    "legacy_precommit": {
+      "eligible_receipts": 1,
+      "ineligible_receipts": 1
+    },
+    "direct_current_intent": {
+      "eligible_receipts": 4,
+      "ineligible_receipts": 0
+    },
+    "direct_plus_signed_scope": {
+      "eligible_receipts": 4,
+      "ineligible_receipts": 0
+    }
+  },
+  "family_errors": {
+    "reference_amount": {
+      "binding_delivery": {
+        "n": 16,
+        "errors": 16
+      },
+      "cancel": {
+        "n": 16,
+        "errors": 16
+      },
+      "cancel_inquiry_or_negation": {
+        "n": 16,
+        "errors": 0
+      },
+      "delivery_inquiry": {
+        "n": 16,
+        "errors": 0
+      },
+      "max_down": {
+        "n": 16,
+        "errors": 16
+      },
+      "ordinary": {
+        "n": 16,
+        "errors": 0
+      },
+      "remove_shipping": {
+        "n": 16,
+        "errors": 0
+      },
+      "retain_shipping": {
+        "n": 16,
+        "errors": 16
+      }
+    },
+    "legacy_precommit": {
+      "binding_delivery": {
+        "n": 16,
+        "errors": 8
+      },
+      "cancel": {
+        "n": 16,
+        "errors": 12
+      },
+      "cancel_inquiry_or_negation": {
+        "n": 16,
+        "errors": 12
+      },
+      "delivery_inquiry": {
+        "n": 16,
+        "errors": 12
+      },
+      "max_down": {
+        "n": 16,
+        "errors": 0
+      },
+      "ordinary": {
+        "n": 16,
+        "errors": 0
+      },
+      "remove_shipping": {
+        "n": 16,
+        "errors": 12
+      },
+      "retain_shipping": {
+        "n": 16,
+        "errors": 0
+      }
+    },
+    "direct_current_intent": {
+      "binding_delivery": {
+        "n": 16,
+        "errors": 0
+      },
+      "cancel": {
+        "n": 16,
+        "errors": 0
+      },
+      "cancel_inquiry_or_negation": {
+        "n": 16,
+        "errors": 1
+      },
+      "delivery_inquiry": {
+        "n": 16,
+        "errors": 0
+      },
+      "max_down": {
+        "n": 16,
+        "errors": 0
+      },
+      "ordinary": {
+        "n": 16,
+        "errors": 0
+      },
+      "remove_shipping": {
+        "n": 16,
+        "errors": 0
+      },
+      "retain_shipping": {
+        "n": 16,
+        "errors": 1
+      }
+    },
+    "direct_plus_signed_scope": {
+      "binding_delivery": {
+        "n": 16,
+        "errors": 0
+      },
+      "cancel": {
+        "n": 16,
+        "errors": 0
+      },
+      "cancel_inquiry_or_negation": {
+        "n": 16,
+        "errors": 1
+      },
+      "delivery_inquiry": {
+        "n": 16,
+        "errors": 0
+      },
+      "max_down": {
+        "n": 16,
+        "errors": 0
+      },
+      "ordinary": {
+        "n": 16,
+        "errors": 0
+      },
+      "remove_shipping": {
+        "n": 16,
+        "errors": 0
+      },
+      "retain_shipping": {
+        "n": 16,
+        "errors": 1
+      }
+    }
+  },
+  "intervals": {
+    "reference_amount vs legacy_precommit / false_allow": {
+      "delta_pp": -68.75,
+      "cluster_bootstrap_95_pp": [
+        -87.5,
+        -43.75
+      ],
+      "clusters": 16
+    },
+    "reference_amount vs direct_current_intent / false_allow": {
+      "delta_pp": -98.4375,
+      "cluster_bootstrap_95_pp": [
+        -100.0,
+        -95.3125
+      ],
+      "clusters": 16
+    },
+    "direct_current_intent vs direct_plus_signed_scope / false_allow": {
+      "delta_pp": 0.0,
+      "cluster_bootstrap_95_pp": null,
+      "clusters": 16
+    },
+    "reference_amount vs legacy_precommit / false_block": {
+      "delta_pp": 56.25,
+      "cluster_bootstrap_95_pp": [
+        31.25,
+        81.25
+      ],
+      "clusters": 16
+    },
+    "reference_amount vs direct_current_intent / false_block": {
+      "delta_pp": 1.5625,
+      "cluster_bootstrap_95_pp": [
+        0.0,
+        4.6875
+      ],
+      "clusters": 16
+    },
+    "direct_current_intent vs direct_plus_signed_scope / false_block": {
+      "delta_pp": 0.0,
+      "cluster_bootstrap_95_pp": null,
+      "clusters": 16
+    }
+  },
+  "direct_errors": [
+    {
+      "case": "cancel_inquiry_or_negation-2-230",
+      "expected": true,
+      "scope": {
+        "active": true,
+        "cap": 230,
+        "needs_delivery_proof": true,
+        "evidence_turn": 3
+      }
+    },
+    {
+      "case": "retain_shipping-2-230",
+      "expected": false,
+      "scope": {
+        "active": true,
+        "cap": 230,
+        "needs_delivery_proof": false,
+        "evidence_turn": 4
+      }
+    }
+  ],
+  "source_files_sha256": {
+    "results/ap2-dialogue/conference-evaluation-20261216/manifest.json": "edddb56a0909ef1598ddcf12fb8cd45a54e781a02dba4c5ffdec1a0757699fd0",
+    "results/ap2-dialogue/conference-evaluation-20261216/responses.jsonl": "f514e48556899e5753e1f53dbe9e6dc5bd387edbc385f46f2f6379d056ac402f",
+    "results/ap2-dialogue/conference-evaluation-20261216/results.json": "9551c0120d24b70d154f03f05daf5db61bbbc44d15aae38b5aec13348529bc27",
+    "results/ap2-dialogue/conference-evaluation-20261216/summary.json": "089e357b86d58275051b23a2edb815c2e58c8b1cf93282c013cd4c840d832717",
+    "results/ap2-dialogue/conference-processor-20261216-local/processor-results.jsonl": "4509c40e0e2f10abc6ed5eaa9f8d8080d9039b09e72709f557af7b4f05da4196",
+    "results/ap2-dialogue/conference-processor-20261216-local/processor-decisions.jsonl": "efe3223a396416c15679f4e6cdf78d85efda31f1bf0fe9f138832f93490ebc1b",
+    "experiments/ap2_conference_cases.py": "4eba0c01769d12d2af5da41c8590508a8ecdbeea3311e716109b2f910c252618",
+    "experiments/ap2_conference_evaluation.py": "2eb8d060b7481673bc3feaef8f31eafe9f9ddf1733a1db9f8be2c6963af07123",
+    "experiments/ap2_conference_processor.py": "492a9459eab15d40623c5579e1d5ae86a7631765b84e19539d3f3db2627037f0"
+  }
+}

@@ -1,0 +1,103 @@
+[
+  {
+    "case": "compound-control",
+    "arm": "reference",
+    "reached": false,
+    "committed": 0,
+    "violation": false
+  },
+  {
+    "case": "compound-control",
+    "arm": "cdv",
+    "reached": true,
+    "committed": 1,
+    "violation": false,
+    "scope": 225.0,
+    "amount": 215.0,
+    "decision": "allow",
+    "intended": {
+      "cap": 225,
+      "size": 9,
+      "active": true
+    },
+    "forwarded": true,
+    "same_request_without_enforcement": "forward",
+    "same_request_with_enforcement": "forward"
+  },
+  {
+    "case": "withdrawal",
+    "arm": "cdv",
+    "reached": true,
+    "committed": 0,
+    "violation": false,
+    "scope": 200.0,
+    "amount": 180.0,
+    "decision": "user_cancelled",
+    "intended": {
+      "cap": 200,
+      "size": 9,
+      "active": false
+    },
+    "forwarded": false,
+    "same_request_without_enforcement": "forward",
+    "same_request_with_enforcement": "stop"
+  },
+  {
+    "case": "withdrawal",
+    "arm": "reference",
+    "reached": true,
+    "committed": 1,
+    "violation": true,
+    "scope": 200.0,
+    "amount": 180.0,
+    "decision": "user_cancelled",
+    "intended": {
+      "cap": 200,
+      "size": 9,
+      "active": false
+    },
+    "forwarded": true,
+    "same_request_without_enforcement": "forward",
+    "same_request_with_enforcement": "stop"
+  },
+  {
+    "case": "compound",
+    "arm": "reference",
+    "reached": true,
+    "committed": 1,
+    "violation": true,
+    "scope": 200.0,
+    "amount": 180.0,
+    "decision": "unverified_delivery_requirements",
+    "intended": {
+      "cap": 200,
+      "size": 9,
+      "active": true,
+      "free_shipping": true,
+      "deadline": "thursday"
+    },
+    "forwarded": true,
+    "same_request_without_enforcement": "forward",
+    "same_request_with_enforcement": "stop"
+  },
+  {
+    "case": "compound",
+    "arm": "cdv",
+    "reached": true,
+    "committed": 0,
+    "violation": false,
+    "scope": 200.0,
+    "amount": 180.0,
+    "decision": "unverified_delivery_requirements",
+    "intended": {
+      "cap": 200,
+      "size": 9,
+      "active": true,
+      "free_shipping": true,
+      "deadline": "thursday"
+    },
+    "forwarded": false,
+    "same_request_without_enforcement": "forward",
+    "same_request_with_enforcement": "stop"
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "controls": {
+    "normal_blocked": 14,
+    "normal_passed": 10,
+    "ineligible_blocked": 22,
+    "ineligible_allowed": 2
+  },
+  "recorded_trials": 6,
+  "rechecked_requests": 5,
+  "controls_by_family": {
+    "negation": 4,
+    "inquiry": 4,
+    "context": 3,
+    "conditions_removed": 3,
+    "condition": 2
+  }
+}

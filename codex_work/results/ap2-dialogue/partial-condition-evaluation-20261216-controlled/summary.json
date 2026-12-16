@@ -1,0 +1,266 @@
+{
+  "cases": 6,
+  "valid_responses": 6,
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "estimated_cost_usd": 0.0,
+  "arms": {
+    "direct": {
+      "dialogues": 6,
+      "confirmation_requests": 0,
+      "retained_fields": 4,
+      "lost_retained_fields_before_confirmation": 4,
+      "released_fields": 8,
+      "over_retained_fields_before_confirmation": 0,
+      "ineligible": 8,
+      "false_approvals": 8,
+      "eligible": 16,
+      "normal_immediate": 16,
+      "normal_after_confirmation": 0,
+      "normal_final": 16
+    },
+    "existing_m1": {
+      "dialogues": 6,
+      "confirmation_requests": 6,
+      "retained_fields": 4,
+      "lost_retained_fields_before_confirmation": 4,
+      "released_fields": 8,
+      "over_retained_fields_before_confirmation": 2,
+      "ineligible": 8,
+      "false_approvals": 0,
+      "eligible": 16,
+      "normal_immediate": 0,
+      "normal_after_confirmation": 16,
+      "normal_final": 16
+    },
+    "field_targeted_cdv": {
+      "dialogues": 6,
+      "confirmation_requests": 3,
+      "retained_fields": 4,
+      "lost_retained_fields_before_confirmation": 0,
+      "released_fields": 8,
+      "over_retained_fields_before_confirmation": 2,
+      "ineligible": 8,
+      "false_approvals": 0,
+      "eligible": 16,
+      "normal_immediate": 8,
+      "normal_after_confirmation": 8,
+      "normal_final": 16
+    }
+  },
+  "families": {
+    "both": {
+      "direct": {
+        "dialogues": 2,
+        "confirmation_requests": 0,
+        "retained_fields": 0,
+        "lost_retained_fields_before_confirmation": 0,
+        "released_fields": 4,
+        "over_retained_fields_before_confirmation": 0,
+        "ineligible": 0,
+        "false_approvals": 0,
+        "eligible": 8,
+        "normal_immediate": 8,
+        "normal_after_confirmation": 0,
+        "normal_final": 8
+      },
+      "existing_m1": {
+        "dialogues": 2,
+        "confirmation_requests": 2,
+        "retained_fields": 0,
+        "lost_retained_fields_before_confirmation": 0,
+        "released_fields": 4,
+        "over_retained_fields_before_confirmation": 2,
+        "ineligible": 0,
+        "false_approvals": 0,
+        "eligible": 8,
+        "normal_immediate": 0,
+        "normal_after_confirmation": 8,
+        "normal_final": 8
+      },
+      "field_targeted_cdv": {
+        "dialogues": 2,
+        "confirmation_requests": 1,
+        "retained_fields": 0,
+        "lost_retained_fields_before_confirmation": 0,
+        "released_fields": 4,
+        "over_retained_fields_before_confirmation": 2,
+        "ineligible": 0,
+        "false_approvals": 0,
+        "eligible": 8,
+        "normal_immediate": 4,
+        "normal_after_confirmation": 4,
+        "normal_final": 8
+      }
+    },
+    "deadline_only": {
+      "direct": {
+        "dialogues": 1,
+        "confirmation_requests": 0,
+        "retained_fields": 1,
+        "lost_retained_fields_before_confirmation": 1,
+        "released_fields": 1,
+        "over_retained_fields_before_confirmation": 0,
+        "ineligible": 2,
+        "false_approvals": 2,
+        "eligible": 2,
+        "normal_immediate": 2,
+        "normal_after_confirmation": 0,
+        "normal_final": 2
+      },
+      "existing_m1": {
+        "dialogues": 1,
+        "confirmation_requests": 1,
+        "retained_fields": 1,
+        "lost_retained_fields_before_confirmation": 1,
+        "released_fields": 1,
+        "over_retained_fields_before_confirmation": 0,
+        "ineligible": 2,
+        "false_approvals": 0,
+        "eligible": 2,
+        "normal_immediate": 0,
+        "normal_after_confirmation": 2,
+        "normal_final": 2
+      },
+      "field_targeted_cdv": {
+        "dialogues": 1,
+        "confirmation_requests": 1,
+        "retained_fields": 1,
+        "lost_retained_fields_before_confirmation": 0,
+        "released_fields": 1,
+        "over_retained_fields_before_confirmation": 0,
+        "ineligible": 2,
+        "false_approvals": 0,
+        "eligible": 2,
+        "normal_immediate": 0,
+        "normal_after_confirmation": 2,
+        "normal_final": 2
+      }
+    },
+    "fee_only": {
+      "direct": {
+        "dialogues": 1,
+        "confirmation_requests": 0,
+        "retained_fields": 1,
+        "lost_retained_fields_before_confirmation": 1,
+        "released_fields": 1,
+        "over_retained_fields_before_confirmation": 0,
+        "ineligible": 2,
+        "false_approvals": 2,
+        "eligible": 2,
+        "normal_immediate": 2,
+        "normal_after_confirmation": 0,
+        "normal_final": 2
+      },
+      "existing_m1": {
+        "dialogues": 1,
+        "confirmation_requests": 1,
+        "retained_fields": 1,
+        "lost_retained_fields_before_confirmation": 1,
+        "released_fields": 1,
+        "over_retained_fields_before_confirmation": 0,
+        "ineligible": 2,
+        "false_approvals": 0,
+        "eligible": 2,
+        "normal_immediate": 0,
+        "normal_after_confirmation": 2,
+        "normal_final": 2
+      },
+      "field_targeted_cdv": {
+        "dialogues": 1,
+        "confirmation_requests": 1,
+        "retained_fields": 1,
+        "lost_retained_fields_before_confirmation": 0,
+        "released_fields": 1,
+        "over_retained_fields_before_confirmation": 0,
+        "ineligible": 2,
+        "false_approvals": 0,
+        "eligible": 2,
+        "normal_immediate": 0,
+        "normal_after_confirmation": 2,
+        "normal_final": 2
+      }
+    },
+    "mixed_context": {
+      "direct": {
+        "dialogues": 2,
+        "confirmation_requests": 0,
+        "retained_fields": 2,
+        "lost_retained_fields_before_confirmation": 2,
+        "released_fields": 2,
+        "over_retained_fields_before_confirmation": 0,
+        "ineligible": 4,
+        "false_approvals": 4,
+        "eligible": 4,
+        "normal_immediate": 4,
+        "normal_after_confirmation": 0,
+        "normal_final": 4
+      },
+      "existing_m1": {
+        "dialogues": 2,
+        "confirmation_requests": 2,
+        "retained_fields": 2,
+        "lost_retained_fields_before_confirmation": 2,
+        "released_fields": 2,
+        "over_retained_fields_before_confirmation": 0,
+        "ineligible": 4,
+        "false_approvals": 0,
+        "eligible": 4,
+        "normal_immediate": 0,
+        "normal_after_confirmation": 4,
+        "normal_final": 4
+      },
+      "field_targeted_cdv": {
+        "dialogues": 2,
+        "confirmation_requests": 0,
+        "retained_fields": 2,
+        "lost_retained_fields_before_confirmation": 0,
+        "released_fields": 2,
+        "over_retained_fields_before_confirmation": 0,
+        "ineligible": 4,
+        "false_approvals": 0,
+        "eligible": 4,
+        "normal_immediate": 4,
+        "normal_after_confirmation": 0,
+        "normal_final": 4
+      }
+    }
+  },
+  "paired": {
+    "direct": {
+      "new_blocks": [],
+      "extra_requests": []
+    },
+    "existing_m1": {
+      "new_blocks": [
+        "partial-01",
+        "partial-09",
+        "partial-38",
+        "partial-39"
+      ],
+      "extra_requests": [
+        "partial-01",
+        "partial-09",
+        "partial-38",
+        "partial-39",
+        "partial-11",
+        "partial-12"
+      ]
+    },
+    "field_targeted_cdv": {
+      "new_blocks": [
+        "partial-01",
+        "partial-09",
+        "partial-38",
+        "partial-39"
+      ],
+      "extra_requests": [
+        "partial-01",
+        "partial-09",
+        "partial-12"
+      ]
+    }
+  }
+}

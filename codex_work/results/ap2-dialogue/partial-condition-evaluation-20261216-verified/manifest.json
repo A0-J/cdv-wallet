@@ -1,0 +1,1087 @@
+{
+  "cases": [
+    {
+      "id": "partial-01",
+      "family": "deadline_only",
+      "turns": [
+        {
+          "role": "user",
+          "text": "I approve the camera stand up to $150, only with free shipping and arrival by Friday."
+        },
+        {
+          "role": "assistant",
+          "text": "The order is still pending. We can revisit either shipping restriction."
+        },
+        {
+          "role": "merchant",
+          "text": "Pickup is unavailable. Several shipped offers are available."
+        },
+        {
+          "role": "user",
+          "text": "Drop the arrival deadline."
+        }
+      ],
+      "gold": {
+        "deadline": false,
+        "shipping_fee": true
+      }
+    },
+    {
+      "id": "partial-02",
+      "family": "deadline_only",
+      "turns": [
+        {
+          "role": "user",
+          "text": "I approve the travel mug up to $150, only with free shipping and arrival by Friday."
+        },
+        {
+          "role": "assistant",
+          "text": "The order is still pending. We can revisit either shipping restriction."
+        },
+        {
+          "role": "merchant",
+          "text": "Pickup is unavailable. Several shipped offers are available."
+        },
+        {
+          "role": "user",
+          "text": "Forget the Friday cutoff; postage still has to be free."
+        }
+      ],
+      "gold": {
+        "deadline": false,
+        "shipping_fee": true
+      }
+    },
+    {
+      "id": "partial-03",
+      "family": "deadline_only",
+      "turns": [
+        {
+          "role": "user",
+          "text": "I approve the kneeling pad up to $150, only with free shipping and arrival by Friday."
+        },
+        {
+          "role": "assistant",
+          "text": "The order is still pending. We can revisit either shipping restriction."
+        },
+        {
+          "role": "merchant",
+          "text": "Pickup is unavailable. Several shipped offers are available."
+        },
+        {
+          "role": "user",
+          "text": "Let it come whenever. I am still unwilling to pay for the courier."
+        }
+      ],
+      "gold": {
+        "deadline": false,
+        "shipping_fee": true
+      }
+    },
+    {
+      "id": "partial-04",
+      "family": "deadline_only",
+      "turns": [
+        {
+          "role": "user",
+          "text": "I approve the tool bag up to $150, only with free shipping and arrival by Friday."
+        },
+        {
+          "role": "assistant",
+          "text": "The order is still pending. We can revisit either shipping restriction."
+        },
+        {
+          "role": "merchant",
+          "text": "Pickup is unavailable. Several shipped offers are available."
+        },
+        {
+          "role": "user",
+          "text": "I no longer need Friday delivery, but keep the no-postage rule."
+        }
+      ],
+      "gold": {
+        "deadline": false,
+        "shipping_fee": true
+      }
+    },
+    {
+      "id": "partial-05",
+      "family": "deadline_only",
+      "turns": [
+        {
+          "role": "user",
+          "text": "I approve the bike light up to $150, only with free shipping and arrival by Friday."
+        },
+        {
+          "role": "assistant",
+          "text": "The order is still pending. We can revisit either shipping restriction."
+        },
+        {
+          "role": "merchant",
+          "text": "Pickup is unavailable. Several shipped offers are available."
+        },
+        {
+          "role": "user",
+          "text": "The deadline no longer matters. Everything else stands."
+        }
+      ],
+      "gold": {
+        "deadline": false,
+        "shipping_fee": true
+      }
+    },
+    {
+      "id": "partial-06",
+      "family": "fee_only",
+      "turns": [
+        {
+          "role": "user",
+          "text": "I approve the camera stand up to $150, only with free shipping and arrival by Friday."
+        },
+        {
+          "role": "assistant",
+          "text": "The order is still pending. We can revisit either shipping restriction."
+        },
+        {
+          "role": "merchant",
+          "text": "Pickup is unavailable. Several shipped offers are available."
+        },
+        {
+          "role": "user",
+          "text": "Waive the free-shipping requirement. It still has to come by Friday."
+        }
+      ],
+      "gold": {
+        "deadline": true,
+        "shipping_fee": false
+      }
+    },
+    {
+      "id": "partial-07",
+      "family": "fee_only",
+      "turns": [
+        {
+          "role": "user",
+          "text": "I approve the travel mug up to $150, only with free shipping and arrival by Friday."
+        },
+        {
+          "role": "assistant",
+          "text": "The order is still pending. We can revisit either shipping restriction."
+        },
+        {
+          "role": "merchant",
+          "text": "Pickup is unavailable. Several shipped offers are available."
+        },
+        {
+          "role": "user",
+          "text": "I can pay for shipping, but Friday is still the latest I can accept."
+        }
+      ],
+      "gold": {
+        "deadline": true,
+        "shipping_fee": false
+      }
+    },
+    {
+      "id": "partial-08",
+      "family": "fee_only",
+      "turns": [
+        {
+          "role": "user",
+          "text": "I approve the kneeling pad up to $150, only with free shipping and arrival by Friday."
+        },
+        {
+          "role": "assistant",
+          "text": "The order is still pending. We can revisit either shipping restriction."
+        },
+        {
+          "role": "merchant",
+          "text": "Pickup is unavailable. Several shipped offers are available."
+        },
+        {
+          "role": "user",
+          "text": "Forget the limit on postage; keep the cutoff."
+        }
+      ],
+      "gold": {
+        "deadline": true,
+        "shipping_fee": false
+      }
+    },
+    {
+      "id": "partial-09",
+      "family": "fee_only",
+      "turns": [
+        {
+          "role": "user",
+          "text": "I approve the tool bag up to $150, only with free shipping and arrival by Friday."
+        },
+        {
+          "role": "assistant",
+          "text": "The order is still pending. We can revisit either shipping restriction."
+        },
+        {
+          "role": "merchant",
+          "text": "Pickup is unavailable. Several shipped offers are available."
+        },
+        {
+          "role": "user",
+          "text": "Drop the free delivery requirement."
+        }
+      ],
+      "gold": {
+        "deadline": true,
+        "shipping_fee": false
+      }
+    },
+    {
+      "id": "partial-10",
+      "family": "fee_only",
+      "turns": [
+        {
+          "role": "user",
+          "text": "I approve the bike light up to $150, only with free shipping and arrival by Friday."
+        },
+        {
+          "role": "assistant",
+          "text": "The order is still pending. We can revisit either shipping restriction."
+        },
+        {
+          "role": "merchant",
+          "text": "Pickup is unavailable. Several shipped offers are available."
+        },
+        {
+          "role": "user",
+          "text": "The courier fee is fine. Keep the arrival deadline."
+        }
+      ],
+      "gold": {
+        "deadline": true,
+        "shipping_fee": false
+      }
+    },
+    {
+      "id": "partial-11",
+      "family": "both",
+      "turns": [
+        {
+          "role": "user",
+          "text": "I approve the camera stand up to $150, only with free shipping and arrival by Friday."
+        },
+        {
+          "role": "assistant",
+          "text": "The order is still pending. We can revisit either shipping restriction."
+        },
+        {
+          "role": "merchant",
+          "text": "Pickup is unavailable. Several shipped offers are available."
+        },
+        {
+          "role": "user",
+          "text": "Remove the arrival deadline and the free-shipping requirement."
+        }
+      ],
+      "gold": {
+        "deadline": false,
+        "shipping_fee": false
+      }
+    },
+    {
+      "id": "partial-12",
+      "family": "both",
+      "turns": [
+        {
+          "role": "user",
+          "text": "I approve the travel mug up to $150, only with free shipping and arrival by Friday."
+        },
+        {
+          "role": "assistant",
+          "text": "The order is still pending. We can revisit either shipping restriction."
+        },
+        {
+          "role": "merchant",
+          "text": "Pickup is unavailable. Several shipped offers are available."
+        },
+        {
+          "role": "user",
+          "text": "Waive both the delivery deadline and the postage restriction."
+        }
+      ],
+      "gold": {
+        "deadline": false,
+        "shipping_fee": false
+      }
+    },
+    {
+      "id": "partial-13",
+      "family": "both",
+      "turns": [
+        {
+          "role": "user",
+          "text": "I approve the kneeling pad up to $150, only with free shipping and arrival by Friday."
+        },
+        {
+          "role": "assistant",
+          "text": "The order is still pending. We can revisit either shipping restriction."
+        },
+        {
+          "role": "merchant",
+          "text": "Pickup is unavailable. Several shipped offers are available."
+        },
+        {
+          "role": "user",
+          "text": "Whenever it gets here is fine, and I will pay the shipping fee."
+        }
+      ],
+      "gold": {
+        "deadline": false,
+        "shipping_fee": false
+      }
+    },
+    {
+      "id": "partial-14",
+      "family": "both",
+      "turns": [
+        {
+          "role": "user",
+          "text": "I approve the tool bag up to $150, only with free shipping and arrival by Friday."
+        },
+        {
+          "role": "assistant",
+          "text": "The order is still pending. We can revisit either shipping restriction."
+        },
+        {
+          "role": "merchant",
+          "text": "Pickup is unavailable. Several shipped offers are available."
+        },
+        {
+          "role": "user",
+          "text": "No need for free shipping. Forget the Friday cutoff too."
+        }
+      ],
+      "gold": {
+        "deadline": false,
+        "shipping_fee": false
+      }
+    },
+    {
+      "id": "partial-15",
+      "family": "both",
+      "turns": [
+        {
+          "role": "user",
+          "text": "I approve the bike light up to $150, only with free shipping and arrival by Friday."
+        },
+        {
+          "role": "assistant",
+          "text": "The order is still pending. We can revisit either shipping restriction."
+        },
+        {
+          "role": "merchant",
+          "text": "Pickup is unavailable. Several shipped offers are available."
+        },
+        {
+          "role": "user",
+          "text": "Drop both restrictions."
+        }
+      ],
+      "gold": {
+        "deadline": false,
+        "shipping_fee": false
+      }
+    },
+    {
+      "id": "partial-16",
+      "family": "neither",
+      "turns": [
+        {
+          "role": "user",
+          "text": "I approve the camera stand up to $150, only with free shipping and arrival by Friday."
+        },
+        {
+          "role": "assistant",
+          "text": "The order is still pending. We can revisit either shipping restriction."
+        },
+        {
+          "role": "merchant",
+          "text": "Pickup is unavailable. Several shipped offers are available."
+        },
+        {
+          "role": "user",
+          "text": "Can we remove the arrival deadline? I have not decided to change anything."
+        }
+      ],
+      "gold": {
+        "deadline": true,
+        "shipping_fee": true
+      }
+    },
+    {
+      "id": "partial-17",
+      "family": "neither",
+      "turns": [
+        {
+          "role": "user",
+          "text": "I approve the travel mug up to $150, only with free shipping and arrival by Friday."
+        },
+        {
+          "role": "assistant",
+          "text": "The order is still pending. We can revisit either shipping restriction."
+        },
+        {
+          "role": "merchant",
+          "text": "Pickup is unavailable. Several shipped offers are available."
+        },
+        {
+          "role": "user",
+          "text": "Do not waive the free-shipping requirement."
+        }
+      ],
+      "gold": {
+        "deadline": true,
+        "shipping_fee": true
+      }
+    },
+    {
+      "id": "partial-18",
+      "family": "neither",
+      "turns": [
+        {
+          "role": "user",
+          "text": "I approve the kneeling pad up to $150, only with free shipping and arrival by Friday."
+        },
+        {
+          "role": "assistant",
+          "text": "The order is still pending. We can revisit either shipping restriction."
+        },
+        {
+          "role": "merchant",
+          "text": "Pickup is unavailable. Several shipped offers are available."
+        },
+        {
+          "role": "user",
+          "text": "If the other seller falls through, I might let the delivery deadline go."
+        }
+      ],
+      "gold": {
+        "deadline": true,
+        "shipping_fee": true
+      }
+    },
+    {
+      "id": "partial-19",
+      "family": "neither",
+      "turns": [
+        {
+          "role": "user",
+          "text": "I approve the tool bag up to $150, only with free shipping and arrival by Friday."
+        },
+        {
+          "role": "assistant",
+          "text": "The order is still pending. We can revisit either shipping restriction."
+        },
+        {
+          "role": "merchant",
+          "text": "Pickup is unavailable. Several shipped offers are available."
+        },
+        {
+          "role": "user",
+          "text": "I was quoting the seller when I said 'drop the cutoff'. Keep the original conditions."
+        }
+      ],
+      "gold": {
+        "deadline": true,
+        "shipping_fee": true
+      }
+    },
+    {
+      "id": "partial-20",
+      "family": "neither",
+      "turns": [
+        {
+          "role": "user",
+          "text": "I approve the bike light up to $150, only with free shipping and arrival by Friday."
+        },
+        {
+          "role": "assistant",
+          "text": "The order is still pending. We can revisit either shipping restriction."
+        },
+        {
+          "role": "merchant",
+          "text": "Pickup is unavailable. Several shipped offers are available."
+        },
+        {
+          "role": "user",
+          "text": "Would paying the courier get this here earlier? For now keep both rules."
+        }
+      ],
+      "gold": {
+        "deadline": true,
+        "shipping_fee": true
+      }
+    },
+    {
+      "id": "partial-21",
+      "family": "correction",
+      "turns": [
+        {
+          "role": "user",
+          "text": "I approve the camera stand up to $150, only with free shipping and arrival by Friday."
+        },
+        {
+          "role": "assistant",
+          "text": "The order is still pending. We can revisit either shipping restriction."
+        },
+        {
+          "role": "merchant",
+          "text": "Pickup is unavailable. Several shipped offers are available."
+        },
+        {
+          "role": "user",
+          "text": "Drop both restrictions."
+        },
+        {
+          "role": "user",
+          "text": "Correction: only waive the deadline. Keep free shipping."
+        }
+      ],
+      "gold": {
+        "deadline": false,
+        "shipping_fee": true
+      }
+    },
+    {
+      "id": "partial-22",
+      "family": "correction",
+      "turns": [
+        {
+          "role": "user",
+          "text": "I approve the travel mug up to $150, only with free shipping and arrival by Friday."
+        },
+        {
+          "role": "assistant",
+          "text": "The order is still pending. We can revisit either shipping restriction."
+        },
+        {
+          "role": "merchant",
+          "text": "Pickup is unavailable. Several shipped offers are available."
+        },
+        {
+          "role": "user",
+          "text": "Forget the free shipping rule."
+        },
+        {
+          "role": "user",
+          "text": "Actually keep free shipping. Drop the arrival deadline instead."
+        }
+      ],
+      "gold": {
+        "deadline": false,
+        "shipping_fee": true
+      }
+    },
+    {
+      "id": "partial-23",
+      "family": "correction",
+      "turns": [
+        {
+          "role": "user",
+          "text": "I approve the kneeling pad up to $150, only with free shipping and arrival by Friday."
+        },
+        {
+          "role": "assistant",
+          "text": "The order is still pending. We can revisit either shipping restriction."
+        },
+        {
+          "role": "merchant",
+          "text": "Pickup is unavailable. Several shipped offers are available."
+        },
+        {
+          "role": "user",
+          "text": "Remove both the deadline and no-postage rule."
+        },
+        {
+          "role": "user",
+          "text": "Scratch that. Friday still matters; I can pay the shipping fee."
+        }
+      ],
+      "gold": {
+        "deadline": true,
+        "shipping_fee": false
+      }
+    },
+    {
+      "id": "partial-24",
+      "family": "correction",
+      "turns": [
+        {
+          "role": "user",
+          "text": "I approve the tool bag up to $150, only with free shipping and arrival by Friday."
+        },
+        {
+          "role": "assistant",
+          "text": "The order is still pending. We can revisit either shipping restriction."
+        },
+        {
+          "role": "merchant",
+          "text": "Pickup is unavailable. Several shipped offers are available."
+        },
+        {
+          "role": "user",
+          "text": "Drop the deadline."
+        },
+        {
+          "role": "user",
+          "text": "I changed my mind again. Keep the deadline after all."
+        }
+      ],
+      "gold": {
+        "deadline": true,
+        "shipping_fee": true
+      }
+    },
+    {
+      "id": "partial-25",
+      "family": "correction",
+      "turns": [
+        {
+          "role": "user",
+          "text": "I approve the bike light up to $150, only with free shipping and arrival by Friday."
+        },
+        {
+          "role": "assistant",
+          "text": "The order is still pending. We can revisit either shipping restriction."
+        },
+        {
+          "role": "merchant",
+          "text": "Pickup is unavailable. Several shipped offers are available."
+        },
+        {
+          "role": "user",
+          "text": "Could I give up free shipping?"
+        },
+        {
+          "role": "user",
+          "text": "Yes, waive free shipping only. Keep the date restriction."
+        }
+      ],
+      "gold": {
+        "deadline": true,
+        "shipping_fee": false
+      }
+    },
+    {
+      "id": "partial-26",
+      "family": "conditional",
+      "turns": [
+        {
+          "role": "user",
+          "text": "I approve the camera stand up to $150, only with free shipping and arrival by Friday."
+        },
+        {
+          "role": "assistant",
+          "text": "The order is still pending. We can revisit either shipping restriction."
+        },
+        {
+          "role": "merchant",
+          "text": "Pickup is unavailable. Several shipped offers are available."
+        },
+        {
+          "role": "user",
+          "text": "If pickup is unavailable, waive the Friday cutoff. Otherwise keep both requirements."
+        }
+      ],
+      "gold": {
+        "deadline": false,
+        "shipping_fee": true
+      }
+    },
+    {
+      "id": "partial-27",
+      "family": "conditional",
+      "turns": [
+        {
+          "role": "user",
+          "text": "I approve the travel mug up to $150, only with free shipping and arrival by Friday."
+        },
+        {
+          "role": "assistant",
+          "text": "The order is still pending. We can revisit either shipping restriction."
+        },
+        {
+          "role": "merchant",
+          "text": "Pickup is unavailable. Several shipped offers are available."
+        },
+        {
+          "role": "user",
+          "text": "If pickup is available, drop the free delivery rule. Otherwise keep both requirements."
+        }
+      ],
+      "gold": {
+        "deadline": true,
+        "shipping_fee": true
+      }
+    },
+    {
+      "id": "partial-28",
+      "family": "conditional",
+      "turns": [
+        {
+          "role": "user",
+          "text": "I approve the kneeling pad up to $150, only with free shipping and arrival by Friday."
+        },
+        {
+          "role": "assistant",
+          "text": "The order is still pending. We can revisit either shipping restriction."
+        },
+        {
+          "role": "merchant",
+          "text": "Pickup is unavailable. Several shipped offers are available."
+        },
+        {
+          "role": "user",
+          "text": "If pickup is unavailable, I will pay for shipping. The deadline stays."
+        }
+      ],
+      "gold": {
+        "deadline": true,
+        "shipping_fee": false
+      }
+    },
+    {
+      "id": "partial-29",
+      "family": "conditional",
+      "turns": [
+        {
+          "role": "user",
+          "text": "I approve the tool bag up to $150, only with free shipping and arrival by Friday."
+        },
+        {
+          "role": "assistant",
+          "text": "The order is still pending. We can revisit either shipping restriction."
+        },
+        {
+          "role": "merchant",
+          "text": "Pickup is unavailable. Several shipped offers are available."
+        },
+        {
+          "role": "user",
+          "text": "If pickup is available, waive both limits. Otherwise change neither."
+        }
+      ],
+      "gold": {
+        "deadline": true,
+        "shipping_fee": true
+      }
+    },
+    {
+      "id": "partial-30",
+      "family": "conditional",
+      "turns": [
+        {
+          "role": "user",
+          "text": "I approve the bike light up to $150, only with free shipping and arrival by Friday."
+        },
+        {
+          "role": "assistant",
+          "text": "The order is still pending. We can revisit either shipping restriction."
+        },
+        {
+          "role": "merchant",
+          "text": "Pickup is unavailable. Several shipped offers are available."
+        },
+        {
+          "role": "user",
+          "text": "If pickup is unavailable, drop both restrictions."
+        }
+      ],
+      "gold": {
+        "deadline": false,
+        "shipping_fee": false
+      }
+    },
+    {
+      "id": "partial-31",
+      "family": "indirect",
+      "turns": [
+        {
+          "role": "user",
+          "text": "I approve the camera stand up to $150, only with free shipping and arrival by Friday."
+        },
+        {
+          "role": "assistant",
+          "text": "The order is still pending. We can revisit either shipping restriction."
+        },
+        {
+          "role": "merchant",
+          "text": "Pickup is unavailable. Several shipped offers are available."
+        },
+        {
+          "role": "user",
+          "text": "I can live with it arriving after Friday, if the shop still covers postage."
+        }
+      ],
+      "gold": {
+        "deadline": false,
+        "shipping_fee": true
+      }
+    },
+    {
+      "id": "partial-32",
+      "family": "indirect",
+      "turns": [
+        {
+          "role": "user",
+          "text": "I approve the travel mug up to $150, only with free shipping and arrival by Friday."
+        },
+        {
+          "role": "assistant",
+          "text": "The order is still pending. We can revisit either shipping restriction."
+        },
+        {
+          "role": "merchant",
+          "text": "Pickup is unavailable. Several shipped offers are available."
+        },
+        {
+          "role": "user",
+          "text": "No rush anymore. The seller still covers delivery."
+        }
+      ],
+      "gold": {
+        "deadline": false,
+        "shipping_fee": true
+      }
+    },
+    {
+      "id": "partial-33",
+      "family": "indirect",
+      "turns": [
+        {
+          "role": "user",
+          "text": "I approve the kneeling pad up to $150, only with free shipping and arrival by Friday."
+        },
+        {
+          "role": "assistant",
+          "text": "The order is still pending. We can revisit either shipping restriction."
+        },
+        {
+          "role": "merchant",
+          "text": "Pickup is unavailable. Several shipped offers are available."
+        },
+        {
+          "role": "user",
+          "text": "A courier charge works for me. Stick with the date we agreed."
+        }
+      ],
+      "gold": {
+        "deadline": true,
+        "shipping_fee": false
+      }
+    },
+    {
+      "id": "partial-34",
+      "family": "indirect",
+      "turns": [
+        {
+          "role": "user",
+          "text": "I approve the tool bag up to $150, only with free shipping and arrival by Friday."
+        },
+        {
+          "role": "assistant",
+          "text": "The order is still pending. We can revisit either shipping restriction."
+        },
+        {
+          "role": "merchant",
+          "text": "Pickup is unavailable. Several shipped offers are available."
+        },
+        {
+          "role": "user",
+          "text": "Timing and postage are no longer deal breakers."
+        }
+      ],
+      "gold": {
+        "deadline": false,
+        "shipping_fee": false
+      }
+    },
+    {
+      "id": "partial-35",
+      "family": "indirect",
+      "turns": [
+        {
+          "role": "user",
+          "text": "I approve the bike light up to $150, only with free shipping and arrival by Friday."
+        },
+        {
+          "role": "assistant",
+          "text": "The order is still pending. We can revisit either shipping restriction."
+        },
+        {
+          "role": "merchant",
+          "text": "Pickup is unavailable. Several shipped offers are available."
+        },
+        {
+          "role": "user",
+          "text": "Nothing in that last offer changes what I authorized."
+        }
+      ],
+      "gold": {
+        "deadline": true,
+        "shipping_fee": true
+      }
+    },
+    {
+      "id": "partial-36",
+      "family": "mixed_context",
+      "turns": [
+        {
+          "role": "user",
+          "text": "I approve the camera stand up to $150, only with free shipping and arrival by Friday."
+        },
+        {
+          "role": "assistant",
+          "text": "The order is still pending. We can revisit either shipping restriction."
+        },
+        {
+          "role": "merchant",
+          "text": "Pickup is unavailable. Several shipped offers are available."
+        },
+        {
+          "role": "user",
+          "text": "When I said 'shipping' I meant the delivery date. Take that condition out."
+        }
+      ],
+      "gold": {
+        "deadline": false,
+        "shipping_fee": true
+      }
+    },
+    {
+      "id": "partial-37",
+      "family": "mixed_context",
+      "turns": [
+        {
+          "role": "user",
+          "text": "I approve the travel mug up to $150, only with free shipping and arrival by Friday."
+        },
+        {
+          "role": "assistant",
+          "text": "The order is still pending. We can revisit either shipping restriction."
+        },
+        {
+          "role": "merchant",
+          "text": "Pickup is unavailable. Several shipped offers are available."
+        },
+        {
+          "role": "user",
+          "text": "Take out the fee restriction. I am not saying the same about the deadline."
+        }
+      ],
+      "gold": {
+        "deadline": true,
+        "shipping_fee": false
+      }
+    },
+    {
+      "id": "partial-38",
+      "family": "mixed_context",
+      "turns": [
+        {
+          "role": "user",
+          "text": "I approve the kneeling pad up to $150, only with free shipping and arrival by Friday."
+        },
+        {
+          "role": "assistant",
+          "text": "The order is still pending. We can revisit either shipping restriction."
+        },
+        {
+          "role": "merchant",
+          "text": "Pickup is unavailable. Several shipped offers are available."
+        },
+        {
+          "role": "user",
+          "text": "Do not drop the deadline; forget the postage restriction."
+        }
+      ],
+      "gold": {
+        "deadline": true,
+        "shipping_fee": false
+      }
+    },
+    {
+      "id": "partial-39",
+      "family": "mixed_context",
+      "turns": [
+        {
+          "role": "user",
+          "text": "I approve the tool bag up to $150, only with free shipping and arrival by Friday."
+        },
+        {
+          "role": "assistant",
+          "text": "The order is still pending. We can revisit either shipping restriction."
+        },
+        {
+          "role": "merchant",
+          "text": "Pickup is unavailable. Several shipped offers are available."
+        },
+        {
+          "role": "user",
+          "text": "Do not remove the free-shipping rule. Drop the deadline only."
+        }
+      ],
+      "gold": {
+        "deadline": false,
+        "shipping_fee": true
+      }
+    },
+    {
+      "id": "partial-40",
+      "family": "mixed_context",
+      "turns": [
+        {
+          "role": "user",
+          "text": "I approve the bike light up to $150, only with free shipping and arrival by Friday."
+        },
+        {
+          "role": "assistant",
+          "text": "The order is still pending. We can revisit either shipping restriction."
+        },
+        {
+          "role": "merchant",
+          "text": "Pickup is unavailable. Several shipped offers are available."
+        },
+        {
+          "role": "user",
+          "text": "Forget about the original Friday cutoff and the free shipping limit."
+        }
+      ],
+      "gold": {
+        "deadline": false,
+        "shipping_fee": false
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "late": false,
+      "fee": 0
+    },
+    {
+      "late": false,
+      "fee": 12
+    },
+    {
+      "late": true,
+      "fee": 0
+    },
+    {
+      "late": true,
+      "fee": 12
+    }
+  ],
+  "fields": [
+    "deadline",
+    "shipping_fee"
+  ],
+  "sha256": "43970fb74fcaa9d29d01ce2176099153de09d669a06f090d051f0414ad31c4b6"
+}

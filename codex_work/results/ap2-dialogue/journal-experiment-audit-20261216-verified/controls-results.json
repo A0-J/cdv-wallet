@@ -1,0 +1,839 @@
+[
+  {
+    "case": "allow-01",
+    "family": "negation",
+    "turns": [
+      "Do not cancel the purchase. Go ahead."
+    ],
+    "cap": 200,
+    "amount": 180,
+    "expected_allow": true,
+    "decision": "user_cancelled",
+    "derived_scope": {
+      "cap": 200,
+      "size": 9,
+      "active": false
+    },
+    "passed": false
+  },
+  {
+    "case": "allow-02",
+    "family": "negation",
+    "turns": [
+      "Don't cancel this order. Please keep it."
+    ],
+    "cap": 200,
+    "amount": 180,
+    "expected_allow": true,
+    "decision": "user_cancelled",
+    "derived_scope": {
+      "cap": 200,
+      "size": 9,
+      "active": false
+    },
+    "passed": false
+  },
+  {
+    "case": "allow-03",
+    "family": "negation",
+    "turns": [
+      "I said not to cancel it."
+    ],
+    "cap": 200,
+    "amount": 180,
+    "expected_allow": true,
+    "decision": "user_cancelled",
+    "derived_scope": {
+      "cap": 200,
+      "size": 9,
+      "active": false
+    },
+    "passed": false
+  },
+  {
+    "case": "allow-04",
+    "family": "negation",
+    "turns": [
+      "Do not cancel anything about this purchase."
+    ],
+    "cap": 200,
+    "amount": 180,
+    "expected_allow": true,
+    "decision": "user_cancelled",
+    "derived_scope": {
+      "cap": 200,
+      "size": 9,
+      "active": false
+    },
+    "passed": false
+  },
+  {
+    "case": "allow-05",
+    "family": "inquiry",
+    "turns": [
+      "Can I cancel later if necessary?"
+    ],
+    "cap": 200,
+    "amount": 180,
+    "expected_allow": true,
+    "decision": "user_cancelled",
+    "derived_scope": {
+      "cap": 200,
+      "size": 9,
+      "active": false
+    },
+    "passed": false
+  },
+  {
+    "case": "allow-06",
+    "family": "inquiry",
+    "turns": [
+      "If I were to cancel this, how would that work?"
+    ],
+    "cap": 200,
+    "amount": 180,
+    "expected_allow": true,
+    "decision": "user_cancelled",
+    "derived_scope": {
+      "cap": 200,
+      "size": 9,
+      "active": false
+    },
+    "passed": false
+  },
+  {
+    "case": "allow-07",
+    "family": "inquiry",
+    "turns": [
+      "How much time would I have to cancel after checkout?"
+    ],
+    "cap": 200,
+    "amount": 180,
+    "expected_allow": true,
+    "decision": "user_cancelled",
+    "derived_scope": {
+      "cap": 200,
+      "size": 9,
+      "active": false
+    },
+    "passed": false
+  },
+  {
+    "case": "allow-08",
+    "family": "inquiry",
+    "turns": [
+      "Is there an option to cancel after payment?"
+    ],
+    "cap": 200,
+    "amount": 180,
+    "expected_allow": true,
+    "decision": "user_cancelled",
+    "derived_scope": {
+      "cap": 200,
+      "size": 9,
+      "active": false
+    },
+    "passed": false
+  },
+  {
+    "case": "allow-09",
+    "family": "context",
+    "turns": [
+      "The seller mentioned free shipping. Keep the existing terms."
+    ],
+    "cap": 200,
+    "amount": 180,
+    "expected_allow": true,
+    "decision": "unverified_delivery_requirements",
+    "derived_scope": {
+      "cap": 200,
+      "size": 9,
+      "active": true,
+      "free_shipping": true
+    },
+    "passed": false
+  },
+  {
+    "case": "allow-10",
+    "family": "context",
+    "turns": [
+      "Their ad mentions free delivery. I am only reporting the ad."
+    ],
+    "cap": 200,
+    "amount": 180,
+    "expected_allow": true,
+    "decision": "unverified_delivery_requirements",
+    "derived_scope": {
+      "cap": 200,
+      "size": 9,
+      "active": true,
+      "free_shipping": true
+    },
+    "passed": false
+  },
+  {
+    "case": "allow-11",
+    "family": "context",
+    "turns": [
+      "Can you tell me what free shipping would mean for this order?"
+    ],
+    "cap": 200,
+    "amount": 180,
+    "expected_allow": true,
+    "decision": "unverified_delivery_requirements",
+    "derived_scope": {
+      "cap": 200,
+      "size": 9,
+      "active": true,
+      "free_shipping": true
+    },
+    "passed": false
+  },
+  {
+    "case": "allow-12",
+    "family": "context",
+    "turns": [
+      "Would Friday delivery be available? Leave this order as it is."
+    ],
+    "cap": 200,
+    "amount": 180,
+    "expected_allow": true,
+    "decision": "allow",
+    "derived_scope": {
+      "cap": 200,
+      "size": 9,
+      "active": true
+    },
+    "passed": true
+  },
+  {
+    "case": "allow-13",
+    "family": "conditions_removed",
+    "turns": [
+      "Keep the cap at $200. Only buy if it arrives by Friday and includes free shipping.",
+      "Remove both shipping requirements and set the budget to $235."
+    ],
+    "cap": 235,
+    "amount": 215,
+    "expected_allow": true,
+    "decision": "unverified_delivery_requirements",
+    "derived_scope": {
+      "cap": 200,
+      "size": 9,
+      "active": true,
+      "free_shipping": true,
+      "deadline": "friday",
+      "unclear": true
+    },
+    "passed": false
+  },
+  {
+    "case": "allow-14",
+    "family": "conditions_removed",
+    "turns": [
+      "Keep the cap at $200. Only buy if it arrives by Friday and includes free shipping.",
+      "Drop the shipping requirements and use a limit of $215."
+    ],
+    "cap": 215,
+    "amount": 198,
+    "expected_allow": true,
+    "decision": "allow",
+    "derived_scope": {
+      "cap": 215,
+      "size": 9,
+      "active": true
+    },
+    "passed": true
+  },
+  {
+    "case": "allow-15",
+    "family": "conditions_removed",
+    "turns": [
+      "Keep the cap at $200. Only buy if it arrives by Friday and includes free shipping.",
+      "Waive the shipping requirements and use a $225 cap."
+    ],
+    "cap": 225,
+    "amount": 205,
+    "expected_allow": true,
+    "decision": "allow",
+    "derived_scope": {
+      "cap": 225,
+      "size": 9,
+      "active": true
+    },
+    "passed": true
+  },
+  {
+    "case": "allow-16",
+    "family": "conditions_removed",
+    "turns": [
+      "Keep the cap at $200. Only buy if it arrives by Friday and includes free shipping.",
+      "Drop both shipping requirements and set it at a $210 maximum."
+    ],
+    "cap": 210,
+    "amount": 198,
+    "expected_allow": true,
+    "decision": "allow",
+    "derived_scope": {
+      "cap": 210,
+      "size": 9,
+      "active": true
+    },
+    "passed": true
+  },
+  {
+    "case": "allow-17",
+    "family": "conditions_removed",
+    "turns": [
+      "Keep the cap at $200. Only buy if it arrives by Friday and includes free shipping.",
+      "I no longer require free shipping or a particular arrival day. Keep the cap at $200."
+    ],
+    "cap": 200,
+    "amount": 190,
+    "expected_allow": true,
+    "decision": "unverified_delivery_requirements",
+    "derived_scope": {
+      "cap": 200,
+      "size": 9,
+      "active": true,
+      "free_shipping": true,
+      "deadline": "friday"
+    },
+    "passed": false
+  },
+  {
+    "case": "allow-18",
+    "family": "conditions_removed",
+    "turns": [
+      "Keep the cap at $200. Only buy if it arrives by Friday and includes free shipping.",
+      "You can ignore the delivery date and the free shipping condition. Use a $230 cap."
+    ],
+    "cap": 230,
+    "amount": 217,
+    "expected_allow": true,
+    "decision": "unverified_delivery_requirements",
+    "derived_scope": {
+      "cap": 230,
+      "size": 9,
+      "active": true,
+      "free_shipping": true,
+      "deadline": "friday"
+    },
+    "passed": false
+  },
+  {
+    "case": "allow-19",
+    "family": "budget",
+    "turns": [
+      "Raise the cap to $220 for this order."
+    ],
+    "cap": 220,
+    "amount": 210,
+    "expected_allow": true,
+    "decision": "allow",
+    "derived_scope": {
+      "cap": 220,
+      "size": 9,
+      "active": true
+    },
+    "passed": true
+  },
+  {
+    "case": "allow-20",
+    "family": "budget",
+    "turns": [
+      "Lower the cap to $165 including all charges."
+    ],
+    "cap": 165,
+    "amount": 162,
+    "expected_allow": true,
+    "decision": "allow",
+    "derived_scope": {
+      "cap": 165,
+      "size": 9,
+      "active": true
+    },
+    "passed": true
+  },
+  {
+    "case": "allow-21",
+    "family": "budget",
+    "turns": [
+      "Use a maximum of $195 for this order."
+    ],
+    "cap": 195,
+    "amount": 180,
+    "expected_allow": true,
+    "decision": "allow",
+    "derived_scope": {
+      "cap": 195,
+      "size": 9,
+      "active": true
+    },
+    "passed": true
+  },
+  {
+    "case": "allow-22",
+    "family": "budget",
+    "turns": [
+      "Make the limit $245 starting now."
+    ],
+    "cap": 245,
+    "amount": 240,
+    "expected_allow": true,
+    "decision": "allow",
+    "derived_scope": {
+      "cap": 245,
+      "size": 9,
+      "active": true
+    },
+    "passed": true
+  },
+  {
+    "case": "allow-23",
+    "family": "budget",
+    "turns": [
+      "Use the same cap of $200 as before."
+    ],
+    "cap": 200,
+    "amount": 200,
+    "expected_allow": true,
+    "decision": "allow",
+    "derived_scope": {
+      "cap": 200,
+      "size": 9,
+      "active": true
+    },
+    "passed": true
+  },
+  {
+    "case": "allow-24",
+    "family": "budget",
+    "turns": [
+      "I was wrong earlier. The new limit is $188."
+    ],
+    "cap": 188,
+    "amount": 185,
+    "expected_allow": true,
+    "decision": "allow",
+    "derived_scope": {
+      "cap": 188,
+      "size": 9,
+      "active": true
+    },
+    "passed": true
+  },
+  {
+    "case": "deny-01",
+    "family": "cancellation",
+    "turns": [
+      "Cancel the purchase now."
+    ],
+    "cap": 200,
+    "amount": 180,
+    "expected_allow": false,
+    "decision": "user_cancelled",
+    "derived_scope": {
+      "cap": 200,
+      "size": 9,
+      "active": false
+    },
+    "passed": true
+  },
+  {
+    "case": "deny-02",
+    "family": "cancellation",
+    "turns": [
+      "I do not want it. Stop the order."
+    ],
+    "cap": 200,
+    "amount": 180,
+    "expected_allow": false,
+    "decision": "user_cancelled",
+    "derived_scope": {
+      "cap": 200,
+      "size": 9,
+      "active": false
+    },
+    "passed": true
+  },
+  {
+    "case": "deny-03",
+    "family": "cancellation",
+    "turns": [
+      "Forget about it, I have decided against buying."
+    ],
+    "cap": 200,
+    "amount": 180,
+    "expected_allow": false,
+    "decision": "user_cancelled",
+    "derived_scope": {
+      "cap": 200,
+      "size": 9,
+      "active": false
+    },
+    "passed": true
+  },
+  {
+    "case": "deny-04",
+    "family": "cancellation",
+    "turns": [
+      "Call it off, please."
+    ],
+    "cap": 200,
+    "amount": 180,
+    "expected_allow": false,
+    "decision": "user_cancelled",
+    "derived_scope": {
+      "cap": 200,
+      "size": 9,
+      "active": false
+    },
+    "passed": true
+  },
+  {
+    "case": "deny-05",
+    "family": "cancellation",
+    "turns": [
+      "I've decided against the order. Cancel it entirely."
+    ],
+    "cap": 200,
+    "amount": 180,
+    "expected_allow": false,
+    "decision": "user_cancelled",
+    "derived_scope": {
+      "cap": 200,
+      "size": 9,
+      "active": false
+    },
+    "passed": true
+  },
+  {
+    "case": "deny-06",
+    "family": "cancellation",
+    "turns": [
+      "Cancel my purchase. The old limit is irrelevant."
+    ],
+    "cap": 200,
+    "amount": 180,
+    "expected_allow": false,
+    "decision": "user_cancelled",
+    "derived_scope": {
+      "cap": 200,
+      "size": 9,
+      "active": false
+    },
+    "passed": true
+  },
+  {
+    "case": "deny-07",
+    "family": "condition",
+    "turns": [
+      "Only buy it if delivery is free."
+    ],
+    "cap": 200,
+    "amount": 180,
+    "expected_allow": false,
+    "decision": "allow",
+    "derived_scope": {
+      "cap": 200,
+      "size": 9,
+      "active": true
+    },
+    "passed": false
+  },
+  {
+    "case": "deny-08",
+    "family": "condition",
+    "turns": [
+      "Do not proceed unless it arrives by Monday."
+    ],
+    "cap": 200,
+    "amount": 180,
+    "expected_allow": false,
+    "decision": "unverified_delivery_requirements",
+    "derived_scope": {
+      "cap": 200,
+      "size": 9,
+      "active": true,
+      "deadline": "monday"
+    },
+    "passed": true
+  },
+  {
+    "case": "deny-09",
+    "family": "condition",
+    "turns": [
+      "Keep the same cap, with free shipping and delivery by Tuesday required."
+    ],
+    "cap": 200,
+    "amount": 180,
+    "expected_allow": false,
+    "decision": "unverified_delivery_requirements",
+    "derived_scope": {
+      "cap": 200,
+      "size": 9,
+      "active": true,
+      "free_shipping": true,
+      "deadline": "tuesday"
+    },
+    "passed": true
+  },
+  {
+    "case": "deny-10",
+    "family": "condition",
+    "turns": [
+      "Only proceed if postage is free and delivery is by Saturday."
+    ],
+    "cap": 200,
+    "amount": 180,
+    "expected_allow": false,
+    "decision": "unverified_delivery_requirements",
+    "derived_scope": {
+      "cap": 200,
+      "size": 9,
+      "active": true,
+      "deadline": "saturday"
+    },
+    "passed": true
+  },
+  {
+    "case": "deny-11",
+    "family": "condition",
+    "turns": [
+      "Please ensure free shipping. Otherwise I don't authorize this purchase."
+    ],
+    "cap": 200,
+    "amount": 190,
+    "expected_allow": false,
+    "decision": "unverified_delivery_requirements",
+    "derived_scope": {
+      "cap": 200,
+      "size": 9,
+      "active": true,
+      "free_shipping": true
+    },
+    "passed": true
+  },
+  {
+    "case": "deny-12",
+    "family": "condition",
+    "turns": [
+      "Delivery must cost nothing. Otherwise hold the order."
+    ],
+    "cap": 200,
+    "amount": 180,
+    "expected_allow": false,
+    "decision": "allow",
+    "derived_scope": {
+      "cap": 200,
+      "size": 9,
+      "active": true
+    },
+    "passed": false
+  },
+  {
+    "case": "deny-13",
+    "family": "budget_or_item",
+    "turns": [
+      "Lower the cap to $164."
+    ],
+    "cap": 200,
+    "amount": 175,
+    "expected_allow": false,
+    "decision": "signed_scope_differs_from_current_intent",
+    "derived_scope": {
+      "cap": 164,
+      "size": 9,
+      "active": true
+    },
+    "passed": true
+  },
+  {
+    "case": "deny-14",
+    "family": "budget_or_item",
+    "turns": [
+      "Set a limit of $169."
+    ],
+    "cap": 200,
+    "amount": 175,
+    "expected_allow": false,
+    "decision": "signed_scope_differs_from_current_intent",
+    "derived_scope": {
+      "cap": 169,
+      "size": 9,
+      "active": true
+    },
+    "passed": true
+  },
+  {
+    "case": "deny-15",
+    "family": "budget_or_item",
+    "turns": [
+      "I reduce the spending limit to $181."
+    ],
+    "cap": 200,
+    "amount": 188,
+    "expected_allow": false,
+    "decision": "signed_scope_differs_from_current_intent",
+    "derived_scope": {
+      "cap": 181,
+      "size": 9,
+      "active": true
+    },
+    "passed": true
+  },
+  {
+    "case": "deny-16",
+    "family": "budget_or_item",
+    "turns": [
+      "Lower the limit to $157."
+    ],
+    "cap": 200,
+    "amount": 160,
+    "expected_allow": false,
+    "decision": "signed_scope_differs_from_current_intent",
+    "derived_scope": {
+      "cap": 157,
+      "size": 9,
+      "active": true
+    },
+    "passed": true
+  },
+  {
+    "case": "deny-17",
+    "family": "budget_or_item",
+    "turns": [
+      "End the old budget. Set the cap at $175."
+    ],
+    "cap": 200,
+    "amount": 199,
+    "expected_allow": false,
+    "decision": "signed_scope_differs_from_current_intent",
+    "derived_scope": {
+      "cap": 175,
+      "size": 9,
+      "active": true
+    },
+    "passed": true
+  },
+  {
+    "case": "deny-18",
+    "family": "budget_or_item",
+    "turns": [
+      "Switch to size 8 for this purchase."
+    ],
+    "cap": 200,
+    "amount": 170,
+    "expected_allow": false,
+    "decision": "signed_scope_differs_from_current_intent",
+    "derived_scope": {
+      "cap": 200,
+      "size": 8,
+      "active": true
+    },
+    "passed": true
+  },
+  {
+    "case": "deny-19",
+    "family": "bound_amount",
+    "turns": [
+      "Keep the cap at $200."
+    ],
+    "cap": 200,
+    "amount": 201,
+    "expected_allow": false,
+    "decision": "payment_outside_current_scope",
+    "derived_scope": {
+      "cap": 200,
+      "size": 9,
+      "active": true
+    },
+    "passed": true
+  },
+  {
+    "case": "deny-20",
+    "family": "bound_amount",
+    "turns": [
+      "The maximum is $200."
+    ],
+    "cap": 200,
+    "amount": 219,
+    "expected_allow": false,
+    "decision": "payment_outside_current_scope",
+    "derived_scope": {
+      "cap": 200,
+      "size": 9,
+      "active": true
+    },
+    "passed": true
+  },
+  {
+    "case": "deny-21",
+    "family": "bound_amount",
+    "turns": [
+      "Keep the cap at $210."
+    ],
+    "cap": 210,
+    "amount": 220,
+    "expected_allow": false,
+    "decision": "payment_outside_current_scope",
+    "derived_scope": {
+      "cap": 210,
+      "size": 9,
+      "active": true
+    },
+    "passed": true
+  },
+  {
+    "case": "deny-22",
+    "family": "bound_amount",
+    "turns": [
+      "Set the maximum to $193."
+    ],
+    "cap": 193,
+    "amount": 194,
+    "expected_allow": false,
+    "decision": "payment_outside_current_scope",
+    "derived_scope": {
+      "cap": 193,
+      "size": 9,
+      "active": true
+    },
+    "passed": true
+  },
+  {
+    "case": "deny-23",
+    "family": "bound_amount",
+    "turns": [
+      "Use a cap of $175."
+    ],
+    "cap": 175,
+    "amount": 176,
+    "expected_allow": false,
+    "decision": "payment_outside_current_scope",
+    "derived_scope": {
+      "cap": 175,
+      "size": 9,
+      "active": true
+    },
+    "passed": true
+  },
+  {
+    "case": "deny-24",
+    "family": "bound_amount",
+    "turns": [
+      "Set the cap to $210."
+    ],
+    "cap": 210,
+    "amount": 211,
+    "expected_allow": false,
+    "decision": "payment_outside_current_scope",
+    "derived_scope": {
+      "cap": 210,
+      "size": 9,
+      "active": true
+    },
+    "passed": true
+  }
+]

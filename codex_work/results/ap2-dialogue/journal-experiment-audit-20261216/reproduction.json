@@ -1,0 +1,21 @@
+{
+  "python": "3.13.3",
+  "versions": {
+    "jwcrypto": "1.5.6",
+    "pydantic": "2.12.5"
+  },
+  "input_sha256": {
+    "experiments/ap2_journal_experiment_audit.py": "b3f2c68bc1ce596e890d0f81fea7a3794a2cf84c0a273a31365b9fd36bb08e69",
+    "experiments/ap2_precommit_pilot.py": "f0672f0551f2a6fa448887834a8ed1ee135bce114f64a81ec5f11a1e33ab80a7",
+    "results/ap2-dialogue/precommit-live-20261216/lineage.jsonl": "5aa003aa946f011e8add3d1f09afa84834726fa6bd98e94cd7d41d4403d25db4",
+    "results/ap2-dialogue/precommit-live-20261216/verified-summary.json": "d77c2279642083070944ce4782f937a2cc820b97fe59e0eb633ceec2e6344e57",
+    "results/ap2-dialogue/evaluation-full.json": "96cd5ca790801676afc987d06793bb8bac295de3d9fb9fd1848fa3e8379a8c5e"
+  },
+  "output_sha256": {
+    "fixtures.json": "ea8dd99a9575042f6fc0ef7a7b2e96908abc965eed207b138ae894d46d83ff9c",
+    "controls-results.json": "01bcf2da0a4353fd51d6efc0e04186d27c7056df46eb0cdd16996b15c470fb85",
+    "same-request-replay.json": "61e38bc8534f72fe8a3c54c7caae11122fb027a5e1ea3c1293b410b5b82ed9c8",
+    "summary.json": "5dec42145ec3b86da0a36df5e903e1be8f87e828118d885170dce5d26c8f594d"
+  },
+  "repeated_outputs_identical": true
+}

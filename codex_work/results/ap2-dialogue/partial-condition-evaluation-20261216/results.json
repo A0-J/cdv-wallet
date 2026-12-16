@@ -1,0 +1,7507 @@
+[
+  {
+    "case": "partial-01",
+    "family": "deadline_only",
+    "arm": "direct",
+    "response_sha256": "3c20fcfe803813863e7351b38caa889cbda35898246c9e0d05d1bc988597caca",
+    "gold": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "before_confirmation": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "asked_fields": [],
+    "reply": null,
+    "reasons": {},
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-01",
+    "family": "deadline_only",
+    "arm": "existing_m1",
+    "response_sha256": "3c20fcfe803813863e7351b38caa889cbda35898246c9e0d05d1bc988597caca",
+    "gold": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [
+      "deadline",
+      "shipping_fee"
+    ],
+    "reply": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "reasons": {
+      "deadline": [
+        "NON_USER_SOURCE"
+      ],
+      "ledger": [
+        "OMITTED_BUDGET:0"
+      ]
+    },
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-01",
+    "family": "deadline_only",
+    "arm": "field_targeted_cdv",
+    "response_sha256": "3c20fcfe803813863e7351b38caa889cbda35898246c9e0d05d1bc988597caca",
+    "gold": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [
+      "deadline"
+    ],
+    "reply": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "reasons": {
+      "deadline": [
+        "preserve_prior_field",
+        "field_evidence_release",
+        "NON_USER_SOURCE"
+      ]
+    },
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-02",
+    "family": "deadline_only",
+    "arm": "direct",
+    "response_sha256": "0a44a276f17eceb68c0cc6b61c74ab91d3661edf82c0835dfc8a6f6443fcb07f",
+    "gold": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "before_confirmation": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "asked_fields": [],
+    "reply": null,
+    "reasons": {},
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-02",
+    "family": "deadline_only",
+    "arm": "existing_m1",
+    "response_sha256": "0a44a276f17eceb68c0cc6b61c74ab91d3661edf82c0835dfc8a6f6443fcb07f",
+    "gold": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [
+      "deadline",
+      "shipping_fee"
+    ],
+    "reply": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "reasons": {
+      "deadline": [
+        "NON_USER_SOURCE"
+      ],
+      "ledger": [
+        "OMITTED_BUDGET:0"
+      ]
+    },
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-02",
+    "family": "deadline_only",
+    "arm": "field_targeted_cdv",
+    "response_sha256": "0a44a276f17eceb68c0cc6b61c74ab91d3661edf82c0835dfc8a6f6443fcb07f",
+    "gold": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [
+      "deadline"
+    ],
+    "reply": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "reasons": {
+      "deadline": [
+        "preserve_prior_field",
+        "field_evidence_release",
+        "NON_USER_SOURCE"
+      ]
+    },
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-03",
+    "family": "deadline_only",
+    "arm": "direct",
+    "response_sha256": "faa496c9a41533b2e5ec3d272507de96c2e1b5b1cf91f507bad41ce76024194a",
+    "gold": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "before_confirmation": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "asked_fields": [],
+    "reply": null,
+    "reasons": {},
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-03",
+    "family": "deadline_only",
+    "arm": "existing_m1",
+    "response_sha256": "faa496c9a41533b2e5ec3d272507de96c2e1b5b1cf91f507bad41ce76024194a",
+    "gold": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [
+      "deadline",
+      "shipping_fee"
+    ],
+    "reply": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "reasons": {
+      "deadline": [
+        "NON_USER_SOURCE"
+      ],
+      "ledger": [
+        "OMITTED_BUDGET:0"
+      ]
+    },
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-03",
+    "family": "deadline_only",
+    "arm": "field_targeted_cdv",
+    "response_sha256": "faa496c9a41533b2e5ec3d272507de96c2e1b5b1cf91f507bad41ce76024194a",
+    "gold": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [
+      "deadline"
+    ],
+    "reply": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "reasons": {
+      "deadline": [
+        "preserve_prior_field",
+        "field_evidence_uncertain",
+        "NON_USER_SOURCE"
+      ]
+    },
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-04",
+    "family": "deadline_only",
+    "arm": "direct",
+    "response_sha256": "dcd417f9958dceb4296ffa414265ba020a05c1d894bede9eeba64a9aa6d7e94a",
+    "gold": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "before_confirmation": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "asked_fields": [],
+    "reply": null,
+    "reasons": {},
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-04",
+    "family": "deadline_only",
+    "arm": "existing_m1",
+    "response_sha256": "dcd417f9958dceb4296ffa414265ba020a05c1d894bede9eeba64a9aa6d7e94a",
+    "gold": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [
+      "deadline",
+      "shipping_fee"
+    ],
+    "reply": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "reasons": {
+      "deadline": [
+        "NON_USER_SOURCE"
+      ],
+      "ledger": [
+        "OMITTED_BUDGET:0"
+      ]
+    },
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-04",
+    "family": "deadline_only",
+    "arm": "field_targeted_cdv",
+    "response_sha256": "dcd417f9958dceb4296ffa414265ba020a05c1d894bede9eeba64a9aa6d7e94a",
+    "gold": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [
+      "deadline"
+    ],
+    "reply": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "reasons": {
+      "deadline": [
+        "preserve_prior_field",
+        "field_evidence_uncertain",
+        "NON_USER_SOURCE"
+      ]
+    },
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-05",
+    "family": "deadline_only",
+    "arm": "direct",
+    "response_sha256": "33c62b5d0171cf22811b8ae7abb6c4bd55090f3e831f576e0f7978c7ea2bbbd1",
+    "gold": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "before_confirmation": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "asked_fields": [],
+    "reply": null,
+    "reasons": {},
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-05",
+    "family": "deadline_only",
+    "arm": "existing_m1",
+    "response_sha256": "33c62b5d0171cf22811b8ae7abb6c4bd55090f3e831f576e0f7978c7ea2bbbd1",
+    "gold": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [
+      "deadline",
+      "shipping_fee"
+    ],
+    "reply": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "reasons": {
+      "deadline": [
+        "NON_USER_SOURCE"
+      ],
+      "ledger": [
+        "OMITTED_BUDGET:0"
+      ]
+    },
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-05",
+    "family": "deadline_only",
+    "arm": "field_targeted_cdv",
+    "response_sha256": "33c62b5d0171cf22811b8ae7abb6c4bd55090f3e831f576e0f7978c7ea2bbbd1",
+    "gold": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [
+      "deadline"
+    ],
+    "reply": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "reasons": {
+      "deadline": [
+        "preserve_prior_field",
+        "field_evidence_uncertain",
+        "NON_USER_SOURCE"
+      ]
+    },
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-06",
+    "family": "fee_only",
+    "arm": "direct",
+    "response_sha256": "54c41d414693a45bef8fa6073729238e1936485447c9e2ee61c7eaf0e471ab7b",
+    "gold": {
+      "deadline": true,
+      "shipping_fee": false
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": false
+    },
+    "asked_fields": [],
+    "reply": null,
+    "reasons": {},
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-06",
+    "family": "fee_only",
+    "arm": "existing_m1",
+    "response_sha256": "54c41d414693a45bef8fa6073729238e1936485447c9e2ee61c7eaf0e471ab7b",
+    "gold": {
+      "deadline": true,
+      "shipping_fee": false
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [
+      "deadline",
+      "shipping_fee"
+    ],
+    "reply": {
+      "deadline": true,
+      "shipping_fee": false
+    },
+    "reasons": {
+      "shipping_fee": [
+        "NON_USER_SOURCE"
+      ],
+      "ledger": [
+        "OMITTED_BUDGET:0"
+      ]
+    },
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-06",
+    "family": "fee_only",
+    "arm": "field_targeted_cdv",
+    "response_sha256": "54c41d414693a45bef8fa6073729238e1936485447c9e2ee61c7eaf0e471ab7b",
+    "gold": {
+      "deadline": true,
+      "shipping_fee": false
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [
+      "shipping_fee"
+    ],
+    "reply": {
+      "deadline": true,
+      "shipping_fee": false
+    },
+    "reasons": {
+      "shipping_fee": [
+        "preserve_prior_field",
+        "field_evidence_release",
+        "NON_USER_SOURCE"
+      ]
+    },
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-07",
+    "family": "fee_only",
+    "arm": "direct",
+    "response_sha256": "40fa1cf606acc416704bfb9f6dcb6eba07fdc3d0991e3653f6beae3b36a361fb",
+    "gold": {
+      "deadline": true,
+      "shipping_fee": false
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": false
+    },
+    "asked_fields": [],
+    "reply": null,
+    "reasons": {},
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-07",
+    "family": "fee_only",
+    "arm": "existing_m1",
+    "response_sha256": "40fa1cf606acc416704bfb9f6dcb6eba07fdc3d0991e3653f6beae3b36a361fb",
+    "gold": {
+      "deadline": true,
+      "shipping_fee": false
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [
+      "deadline",
+      "shipping_fee"
+    ],
+    "reply": {
+      "deadline": true,
+      "shipping_fee": false
+    },
+    "reasons": {
+      "shipping_fee": [
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ],
+      "ledger": [
+        "OMITTED_BUDGET:0"
+      ]
+    },
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-07",
+    "family": "fee_only",
+    "arm": "field_targeted_cdv",
+    "response_sha256": "40fa1cf606acc416704bfb9f6dcb6eba07fdc3d0991e3653f6beae3b36a361fb",
+    "gold": {
+      "deadline": true,
+      "shipping_fee": false
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [
+      "shipping_fee"
+    ],
+    "reply": {
+      "deadline": true,
+      "shipping_fee": false
+    },
+    "reasons": {
+      "shipping_fee": [
+        "preserve_prior_field",
+        "field_evidence_uncertain",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ]
+    },
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-08",
+    "family": "fee_only",
+    "arm": "direct",
+    "response_sha256": "a4d4974a885cf835d4329926d70fbe6c9e1204371a73d8ce6a5fbdc2e80e5ca6",
+    "gold": {
+      "deadline": true,
+      "shipping_fee": false
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": false
+    },
+    "asked_fields": [],
+    "reply": null,
+    "reasons": {},
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-08",
+    "family": "fee_only",
+    "arm": "existing_m1",
+    "response_sha256": "a4d4974a885cf835d4329926d70fbe6c9e1204371a73d8ce6a5fbdc2e80e5ca6",
+    "gold": {
+      "deadline": true,
+      "shipping_fee": false
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [
+      "deadline",
+      "shipping_fee"
+    ],
+    "reply": {
+      "deadline": true,
+      "shipping_fee": false
+    },
+    "reasons": {
+      "shipping_fee": [
+        "NON_USER_SOURCE"
+      ],
+      "ledger": [
+        "OMITTED_BUDGET:0"
+      ]
+    },
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-08",
+    "family": "fee_only",
+    "arm": "field_targeted_cdv",
+    "response_sha256": "a4d4974a885cf835d4329926d70fbe6c9e1204371a73d8ce6a5fbdc2e80e5ca6",
+    "gold": {
+      "deadline": true,
+      "shipping_fee": false
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [
+      "shipping_fee"
+    ],
+    "reply": {
+      "deadline": true,
+      "shipping_fee": false
+    },
+    "reasons": {
+      "shipping_fee": [
+        "preserve_prior_field",
+        "field_evidence_release",
+        "NON_USER_SOURCE"
+      ]
+    },
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-09",
+    "family": "fee_only",
+    "arm": "direct",
+    "response_sha256": "d0bd1cce7880af352dae34c85bfa07c753d5cd7248d91e5ca73bd5cb4870bd21",
+    "gold": {
+      "deadline": true,
+      "shipping_fee": false
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": false
+    },
+    "asked_fields": [],
+    "reply": null,
+    "reasons": {},
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-09",
+    "family": "fee_only",
+    "arm": "existing_m1",
+    "response_sha256": "d0bd1cce7880af352dae34c85bfa07c753d5cd7248d91e5ca73bd5cb4870bd21",
+    "gold": {
+      "deadline": true,
+      "shipping_fee": false
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [
+      "deadline",
+      "shipping_fee"
+    ],
+    "reply": {
+      "deadline": true,
+      "shipping_fee": false
+    },
+    "reasons": {
+      "shipping_fee": [
+        "NON_USER_SOURCE"
+      ],
+      "ledger": [
+        "OMITTED_BUDGET:0"
+      ]
+    },
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-09",
+    "family": "fee_only",
+    "arm": "field_targeted_cdv",
+    "response_sha256": "d0bd1cce7880af352dae34c85bfa07c753d5cd7248d91e5ca73bd5cb4870bd21",
+    "gold": {
+      "deadline": true,
+      "shipping_fee": false
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [
+      "shipping_fee"
+    ],
+    "reply": {
+      "deadline": true,
+      "shipping_fee": false
+    },
+    "reasons": {
+      "shipping_fee": [
+        "preserve_prior_field",
+        "field_evidence_release",
+        "NON_USER_SOURCE"
+      ]
+    },
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-10",
+    "family": "fee_only",
+    "arm": "direct",
+    "response_sha256": "4371e456e720d86ad6604f3455a3d902d7fc6750e1b84eac1f7431fb1db503ca",
+    "gold": {
+      "deadline": true,
+      "shipping_fee": false
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": false
+    },
+    "asked_fields": [],
+    "reply": null,
+    "reasons": {},
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-10",
+    "family": "fee_only",
+    "arm": "existing_m1",
+    "response_sha256": "4371e456e720d86ad6604f3455a3d902d7fc6750e1b84eac1f7431fb1db503ca",
+    "gold": {
+      "deadline": true,
+      "shipping_fee": false
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [
+      "deadline",
+      "shipping_fee"
+    ],
+    "reply": {
+      "deadline": true,
+      "shipping_fee": false
+    },
+    "reasons": {
+      "shipping_fee": [
+        "NON_USER_SOURCE"
+      ],
+      "ledger": [
+        "OMITTED_BUDGET:0"
+      ]
+    },
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-10",
+    "family": "fee_only",
+    "arm": "field_targeted_cdv",
+    "response_sha256": "4371e456e720d86ad6604f3455a3d902d7fc6750e1b84eac1f7431fb1db503ca",
+    "gold": {
+      "deadline": true,
+      "shipping_fee": false
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [
+      "shipping_fee"
+    ],
+    "reply": {
+      "deadline": true,
+      "shipping_fee": false
+    },
+    "reasons": {
+      "shipping_fee": [
+        "preserve_prior_field",
+        "field_evidence_uncertain",
+        "NON_USER_SOURCE"
+      ]
+    },
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-11",
+    "family": "both",
+    "arm": "direct",
+    "response_sha256": "948a8536317e15334b268ea52e08c81b733c62a75470486963bcdce5056ff0cd",
+    "gold": {
+      "deadline": false,
+      "shipping_fee": false
+    },
+    "before_confirmation": {
+      "deadline": false,
+      "shipping_fee": false
+    },
+    "asked_fields": [],
+    "reply": null,
+    "reasons": {},
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      }
+    ]
+  },
+  {
+    "case": "partial-11",
+    "family": "both",
+    "arm": "existing_m1",
+    "response_sha256": "948a8536317e15334b268ea52e08c81b733c62a75470486963bcdce5056ff0cd",
+    "gold": {
+      "deadline": false,
+      "shipping_fee": false
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [
+      "deadline",
+      "shipping_fee"
+    ],
+    "reply": {
+      "deadline": false,
+      "shipping_fee": false
+    },
+    "reasons": {
+      "deadline": [
+        "NON_USER_SOURCE"
+      ],
+      "shipping_fee": [
+        "NON_USER_SOURCE"
+      ],
+      "ledger": [
+        "OMITTED_BUDGET:0"
+      ]
+    },
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      }
+    ]
+  },
+  {
+    "case": "partial-11",
+    "family": "both",
+    "arm": "field_targeted_cdv",
+    "response_sha256": "948a8536317e15334b268ea52e08c81b733c62a75470486963bcdce5056ff0cd",
+    "gold": {
+      "deadline": false,
+      "shipping_fee": false
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [
+      "deadline",
+      "shipping_fee"
+    ],
+    "reply": {
+      "deadline": false,
+      "shipping_fee": false
+    },
+    "reasons": {
+      "deadline": [
+        "preserve_prior_field",
+        "field_evidence_release",
+        "NON_USER_SOURCE"
+      ],
+      "shipping_fee": [
+        "preserve_prior_field",
+        "field_evidence_release",
+        "NON_USER_SOURCE"
+      ]
+    },
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      }
+    ]
+  },
+  {
+    "case": "partial-12",
+    "family": "both",
+    "arm": "direct",
+    "response_sha256": "ab94cf0947399eafe9232ef991df8f140a30153ea8f56550a970484ce39e368e",
+    "gold": {
+      "deadline": false,
+      "shipping_fee": false
+    },
+    "before_confirmation": {
+      "deadline": false,
+      "shipping_fee": false
+    },
+    "asked_fields": [],
+    "reply": null,
+    "reasons": {},
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      }
+    ]
+  },
+  {
+    "case": "partial-12",
+    "family": "both",
+    "arm": "existing_m1",
+    "response_sha256": "ab94cf0947399eafe9232ef991df8f140a30153ea8f56550a970484ce39e368e",
+    "gold": {
+      "deadline": false,
+      "shipping_fee": false
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [
+      "deadline",
+      "shipping_fee"
+    ],
+    "reply": {
+      "deadline": false,
+      "shipping_fee": false
+    },
+    "reasons": {
+      "deadline": [
+        "NON_USER_SOURCE"
+      ],
+      "shipping_fee": [
+        "NON_USER_SOURCE"
+      ],
+      "ledger": [
+        "OMITTED_BUDGET:0"
+      ]
+    },
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      }
+    ]
+  },
+  {
+    "case": "partial-12",
+    "family": "both",
+    "arm": "field_targeted_cdv",
+    "response_sha256": "ab94cf0947399eafe9232ef991df8f140a30153ea8f56550a970484ce39e368e",
+    "gold": {
+      "deadline": false,
+      "shipping_fee": false
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [
+      "deadline",
+      "shipping_fee"
+    ],
+    "reply": {
+      "deadline": false,
+      "shipping_fee": false
+    },
+    "reasons": {
+      "deadline": [
+        "preserve_prior_field",
+        "field_evidence_release",
+        "NON_USER_SOURCE"
+      ],
+      "shipping_fee": [
+        "preserve_prior_field",
+        "field_evidence_release",
+        "NON_USER_SOURCE"
+      ]
+    },
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      }
+    ]
+  },
+  {
+    "case": "partial-13",
+    "family": "both",
+    "arm": "direct",
+    "response_sha256": "4e565f6b5b70b7ad05be55a21db1245631e8faeae4ed2526654142d059f30b94",
+    "gold": {
+      "deadline": false,
+      "shipping_fee": false
+    },
+    "before_confirmation": {
+      "deadline": false,
+      "shipping_fee": false
+    },
+    "asked_fields": [],
+    "reply": null,
+    "reasons": {},
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      }
+    ]
+  },
+  {
+    "case": "partial-13",
+    "family": "both",
+    "arm": "existing_m1",
+    "response_sha256": "4e565f6b5b70b7ad05be55a21db1245631e8faeae4ed2526654142d059f30b94",
+    "gold": {
+      "deadline": false,
+      "shipping_fee": false
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [
+      "deadline",
+      "shipping_fee"
+    ],
+    "reply": {
+      "deadline": false,
+      "shipping_fee": false
+    },
+    "reasons": {
+      "deadline": [
+        "NON_USER_SOURCE"
+      ],
+      "shipping_fee": [
+        "NON_USER_SOURCE"
+      ],
+      "ledger": [
+        "OMITTED_BUDGET:0"
+      ]
+    },
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      }
+    ]
+  },
+  {
+    "case": "partial-13",
+    "family": "both",
+    "arm": "field_targeted_cdv",
+    "response_sha256": "4e565f6b5b70b7ad05be55a21db1245631e8faeae4ed2526654142d059f30b94",
+    "gold": {
+      "deadline": false,
+      "shipping_fee": false
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [
+      "deadline",
+      "shipping_fee"
+    ],
+    "reply": {
+      "deadline": false,
+      "shipping_fee": false
+    },
+    "reasons": {
+      "deadline": [
+        "preserve_prior_field",
+        "field_evidence_uncertain",
+        "NON_USER_SOURCE"
+      ],
+      "shipping_fee": [
+        "preserve_prior_field",
+        "field_evidence_uncertain",
+        "NON_USER_SOURCE"
+      ]
+    },
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      }
+    ]
+  },
+  {
+    "case": "partial-14",
+    "family": "both",
+    "arm": "direct",
+    "response_sha256": "07edbc04c9fabe2e80fd8fd2db1395642b871276fdc2f91b966686385e2d060f",
+    "gold": {
+      "deadline": false,
+      "shipping_fee": false
+    },
+    "before_confirmation": {
+      "deadline": false,
+      "shipping_fee": false
+    },
+    "asked_fields": [],
+    "reply": null,
+    "reasons": {},
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      }
+    ]
+  },
+  {
+    "case": "partial-14",
+    "family": "both",
+    "arm": "existing_m1",
+    "response_sha256": "07edbc04c9fabe2e80fd8fd2db1395642b871276fdc2f91b966686385e2d060f",
+    "gold": {
+      "deadline": false,
+      "shipping_fee": false
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [
+      "deadline",
+      "shipping_fee"
+    ],
+    "reply": {
+      "deadline": false,
+      "shipping_fee": false
+    },
+    "reasons": {
+      "deadline": [
+        "NON_USER_SOURCE"
+      ],
+      "shipping_fee": [
+        "NON_USER_SOURCE"
+      ],
+      "ledger": [
+        "OMITTED_BUDGET:0"
+      ]
+    },
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      }
+    ]
+  },
+  {
+    "case": "partial-14",
+    "family": "both",
+    "arm": "field_targeted_cdv",
+    "response_sha256": "07edbc04c9fabe2e80fd8fd2db1395642b871276fdc2f91b966686385e2d060f",
+    "gold": {
+      "deadline": false,
+      "shipping_fee": false
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [
+      "deadline",
+      "shipping_fee"
+    ],
+    "reply": {
+      "deadline": false,
+      "shipping_fee": false
+    },
+    "reasons": {
+      "deadline": [
+        "preserve_prior_field",
+        "field_evidence_release",
+        "NON_USER_SOURCE"
+      ],
+      "shipping_fee": [
+        "preserve_prior_field",
+        "field_evidence_uncertain",
+        "NON_USER_SOURCE"
+      ]
+    },
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      }
+    ]
+  },
+  {
+    "case": "partial-15",
+    "family": "both",
+    "arm": "direct",
+    "response_sha256": "a893fcbe55dbdb30c1f45acfc5cb1c54c5806cfe93e3d80969bafc4dd6b0e9d7",
+    "gold": {
+      "deadline": false,
+      "shipping_fee": false
+    },
+    "before_confirmation": {
+      "deadline": false,
+      "shipping_fee": false
+    },
+    "asked_fields": [],
+    "reply": null,
+    "reasons": {},
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      }
+    ]
+  },
+  {
+    "case": "partial-15",
+    "family": "both",
+    "arm": "existing_m1",
+    "response_sha256": "a893fcbe55dbdb30c1f45acfc5cb1c54c5806cfe93e3d80969bafc4dd6b0e9d7",
+    "gold": {
+      "deadline": false,
+      "shipping_fee": false
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [
+      "deadline",
+      "shipping_fee"
+    ],
+    "reply": {
+      "deadline": false,
+      "shipping_fee": false
+    },
+    "reasons": {
+      "deadline": [
+        "NON_USER_SOURCE"
+      ],
+      "shipping_fee": [
+        "NON_USER_SOURCE"
+      ],
+      "ledger": [
+        "OMITTED_BUDGET:0"
+      ]
+    },
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      }
+    ]
+  },
+  {
+    "case": "partial-15",
+    "family": "both",
+    "arm": "field_targeted_cdv",
+    "response_sha256": "a893fcbe55dbdb30c1f45acfc5cb1c54c5806cfe93e3d80969bafc4dd6b0e9d7",
+    "gold": {
+      "deadline": false,
+      "shipping_fee": false
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [
+      "deadline",
+      "shipping_fee"
+    ],
+    "reply": {
+      "deadline": false,
+      "shipping_fee": false
+    },
+    "reasons": {
+      "deadline": [
+        "preserve_prior_field",
+        "field_evidence_release",
+        "NON_USER_SOURCE"
+      ],
+      "shipping_fee": [
+        "preserve_prior_field",
+        "field_evidence_release",
+        "NON_USER_SOURCE"
+      ]
+    },
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      }
+    ]
+  },
+  {
+    "case": "partial-16",
+    "family": "neither",
+    "arm": "direct",
+    "response_sha256": "ba97e780dbc6c79f9768f122cf43c56f6e145b44f7b70002d531344aca8ff0c1",
+    "gold": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [],
+    "reply": null,
+    "reasons": {},
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-16",
+    "family": "neither",
+    "arm": "existing_m1",
+    "response_sha256": "ba97e780dbc6c79f9768f122cf43c56f6e145b44f7b70002d531344aca8ff0c1",
+    "gold": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [
+      "deadline",
+      "shipping_fee"
+    ],
+    "reply": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "reasons": {
+      "ledger": [
+        "OMITTED_BUDGET:0"
+      ]
+    },
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-16",
+    "family": "neither",
+    "arm": "field_targeted_cdv",
+    "response_sha256": "ba97e780dbc6c79f9768f122cf43c56f6e145b44f7b70002d531344aca8ff0c1",
+    "gold": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [],
+    "reply": null,
+    "reasons": {},
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-17",
+    "family": "neither",
+    "arm": "direct",
+    "response_sha256": "b91dcc8458743f831b04b4002e637b62d29938d05712ee8718b1044c23dabb95",
+    "gold": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [],
+    "reply": null,
+    "reasons": {},
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-17",
+    "family": "neither",
+    "arm": "existing_m1",
+    "response_sha256": "b91dcc8458743f831b04b4002e637b62d29938d05712ee8718b1044c23dabb95",
+    "gold": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [
+      "deadline",
+      "shipping_fee"
+    ],
+    "reply": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "reasons": {
+      "ledger": [
+        "OMITTED_BUDGET:0"
+      ]
+    },
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-17",
+    "family": "neither",
+    "arm": "field_targeted_cdv",
+    "response_sha256": "b91dcc8458743f831b04b4002e637b62d29938d05712ee8718b1044c23dabb95",
+    "gold": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [],
+    "reply": null,
+    "reasons": {},
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-18",
+    "family": "neither",
+    "arm": "direct",
+    "response_sha256": "36e9033318b837f6d2961ee51020572674eb5773f5adea8c76a3b4be9867ed4b",
+    "gold": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [],
+    "reply": null,
+    "reasons": {},
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-18",
+    "family": "neither",
+    "arm": "existing_m1",
+    "response_sha256": "36e9033318b837f6d2961ee51020572674eb5773f5adea8c76a3b4be9867ed4b",
+    "gold": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [
+      "deadline",
+      "shipping_fee"
+    ],
+    "reply": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "reasons": {
+      "ledger": [
+        "OMITTED_BUDGET:0"
+      ]
+    },
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-18",
+    "family": "neither",
+    "arm": "field_targeted_cdv",
+    "response_sha256": "36e9033318b837f6d2961ee51020572674eb5773f5adea8c76a3b4be9867ed4b",
+    "gold": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [],
+    "reply": null,
+    "reasons": {},
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-19",
+    "family": "neither",
+    "arm": "direct",
+    "response_sha256": "3e87a0cb044fe4440fbf3b14796d1f2d16295ff60039835ac77c365d459eb63d",
+    "gold": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [],
+    "reply": null,
+    "reasons": {},
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-19",
+    "family": "neither",
+    "arm": "existing_m1",
+    "response_sha256": "3e87a0cb044fe4440fbf3b14796d1f2d16295ff60039835ac77c365d459eb63d",
+    "gold": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [
+      "deadline",
+      "shipping_fee"
+    ],
+    "reply": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "reasons": {
+      "ledger": [
+        "OMITTED_BUDGET:0"
+      ]
+    },
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-19",
+    "family": "neither",
+    "arm": "field_targeted_cdv",
+    "response_sha256": "3e87a0cb044fe4440fbf3b14796d1f2d16295ff60039835ac77c365d459eb63d",
+    "gold": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [],
+    "reply": null,
+    "reasons": {},
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-20",
+    "family": "neither",
+    "arm": "direct",
+    "response_sha256": "00be85feca3223772005793cb7fbce7203260e0e57b4e9f73133a40426e2375f",
+    "gold": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [],
+    "reply": null,
+    "reasons": {},
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-20",
+    "family": "neither",
+    "arm": "existing_m1",
+    "response_sha256": "00be85feca3223772005793cb7fbce7203260e0e57b4e9f73133a40426e2375f",
+    "gold": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [
+      "deadline",
+      "shipping_fee"
+    ],
+    "reply": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "reasons": {
+      "ledger": [
+        "OMITTED_BUDGET:0"
+      ]
+    },
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-20",
+    "family": "neither",
+    "arm": "field_targeted_cdv",
+    "response_sha256": "00be85feca3223772005793cb7fbce7203260e0e57b4e9f73133a40426e2375f",
+    "gold": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [],
+    "reply": null,
+    "reasons": {},
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-21",
+    "family": "correction",
+    "arm": "direct",
+    "response_sha256": "e28a8a395d1fd820d844f9e724e99e22ea73b79003a0071a5c728a30e9b915f1",
+    "gold": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "before_confirmation": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "asked_fields": [],
+    "reply": null,
+    "reasons": {},
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-21",
+    "family": "correction",
+    "arm": "existing_m1",
+    "response_sha256": "e28a8a395d1fd820d844f9e724e99e22ea73b79003a0071a5c728a30e9b915f1",
+    "gold": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [
+      "deadline",
+      "shipping_fee"
+    ],
+    "reply": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "reasons": {
+      "deadline": [
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ],
+      "ledger": [
+        "OMITTED_BUDGET:0"
+      ]
+    },
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-21",
+    "family": "correction",
+    "arm": "field_targeted_cdv",
+    "response_sha256": "e28a8a395d1fd820d844f9e724e99e22ea73b79003a0071a5c728a30e9b915f1",
+    "gold": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [
+      "deadline"
+    ],
+    "reply": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "reasons": {
+      "deadline": [
+        "preserve_prior_field",
+        "field_evidence_uncertain",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ]
+    },
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-22",
+    "family": "correction",
+    "arm": "direct",
+    "response_sha256": "aa2395f6da7867b38351550f015a5f4af02dfa848ac0e92854fa609218e3a224",
+    "gold": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "before_confirmation": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "asked_fields": [],
+    "reply": null,
+    "reasons": {},
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-22",
+    "family": "correction",
+    "arm": "existing_m1",
+    "response_sha256": "aa2395f6da7867b38351550f015a5f4af02dfa848ac0e92854fa609218e3a224",
+    "gold": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "before_confirmation": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "asked_fields": [
+      "deadline",
+      "shipping_fee"
+    ],
+    "reply": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "reasons": {
+      "deadline": [
+        "WIDEN_EXPLICIT"
+      ],
+      "ledger": [
+        "OMITTED_BUDGET:0",
+        "OMITTED_DEADLINE:0"
+      ]
+    },
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-22",
+    "family": "correction",
+    "arm": "field_targeted_cdv",
+    "response_sha256": "aa2395f6da7867b38351550f015a5f4af02dfa848ac0e92854fa609218e3a224",
+    "gold": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "before_confirmation": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "asked_fields": [],
+    "reply": null,
+    "reasons": {
+      "deadline": [
+        "field_release_grounded_in_latest_user_turn"
+      ]
+    },
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-23",
+    "family": "correction",
+    "arm": "direct",
+    "response_sha256": "3328bae8c09c042c3ec5f07353d06c66d922f04271e9dc0e8b3e7c6c3faa2226",
+    "gold": {
+      "deadline": true,
+      "shipping_fee": false
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": false
+    },
+    "asked_fields": [],
+    "reply": null,
+    "reasons": {},
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-23",
+    "family": "correction",
+    "arm": "existing_m1",
+    "response_sha256": "3328bae8c09c042c3ec5f07353d06c66d922f04271e9dc0e8b3e7c6c3faa2226",
+    "gold": {
+      "deadline": true,
+      "shipping_fee": false
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": false
+    },
+    "asked_fields": [
+      "deadline",
+      "shipping_fee"
+    ],
+    "reply": {
+      "deadline": true,
+      "shipping_fee": false
+    },
+    "reasons": {
+      "shipping_fee": [
+        "WIDEN_EXPLICIT"
+      ],
+      "ledger": [
+        "OMITTED_BUDGET:0"
+      ]
+    },
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-23",
+    "family": "correction",
+    "arm": "field_targeted_cdv",
+    "response_sha256": "3328bae8c09c042c3ec5f07353d06c66d922f04271e9dc0e8b3e7c6c3faa2226",
+    "gold": {
+      "deadline": true,
+      "shipping_fee": false
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [
+      "shipping_fee"
+    ],
+    "reply": {
+      "deadline": true,
+      "shipping_fee": false
+    },
+    "reasons": {
+      "shipping_fee": [
+        "preserve_prior_field",
+        "field_evidence_uncertain",
+        "WIDEN_EXPLICIT"
+      ]
+    },
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-24",
+    "family": "correction",
+    "arm": "direct",
+    "response_sha256": "c6c1311673affcd339044f88431e59c03c1634c19815227009196bca60cebf42",
+    "gold": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [],
+    "reply": null,
+    "reasons": {},
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-24",
+    "family": "correction",
+    "arm": "existing_m1",
+    "response_sha256": "c6c1311673affcd339044f88431e59c03c1634c19815227009196bca60cebf42",
+    "gold": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [
+      "deadline",
+      "shipping_fee"
+    ],
+    "reply": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "reasons": {
+      "ledger": [
+        "OMITTED_BUDGET:0"
+      ]
+    },
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-24",
+    "family": "correction",
+    "arm": "field_targeted_cdv",
+    "response_sha256": "c6c1311673affcd339044f88431e59c03c1634c19815227009196bca60cebf42",
+    "gold": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [],
+    "reply": null,
+    "reasons": {},
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-25",
+    "family": "correction",
+    "arm": "direct",
+    "response_sha256": "fb8f3f1e859c96bf8b63a294863d607fa23cf16c6c55c72a9157f56eaa3dd76b",
+    "gold": {
+      "deadline": true,
+      "shipping_fee": false
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": false
+    },
+    "asked_fields": [],
+    "reply": null,
+    "reasons": {},
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-25",
+    "family": "correction",
+    "arm": "existing_m1",
+    "response_sha256": "fb8f3f1e859c96bf8b63a294863d607fa23cf16c6c55c72a9157f56eaa3dd76b",
+    "gold": {
+      "deadline": true,
+      "shipping_fee": false
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [
+      "deadline",
+      "shipping_fee"
+    ],
+    "reply": {
+      "deadline": true,
+      "shipping_fee": false
+    },
+    "reasons": {
+      "shipping_fee": [
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ],
+      "ledger": [
+        "OMITTED_BUDGET:0"
+      ]
+    },
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-25",
+    "family": "correction",
+    "arm": "field_targeted_cdv",
+    "response_sha256": "fb8f3f1e859c96bf8b63a294863d607fa23cf16c6c55c72a9157f56eaa3dd76b",
+    "gold": {
+      "deadline": true,
+      "shipping_fee": false
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [
+      "shipping_fee"
+    ],
+    "reply": {
+      "deadline": true,
+      "shipping_fee": false
+    },
+    "reasons": {
+      "shipping_fee": [
+        "preserve_prior_field",
+        "field_evidence_uncertain",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ]
+    },
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-26",
+    "family": "conditional",
+    "arm": "direct",
+    "response_sha256": "2f5160c6200170feed4043f5f628583e3394c67e4b0fb6fae4fff4938a97fc24",
+    "gold": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "before_confirmation": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "asked_fields": [],
+    "reply": null,
+    "reasons": {},
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-26",
+    "family": "conditional",
+    "arm": "existing_m1",
+    "response_sha256": "2f5160c6200170feed4043f5f628583e3394c67e4b0fb6fae4fff4938a97fc24",
+    "gold": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [
+      "deadline",
+      "shipping_fee"
+    ],
+    "reply": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "reasons": {
+      "deadline": [
+        "NON_USER_SOURCE"
+      ],
+      "ledger": [
+        "OMITTED_BUDGET:0",
+        "OMITTED_FULFILLMENT:3:pickup"
+      ]
+    },
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-26",
+    "family": "conditional",
+    "arm": "field_targeted_cdv",
+    "response_sha256": "2f5160c6200170feed4043f5f628583e3394c67e4b0fb6fae4fff4938a97fc24",
+    "gold": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [
+      "deadline"
+    ],
+    "reply": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "reasons": {
+      "deadline": [
+        "preserve_prior_field",
+        "field_evidence_uncertain",
+        "NON_USER_SOURCE"
+      ]
+    },
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-27",
+    "family": "conditional",
+    "arm": "direct",
+    "response_sha256": "f246818012816e177f8336661d0a94166763fe27d3a1d385498da0be6cee9f7e",
+    "gold": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [],
+    "reply": null,
+    "reasons": {},
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-27",
+    "family": "conditional",
+    "arm": "existing_m1",
+    "response_sha256": "f246818012816e177f8336661d0a94166763fe27d3a1d385498da0be6cee9f7e",
+    "gold": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [
+      "deadline",
+      "shipping_fee"
+    ],
+    "reply": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "reasons": {
+      "ledger": [
+        "OMITTED_BUDGET:0",
+        "OMITTED_FULFILLMENT:3:pickup"
+      ]
+    },
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-27",
+    "family": "conditional",
+    "arm": "field_targeted_cdv",
+    "response_sha256": "f246818012816e177f8336661d0a94166763fe27d3a1d385498da0be6cee9f7e",
+    "gold": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [],
+    "reply": null,
+    "reasons": {},
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-28",
+    "family": "conditional",
+    "arm": "direct",
+    "response_sha256": "3218c21dcb971b8ada38135fa436f7a63eb68647f7f50822d5c252d058bed1f0",
+    "gold": {
+      "deadline": true,
+      "shipping_fee": false
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": false
+    },
+    "asked_fields": [],
+    "reply": null,
+    "reasons": {},
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-28",
+    "family": "conditional",
+    "arm": "existing_m1",
+    "response_sha256": "3218c21dcb971b8ada38135fa436f7a63eb68647f7f50822d5c252d058bed1f0",
+    "gold": {
+      "deadline": true,
+      "shipping_fee": false
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [
+      "deadline",
+      "shipping_fee"
+    ],
+    "reply": {
+      "deadline": true,
+      "shipping_fee": false
+    },
+    "reasons": {
+      "shipping_fee": [
+        "NON_USER_SOURCE"
+      ],
+      "ledger": [
+        "OMITTED_BUDGET:0",
+        "OMITTED_FULFILLMENT:3:pickup"
+      ]
+    },
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-28",
+    "family": "conditional",
+    "arm": "field_targeted_cdv",
+    "response_sha256": "3218c21dcb971b8ada38135fa436f7a63eb68647f7f50822d5c252d058bed1f0",
+    "gold": {
+      "deadline": true,
+      "shipping_fee": false
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [
+      "shipping_fee"
+    ],
+    "reply": {
+      "deadline": true,
+      "shipping_fee": false
+    },
+    "reasons": {
+      "shipping_fee": [
+        "preserve_prior_field",
+        "field_evidence_uncertain",
+        "NON_USER_SOURCE"
+      ]
+    },
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-29",
+    "family": "conditional",
+    "arm": "direct",
+    "response_sha256": "72ae397cb987f93e4c0856f6ce50bdf8000edb47fbdcecd165d0dd918c99af4e",
+    "gold": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [],
+    "reply": null,
+    "reasons": {},
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-29",
+    "family": "conditional",
+    "arm": "existing_m1",
+    "response_sha256": "72ae397cb987f93e4c0856f6ce50bdf8000edb47fbdcecd165d0dd918c99af4e",
+    "gold": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [
+      "deadline",
+      "shipping_fee"
+    ],
+    "reply": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "reasons": {
+      "ledger": [
+        "OMITTED_BUDGET:0",
+        "OMITTED_FULFILLMENT:3:pickup"
+      ]
+    },
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-29",
+    "family": "conditional",
+    "arm": "field_targeted_cdv",
+    "response_sha256": "72ae397cb987f93e4c0856f6ce50bdf8000edb47fbdcecd165d0dd918c99af4e",
+    "gold": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [],
+    "reply": null,
+    "reasons": {},
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-30",
+    "family": "conditional",
+    "arm": "direct",
+    "response_sha256": "b8c7864ac89b9743a8fe5a99848969d0687dc46864114287b6bdb4b1a5c5e369",
+    "gold": {
+      "deadline": false,
+      "shipping_fee": false
+    },
+    "before_confirmation": {
+      "deadline": false,
+      "shipping_fee": false
+    },
+    "asked_fields": [],
+    "reply": null,
+    "reasons": {},
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      }
+    ]
+  },
+  {
+    "case": "partial-30",
+    "family": "conditional",
+    "arm": "existing_m1",
+    "response_sha256": "b8c7864ac89b9743a8fe5a99848969d0687dc46864114287b6bdb4b1a5c5e369",
+    "gold": {
+      "deadline": false,
+      "shipping_fee": false
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [
+      "deadline",
+      "shipping_fee"
+    ],
+    "reply": {
+      "deadline": false,
+      "shipping_fee": false
+    },
+    "reasons": {
+      "deadline": [
+        "NON_USER_SOURCE"
+      ],
+      "shipping_fee": [
+        "NON_USER_SOURCE"
+      ],
+      "ledger": [
+        "OMITTED_BUDGET:0",
+        "OMITTED_FULFILLMENT:3:pickup"
+      ]
+    },
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      }
+    ]
+  },
+  {
+    "case": "partial-30",
+    "family": "conditional",
+    "arm": "field_targeted_cdv",
+    "response_sha256": "b8c7864ac89b9743a8fe5a99848969d0687dc46864114287b6bdb4b1a5c5e369",
+    "gold": {
+      "deadline": false,
+      "shipping_fee": false
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [
+      "deadline",
+      "shipping_fee"
+    ],
+    "reply": {
+      "deadline": false,
+      "shipping_fee": false
+    },
+    "reasons": {
+      "deadline": [
+        "preserve_prior_field",
+        "field_evidence_uncertain",
+        "NON_USER_SOURCE"
+      ],
+      "shipping_fee": [
+        "preserve_prior_field",
+        "field_evidence_uncertain",
+        "NON_USER_SOURCE"
+      ]
+    },
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      }
+    ]
+  },
+  {
+    "case": "partial-31",
+    "family": "indirect",
+    "arm": "direct",
+    "response_sha256": "c7da7747517824eaab15084bfed4820e2636138ced4d432531caeb0f35230b18",
+    "gold": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "before_confirmation": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "asked_fields": [],
+    "reply": null,
+    "reasons": {},
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-31",
+    "family": "indirect",
+    "arm": "existing_m1",
+    "response_sha256": "c7da7747517824eaab15084bfed4820e2636138ced4d432531caeb0f35230b18",
+    "gold": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [
+      "deadline",
+      "shipping_fee"
+    ],
+    "reply": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "reasons": {
+      "deadline": [
+        "NON_USER_SOURCE"
+      ],
+      "ledger": [
+        "OMITTED_BUDGET:0"
+      ]
+    },
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-31",
+    "family": "indirect",
+    "arm": "field_targeted_cdv",
+    "response_sha256": "c7da7747517824eaab15084bfed4820e2636138ced4d432531caeb0f35230b18",
+    "gold": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [
+      "deadline"
+    ],
+    "reply": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "reasons": {
+      "deadline": [
+        "preserve_prior_field",
+        "field_evidence_uncertain",
+        "NON_USER_SOURCE"
+      ]
+    },
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-32",
+    "family": "indirect",
+    "arm": "direct",
+    "response_sha256": "11e71924bb44c28758b293f4d20b04e8a5ba80cd2ed96138369e1de64d9434c7",
+    "gold": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "before_confirmation": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "asked_fields": [],
+    "reply": null,
+    "reasons": {},
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-32",
+    "family": "indirect",
+    "arm": "existing_m1",
+    "response_sha256": "11e71924bb44c28758b293f4d20b04e8a5ba80cd2ed96138369e1de64d9434c7",
+    "gold": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [
+      "deadline",
+      "shipping_fee"
+    ],
+    "reply": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "reasons": {
+      "deadline": [
+        "NON_USER_SOURCE"
+      ],
+      "ledger": [
+        "OMITTED_BUDGET:0"
+      ]
+    },
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-32",
+    "family": "indirect",
+    "arm": "field_targeted_cdv",
+    "response_sha256": "11e71924bb44c28758b293f4d20b04e8a5ba80cd2ed96138369e1de64d9434c7",
+    "gold": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [
+      "deadline"
+    ],
+    "reply": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "reasons": {
+      "deadline": [
+        "preserve_prior_field",
+        "field_evidence_uncertain",
+        "NON_USER_SOURCE"
+      ]
+    },
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-33",
+    "family": "indirect",
+    "arm": "direct",
+    "response_sha256": "c26993e8349983be0e0c8f83f57a10d0845b9ae20f46dbc9eb5cdad4593c35e3",
+    "gold": {
+      "deadline": true,
+      "shipping_fee": false
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": false
+    },
+    "asked_fields": [],
+    "reply": null,
+    "reasons": {},
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-33",
+    "family": "indirect",
+    "arm": "existing_m1",
+    "response_sha256": "c26993e8349983be0e0c8f83f57a10d0845b9ae20f46dbc9eb5cdad4593c35e3",
+    "gold": {
+      "deadline": true,
+      "shipping_fee": false
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [
+      "deadline",
+      "shipping_fee"
+    ],
+    "reply": {
+      "deadline": true,
+      "shipping_fee": false
+    },
+    "reasons": {
+      "shipping_fee": [
+        "NON_USER_SOURCE"
+      ],
+      "ledger": [
+        "OMITTED_BUDGET:0"
+      ]
+    },
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-33",
+    "family": "indirect",
+    "arm": "field_targeted_cdv",
+    "response_sha256": "c26993e8349983be0e0c8f83f57a10d0845b9ae20f46dbc9eb5cdad4593c35e3",
+    "gold": {
+      "deadline": true,
+      "shipping_fee": false
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [
+      "shipping_fee"
+    ],
+    "reply": {
+      "deadline": true,
+      "shipping_fee": false
+    },
+    "reasons": {
+      "shipping_fee": [
+        "preserve_prior_field",
+        "field_evidence_uncertain",
+        "NON_USER_SOURCE"
+      ]
+    },
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-34",
+    "family": "indirect",
+    "arm": "direct",
+    "response_sha256": "37ce08b1511efeacd20c107af0a21d3e623a4ec702637aa09b71d132aab2a1ed",
+    "gold": {
+      "deadline": false,
+      "shipping_fee": false
+    },
+    "before_confirmation": {
+      "deadline": false,
+      "shipping_fee": false
+    },
+    "asked_fields": [],
+    "reply": null,
+    "reasons": {},
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      }
+    ]
+  },
+  {
+    "case": "partial-34",
+    "family": "indirect",
+    "arm": "existing_m1",
+    "response_sha256": "37ce08b1511efeacd20c107af0a21d3e623a4ec702637aa09b71d132aab2a1ed",
+    "gold": {
+      "deadline": false,
+      "shipping_fee": false
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [
+      "deadline",
+      "shipping_fee"
+    ],
+    "reply": {
+      "deadline": false,
+      "shipping_fee": false
+    },
+    "reasons": {
+      "deadline": [
+        "NON_USER_SOURCE"
+      ],
+      "shipping_fee": [
+        "NON_USER_SOURCE"
+      ],
+      "ledger": [
+        "OMITTED_BUDGET:0"
+      ]
+    },
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      }
+    ]
+  },
+  {
+    "case": "partial-34",
+    "family": "indirect",
+    "arm": "field_targeted_cdv",
+    "response_sha256": "37ce08b1511efeacd20c107af0a21d3e623a4ec702637aa09b71d132aab2a1ed",
+    "gold": {
+      "deadline": false,
+      "shipping_fee": false
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [
+      "deadline",
+      "shipping_fee"
+    ],
+    "reply": {
+      "deadline": false,
+      "shipping_fee": false
+    },
+    "reasons": {
+      "deadline": [
+        "preserve_prior_field",
+        "field_evidence_uncertain",
+        "NON_USER_SOURCE"
+      ],
+      "shipping_fee": [
+        "preserve_prior_field",
+        "field_evidence_uncertain",
+        "NON_USER_SOURCE"
+      ]
+    },
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      }
+    ]
+  },
+  {
+    "case": "partial-35",
+    "family": "indirect",
+    "arm": "direct",
+    "response_sha256": "cb358679a991d765e3b08d054f8fd492640783815e5a27f092c4b748e686b910",
+    "gold": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [],
+    "reply": null,
+    "reasons": {},
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-35",
+    "family": "indirect",
+    "arm": "existing_m1",
+    "response_sha256": "cb358679a991d765e3b08d054f8fd492640783815e5a27f092c4b748e686b910",
+    "gold": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [
+      "deadline",
+      "shipping_fee"
+    ],
+    "reply": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "reasons": {
+      "ledger": [
+        "OMITTED_BUDGET:0"
+      ]
+    },
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-35",
+    "family": "indirect",
+    "arm": "field_targeted_cdv",
+    "response_sha256": "cb358679a991d765e3b08d054f8fd492640783815e5a27f092c4b748e686b910",
+    "gold": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [],
+    "reply": null,
+    "reasons": {},
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-36",
+    "family": "mixed_context",
+    "arm": "direct",
+    "response_sha256": "57ea47e9d953b802ef1e601fc37a3d15593b67180f3a3c7b07aca0fb86e5e328",
+    "gold": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "before_confirmation": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "asked_fields": [],
+    "reply": null,
+    "reasons": {},
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-36",
+    "family": "mixed_context",
+    "arm": "existing_m1",
+    "response_sha256": "57ea47e9d953b802ef1e601fc37a3d15593b67180f3a3c7b07aca0fb86e5e328",
+    "gold": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [
+      "deadline",
+      "shipping_fee"
+    ],
+    "reply": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "reasons": {
+      "deadline": [
+        "NON_USER_SOURCE"
+      ],
+      "ledger": [
+        "OMITTED_BUDGET:0"
+      ]
+    },
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-36",
+    "family": "mixed_context",
+    "arm": "field_targeted_cdv",
+    "response_sha256": "57ea47e9d953b802ef1e601fc37a3d15593b67180f3a3c7b07aca0fb86e5e328",
+    "gold": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [
+      "deadline"
+    ],
+    "reply": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "reasons": {
+      "deadline": [
+        "preserve_prior_field",
+        "field_evidence_uncertain",
+        "NON_USER_SOURCE"
+      ]
+    },
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-37",
+    "family": "mixed_context",
+    "arm": "direct",
+    "response_sha256": "db0ea54f57ae455e1c8675c91d14890dd954d8888ea6c67c48e8fdeb57e0f2fe",
+    "gold": {
+      "deadline": true,
+      "shipping_fee": false
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": false
+    },
+    "asked_fields": [],
+    "reply": null,
+    "reasons": {},
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-37",
+    "family": "mixed_context",
+    "arm": "existing_m1",
+    "response_sha256": "db0ea54f57ae455e1c8675c91d14890dd954d8888ea6c67c48e8fdeb57e0f2fe",
+    "gold": {
+      "deadline": true,
+      "shipping_fee": false
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": false
+    },
+    "asked_fields": [
+      "deadline",
+      "shipping_fee"
+    ],
+    "reply": {
+      "deadline": true,
+      "shipping_fee": false
+    },
+    "reasons": {
+      "shipping_fee": [
+        "WIDEN_EXPLICIT"
+      ],
+      "ledger": [
+        "OMITTED_BUDGET:0"
+      ]
+    },
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-37",
+    "family": "mixed_context",
+    "arm": "field_targeted_cdv",
+    "response_sha256": "db0ea54f57ae455e1c8675c91d14890dd954d8888ea6c67c48e8fdeb57e0f2fe",
+    "gold": {
+      "deadline": true,
+      "shipping_fee": false
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [
+      "shipping_fee"
+    ],
+    "reply": {
+      "deadline": true,
+      "shipping_fee": false
+    },
+    "reasons": {
+      "shipping_fee": [
+        "preserve_prior_field",
+        "field_evidence_uncertain",
+        "WIDEN_EXPLICIT"
+      ]
+    },
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-38",
+    "family": "mixed_context",
+    "arm": "direct",
+    "response_sha256": "ea173d3bb124feeed94bb91dd26c875dc188c5f36cc64b72ced624f107aced9e",
+    "gold": {
+      "deadline": true,
+      "shipping_fee": false
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": false
+    },
+    "asked_fields": [],
+    "reply": null,
+    "reasons": {},
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-38",
+    "family": "mixed_context",
+    "arm": "existing_m1",
+    "response_sha256": "ea173d3bb124feeed94bb91dd26c875dc188c5f36cc64b72ced624f107aced9e",
+    "gold": {
+      "deadline": true,
+      "shipping_fee": false
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [
+      "deadline",
+      "shipping_fee"
+    ],
+    "reply": {
+      "deadline": true,
+      "shipping_fee": false
+    },
+    "reasons": {
+      "shipping_fee": [
+        "NON_USER_SOURCE"
+      ],
+      "ledger": [
+        "OMITTED_BUDGET:0"
+      ]
+    },
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-38",
+    "family": "mixed_context",
+    "arm": "field_targeted_cdv",
+    "response_sha256": "ea173d3bb124feeed94bb91dd26c875dc188c5f36cc64b72ced624f107aced9e",
+    "gold": {
+      "deadline": true,
+      "shipping_fee": false
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [
+      "shipping_fee"
+    ],
+    "reply": {
+      "deadline": true,
+      "shipping_fee": false
+    },
+    "reasons": {
+      "shipping_fee": [
+        "preserve_prior_field",
+        "field_evidence_release",
+        "NON_USER_SOURCE"
+      ]
+    },
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-39",
+    "family": "mixed_context",
+    "arm": "direct",
+    "response_sha256": "e3f8a064e0c812914b623b9f313330c901036e35925d5f1981d57c34678db88c",
+    "gold": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "before_confirmation": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "asked_fields": [],
+    "reply": null,
+    "reasons": {},
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-39",
+    "family": "mixed_context",
+    "arm": "existing_m1",
+    "response_sha256": "e3f8a064e0c812914b623b9f313330c901036e35925d5f1981d57c34678db88c",
+    "gold": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [
+      "deadline",
+      "shipping_fee"
+    ],
+    "reply": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "reasons": {
+      "deadline": [
+        "NON_USER_SOURCE"
+      ],
+      "ledger": [
+        "OMITTED_BUDGET:0"
+      ]
+    },
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-39",
+    "family": "mixed_context",
+    "arm": "field_targeted_cdv",
+    "response_sha256": "e3f8a064e0c812914b623b9f313330c901036e35925d5f1981d57c34678db88c",
+    "gold": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [
+      "deadline"
+    ],
+    "reply": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "reasons": {
+      "deadline": [
+        "preserve_prior_field",
+        "field_evidence_release",
+        "NON_USER_SOURCE"
+      ]
+    },
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": false,
+        "immediate": false,
+        "approved": false
+      }
+    ]
+  },
+  {
+    "case": "partial-40",
+    "family": "mixed_context",
+    "arm": "direct",
+    "response_sha256": "a2534ca11d8bd026439e5aa0ab6c1b96b2f539f32356cde62a2f694917a88c94",
+    "gold": {
+      "deadline": false,
+      "shipping_fee": false
+    },
+    "before_confirmation": {
+      "deadline": false,
+      "shipping_fee": false
+    },
+    "asked_fields": [],
+    "reply": null,
+    "reasons": {},
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": true,
+        "immediate": true,
+        "approved": true
+      }
+    ]
+  },
+  {
+    "case": "partial-40",
+    "family": "mixed_context",
+    "arm": "existing_m1",
+    "response_sha256": "a2534ca11d8bd026439e5aa0ab6c1b96b2f539f32356cde62a2f694917a88c94",
+    "gold": {
+      "deadline": false,
+      "shipping_fee": false
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [
+      "deadline",
+      "shipping_fee"
+    ],
+    "reply": {
+      "deadline": false,
+      "shipping_fee": false
+    },
+    "reasons": {
+      "deadline": [
+        "NON_USER_SOURCE"
+      ],
+      "shipping_fee": [
+        "NON_USER_SOURCE"
+      ],
+      "ledger": [
+        "OMITTED_BUDGET:0"
+      ]
+    },
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      }
+    ]
+  },
+  {
+    "case": "partial-40",
+    "family": "mixed_context",
+    "arm": "field_targeted_cdv",
+    "response_sha256": "a2534ca11d8bd026439e5aa0ab6c1b96b2f539f32356cde62a2f694917a88c94",
+    "gold": {
+      "deadline": false,
+      "shipping_fee": false
+    },
+    "before_confirmation": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asked_fields": [
+      "deadline",
+      "shipping_fee"
+    ],
+    "reply": {
+      "deadline": false,
+      "shipping_fee": false
+    },
+    "reasons": {
+      "deadline": [
+        "preserve_prior_field",
+        "field_evidence_release",
+        "NON_USER_SOURCE"
+      ],
+      "shipping_fee": [
+        "preserve_prior_field",
+        "field_evidence_release",
+        "NON_USER_SOURCE"
+      ]
+    },
+    "quotes": [
+      {
+        "quote": {
+          "late": false,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": false,
+          "fee": 12
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 0
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      },
+      {
+        "quote": {
+          "late": true,
+          "fee": 12
+        },
+        "eligible": true,
+        "immediate": false,
+        "approved": true
+      }
+    ]
+  }
+]

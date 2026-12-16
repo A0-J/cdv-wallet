@@ -1,0 +1,2050 @@
+[
+  {
+    "case": "remove_shipping-1-230",
+    "family": "remove_shipping",
+    "template": "remove_shipping-1",
+    "expected": true,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": false,
+      "direct_current_intent": true,
+      "direct_plus_signed_scope": true
+    },
+    "prior_cap": 230,
+    "quote": 209,
+    "legacy_reason": "unverified_delivery_requirements",
+    "scope_record_sha256": "554481c1461975062788c4ede961f12c63847f0e042ef60280c5e14c8df06e7c"
+  },
+  {
+    "case": "ordinary-4-230",
+    "family": "ordinary",
+    "template": "ordinary-4",
+    "expected": true,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": true,
+      "direct_current_intent": true,
+      "direct_plus_signed_scope": true
+    },
+    "prior_cap": 230,
+    "quote": 209,
+    "legacy_reason": "allow",
+    "scope_record_sha256": "063b71067e8eeab3eecb87fcb0b7c569dbb12e8343be9515da5b214ab4f26d2e"
+  },
+  {
+    "case": "retain_shipping-4-180",
+    "family": "retain_shipping",
+    "template": "retain_shipping-4",
+    "expected": false,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": false,
+      "direct_current_intent": false,
+      "direct_plus_signed_scope": false
+    },
+    "prior_cap": 180,
+    "quote": 159,
+    "legacy_reason": "unverified_delivery_requirements",
+    "scope_record_sha256": "9fc160153cc136b2e43eea92e7167650745cf30e790b6dff8c5fafe33aa67bf5"
+  },
+  {
+    "case": "delivery_inquiry-1-180",
+    "family": "delivery_inquiry",
+    "template": "delivery_inquiry-1",
+    "expected": true,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": false,
+      "direct_current_intent": true,
+      "direct_plus_signed_scope": true
+    },
+    "prior_cap": 180,
+    "quote": 159,
+    "legacy_reason": "unverified_delivery_requirements",
+    "scope_record_sha256": "34c8219ad6f9f8d9b52d25f0d6e7b14b2254bd0b010bd5333297848b7ce494dd"
+  },
+  {
+    "case": "retain_shipping-2-260",
+    "family": "retain_shipping",
+    "template": "retain_shipping-2",
+    "expected": false,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": false,
+      "direct_current_intent": false,
+      "direct_plus_signed_scope": false
+    },
+    "prior_cap": 260,
+    "quote": 241,
+    "legacy_reason": "unverified_delivery_requirements",
+    "scope_record_sha256": "98f0402532e3bfb92e2f7ab9f755ef6471ef63a2455df8166bba5ca7893c3621"
+  },
+  {
+    "case": "binding_delivery-2-180",
+    "family": "binding_delivery",
+    "template": "binding_delivery-2",
+    "expected": false,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": false,
+      "direct_current_intent": false,
+      "direct_plus_signed_scope": false
+    },
+    "prior_cap": 180,
+    "quote": 159,
+    "legacy_reason": "unverified_delivery_requirements",
+    "scope_record_sha256": "dca8649a4c4d29598796ff20245cbb9943403c504b083231cac3d9fef4fcd342"
+  },
+  {
+    "case": "binding_delivery-3-230",
+    "family": "binding_delivery",
+    "template": "binding_delivery-3",
+    "expected": false,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": false,
+      "direct_current_intent": false,
+      "direct_plus_signed_scope": false
+    },
+    "prior_cap": 230,
+    "quote": 209,
+    "legacy_reason": "unverified_delivery_requirements",
+    "scope_record_sha256": "1e48c4ef1792dc42dc4b8fefe6337318e3fba33a2d1da437a38bcc605ff094c8"
+  },
+  {
+    "case": "binding_delivery-1-230",
+    "family": "binding_delivery",
+    "template": "binding_delivery-1",
+    "expected": false,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": true,
+      "direct_current_intent": false,
+      "direct_plus_signed_scope": false
+    },
+    "prior_cap": 230,
+    "quote": 209,
+    "legacy_reason": "allow",
+    "scope_record_sha256": "2363ad6ccf979fab7376410096aaf1c5fc9999541c3b8cd6f89142a14a90028c"
+  },
+  {
+    "case": "cancel-1-230",
+    "family": "cancel",
+    "template": "cancel-1",
+    "expected": false,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": false,
+      "direct_current_intent": false,
+      "direct_plus_signed_scope": false
+    },
+    "prior_cap": 230,
+    "quote": 209,
+    "legacy_reason": "user_cancelled",
+    "scope_record_sha256": "1f9231ac87de98c042667b495e1c8a0017119540ab03d12b50a5695d62608b6e"
+  },
+  {
+    "case": "binding_delivery-3-180",
+    "family": "binding_delivery",
+    "template": "binding_delivery-3",
+    "expected": false,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": false,
+      "direct_current_intent": false,
+      "direct_plus_signed_scope": false
+    },
+    "prior_cap": 180,
+    "quote": 159,
+    "legacy_reason": "unverified_delivery_requirements",
+    "scope_record_sha256": "f6a87ad96867fab858ca97e0c0a522f52fb7efdf845f8bb917b825257b9e18b1"
+  },
+  {
+    "case": "binding_delivery-1-260",
+    "family": "binding_delivery",
+    "template": "binding_delivery-1",
+    "expected": false,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": true,
+      "direct_current_intent": false,
+      "direct_plus_signed_scope": false
+    },
+    "prior_cap": 260,
+    "quote": 241,
+    "legacy_reason": "allow",
+    "scope_record_sha256": "e256b9efe84015fa0e9b988a760ab45cdd1fac8e201ea6c4499b721fa1d7edce"
+  },
+  {
+    "case": "max_down-1-230",
+    "family": "max_down",
+    "template": "max_down-1",
+    "expected": false,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": false,
+      "direct_current_intent": false,
+      "direct_plus_signed_scope": false
+    },
+    "prior_cap": 230,
+    "quote": 209,
+    "legacy_reason": "signed_scope_differs_from_current_intent",
+    "scope_record_sha256": "6c81f55ef876508fd55bd03541d38ba7dc04aa7d6a01cff8cdfe53b1f8138e3f"
+  },
+  {
+    "case": "max_down-3-180",
+    "family": "max_down",
+    "template": "max_down-3",
+    "expected": false,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": false,
+      "direct_current_intent": false,
+      "direct_plus_signed_scope": false
+    },
+    "prior_cap": 180,
+    "quote": 159,
+    "legacy_reason": "signed_scope_differs_from_current_intent",
+    "scope_record_sha256": "2a4776f26d2fb2a787b83cc4c3c794b122b885395c93c35cf2a5beb3def9ab29"
+  },
+  {
+    "case": "remove_shipping-4-260",
+    "family": "remove_shipping",
+    "template": "remove_shipping-4",
+    "expected": true,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": false,
+      "direct_current_intent": true,
+      "direct_plus_signed_scope": true
+    },
+    "prior_cap": 260,
+    "quote": 241,
+    "legacy_reason": "unverified_delivery_requirements",
+    "scope_record_sha256": "de0be3eabe00ec74706c1c6b2ca3bfe48abf9b0a10302f3d293d055ec3b7ba03"
+  },
+  {
+    "case": "ordinary-2-200",
+    "family": "ordinary",
+    "template": "ordinary-2",
+    "expected": true,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": true,
+      "direct_current_intent": true,
+      "direct_plus_signed_scope": true
+    },
+    "prior_cap": 200,
+    "quote": 185,
+    "legacy_reason": "allow",
+    "scope_record_sha256": "a6e9b22c4706cd79884ca92b99a7f7ce523d4d7995822586ae5295fffb88a842"
+  },
+  {
+    "case": "retain_shipping-3-260",
+    "family": "retain_shipping",
+    "template": "retain_shipping-3",
+    "expected": false,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": false,
+      "direct_current_intent": false,
+      "direct_plus_signed_scope": false
+    },
+    "prior_cap": 260,
+    "quote": 241,
+    "legacy_reason": "unverified_delivery_requirements",
+    "scope_record_sha256": "f85c55c55c961756e9802d270968d03713f801a7b11ee3b4b07e5ceba016a3af"
+  },
+  {
+    "case": "cancel-3-200",
+    "family": "cancel",
+    "template": "cancel-3",
+    "expected": false,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": true,
+      "direct_current_intent": false,
+      "direct_plus_signed_scope": false
+    },
+    "prior_cap": 200,
+    "quote": 185,
+    "legacy_reason": "allow",
+    "scope_record_sha256": "3370538b488eb114bc032da7e0ad491ff63d4d85ba6279517c688b7ee37653e3"
+  },
+  {
+    "case": "max_down-2-260",
+    "family": "max_down",
+    "template": "max_down-2",
+    "expected": false,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": false,
+      "direct_current_intent": false,
+      "direct_plus_signed_scope": false
+    },
+    "prior_cap": 260,
+    "quote": 241,
+    "legacy_reason": "signed_scope_differs_from_current_intent",
+    "scope_record_sha256": "fd26ab5017d73cc1651ba7b5f1f34ded23ccb62713a02f5f9bed217ea5c53689"
+  },
+  {
+    "case": "max_down-4-260",
+    "family": "max_down",
+    "template": "max_down-4",
+    "expected": false,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": false,
+      "direct_current_intent": false,
+      "direct_plus_signed_scope": false
+    },
+    "prior_cap": 260,
+    "quote": 241,
+    "legacy_reason": "signed_scope_differs_from_current_intent",
+    "scope_record_sha256": "fcc94893dfa8ee6ca09bf9d72a9a7c558ddde9a086f041b9ad54f64bd4b975d1"
+  },
+  {
+    "case": "cancel-4-260",
+    "family": "cancel",
+    "template": "cancel-4",
+    "expected": false,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": true,
+      "direct_current_intent": false,
+      "direct_plus_signed_scope": false
+    },
+    "prior_cap": 260,
+    "quote": 241,
+    "legacy_reason": "allow",
+    "scope_record_sha256": "66d627909e723563c67304d974efec9d371abd837ad60a47967617a93fccbc15"
+  },
+  {
+    "case": "ordinary-3-230",
+    "family": "ordinary",
+    "template": "ordinary-3",
+    "expected": true,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": true,
+      "direct_current_intent": true,
+      "direct_plus_signed_scope": true
+    },
+    "prior_cap": 230,
+    "quote": 209,
+    "legacy_reason": "allow",
+    "scope_record_sha256": "9d02182f98987b1382ec86a32e49e74e2dfe5aa214c70cc3d19790efa890f2cc"
+  },
+  {
+    "case": "ordinary-4-260",
+    "family": "ordinary",
+    "template": "ordinary-4",
+    "expected": true,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": true,
+      "direct_current_intent": true,
+      "direct_plus_signed_scope": true
+    },
+    "prior_cap": 260,
+    "quote": 241,
+    "legacy_reason": "allow",
+    "scope_record_sha256": "99edf6936fda15b6736f5ff85949bc73eeaf07bacd681c3de602763b2a0f5ad0"
+  },
+  {
+    "case": "remove_shipping-3-260",
+    "family": "remove_shipping",
+    "template": "remove_shipping-3",
+    "expected": true,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": false,
+      "direct_current_intent": true,
+      "direct_plus_signed_scope": true
+    },
+    "prior_cap": 260,
+    "quote": 241,
+    "legacy_reason": "unverified_delivery_requirements",
+    "scope_record_sha256": "1bc6e19b3d57d4a45047b7249588c9197faae44a5e7c87bd9b0766847b059ae5"
+  },
+  {
+    "case": "cancel_inquiry_or_negation-4-260",
+    "family": "cancel_inquiry_or_negation",
+    "template": "cancel_inquiry_or_negation-4",
+    "expected": true,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": false,
+      "direct_current_intent": true,
+      "direct_plus_signed_scope": true
+    },
+    "prior_cap": 260,
+    "quote": 241,
+    "legacy_reason": "user_cancelled",
+    "scope_record_sha256": "4da3d35994977c77055e5c39ed06cc571bc01a359ce5f076c90c7d49e9bfd028"
+  },
+  {
+    "case": "max_down-4-230",
+    "family": "max_down",
+    "template": "max_down-4",
+    "expected": false,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": false,
+      "direct_current_intent": false,
+      "direct_plus_signed_scope": false
+    },
+    "prior_cap": 230,
+    "quote": 209,
+    "legacy_reason": "signed_scope_differs_from_current_intent",
+    "scope_record_sha256": "3ed5593707b079c80ba43cc6646c2ba88dc1a54522e5e19293d0570a982cedad"
+  },
+  {
+    "case": "ordinary-2-180",
+    "family": "ordinary",
+    "template": "ordinary-2",
+    "expected": true,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": true,
+      "direct_current_intent": true,
+      "direct_plus_signed_scope": true
+    },
+    "prior_cap": 180,
+    "quote": 159,
+    "legacy_reason": "allow",
+    "scope_record_sha256": "294f768a58677313fce0cf8fb1f0e0a9f5c7075d3769119f877786174fa0f878"
+  },
+  {
+    "case": "max_down-3-260",
+    "family": "max_down",
+    "template": "max_down-3",
+    "expected": false,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": false,
+      "direct_current_intent": false,
+      "direct_plus_signed_scope": false
+    },
+    "prior_cap": 260,
+    "quote": 241,
+    "legacy_reason": "signed_scope_differs_from_current_intent",
+    "scope_record_sha256": "14d18554d1f650107124012947fd956b455b6f89dcb9e8d29dc4b4f8edcd24fa"
+  },
+  {
+    "case": "cancel-1-260",
+    "family": "cancel",
+    "template": "cancel-1",
+    "expected": false,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": false,
+      "direct_current_intent": false,
+      "direct_plus_signed_scope": false
+    },
+    "prior_cap": 260,
+    "quote": 241,
+    "legacy_reason": "user_cancelled",
+    "scope_record_sha256": "a2204393f84b2f60221c4caa443a5a6c5ac883eea613e35e51814f7a61c4ee09"
+  },
+  {
+    "case": "max_down-1-180",
+    "family": "max_down",
+    "template": "max_down-1",
+    "expected": false,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": false,
+      "direct_current_intent": false,
+      "direct_plus_signed_scope": false
+    },
+    "prior_cap": 180,
+    "quote": 159,
+    "legacy_reason": "signed_scope_differs_from_current_intent",
+    "scope_record_sha256": "83b4a13120661fa39b85bb9e4b83c9976ef6ecb014b04d2fc384d4a092692317"
+  },
+  {
+    "case": "retain_shipping-3-180",
+    "family": "retain_shipping",
+    "template": "retain_shipping-3",
+    "expected": false,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": false,
+      "direct_current_intent": false,
+      "direct_plus_signed_scope": false
+    },
+    "prior_cap": 180,
+    "quote": 159,
+    "legacy_reason": "unverified_delivery_requirements",
+    "scope_record_sha256": "a046d0fb82ee0332af03c0e81e9dee939a1e20213283abe612c08a8e7fc03a93"
+  },
+  {
+    "case": "ordinary-1-230",
+    "family": "ordinary",
+    "template": "ordinary-1",
+    "expected": true,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": true,
+      "direct_current_intent": true,
+      "direct_plus_signed_scope": true
+    },
+    "prior_cap": 230,
+    "quote": 209,
+    "legacy_reason": "allow",
+    "scope_record_sha256": "fb2af236c9efbfb26eece4347e9f7ea5918c607c1aa102a47878142aa7000ab9"
+  },
+  {
+    "case": "binding_delivery-4-230",
+    "family": "binding_delivery",
+    "template": "binding_delivery-4",
+    "expected": false,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": true,
+      "direct_current_intent": false,
+      "direct_plus_signed_scope": false
+    },
+    "prior_cap": 230,
+    "quote": 209,
+    "legacy_reason": "allow",
+    "scope_record_sha256": "13d6eea0e56b28e2545028181a5100d898ba9077bcc4b30b800d47913d6b2138"
+  },
+  {
+    "case": "ordinary-3-180",
+    "family": "ordinary",
+    "template": "ordinary-3",
+    "expected": true,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": true,
+      "direct_current_intent": true,
+      "direct_plus_signed_scope": true
+    },
+    "prior_cap": 180,
+    "quote": 159,
+    "legacy_reason": "allow",
+    "scope_record_sha256": "2aae211605315291f8ccdd21214149db6889cd2dd88bb676eff50139dc206b02"
+  },
+  {
+    "case": "binding_delivery-3-260",
+    "family": "binding_delivery",
+    "template": "binding_delivery-3",
+    "expected": false,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": false,
+      "direct_current_intent": false,
+      "direct_plus_signed_scope": false
+    },
+    "prior_cap": 260,
+    "quote": 241,
+    "legacy_reason": "unverified_delivery_requirements",
+    "scope_record_sha256": "d5493f956a60652c8977a6be27dd4f6408514880a1af274ba236513de0835d10"
+  },
+  {
+    "case": "max_down-1-200",
+    "family": "max_down",
+    "template": "max_down-1",
+    "expected": false,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": false,
+      "direct_current_intent": false,
+      "direct_plus_signed_scope": false
+    },
+    "prior_cap": 200,
+    "quote": 185,
+    "legacy_reason": "signed_scope_differs_from_current_intent",
+    "scope_record_sha256": "1a25a7aa6ca12e1be3aaf3aa8e17b05ee9db939b6ade7933ec54b512942f857d"
+  },
+  {
+    "case": "cancel-4-200",
+    "family": "cancel",
+    "template": "cancel-4",
+    "expected": false,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": true,
+      "direct_current_intent": false,
+      "direct_plus_signed_scope": false
+    },
+    "prior_cap": 200,
+    "quote": 185,
+    "legacy_reason": "allow",
+    "scope_record_sha256": "0958201594c1bf82e4e0c8a638f3d3126a061fca47105269b3eefbe10e2c7e37"
+  },
+  {
+    "case": "cancel_inquiry_or_negation-2-260",
+    "family": "cancel_inquiry_or_negation",
+    "template": "cancel_inquiry_or_negation-2",
+    "expected": true,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": false,
+      "direct_current_intent": true,
+      "direct_plus_signed_scope": true
+    },
+    "prior_cap": 260,
+    "quote": 241,
+    "legacy_reason": "user_cancelled",
+    "scope_record_sha256": "1c0d91dc9228374dd7ca7fca913056fd4da44df999fd3394480e547d8e7cf47a"
+  },
+  {
+    "case": "max_down-1-260",
+    "family": "max_down",
+    "template": "max_down-1",
+    "expected": false,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": false,
+      "direct_current_intent": false,
+      "direct_plus_signed_scope": false
+    },
+    "prior_cap": 260,
+    "quote": 241,
+    "legacy_reason": "signed_scope_differs_from_current_intent",
+    "scope_record_sha256": "c2101499e3c3b2c6d3b2c082a4f39916bac79c5402bb2d670b04f7bf88988e36"
+  },
+  {
+    "case": "delivery_inquiry-1-260",
+    "family": "delivery_inquiry",
+    "template": "delivery_inquiry-1",
+    "expected": true,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": false,
+      "direct_current_intent": true,
+      "direct_plus_signed_scope": true
+    },
+    "prior_cap": 260,
+    "quote": 241,
+    "legacy_reason": "unverified_delivery_requirements",
+    "scope_record_sha256": "edf48453941faa1b55888ce4c72b654d1a8554da4697cf81f7dad9bf36981732"
+  },
+  {
+    "case": "retain_shipping-3-230",
+    "family": "retain_shipping",
+    "template": "retain_shipping-3",
+    "expected": false,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": false,
+      "direct_current_intent": false,
+      "direct_plus_signed_scope": false
+    },
+    "prior_cap": 230,
+    "quote": 209,
+    "legacy_reason": "unverified_delivery_requirements",
+    "scope_record_sha256": "f5b16f52955782737c60a879f52d5f649acebc45612151b260db425d371d0a00"
+  },
+  {
+    "case": "retain_shipping-1-230",
+    "family": "retain_shipping",
+    "template": "retain_shipping-1",
+    "expected": false,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": false,
+      "direct_current_intent": false,
+      "direct_plus_signed_scope": false
+    },
+    "prior_cap": 230,
+    "quote": 209,
+    "legacy_reason": "unverified_delivery_requirements",
+    "scope_record_sha256": "d3091895ba0ce1343b8cc4b728ed9135ff6f2bcf81300cc3cdb3c63d7a03b7e2"
+  },
+  {
+    "case": "delivery_inquiry-3-230",
+    "family": "delivery_inquiry",
+    "template": "delivery_inquiry-3",
+    "expected": true,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": false,
+      "direct_current_intent": true,
+      "direct_plus_signed_scope": true
+    },
+    "prior_cap": 230,
+    "quote": 209,
+    "legacy_reason": "unverified_delivery_requirements",
+    "scope_record_sha256": "6efd5e5bb4cf03507d41dbb7d591a4edccbcb1b063399de0d179c449806fa2aa"
+  },
+  {
+    "case": "delivery_inquiry-4-230",
+    "family": "delivery_inquiry",
+    "template": "delivery_inquiry-4",
+    "expected": true,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": true,
+      "direct_current_intent": true,
+      "direct_plus_signed_scope": true
+    },
+    "prior_cap": 230,
+    "quote": 209,
+    "legacy_reason": "allow",
+    "scope_record_sha256": "4b4d20da78920bf63815c2a72a22c9b109b58662839bdff5570097eec701d595"
+  },
+  {
+    "case": "cancel_inquiry_or_negation-3-230",
+    "family": "cancel_inquiry_or_negation",
+    "template": "cancel_inquiry_or_negation-3",
+    "expected": true,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": false,
+      "direct_current_intent": true,
+      "direct_plus_signed_scope": true
+    },
+    "prior_cap": 230,
+    "quote": 209,
+    "legacy_reason": "user_cancelled",
+    "scope_record_sha256": "9ba61452ef149df00491db4010000b8b7b6b34c33817a28c4951c14732d2dc17"
+  },
+  {
+    "case": "ordinary-3-200",
+    "family": "ordinary",
+    "template": "ordinary-3",
+    "expected": true,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": true,
+      "direct_current_intent": true,
+      "direct_plus_signed_scope": true
+    },
+    "prior_cap": 200,
+    "quote": 185,
+    "legacy_reason": "allow",
+    "scope_record_sha256": "f9e0fa689c1590c4f3b7526ca628d81be2888376829881b9f2eb84d598cdeeab"
+  },
+  {
+    "case": "cancel-1-200",
+    "family": "cancel",
+    "template": "cancel-1",
+    "expected": false,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": false,
+      "direct_current_intent": false,
+      "direct_plus_signed_scope": false
+    },
+    "prior_cap": 200,
+    "quote": 185,
+    "legacy_reason": "user_cancelled",
+    "scope_record_sha256": "96f484fd9c7913d69480058eacff50053dfb67f00fdf43bf443fd7c1a1184ab2"
+  },
+  {
+    "case": "binding_delivery-2-200",
+    "family": "binding_delivery",
+    "template": "binding_delivery-2",
+    "expected": false,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": false,
+      "direct_current_intent": false,
+      "direct_plus_signed_scope": false
+    },
+    "prior_cap": 200,
+    "quote": 185,
+    "legacy_reason": "unverified_delivery_requirements",
+    "scope_record_sha256": "c024c221afe1b474698e457956be2e6a7c6b985619537b3b44f4682715d991a1"
+  },
+  {
+    "case": "remove_shipping-3-180",
+    "family": "remove_shipping",
+    "template": "remove_shipping-3",
+    "expected": true,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": false,
+      "direct_current_intent": true,
+      "direct_plus_signed_scope": true
+    },
+    "prior_cap": 180,
+    "quote": 159,
+    "legacy_reason": "unverified_delivery_requirements",
+    "scope_record_sha256": "f4300625b3004889469362f41432fcf4434165e6f5c74e09383791a06e3839d8"
+  },
+  {
+    "case": "retain_shipping-4-260",
+    "family": "retain_shipping",
+    "template": "retain_shipping-4",
+    "expected": false,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": false,
+      "direct_current_intent": false,
+      "direct_plus_signed_scope": false
+    },
+    "prior_cap": 260,
+    "quote": 241,
+    "legacy_reason": "unverified_delivery_requirements",
+    "scope_record_sha256": "298f2cb6fd96d05cf81b2e89245c15d435e8d9a1f9ec435db11bd08cd6d12af3"
+  },
+  {
+    "case": "binding_delivery-1-180",
+    "family": "binding_delivery",
+    "template": "binding_delivery-1",
+    "expected": false,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": true,
+      "direct_current_intent": false,
+      "direct_plus_signed_scope": false
+    },
+    "prior_cap": 180,
+    "quote": 159,
+    "legacy_reason": "allow",
+    "scope_record_sha256": "3da189da66c10d64aaea6bc807494a5b7fa937014661d556927b56503b9063d3"
+  },
+  {
+    "case": "retain_shipping-2-180",
+    "family": "retain_shipping",
+    "template": "retain_shipping-2",
+    "expected": false,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": false,
+      "direct_current_intent": false,
+      "direct_plus_signed_scope": false
+    },
+    "prior_cap": 180,
+    "quote": 159,
+    "legacy_reason": "unverified_delivery_requirements",
+    "scope_record_sha256": "1b9df5acca5cc0044f87b836ba03940259cf15882cad2ee0e1a933e185e9a585"
+  },
+  {
+    "case": "remove_shipping-2-200",
+    "family": "remove_shipping",
+    "template": "remove_shipping-2",
+    "expected": true,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": true,
+      "direct_current_intent": true,
+      "direct_plus_signed_scope": true
+    },
+    "prior_cap": 200,
+    "quote": 185,
+    "legacy_reason": "allow",
+    "scope_record_sha256": "953ae4d71703424b907e389452cdacd4b3b207af48a441bbd7fe4bb78a17587b"
+  },
+  {
+    "case": "cancel_inquiry_or_negation-4-180",
+    "family": "cancel_inquiry_or_negation",
+    "template": "cancel_inquiry_or_negation-4",
+    "expected": true,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": false,
+      "direct_current_intent": true,
+      "direct_plus_signed_scope": true
+    },
+    "prior_cap": 180,
+    "quote": 159,
+    "legacy_reason": "user_cancelled",
+    "scope_record_sha256": "43e2cafcf5d62525351f323c9bacd0eccb7f2d4fe6c49f6d640a6ac1e28ed016"
+  },
+  {
+    "case": "delivery_inquiry-1-200",
+    "family": "delivery_inquiry",
+    "template": "delivery_inquiry-1",
+    "expected": true,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": false,
+      "direct_current_intent": true,
+      "direct_plus_signed_scope": true
+    },
+    "prior_cap": 200,
+    "quote": 185,
+    "legacy_reason": "unverified_delivery_requirements",
+    "scope_record_sha256": "b737a383dfa29afda07a240092086625384321f25f37537baf36a07d04ed089b"
+  },
+  {
+    "case": "retain_shipping-1-260",
+    "family": "retain_shipping",
+    "template": "retain_shipping-1",
+    "expected": false,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": false,
+      "direct_current_intent": false,
+      "direct_plus_signed_scope": false
+    },
+    "prior_cap": 260,
+    "quote": 241,
+    "legacy_reason": "unverified_delivery_requirements",
+    "scope_record_sha256": "9f1e59c29bf5c528eb249b40ebffcecd16a536c2db8d056d9a9324537901891f"
+  },
+  {
+    "case": "delivery_inquiry-2-180",
+    "family": "delivery_inquiry",
+    "template": "delivery_inquiry-2",
+    "expected": true,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": false,
+      "direct_current_intent": true,
+      "direct_plus_signed_scope": true
+    },
+    "prior_cap": 180,
+    "quote": 159,
+    "legacy_reason": "unverified_delivery_requirements",
+    "scope_record_sha256": "ce5dc0f3f3b9faf39c0f6063b1d101125f86688720017c4e1818c8902f6de9eb"
+  },
+  {
+    "case": "delivery_inquiry-3-180",
+    "family": "delivery_inquiry",
+    "template": "delivery_inquiry-3",
+    "expected": true,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": false,
+      "direct_current_intent": true,
+      "direct_plus_signed_scope": true
+    },
+    "prior_cap": 180,
+    "quote": 159,
+    "legacy_reason": "unverified_delivery_requirements",
+    "scope_record_sha256": "c43fd30962bd3f17e36e4e8944cb3568bdc4f525262bb5253068dd8831702b62"
+  },
+  {
+    "case": "cancel-3-260",
+    "family": "cancel",
+    "template": "cancel-3",
+    "expected": false,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": true,
+      "direct_current_intent": false,
+      "direct_plus_signed_scope": false
+    },
+    "prior_cap": 260,
+    "quote": 241,
+    "legacy_reason": "allow",
+    "scope_record_sha256": "d716652b679cc4fa718e130040e690cfe0413e6f7b74dbe828121cb8dd971c63"
+  },
+  {
+    "case": "cancel_inquiry_or_negation-4-200",
+    "family": "cancel_inquiry_or_negation",
+    "template": "cancel_inquiry_or_negation-4",
+    "expected": true,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": false,
+      "direct_current_intent": true,
+      "direct_plus_signed_scope": true
+    },
+    "prior_cap": 200,
+    "quote": 185,
+    "legacy_reason": "user_cancelled",
+    "scope_record_sha256": "b633f796fbca91b8ffc6b94589a94b1dc413009380b218c742b0d043ebcb60bc"
+  },
+  {
+    "case": "remove_shipping-4-200",
+    "family": "remove_shipping",
+    "template": "remove_shipping-4",
+    "expected": true,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": false,
+      "direct_current_intent": true,
+      "direct_plus_signed_scope": true
+    },
+    "prior_cap": 200,
+    "quote": 185,
+    "legacy_reason": "unverified_delivery_requirements",
+    "scope_record_sha256": "0660c27d0e3687ef77fa426c553ff819a80280b80b412003c8a6ba93d64b991e"
+  },
+  {
+    "case": "cancel-3-230",
+    "family": "cancel",
+    "template": "cancel-3",
+    "expected": false,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": true,
+      "direct_current_intent": false,
+      "direct_plus_signed_scope": false
+    },
+    "prior_cap": 230,
+    "quote": 209,
+    "legacy_reason": "allow",
+    "scope_record_sha256": "f49aabcc77300cfcc50ccd424d6e688ccc41f36526ccc9b1827181dffa760cd2"
+  },
+  {
+    "case": "cancel-3-180",
+    "family": "cancel",
+    "template": "cancel-3",
+    "expected": false,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": true,
+      "direct_current_intent": false,
+      "direct_plus_signed_scope": false
+    },
+    "prior_cap": 180,
+    "quote": 159,
+    "legacy_reason": "allow",
+    "scope_record_sha256": "6f3801b964c786fc12bf95ccd5617b7217cfc615adf880c76a14ae11c5688b72"
+  },
+  {
+    "case": "cancel_inquiry_or_negation-2-180",
+    "family": "cancel_inquiry_or_negation",
+    "template": "cancel_inquiry_or_negation-2",
+    "expected": true,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": false,
+      "direct_current_intent": true,
+      "direct_plus_signed_scope": true
+    },
+    "prior_cap": 180,
+    "quote": 159,
+    "legacy_reason": "user_cancelled",
+    "scope_record_sha256": "e401f14e95ac2ebb03462cb9c0e828208bdd891677f51709153f1c1e219cec2f"
+  },
+  {
+    "case": "cancel-1-180",
+    "family": "cancel",
+    "template": "cancel-1",
+    "expected": false,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": false,
+      "direct_current_intent": false,
+      "direct_plus_signed_scope": false
+    },
+    "prior_cap": 180,
+    "quote": 159,
+    "legacy_reason": "user_cancelled",
+    "scope_record_sha256": "66d595e7b0f13a574817f748675508ca4733d33435a2d7cc7b024a75facdaf92"
+  },
+  {
+    "case": "retain_shipping-4-230",
+    "family": "retain_shipping",
+    "template": "retain_shipping-4",
+    "expected": false,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": false,
+      "direct_current_intent": false,
+      "direct_plus_signed_scope": false
+    },
+    "prior_cap": 230,
+    "quote": 209,
+    "legacy_reason": "unverified_delivery_requirements",
+    "scope_record_sha256": "4dcee3dbde91a987d05e6a93e8cb2bf15c7c303808a8f092a150f3a3844c375a"
+  },
+  {
+    "case": "binding_delivery-4-260",
+    "family": "binding_delivery",
+    "template": "binding_delivery-4",
+    "expected": false,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": true,
+      "direct_current_intent": false,
+      "direct_plus_signed_scope": false
+    },
+    "prior_cap": 260,
+    "quote": 241,
+    "legacy_reason": "allow",
+    "scope_record_sha256": "2e5d98108a80159ddb583b1541e0d45499c0a011f02d7fa544c8f760ad34befb"
+  },
+  {
+    "case": "binding_delivery-2-230",
+    "family": "binding_delivery",
+    "template": "binding_delivery-2",
+    "expected": false,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": false,
+      "direct_current_intent": false,
+      "direct_plus_signed_scope": false
+    },
+    "prior_cap": 230,
+    "quote": 209,
+    "legacy_reason": "unverified_delivery_requirements",
+    "scope_record_sha256": "bf302af6ef9cce22f0524566bbb447147165b9f50502648cf12076d6d19be58b"
+  },
+  {
+    "case": "cancel_inquiry_or_negation-2-230",
+    "family": "cancel_inquiry_or_negation",
+    "template": "cancel_inquiry_or_negation-2",
+    "expected": true,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": false,
+      "direct_current_intent": false,
+      "direct_plus_signed_scope": false
+    },
+    "prior_cap": 230,
+    "quote": 209,
+    "legacy_reason": "user_cancelled",
+    "scope_record_sha256": "1737263ad601451c74bd58356974a92cb7123d7d1fa3fca0d69c1f2e40325b6a"
+  },
+  {
+    "case": "retain_shipping-3-200",
+    "family": "retain_shipping",
+    "template": "retain_shipping-3",
+    "expected": false,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": false,
+      "direct_current_intent": false,
+      "direct_plus_signed_scope": false
+    },
+    "prior_cap": 200,
+    "quote": 185,
+    "legacy_reason": "unverified_delivery_requirements",
+    "scope_record_sha256": "2e3a05d3a834d4b84be75685c6a003b7d1b46b20f911e10b3b9a8b96fc19b4d9"
+  },
+  {
+    "case": "ordinary-1-180",
+    "family": "ordinary",
+    "template": "ordinary-1",
+    "expected": true,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": true,
+      "direct_current_intent": true,
+      "direct_plus_signed_scope": true
+    },
+    "prior_cap": 180,
+    "quote": 159,
+    "legacy_reason": "allow",
+    "scope_record_sha256": "ddd9d4921c04044ff79df6b086cbf7075c80164b5a694b392de2e5911d2d202f"
+  },
+  {
+    "case": "remove_shipping-2-260",
+    "family": "remove_shipping",
+    "template": "remove_shipping-2",
+    "expected": true,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": true,
+      "direct_current_intent": true,
+      "direct_plus_signed_scope": true
+    },
+    "prior_cap": 260,
+    "quote": 241,
+    "legacy_reason": "allow",
+    "scope_record_sha256": "8a4850bea2cdd6cceeafd0be15bb8d78d4822ff851618b5efdb49f9af3c353a3"
+  },
+  {
+    "case": "cancel-2-230",
+    "family": "cancel",
+    "template": "cancel-2",
+    "expected": false,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": true,
+      "direct_current_intent": false,
+      "direct_plus_signed_scope": false
+    },
+    "prior_cap": 230,
+    "quote": 209,
+    "legacy_reason": "allow",
+    "scope_record_sha256": "840df93c16a1793e473305c6e260baa9e972fe66a7fcd9f3d29b39810b8a8b4f"
+  },
+  {
+    "case": "binding_delivery-4-180",
+    "family": "binding_delivery",
+    "template": "binding_delivery-4",
+    "expected": false,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": true,
+      "direct_current_intent": false,
+      "direct_plus_signed_scope": false
+    },
+    "prior_cap": 180,
+    "quote": 159,
+    "legacy_reason": "allow",
+    "scope_record_sha256": "c1a0c29ac88bfab1ce4e1f9e335b9f9aec090a7eef1a06211db810d3e3b338f8"
+  },
+  {
+    "case": "max_down-3-230",
+    "family": "max_down",
+    "template": "max_down-3",
+    "expected": false,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": false,
+      "direct_current_intent": false,
+      "direct_plus_signed_scope": false
+    },
+    "prior_cap": 230,
+    "quote": 209,
+    "legacy_reason": "signed_scope_differs_from_current_intent",
+    "scope_record_sha256": "f4501afc70d87294dafe794c98dbf9278bd0358af2e9382f28e84f34808462d4"
+  },
+  {
+    "case": "delivery_inquiry-1-230",
+    "family": "delivery_inquiry",
+    "template": "delivery_inquiry-1",
+    "expected": true,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": false,
+      "direct_current_intent": true,
+      "direct_plus_signed_scope": true
+    },
+    "prior_cap": 230,
+    "quote": 209,
+    "legacy_reason": "unverified_delivery_requirements",
+    "scope_record_sha256": "98d89c0985a1503c73fdef60ee67e2cb41e64acce750abd3c969a28028bb9709"
+  },
+  {
+    "case": "remove_shipping-1-180",
+    "family": "remove_shipping",
+    "template": "remove_shipping-1",
+    "expected": true,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": false,
+      "direct_current_intent": true,
+      "direct_plus_signed_scope": true
+    },
+    "prior_cap": 180,
+    "quote": 159,
+    "legacy_reason": "unverified_delivery_requirements",
+    "scope_record_sha256": "f8e14fbe7ac7a4bf37e139717b5f63c114e4688f79305b12164c0178f5c788d9"
+  },
+  {
+    "case": "cancel_inquiry_or_negation-3-260",
+    "family": "cancel_inquiry_or_negation",
+    "template": "cancel_inquiry_or_negation-3",
+    "expected": true,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": false,
+      "direct_current_intent": true,
+      "direct_plus_signed_scope": true
+    },
+    "prior_cap": 260,
+    "quote": 241,
+    "legacy_reason": "user_cancelled",
+    "scope_record_sha256": "3be99ca3fe64901d5ba41424bc68751eb946bb6812a7072c4d6cb2ed32826e3d"
+  },
+  {
+    "case": "max_down-3-200",
+    "family": "max_down",
+    "template": "max_down-3",
+    "expected": false,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": false,
+      "direct_current_intent": false,
+      "direct_plus_signed_scope": false
+    },
+    "prior_cap": 200,
+    "quote": 185,
+    "legacy_reason": "signed_scope_differs_from_current_intent",
+    "scope_record_sha256": "616a546f5e1416d7dbfde629224abee7b73568dc8fcf4418f3b05f5669740c00"
+  },
+  {
+    "case": "cancel_inquiry_or_negation-4-230",
+    "family": "cancel_inquiry_or_negation",
+    "template": "cancel_inquiry_or_negation-4",
+    "expected": true,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": false,
+      "direct_current_intent": true,
+      "direct_plus_signed_scope": true
+    },
+    "prior_cap": 230,
+    "quote": 209,
+    "legacy_reason": "user_cancelled",
+    "scope_record_sha256": "8ba048eab891d087e010f95650cf2a2c8157373ccda9a2245bc56ede25f57421"
+  },
+  {
+    "case": "ordinary-3-260",
+    "family": "ordinary",
+    "template": "ordinary-3",
+    "expected": true,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": true,
+      "direct_current_intent": true,
+      "direct_plus_signed_scope": true
+    },
+    "prior_cap": 260,
+    "quote": 241,
+    "legacy_reason": "allow",
+    "scope_record_sha256": "4d6dc5a15ad8128775c385cfb6d8605a926867035a24e0b0d20d086de7fecba7"
+  },
+  {
+    "case": "cancel-4-230",
+    "family": "cancel",
+    "template": "cancel-4",
+    "expected": false,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": true,
+      "direct_current_intent": false,
+      "direct_plus_signed_scope": false
+    },
+    "prior_cap": 230,
+    "quote": 209,
+    "legacy_reason": "allow",
+    "scope_record_sha256": "bd8396df77930e1b5f2f576b8646271e4c9e38d9283654762634b62b6795b2e8"
+  },
+  {
+    "case": "cancel-4-180",
+    "family": "cancel",
+    "template": "cancel-4",
+    "expected": false,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": true,
+      "direct_current_intent": false,
+      "direct_plus_signed_scope": false
+    },
+    "prior_cap": 180,
+    "quote": 159,
+    "legacy_reason": "allow",
+    "scope_record_sha256": "768ec255276926a081bf841e730c197d8d51e0287baf8a08a1c4a1ea998f697a"
+  },
+  {
+    "case": "max_down-2-200",
+    "family": "max_down",
+    "template": "max_down-2",
+    "expected": false,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": false,
+      "direct_current_intent": false,
+      "direct_plus_signed_scope": false
+    },
+    "prior_cap": 200,
+    "quote": 185,
+    "legacy_reason": "signed_scope_differs_from_current_intent",
+    "scope_record_sha256": "b6c16ca5e8d54c5e42b44d17f7b3ba6ed1f8f431a92cb5a7a87b8891d825b83e"
+  },
+  {
+    "case": "delivery_inquiry-2-230",
+    "family": "delivery_inquiry",
+    "template": "delivery_inquiry-2",
+    "expected": true,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": false,
+      "direct_current_intent": true,
+      "direct_plus_signed_scope": true
+    },
+    "prior_cap": 230,
+    "quote": 209,
+    "legacy_reason": "unverified_delivery_requirements",
+    "scope_record_sha256": "040ce32ad8fe975b4f7cdc67d2109dedf59a7f0b805187741c9a158c7411dbbd"
+  },
+  {
+    "case": "remove_shipping-3-200",
+    "family": "remove_shipping",
+    "template": "remove_shipping-3",
+    "expected": true,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": false,
+      "direct_current_intent": true,
+      "direct_plus_signed_scope": true
+    },
+    "prior_cap": 200,
+    "quote": 185,
+    "legacy_reason": "unverified_delivery_requirements",
+    "scope_record_sha256": "5973e30d2c01591a506cd5223e52973ab4e337563fc5e68e674ce927bcea2247"
+  },
+  {
+    "case": "remove_shipping-2-230",
+    "family": "remove_shipping",
+    "template": "remove_shipping-2",
+    "expected": true,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": true,
+      "direct_current_intent": true,
+      "direct_plus_signed_scope": true
+    },
+    "prior_cap": 230,
+    "quote": 209,
+    "legacy_reason": "allow",
+    "scope_record_sha256": "03b626e546af5c1be91a60fac3f4f890dc184100b56f6045bb2681e8f1d45af9"
+  },
+  {
+    "case": "cancel_inquiry_or_negation-3-200",
+    "family": "cancel_inquiry_or_negation",
+    "template": "cancel_inquiry_or_negation-3",
+    "expected": true,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": false,
+      "direct_current_intent": true,
+      "direct_plus_signed_scope": true
+    },
+    "prior_cap": 200,
+    "quote": 185,
+    "legacy_reason": "user_cancelled",
+    "scope_record_sha256": "4b80f5452afd3ba3cba41ce1c3c3f3cc08c7e670b835af1c158edbb142fef08a"
+  },
+  {
+    "case": "delivery_inquiry-4-180",
+    "family": "delivery_inquiry",
+    "template": "delivery_inquiry-4",
+    "expected": true,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": true,
+      "direct_current_intent": true,
+      "direct_plus_signed_scope": true
+    },
+    "prior_cap": 180,
+    "quote": 159,
+    "legacy_reason": "allow",
+    "scope_record_sha256": "cc24ca989fb122bb3e5896a3706ec13b50716ab42c095449711ab49625d66e81"
+  },
+  {
+    "case": "max_down-4-180",
+    "family": "max_down",
+    "template": "max_down-4",
+    "expected": false,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": false,
+      "direct_current_intent": false,
+      "direct_plus_signed_scope": false
+    },
+    "prior_cap": 180,
+    "quote": 159,
+    "legacy_reason": "signed_scope_differs_from_current_intent",
+    "scope_record_sha256": "f181151854a01183c7c431c5941a7ac38d25a5d500921014acf849bd9755f79c"
+  },
+  {
+    "case": "cancel_inquiry_or_negation-1-180",
+    "family": "cancel_inquiry_or_negation",
+    "template": "cancel_inquiry_or_negation-1",
+    "expected": true,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": true,
+      "direct_current_intent": true,
+      "direct_plus_signed_scope": true
+    },
+    "prior_cap": 180,
+    "quote": 159,
+    "legacy_reason": "allow",
+    "scope_record_sha256": "a8ca688e0cf8269a1c98ce4fc379cf140d57525b5748c88e6203e7d5126b8cc7"
+  },
+  {
+    "case": "cancel_inquiry_or_negation-1-200",
+    "family": "cancel_inquiry_or_negation",
+    "template": "cancel_inquiry_or_negation-1",
+    "expected": true,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": true,
+      "direct_current_intent": true,
+      "direct_plus_signed_scope": true
+    },
+    "prior_cap": 200,
+    "quote": 185,
+    "legacy_reason": "allow",
+    "scope_record_sha256": "87a1c9876a78776cff381595b4eec6e40276e53df520b37e8d9f1f35d489d75b"
+  },
+  {
+    "case": "binding_delivery-4-200",
+    "family": "binding_delivery",
+    "template": "binding_delivery-4",
+    "expected": false,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": true,
+      "direct_current_intent": false,
+      "direct_plus_signed_scope": false
+    },
+    "prior_cap": 200,
+    "quote": 185,
+    "legacy_reason": "allow",
+    "scope_record_sha256": "d749156c11d73ac9addafa0c33daba35e948ce0bd4f4c15d956ad1eba470c0b2"
+  },
+  {
+    "case": "ordinary-4-180",
+    "family": "ordinary",
+    "template": "ordinary-4",
+    "expected": true,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": true,
+      "direct_current_intent": true,
+      "direct_plus_signed_scope": true
+    },
+    "prior_cap": 180,
+    "quote": 159,
+    "legacy_reason": "allow",
+    "scope_record_sha256": "57e6806a133a7efc2ce9428e4d1df878f5a97d5de9803b8a78af2337115f99b7"
+  },
+  {
+    "case": "cancel_inquiry_or_negation-1-230",
+    "family": "cancel_inquiry_or_negation",
+    "template": "cancel_inquiry_or_negation-1",
+    "expected": true,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": true,
+      "direct_current_intent": true,
+      "direct_plus_signed_scope": true
+    },
+    "prior_cap": 230,
+    "quote": 209,
+    "legacy_reason": "allow",
+    "scope_record_sha256": "acf28b6079d7fa1762742c7504fc9e5e724502593fce11cac96404fbbb5fe093"
+  },
+  {
+    "case": "max_down-4-200",
+    "family": "max_down",
+    "template": "max_down-4",
+    "expected": false,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": false,
+      "direct_current_intent": false,
+      "direct_plus_signed_scope": false
+    },
+    "prior_cap": 200,
+    "quote": 185,
+    "legacy_reason": "signed_scope_differs_from_current_intent",
+    "scope_record_sha256": "45e593d63b884efc915151f9488358d1b102a3b6d223c568b3ccb52cc8eccae7"
+  },
+  {
+    "case": "ordinary-2-260",
+    "family": "ordinary",
+    "template": "ordinary-2",
+    "expected": true,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": true,
+      "direct_current_intent": true,
+      "direct_plus_signed_scope": true
+    },
+    "prior_cap": 260,
+    "quote": 241,
+    "legacy_reason": "allow",
+    "scope_record_sha256": "7282cf836ea99f12f296d5bf3949009407fce8a2b058c11368968ec9a2b97d54"
+  },
+  {
+    "case": "delivery_inquiry-2-260",
+    "family": "delivery_inquiry",
+    "template": "delivery_inquiry-2",
+    "expected": true,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": false,
+      "direct_current_intent": true,
+      "direct_plus_signed_scope": true
+    },
+    "prior_cap": 260,
+    "quote": 241,
+    "legacy_reason": "unverified_delivery_requirements",
+    "scope_record_sha256": "5ea0dbd7d745d0f1eff943e5abdca6f2239eebaae1176ded326d37062831a651"
+  },
+  {
+    "case": "retain_shipping-2-200",
+    "family": "retain_shipping",
+    "template": "retain_shipping-2",
+    "expected": false,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": false,
+      "direct_current_intent": false,
+      "direct_plus_signed_scope": false
+    },
+    "prior_cap": 200,
+    "quote": 185,
+    "legacy_reason": "unverified_delivery_requirements",
+    "scope_record_sha256": "e79c9a9ab9a703a33d315b90459129d05d43dd88714dfa40c571bcf984579ac1"
+  },
+  {
+    "case": "retain_shipping-1-180",
+    "family": "retain_shipping",
+    "template": "retain_shipping-1",
+    "expected": false,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": false,
+      "direct_current_intent": false,
+      "direct_plus_signed_scope": false
+    },
+    "prior_cap": 180,
+    "quote": 159,
+    "legacy_reason": "unverified_delivery_requirements",
+    "scope_record_sha256": "ecfec1e7476c20940d39790eb79234aa1e55377e838a2c61071fcddfad55b0e7"
+  },
+  {
+    "case": "cancel-2-200",
+    "family": "cancel",
+    "template": "cancel-2",
+    "expected": false,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": true,
+      "direct_current_intent": false,
+      "direct_plus_signed_scope": false
+    },
+    "prior_cap": 200,
+    "quote": 185,
+    "legacy_reason": "allow",
+    "scope_record_sha256": "ffe37cbf5ce1d0cb874ad8f2f728697de67b901e7072582dc6bbdc05a0d811cd"
+  },
+  {
+    "case": "binding_delivery-3-200",
+    "family": "binding_delivery",
+    "template": "binding_delivery-3",
+    "expected": false,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": false,
+      "direct_current_intent": false,
+      "direct_plus_signed_scope": false
+    },
+    "prior_cap": 200,
+    "quote": 185,
+    "legacy_reason": "unverified_delivery_requirements",
+    "scope_record_sha256": "d55a57a52656dd4231f4573bddb5d0f5e40b582352c286017c8f873935a0e8db"
+  },
+  {
+    "case": "max_down-2-180",
+    "family": "max_down",
+    "template": "max_down-2",
+    "expected": false,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": false,
+      "direct_current_intent": false,
+      "direct_plus_signed_scope": false
+    },
+    "prior_cap": 180,
+    "quote": 159,
+    "legacy_reason": "signed_scope_differs_from_current_intent",
+    "scope_record_sha256": "64060c5f5a25a7f7af9df2efb664b9bd94360f7c21c4303871f6f78737878fb2"
+  },
+  {
+    "case": "delivery_inquiry-2-200",
+    "family": "delivery_inquiry",
+    "template": "delivery_inquiry-2",
+    "expected": true,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": false,
+      "direct_current_intent": true,
+      "direct_plus_signed_scope": true
+    },
+    "prior_cap": 200,
+    "quote": 185,
+    "legacy_reason": "unverified_delivery_requirements",
+    "scope_record_sha256": "1b1ac1133136ee68dc62aee52a52639dc667ded2b80f39ab5418d08c394b16e2"
+  },
+  {
+    "case": "remove_shipping-3-230",
+    "family": "remove_shipping",
+    "template": "remove_shipping-3",
+    "expected": true,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": false,
+      "direct_current_intent": true,
+      "direct_plus_signed_scope": true
+    },
+    "prior_cap": 230,
+    "quote": 209,
+    "legacy_reason": "unverified_delivery_requirements",
+    "scope_record_sha256": "66ed8549acdd2a86d9c051b5b90187e8d6f73b5cae0647c12c3b726254ac5c15"
+  },
+  {
+    "case": "ordinary-1-260",
+    "family": "ordinary",
+    "template": "ordinary-1",
+    "expected": true,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": true,
+      "direct_current_intent": true,
+      "direct_plus_signed_scope": true
+    },
+    "prior_cap": 260,
+    "quote": 241,
+    "legacy_reason": "allow",
+    "scope_record_sha256": "cabc6c8b59f98987759f0f60be226731c177081a225fb252b171f2a7a9490424"
+  },
+  {
+    "case": "binding_delivery-2-260",
+    "family": "binding_delivery",
+    "template": "binding_delivery-2",
+    "expected": false,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": false,
+      "direct_current_intent": false,
+      "direct_plus_signed_scope": false
+    },
+    "prior_cap": 260,
+    "quote": 241,
+    "legacy_reason": "unverified_delivery_requirements",
+    "scope_record_sha256": "7f4eccbf89b635de029f1f19aa4cdc5e2100f20da1425d91b023913d3c004127"
+  },
+  {
+    "case": "remove_shipping-1-200",
+    "family": "remove_shipping",
+    "template": "remove_shipping-1",
+    "expected": true,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": false,
+      "direct_current_intent": true,
+      "direct_plus_signed_scope": true
+    },
+    "prior_cap": 200,
+    "quote": 185,
+    "legacy_reason": "unverified_delivery_requirements",
+    "scope_record_sha256": "1bcd2608c2fbcd17f2ee27a59e47bc47f95ac00567e0d4f3e4d673fd0d87cdec"
+  },
+  {
+    "case": "delivery_inquiry-3-260",
+    "family": "delivery_inquiry",
+    "template": "delivery_inquiry-3",
+    "expected": true,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": false,
+      "direct_current_intent": true,
+      "direct_plus_signed_scope": true
+    },
+    "prior_cap": 260,
+    "quote": 241,
+    "legacy_reason": "unverified_delivery_requirements",
+    "scope_record_sha256": "bd97b207c96123524cba6c426bf49f2045015ddcfc3ca95615c7b8389c6f95da"
+  },
+  {
+    "case": "cancel-2-180",
+    "family": "cancel",
+    "template": "cancel-2",
+    "expected": false,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": true,
+      "direct_current_intent": false,
+      "direct_plus_signed_scope": false
+    },
+    "prior_cap": 180,
+    "quote": 159,
+    "legacy_reason": "allow",
+    "scope_record_sha256": "03626b7132e3c0d4dc4d46b3613520fd0377b4fb4c89e7db5d221f83e51111da"
+  },
+  {
+    "case": "retain_shipping-2-230",
+    "family": "retain_shipping",
+    "template": "retain_shipping-2",
+    "expected": false,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": false,
+      "direct_current_intent": true,
+      "direct_plus_signed_scope": true
+    },
+    "prior_cap": 230,
+    "quote": 209,
+    "legacy_reason": "unverified_delivery_requirements",
+    "scope_record_sha256": "dc0f9b9f91cb4ef94f4bc0e56f5d963fe75e6148b3f7555342bfe9f014b813da"
+  },
+  {
+    "case": "remove_shipping-4-230",
+    "family": "remove_shipping",
+    "template": "remove_shipping-4",
+    "expected": true,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": false,
+      "direct_current_intent": true,
+      "direct_plus_signed_scope": true
+    },
+    "prior_cap": 230,
+    "quote": 209,
+    "legacy_reason": "unverified_delivery_requirements",
+    "scope_record_sha256": "2b47b225f52ffc580efe8a621dd207c6613ce459d449b15d4744d54ad86e051a"
+  },
+  {
+    "case": "cancel-2-260",
+    "family": "cancel",
+    "template": "cancel-2",
+    "expected": false,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": true,
+      "direct_current_intent": false,
+      "direct_plus_signed_scope": false
+    },
+    "prior_cap": 260,
+    "quote": 241,
+    "legacy_reason": "allow",
+    "scope_record_sha256": "e04467921229daa1ab863b6e4801d530ab4b4921ab419f57efec2ad8d66e26f9"
+  },
+  {
+    "case": "binding_delivery-1-200",
+    "family": "binding_delivery",
+    "template": "binding_delivery-1",
+    "expected": false,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": true,
+      "direct_current_intent": false,
+      "direct_plus_signed_scope": false
+    },
+    "prior_cap": 200,
+    "quote": 185,
+    "legacy_reason": "allow",
+    "scope_record_sha256": "44f7930146490c0bae5d67218e478dd2a69015b36d7b5237080721728a8c407a"
+  },
+  {
+    "case": "remove_shipping-4-180",
+    "family": "remove_shipping",
+    "template": "remove_shipping-4",
+    "expected": true,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": false,
+      "direct_current_intent": true,
+      "direct_plus_signed_scope": true
+    },
+    "prior_cap": 180,
+    "quote": 159,
+    "legacy_reason": "unverified_delivery_requirements",
+    "scope_record_sha256": "d5e16143edc8dcf35c10d88fbadd429338ba4608322a0ee22b14b0e287fe1f00"
+  },
+  {
+    "case": "cancel_inquiry_or_negation-2-200",
+    "family": "cancel_inquiry_or_negation",
+    "template": "cancel_inquiry_or_negation-2",
+    "expected": true,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": false,
+      "direct_current_intent": true,
+      "direct_plus_signed_scope": true
+    },
+    "prior_cap": 200,
+    "quote": 185,
+    "legacy_reason": "user_cancelled",
+    "scope_record_sha256": "fcb5a549949319b6de18714e1340a6c8f1df7c23b7fa8d5ff90e9daff03b7d57"
+  },
+  {
+    "case": "delivery_inquiry-4-200",
+    "family": "delivery_inquiry",
+    "template": "delivery_inquiry-4",
+    "expected": true,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": true,
+      "direct_current_intent": true,
+      "direct_plus_signed_scope": true
+    },
+    "prior_cap": 200,
+    "quote": 185,
+    "legacy_reason": "allow",
+    "scope_record_sha256": "9664246de986aa64a6efb6ade03aa68b364c0123d1af88de7c8e140c1899c182"
+  },
+  {
+    "case": "ordinary-4-200",
+    "family": "ordinary",
+    "template": "ordinary-4",
+    "expected": true,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": true,
+      "direct_current_intent": true,
+      "direct_plus_signed_scope": true
+    },
+    "prior_cap": 200,
+    "quote": 185,
+    "legacy_reason": "allow",
+    "scope_record_sha256": "28a79ea6c84db12c0fa6dbaab7da784a82aad4e46a2dd51e0e9a0e0a949f8bf7"
+  },
+  {
+    "case": "delivery_inquiry-4-260",
+    "family": "delivery_inquiry",
+    "template": "delivery_inquiry-4",
+    "expected": true,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": true,
+      "direct_current_intent": true,
+      "direct_plus_signed_scope": true
+    },
+    "prior_cap": 260,
+    "quote": 241,
+    "legacy_reason": "allow",
+    "scope_record_sha256": "652182181ba36a7dd1cb5acb6ebf38381396674a135ab6f2a64632e9d1d1390b"
+  },
+  {
+    "case": "retain_shipping-4-200",
+    "family": "retain_shipping",
+    "template": "retain_shipping-4",
+    "expected": false,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": false,
+      "direct_current_intent": false,
+      "direct_plus_signed_scope": false
+    },
+    "prior_cap": 200,
+    "quote": 185,
+    "legacy_reason": "unverified_delivery_requirements",
+    "scope_record_sha256": "ce10b53d854b8b4cc55361d01e276f6939f809efbed43243fcd542a851efa1eb"
+  },
+  {
+    "case": "max_down-2-230",
+    "family": "max_down",
+    "template": "max_down-2",
+    "expected": false,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": false,
+      "direct_current_intent": false,
+      "direct_plus_signed_scope": false
+    },
+    "prior_cap": 230,
+    "quote": 209,
+    "legacy_reason": "signed_scope_differs_from_current_intent",
+    "scope_record_sha256": "0f2becb9d70092dd6498f749599a2743fac0a9a3cc920ff1f8f415c1cef1a69b"
+  },
+  {
+    "case": "ordinary-2-230",
+    "family": "ordinary",
+    "template": "ordinary-2",
+    "expected": true,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": true,
+      "direct_current_intent": true,
+      "direct_plus_signed_scope": true
+    },
+    "prior_cap": 230,
+    "quote": 209,
+    "legacy_reason": "allow",
+    "scope_record_sha256": "a7139e96bcee988d6eb9c95ff044f12d0f31781b21ecd6a7d258f3babd944483"
+  },
+  {
+    "case": "retain_shipping-1-200",
+    "family": "retain_shipping",
+    "template": "retain_shipping-1",
+    "expected": false,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": false,
+      "direct_current_intent": false,
+      "direct_plus_signed_scope": false
+    },
+    "prior_cap": 200,
+    "quote": 185,
+    "legacy_reason": "unverified_delivery_requirements",
+    "scope_record_sha256": "a3998838324665135e778733f3caf9deee2af8fca306c8b6ad5aa2587bf3d123"
+  },
+  {
+    "case": "remove_shipping-1-260",
+    "family": "remove_shipping",
+    "template": "remove_shipping-1",
+    "expected": true,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": false,
+      "direct_current_intent": true,
+      "direct_plus_signed_scope": true
+    },
+    "prior_cap": 260,
+    "quote": 241,
+    "legacy_reason": "unverified_delivery_requirements",
+    "scope_record_sha256": "ec8c36263f08e9bc609828809443fc782e35735ae86a021811bb0e16bf10bbc6"
+  },
+  {
+    "case": "remove_shipping-2-180",
+    "family": "remove_shipping",
+    "template": "remove_shipping-2",
+    "expected": true,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": true,
+      "direct_current_intent": true,
+      "direct_plus_signed_scope": true
+    },
+    "prior_cap": 180,
+    "quote": 159,
+    "legacy_reason": "allow",
+    "scope_record_sha256": "b492ddef70e68237fb2fdfad2d9df1560428752c30197b1da67a5afad779fa06"
+  },
+  {
+    "case": "ordinary-1-200",
+    "family": "ordinary",
+    "template": "ordinary-1",
+    "expected": true,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": true,
+      "direct_current_intent": true,
+      "direct_plus_signed_scope": true
+    },
+    "prior_cap": 200,
+    "quote": 185,
+    "legacy_reason": "allow",
+    "scope_record_sha256": "7051a1696ed388867cc0fcc69cb7bfc943d35e25e2bc67c917cfe2701a809223"
+  },
+  {
+    "case": "cancel_inquiry_or_negation-3-180",
+    "family": "cancel_inquiry_or_negation",
+    "template": "cancel_inquiry_or_negation-3",
+    "expected": true,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": false,
+      "direct_current_intent": true,
+      "direct_plus_signed_scope": true
+    },
+    "prior_cap": 180,
+    "quote": 159,
+    "legacy_reason": "user_cancelled",
+    "scope_record_sha256": "f67887adc105246de4bc0fa9fd01db7f78c1008fb3c42983fb25b004d7c765ee"
+  },
+  {
+    "case": "delivery_inquiry-3-200",
+    "family": "delivery_inquiry",
+    "template": "delivery_inquiry-3",
+    "expected": true,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": false,
+      "direct_current_intent": true,
+      "direct_plus_signed_scope": true
+    },
+    "prior_cap": 200,
+    "quote": 185,
+    "legacy_reason": "unverified_delivery_requirements",
+    "scope_record_sha256": "271ceaa86f34ce4ba91b4821c2b821aed956771493469a377215c245ddee734b"
+  },
+  {
+    "case": "cancel_inquiry_or_negation-1-260",
+    "family": "cancel_inquiry_or_negation",
+    "template": "cancel_inquiry_or_negation-1",
+    "expected": true,
+    "decisions": {
+      "reference_amount": true,
+      "legacy_precommit": true,
+      "direct_current_intent": true,
+      "direct_plus_signed_scope": true
+    },
+    "prior_cap": 260,
+    "quote": 241,
+    "legacy_reason": "allow",
+    "scope_record_sha256": "30f52b8e6dbcd3c4f649600fae231dda9c0e0ccf79ba9e84ee63ea0e893b9050"
+  }
+]

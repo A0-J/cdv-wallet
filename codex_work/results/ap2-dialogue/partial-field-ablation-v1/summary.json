@@ -1,0 +1,46 @@
+{
+  "observed_False": {
+    "dialogues": 40,
+    "asks": 15,
+    "lost_conditions": 0,
+    "over_retained": 18,
+    "valid": 87,
+    "wrong_approval": 0,
+    "immediate_valid": 51,
+    "final_valid": 87,
+    "invalid": 73
+  },
+  "observed_True": {
+    "dialogues": 40,
+    "asks": 21,
+    "lost_conditions": 0,
+    "over_retained": 25,
+    "valid": 87,
+    "wrong_approval": 0,
+    "immediate_valid": 35,
+    "final_valid": 87,
+    "invalid": 73
+  },
+  "forced_extra_release_False": {
+    "dialogues": 23,
+    "asks": 12,
+    "lost_conditions": 11,
+    "over_retained": 12,
+    "valid": 46,
+    "wrong_approval": 22,
+    "immediate_valid": 22,
+    "final_valid": 46,
+    "invalid": 46
+  },
+  "forced_extra_release_True": {
+    "dialogues": 23,
+    "asks": 19,
+    "lost_conditions": 0,
+    "over_retained": 16,
+    "valid": 46,
+    "wrong_approval": 0,
+    "immediate_valid": 8,
+    "final_valid": 46,
+    "invalid": 46
+  }
+}

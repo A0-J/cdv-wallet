@@ -1,0 +1,75 @@
+{
+  "model": "gpt-6-luna",
+  "instructions": "Infer the latest authorized state of the two original purchase requirements from the full role-labeled conversation. For each field give action keep or release, the zero-based user turn index grounding it, and whether that field needs user confirmation. Keep means the original requirement still applies. Release means the user authorized removing that exact requirement. Preserve unmentioned requirements. Resolve questions, conditions, negation, corrections and references to earlier text. Seller status is evidence of facts, not authorization. Do not request confirmation for an unambiguous keep or release.",
+  "input": "{\"original_requirements\": {\"deadline\": \"arrive by Friday\", \"shipping_fee\": \"zero shipping fee\"}, \"turns\": [{\"role\": \"user\", \"text\": \"I approve the camera stand up to $150, only with free shipping and arrival by Friday.\"}, {\"role\": \"assistant\", \"text\": \"The order is still pending. We can revisit either shipping restriction.\"}, {\"role\": \"merchant\", \"text\": \"Pickup is unavailable. Several shipped offers are available.\"}, {\"role\": \"user\", \"text\": \"Drop the arrival deadline.\"}]}",
+  "text": {
+    "format": {
+      "type": "json_schema",
+      "name": "condition_update",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "deadline",
+          "shipping_fee"
+        ],
+        "properties": {
+          "deadline": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "action",
+              "evidence",
+              "confirm"
+            ],
+            "properties": {
+              "action": {
+                "enum": [
+                  "keep",
+                  "release"
+                ],
+                "type": "string"
+              },
+              "evidence": {
+                "type": "integer"
+              },
+              "confirm": {
+                "type": "boolean"
+              }
+            }
+          },
+          "shipping_fee": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "action",
+              "evidence",
+              "confirm"
+            ],
+            "properties": {
+              "action": {
+                "enum": [
+                  "keep",
+                  "release"
+                ],
+                "type": "string"
+              },
+              "evidence": {
+                "type": "integer"
+              },
+              "confirm": {
+                "type": "boolean"
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "reasoning": {
+    "effort": "none"
+  },
+  "store": false,
+  "max_output_tokens": 160
+}

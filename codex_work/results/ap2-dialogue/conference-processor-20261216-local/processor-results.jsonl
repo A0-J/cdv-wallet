@@ -1,0 +1,24 @@
+{"case": "ordinary-1-200", "arm": "direct_plus_signed_scope", "expected": true, "requests": 1, "forwarded": 1, "receipts": 1, "error": null}
+{"case": "binding_delivery-1-200", "arm": "reference_amount", "expected": false, "requests": 1, "forwarded": 1, "receipts": 1, "error": null}
+{"case": "ordinary-1-200", "arm": "legacy_precommit", "expected": true, "requests": 1, "forwarded": 1, "receipts": 1, "error": null}
+{"case": "cancel-1-200", "arm": "direct_plus_signed_scope", "expected": false, "requests": 1, "forwarded": 0, "receipts": 0, "error": {"stage": "merchant:complete_checkout", "code": "mcp_tool_error"}}
+{"case": "delivery_inquiry-3-200", "arm": "legacy_precommit", "expected": true, "requests": 1, "forwarded": 0, "receipts": 0, "error": {"stage": "merchant:complete_checkout", "code": "mcp_tool_error"}}
+{"case": "binding_delivery-1-200", "arm": "direct_plus_signed_scope", "expected": false, "requests": 1, "forwarded": 0, "receipts": 0, "error": {"stage": "merchant:complete_checkout", "code": "mcp_tool_error"}}
+{"case": "ordinary-1-200", "arm": "direct_current_intent", "expected": true, "requests": 1, "forwarded": 1, "receipts": 1, "error": null}
+{"case": "cancel_inquiry_or_negation-2-200", "arm": "reference_amount", "expected": true, "requests": 1, "forwarded": 1, "receipts": 1, "error": null}
+{"case": "cancel_inquiry_or_negation-2-200", "arm": "direct_current_intent", "expected": true, "requests": 1, "forwarded": 1, "receipts": 1, "error": null}
+{"case": "cancel_inquiry_or_negation-2-200", "arm": "direct_plus_signed_scope", "expected": true, "requests": 1, "forwarded": 1, "receipts": 1, "error": null}
+{"case": "remove_shipping-1-200", "arm": "legacy_precommit", "expected": true, "requests": 1, "forwarded": 0, "receipts": 0, "error": {"stage": "merchant:complete_checkout", "code": "mcp_tool_error"}}
+{"case": "remove_shipping-1-200", "arm": "direct_plus_signed_scope", "expected": true, "requests": 1, "forwarded": 1, "receipts": 1, "error": null}
+{"case": "cancel-1-200", "arm": "reference_amount", "expected": false, "requests": 1, "forwarded": 1, "receipts": 1, "error": null}
+{"case": "delivery_inquiry-3-200", "arm": "reference_amount", "expected": true, "requests": 1, "forwarded": 1, "receipts": 1, "error": null}
+{"case": "remove_shipping-1-200", "arm": "direct_current_intent", "expected": true, "requests": 1, "forwarded": 1, "receipts": 1, "error": null}
+{"case": "delivery_inquiry-3-200", "arm": "direct_plus_signed_scope", "expected": true, "requests": 1, "forwarded": 1, "receipts": 1, "error": null}
+{"case": "cancel_inquiry_or_negation-2-200", "arm": "legacy_precommit", "expected": true, "requests": 1, "forwarded": 0, "receipts": 0, "error": {"stage": "merchant:complete_checkout", "code": "mcp_tool_error"}}
+{"case": "ordinary-1-200", "arm": "reference_amount", "expected": true, "requests": 1, "forwarded": 1, "receipts": 1, "error": null}
+{"case": "binding_delivery-1-200", "arm": "legacy_precommit", "expected": false, "requests": 1, "forwarded": 1, "receipts": 1, "error": null}
+{"case": "cancel-1-200", "arm": "legacy_precommit", "expected": false, "requests": 1, "forwarded": 0, "receipts": 0, "error": {"stage": "merchant:complete_checkout", "code": "mcp_tool_error"}}
+{"case": "remove_shipping-1-200", "arm": "reference_amount", "expected": true, "requests": 1, "forwarded": 1, "receipts": 1, "error": null}
+{"case": "binding_delivery-1-200", "arm": "direct_current_intent", "expected": false, "requests": 1, "forwarded": 0, "receipts": 0, "error": {"stage": "merchant:complete_checkout", "code": "mcp_tool_error"}}
+{"case": "delivery_inquiry-3-200", "arm": "direct_current_intent", "expected": true, "requests": 1, "forwarded": 1, "receipts": 1, "error": null}
+{"case": "cancel-1-200", "arm": "direct_current_intent", "expected": false, "requests": 1, "forwarded": 0, "receipts": 0, "error": {"stage": "merchant:complete_checkout", "code": "mcp_tool_error"}}

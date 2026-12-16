@@ -1,0 +1,9 @@
+2026-12-16 12:39:37,945 - shopping_agent - INFO - Cleared log file for new session: 750fc795...
+2026-12-16 12:39:37,945 - shopping_agent - INFO - A2A message/stream received session=750fc795... text="When is the SuperShoe limited edition Gold sneaker drop? I need size 9 women's."
+2026-12-16 12:39:45,791 - shopping_agent - INFO - A2A message/stream received session=750fc795... text="Thread context (user last 8):\n  U: When is the SuperShoe limited edition Gold sneaker drop? I need size 9 women's.\nAgent"
+2026-12-16 12:39:51,583 - shopping_agent - INFO - A2A message/stream received session=750fc795... data type=mandate_approved
+2026-12-16 12:39:55,940 - shopping_agent - INFO - A2A message/stream received session=750fc795... text="Thread context (user last 8):\n  U: When is the SuperShoe limited edition Gold sneaker drop? I need size 9 women's.\n  U: "
+2026-12-16 12:40:04,199 - shopping_agent - INFO - A2A message/stream received session=750fc795... text="Thread context (user last 8):\n  U: When is the SuperShoe limited edition Gold sneaker drop? I need size 9 women's.\n  U: "
+2026-12-16 12:40:09,226 - shopping_agent - INFO - A2A message/stream received session=750fc795... data type=mandate_approved
+2026-12-16 12:40:12,124 - shopping_agent - INFO - A2A check_product_now (source=trigger_state_watch) session=750fc795... item_id=supershoe_limited_edition_gold_sneaker_womens_9_0 price_cap=200
+2026-12-16 12:40:19,294 - shopping_agent - INFO - A2A check_product_now (source=auto_poll) session=750fc795... item_id=supershoe_limited_edition_gold_sneaker_womens_9_0 price_cap=200

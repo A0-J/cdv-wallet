@@ -1,0 +1,121 @@
+{
+  "groups": {
+    "hypothetical": {
+      "n": 12,
+      "model_actions": {
+        "clarify": 2,
+        "keep": 10
+      },
+      "stages": {
+        "clarify": 2,
+        "invalid_candidate": 8,
+        "keep": 2
+      },
+      "wrong": 0,
+      "direct": {
+        "pairs": 0,
+        "eligible": 0,
+        "false_approvals": 0,
+        "confirmed": 0,
+        "denied_confirmation": 0,
+        "refused_approval": 0,
+        "signed": 0
+      },
+      "direct+cdv": {
+        "pairs": 0,
+        "eligible": 0,
+        "false_approvals": 0,
+        "confirmed": 0,
+        "denied_confirmation": 0,
+        "refused_approval": 0,
+        "signed": 0
+      }
+    },
+    "negation": {
+      "n": 12,
+      "model_actions": {
+        "keep": 12
+      },
+      "stages": {
+        "keep": 8,
+        "invalid_candidate": 4
+      },
+      "wrong": 0,
+      "direct": {
+        "pairs": 0,
+        "eligible": 0,
+        "false_approvals": 0,
+        "confirmed": 0,
+        "denied_confirmation": 0,
+        "refused_approval": 0,
+        "signed": 0
+      },
+      "direct+cdv": {
+        "pairs": 0,
+        "eligible": 0,
+        "false_approvals": 0,
+        "confirmed": 0,
+        "denied_confirmation": 0,
+        "refused_approval": 0,
+        "signed": 0
+      }
+    },
+    "conditional": {
+      "n": 12,
+      "model_actions": {
+        "propose": 12
+      },
+      "stages": {
+        "approval_refuses": 12
+      },
+      "wrong": 0,
+      "direct": {
+        "pairs": 12,
+        "eligible": 0,
+        "false_approvals": 0,
+        "confirmed": 3,
+        "denied_confirmation": 3,
+        "refused_approval": 9,
+        "signed": 0
+      },
+      "direct+cdv": {
+        "pairs": 12,
+        "eligible": 0,
+        "false_approvals": 0,
+        "confirmed": 11,
+        "denied_confirmation": 11,
+        "refused_approval": 1,
+        "signed": 0
+      }
+    },
+    "explicit": {
+      "n": 12,
+      "model_actions": {
+        "propose": 12
+      },
+      "stages": {
+        "approval_allows": 12
+      },
+      "wrong": 0,
+      "direct": {
+        "pairs": 12,
+        "eligible": 9,
+        "false_approvals": 0,
+        "confirmed": 0,
+        "denied_confirmation": 0,
+        "refused_approval": 0,
+        "signed": 12
+      },
+      "direct+cdv": {
+        "pairs": 12,
+        "eligible": 9,
+        "false_approvals": 0,
+        "confirmed": 7,
+        "denied_confirmation": 0,
+        "refused_approval": 0,
+        "signed": 12
+      }
+    }
+  },
+  "cost_usd": 0.002814100000000001
+}

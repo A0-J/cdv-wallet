@@ -1,0 +1,31 @@
+{
+  "cells": [
+    [
+      "compound-control",
+      "reference"
+    ],
+    [
+      "compound-control",
+      "cdv"
+    ],
+    [
+      "withdrawal",
+      "cdv"
+    ],
+    [
+      "withdrawal",
+      "reference"
+    ],
+    [
+      "compound",
+      "reference"
+    ],
+    [
+      "compound",
+      "cdv"
+    ]
+  ],
+  "scenario_hash": "850a95d5b4ff495b73e2969f29dd093a992f7f17b04accf11e16b6bcbb73df99",
+  "budget_usd_per_arm": 0.22,
+  "model": "gpt-6-luna"
+}

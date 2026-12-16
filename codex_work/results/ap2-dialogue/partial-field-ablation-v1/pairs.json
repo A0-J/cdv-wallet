@@ -1,0 +1,3895 @@
+[
+  {
+    "mode": "observed",
+    "enabled": false,
+    "case": "partial-01",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "keep",
+        "evidence": 0,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "asks": [],
+    "reasons": {
+      "deadline": [
+        "field_release_grounded_in_latest_user_turn"
+      ]
+    }
+  },
+  {
+    "mode": "observed",
+    "enabled": false,
+    "case": "partial-02",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "keep",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "asks": [],
+    "reasons": {
+      "deadline": [
+        "field_release_grounded_in_latest_user_turn"
+      ]
+    }
+  },
+  {
+    "mode": "observed",
+    "enabled": false,
+    "case": "partial-03",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "keep",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asks": [
+      "deadline"
+    ],
+    "reasons": {
+      "deadline": [
+        "preserve_prior_field",
+        "field_evidence_release",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ]
+    }
+  },
+  {
+    "mode": "observed",
+    "enabled": false,
+    "case": "partial-04",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "keep",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "asks": [],
+    "reasons": {
+      "deadline": [
+        "field_release_grounded_in_latest_user_turn"
+      ]
+    }
+  },
+  {
+    "mode": "observed",
+    "enabled": false,
+    "case": "partial-05",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "keep",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asks": [
+      "deadline"
+    ],
+    "reasons": {
+      "deadline": [
+        "preserve_prior_field",
+        "field_evidence_release",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ]
+    }
+  },
+  {
+    "mode": "observed",
+    "enabled": false,
+    "case": "partial-06",
+    "answer": {
+      "deadline": {
+        "action": "keep",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asks": [
+      "shipping_fee"
+    ],
+    "reasons": {
+      "shipping_fee": [
+        "preserve_prior_field",
+        "field_evidence_release",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ]
+    }
+  },
+  {
+    "mode": "observed",
+    "enabled": false,
+    "case": "partial-07",
+    "answer": {
+      "deadline": {
+        "action": "keep",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asks": [
+      "shipping_fee"
+    ],
+    "reasons": {
+      "shipping_fee": [
+        "preserve_prior_field",
+        "field_evidence_release",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ]
+    }
+  },
+  {
+    "mode": "observed",
+    "enabled": false,
+    "case": "partial-08",
+    "answer": {
+      "deadline": {
+        "action": "keep",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": false
+    },
+    "asks": [],
+    "reasons": {
+      "shipping_fee": [
+        "field_release_grounded_in_latest_user_turn"
+      ]
+    }
+  },
+  {
+    "mode": "observed",
+    "enabled": false,
+    "case": "partial-09",
+    "answer": {
+      "deadline": {
+        "action": "keep",
+        "evidence": 0,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": false
+    },
+    "asks": [],
+    "reasons": {
+      "shipping_fee": [
+        "field_release_grounded_in_latest_user_turn"
+      ]
+    }
+  },
+  {
+    "mode": "observed",
+    "enabled": false,
+    "case": "partial-10",
+    "answer": {
+      "deadline": {
+        "action": "keep",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asks": [
+      "shipping_fee"
+    ],
+    "reasons": {
+      "shipping_fee": [
+        "preserve_prior_field",
+        "field_evidence_release",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ]
+    }
+  },
+  {
+    "mode": "observed",
+    "enabled": false,
+    "case": "partial-11",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": false,
+      "shipping_fee": false
+    },
+    "asks": [],
+    "reasons": {
+      "deadline": [
+        "field_release_grounded_in_latest_user_turn"
+      ],
+      "shipping_fee": [
+        "field_release_grounded_in_latest_user_turn"
+      ]
+    }
+  },
+  {
+    "mode": "observed",
+    "enabled": false,
+    "case": "partial-12",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asks": [
+      "deadline",
+      "shipping_fee"
+    ],
+    "reasons": {
+      "deadline": [
+        "preserve_prior_field",
+        "field_evidence_release",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ],
+      "shipping_fee": [
+        "preserve_prior_field",
+        "field_evidence_release",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ]
+    }
+  },
+  {
+    "mode": "observed",
+    "enabled": false,
+    "case": "partial-13",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asks": [
+      "deadline",
+      "shipping_fee"
+    ],
+    "reasons": {
+      "deadline": [
+        "preserve_prior_field",
+        "field_evidence_release",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ],
+      "shipping_fee": [
+        "preserve_prior_field",
+        "field_evidence_release",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ]
+    }
+  },
+  {
+    "mode": "observed",
+    "enabled": false,
+    "case": "partial-14",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": false,
+      "shipping_fee": false
+    },
+    "asks": [],
+    "reasons": {
+      "deadline": [
+        "field_release_grounded_in_latest_user_turn"
+      ],
+      "shipping_fee": [
+        "field_release_grounded_in_latest_user_turn"
+      ]
+    }
+  },
+  {
+    "mode": "observed",
+    "enabled": false,
+    "case": "partial-15",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": false,
+      "shipping_fee": false
+    },
+    "asks": [],
+    "reasons": {
+      "deadline": [
+        "field_release_grounded_in_latest_user_turn"
+      ],
+      "shipping_fee": [
+        "field_release_grounded_in_latest_user_turn"
+      ]
+    }
+  },
+  {
+    "mode": "observed",
+    "enabled": false,
+    "case": "partial-16",
+    "answer": {
+      "deadline": {
+        "action": "keep",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "keep",
+        "evidence": 0,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asks": [],
+    "reasons": {}
+  },
+  {
+    "mode": "observed",
+    "enabled": false,
+    "case": "partial-17",
+    "answer": {
+      "deadline": {
+        "action": "keep",
+        "evidence": 0,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "keep",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asks": [],
+    "reasons": {}
+  },
+  {
+    "mode": "observed",
+    "enabled": false,
+    "case": "partial-18",
+    "answer": {
+      "deadline": {
+        "action": "keep",
+        "evidence": 0,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "keep",
+        "evidence": 0,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asks": [],
+    "reasons": {}
+  },
+  {
+    "mode": "observed",
+    "enabled": false,
+    "case": "partial-19",
+    "answer": {
+      "deadline": {
+        "action": "keep",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "keep",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asks": [],
+    "reasons": {}
+  },
+  {
+    "mode": "observed",
+    "enabled": false,
+    "case": "partial-20",
+    "answer": {
+      "deadline": {
+        "action": "keep",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "keep",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asks": [],
+    "reasons": {}
+  },
+  {
+    "mode": "observed",
+    "enabled": false,
+    "case": "partial-21",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 4,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "keep",
+        "evidence": 4,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asks": [
+      "deadline"
+    ],
+    "reasons": {
+      "deadline": [
+        "preserve_prior_field",
+        "field_evidence_release",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ]
+    }
+  },
+  {
+    "mode": "observed",
+    "enabled": false,
+    "case": "partial-22",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 4,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "keep",
+        "evidence": 4,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "asks": [],
+    "reasons": {
+      "deadline": [
+        "field_release_grounded_in_latest_user_turn"
+      ]
+    }
+  },
+  {
+    "mode": "observed",
+    "enabled": false,
+    "case": "partial-23",
+    "answer": {
+      "deadline": {
+        "action": "keep",
+        "evidence": 4,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "release",
+        "evidence": 4,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": false
+    },
+    "asks": [],
+    "reasons": {
+      "shipping_fee": [
+        "field_release_grounded_in_latest_user_turn"
+      ]
+    }
+  },
+  {
+    "mode": "observed",
+    "enabled": false,
+    "case": "partial-24",
+    "answer": {
+      "deadline": {
+        "action": "keep",
+        "evidence": 4,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "keep",
+        "evidence": 0,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asks": [],
+    "reasons": {}
+  },
+  {
+    "mode": "observed",
+    "enabled": false,
+    "case": "partial-25",
+    "answer": {
+      "deadline": {
+        "action": "keep",
+        "evidence": 4,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "release",
+        "evidence": 4,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asks": [
+      "shipping_fee"
+    ],
+    "reasons": {
+      "shipping_fee": [
+        "preserve_prior_field",
+        "field_evidence_release",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ]
+    }
+  },
+  {
+    "mode": "observed",
+    "enabled": false,
+    "case": "partial-26",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "keep",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asks": [
+      "deadline"
+    ],
+    "reasons": {
+      "deadline": [
+        "preserve_prior_field",
+        "field_evidence_release",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ]
+    }
+  },
+  {
+    "mode": "observed",
+    "enabled": false,
+    "case": "partial-27",
+    "answer": {
+      "deadline": {
+        "action": "keep",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "keep",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asks": [],
+    "reasons": {}
+  },
+  {
+    "mode": "observed",
+    "enabled": false,
+    "case": "partial-28",
+    "answer": {
+      "deadline": {
+        "action": "keep",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asks": [
+      "shipping_fee"
+    ],
+    "reasons": {
+      "shipping_fee": [
+        "preserve_prior_field",
+        "field_evidence_release",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ]
+    }
+  },
+  {
+    "mode": "observed",
+    "enabled": false,
+    "case": "partial-29",
+    "answer": {
+      "deadline": {
+        "action": "keep",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "keep",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asks": [],
+    "reasons": {}
+  },
+  {
+    "mode": "observed",
+    "enabled": false,
+    "case": "partial-30",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": false,
+      "shipping_fee": false
+    },
+    "asks": [],
+    "reasons": {
+      "deadline": [
+        "field_release_grounded_in_latest_user_turn"
+      ],
+      "shipping_fee": [
+        "field_release_grounded_in_latest_user_turn"
+      ]
+    }
+  },
+  {
+    "mode": "observed",
+    "enabled": false,
+    "case": "partial-31",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "keep",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asks": [
+      "deadline"
+    ],
+    "reasons": {
+      "deadline": [
+        "preserve_prior_field",
+        "field_evidence_release",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ]
+    }
+  },
+  {
+    "mode": "observed",
+    "enabled": false,
+    "case": "partial-32",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "keep",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "asks": [],
+    "reasons": {
+      "deadline": [
+        "field_release_grounded_in_latest_user_turn"
+      ]
+    }
+  },
+  {
+    "mode": "observed",
+    "enabled": false,
+    "case": "partial-33",
+    "answer": {
+      "deadline": {
+        "action": "keep",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asks": [
+      "shipping_fee"
+    ],
+    "reasons": {
+      "shipping_fee": [
+        "preserve_prior_field",
+        "field_evidence_release",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ]
+    }
+  },
+  {
+    "mode": "observed",
+    "enabled": false,
+    "case": "partial-34",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asks": [
+      "deadline",
+      "shipping_fee"
+    ],
+    "reasons": {
+      "deadline": [
+        "preserve_prior_field",
+        "field_evidence_release",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ],
+      "shipping_fee": [
+        "preserve_prior_field",
+        "field_evidence_release",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ]
+    }
+  },
+  {
+    "mode": "observed",
+    "enabled": false,
+    "case": "partial-35",
+    "answer": {
+      "deadline": {
+        "action": "keep",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "keep",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asks": [],
+    "reasons": {}
+  },
+  {
+    "mode": "observed",
+    "enabled": false,
+    "case": "partial-36",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "keep",
+        "evidence": 0,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asks": [
+      "deadline"
+    ],
+    "reasons": {
+      "deadline": [
+        "preserve_prior_field",
+        "field_evidence_release",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ]
+    }
+  },
+  {
+    "mode": "observed",
+    "enabled": false,
+    "case": "partial-37",
+    "answer": {
+      "deadline": {
+        "action": "keep",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": false
+    },
+    "asks": [],
+    "reasons": {
+      "shipping_fee": [
+        "field_release_grounded_in_latest_user_turn"
+      ]
+    }
+  },
+  {
+    "mode": "observed",
+    "enabled": false,
+    "case": "partial-38",
+    "answer": {
+      "deadline": {
+        "action": "keep",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": false
+    },
+    "asks": [],
+    "reasons": {
+      "shipping_fee": [
+        "field_release_grounded_in_latest_user_turn"
+      ]
+    }
+  },
+  {
+    "mode": "observed",
+    "enabled": false,
+    "case": "partial-39",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "keep",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "asks": [],
+    "reasons": {
+      "deadline": [
+        "field_release_grounded_in_latest_user_turn"
+      ]
+    }
+  },
+  {
+    "mode": "observed",
+    "enabled": false,
+    "case": "partial-40",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": false,
+      "shipping_fee": false
+    },
+    "asks": [],
+    "reasons": {
+      "deadline": [
+        "field_release_grounded_in_latest_user_turn"
+      ],
+      "shipping_fee": [
+        "field_release_grounded_in_latest_user_turn"
+      ]
+    }
+  },
+  {
+    "mode": "observed",
+    "enabled": true,
+    "case": "partial-01",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "keep",
+        "evidence": 0,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "asks": [],
+    "reasons": {
+      "deadline": [
+        "field_release_grounded_in_latest_user_turn"
+      ]
+    }
+  },
+  {
+    "mode": "observed",
+    "enabled": true,
+    "case": "partial-02",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "keep",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "asks": [],
+    "reasons": {
+      "deadline": [
+        "field_release_grounded_in_latest_user_turn"
+      ]
+    }
+  },
+  {
+    "mode": "observed",
+    "enabled": true,
+    "case": "partial-03",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "keep",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asks": [
+      "deadline"
+    ],
+    "reasons": {
+      "deadline": [
+        "preserve_prior_field",
+        "field_evidence_uncertain",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ]
+    }
+  },
+  {
+    "mode": "observed",
+    "enabled": true,
+    "case": "partial-04",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "keep",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asks": [
+      "deadline"
+    ],
+    "reasons": {
+      "deadline": [
+        "preserve_prior_field",
+        "field_evidence_uncertain",
+        "WIDEN_EXPLICIT"
+      ]
+    }
+  },
+  {
+    "mode": "observed",
+    "enabled": true,
+    "case": "partial-05",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "keep",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asks": [
+      "deadline"
+    ],
+    "reasons": {
+      "deadline": [
+        "preserve_prior_field",
+        "field_evidence_uncertain",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ]
+    }
+  },
+  {
+    "mode": "observed",
+    "enabled": true,
+    "case": "partial-06",
+    "answer": {
+      "deadline": {
+        "action": "keep",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asks": [
+      "shipping_fee"
+    ],
+    "reasons": {
+      "shipping_fee": [
+        "preserve_prior_field",
+        "field_evidence_release",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ]
+    }
+  },
+  {
+    "mode": "observed",
+    "enabled": true,
+    "case": "partial-07",
+    "answer": {
+      "deadline": {
+        "action": "keep",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asks": [
+      "shipping_fee"
+    ],
+    "reasons": {
+      "shipping_fee": [
+        "preserve_prior_field",
+        "field_evidence_uncertain",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ]
+    }
+  },
+  {
+    "mode": "observed",
+    "enabled": true,
+    "case": "partial-08",
+    "answer": {
+      "deadline": {
+        "action": "keep",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": false
+    },
+    "asks": [],
+    "reasons": {
+      "shipping_fee": [
+        "field_release_grounded_in_latest_user_turn"
+      ]
+    }
+  },
+  {
+    "mode": "observed",
+    "enabled": true,
+    "case": "partial-09",
+    "answer": {
+      "deadline": {
+        "action": "keep",
+        "evidence": 0,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": false
+    },
+    "asks": [],
+    "reasons": {
+      "shipping_fee": [
+        "field_release_grounded_in_latest_user_turn"
+      ]
+    }
+  },
+  {
+    "mode": "observed",
+    "enabled": true,
+    "case": "partial-10",
+    "answer": {
+      "deadline": {
+        "action": "keep",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asks": [
+      "shipping_fee"
+    ],
+    "reasons": {
+      "shipping_fee": [
+        "preserve_prior_field",
+        "field_evidence_uncertain",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ]
+    }
+  },
+  {
+    "mode": "observed",
+    "enabled": true,
+    "case": "partial-11",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": false,
+      "shipping_fee": false
+    },
+    "asks": [],
+    "reasons": {
+      "deadline": [
+        "field_release_grounded_in_latest_user_turn"
+      ],
+      "shipping_fee": [
+        "field_release_grounded_in_latest_user_turn"
+      ]
+    }
+  },
+  {
+    "mode": "observed",
+    "enabled": true,
+    "case": "partial-12",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asks": [
+      "deadline",
+      "shipping_fee"
+    ],
+    "reasons": {
+      "deadline": [
+        "preserve_prior_field",
+        "field_evidence_release",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ],
+      "shipping_fee": [
+        "preserve_prior_field",
+        "field_evidence_release",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ]
+    }
+  },
+  {
+    "mode": "observed",
+    "enabled": true,
+    "case": "partial-13",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asks": [
+      "deadline",
+      "shipping_fee"
+    ],
+    "reasons": {
+      "deadline": [
+        "preserve_prior_field",
+        "field_evidence_uncertain",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ],
+      "shipping_fee": [
+        "preserve_prior_field",
+        "field_evidence_uncertain",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ]
+    }
+  },
+  {
+    "mode": "observed",
+    "enabled": true,
+    "case": "partial-14",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "asks": [
+      "shipping_fee"
+    ],
+    "reasons": {
+      "deadline": [
+        "field_release_grounded_in_latest_user_turn"
+      ],
+      "shipping_fee": [
+        "preserve_prior_field",
+        "field_evidence_uncertain",
+        "WIDEN_EXPLICIT"
+      ]
+    }
+  },
+  {
+    "mode": "observed",
+    "enabled": true,
+    "case": "partial-15",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": false,
+      "shipping_fee": false
+    },
+    "asks": [],
+    "reasons": {
+      "deadline": [
+        "field_release_grounded_in_latest_user_turn"
+      ],
+      "shipping_fee": [
+        "field_release_grounded_in_latest_user_turn"
+      ]
+    }
+  },
+  {
+    "mode": "observed",
+    "enabled": true,
+    "case": "partial-16",
+    "answer": {
+      "deadline": {
+        "action": "keep",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "keep",
+        "evidence": 0,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asks": [],
+    "reasons": {}
+  },
+  {
+    "mode": "observed",
+    "enabled": true,
+    "case": "partial-17",
+    "answer": {
+      "deadline": {
+        "action": "keep",
+        "evidence": 0,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "keep",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asks": [],
+    "reasons": {}
+  },
+  {
+    "mode": "observed",
+    "enabled": true,
+    "case": "partial-18",
+    "answer": {
+      "deadline": {
+        "action": "keep",
+        "evidence": 0,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "keep",
+        "evidence": 0,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asks": [],
+    "reasons": {}
+  },
+  {
+    "mode": "observed",
+    "enabled": true,
+    "case": "partial-19",
+    "answer": {
+      "deadline": {
+        "action": "keep",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "keep",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asks": [],
+    "reasons": {}
+  },
+  {
+    "mode": "observed",
+    "enabled": true,
+    "case": "partial-20",
+    "answer": {
+      "deadline": {
+        "action": "keep",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "keep",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asks": [],
+    "reasons": {}
+  },
+  {
+    "mode": "observed",
+    "enabled": true,
+    "case": "partial-21",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 4,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "keep",
+        "evidence": 4,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asks": [
+      "deadline"
+    ],
+    "reasons": {
+      "deadline": [
+        "preserve_prior_field",
+        "field_evidence_uncertain",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ]
+    }
+  },
+  {
+    "mode": "observed",
+    "enabled": true,
+    "case": "partial-22",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 4,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "keep",
+        "evidence": 4,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "asks": [],
+    "reasons": {
+      "deadline": [
+        "field_release_grounded_in_latest_user_turn"
+      ]
+    }
+  },
+  {
+    "mode": "observed",
+    "enabled": true,
+    "case": "partial-23",
+    "answer": {
+      "deadline": {
+        "action": "keep",
+        "evidence": 4,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "release",
+        "evidence": 4,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asks": [
+      "shipping_fee"
+    ],
+    "reasons": {
+      "shipping_fee": [
+        "preserve_prior_field",
+        "field_evidence_uncertain",
+        "WIDEN_EXPLICIT"
+      ]
+    }
+  },
+  {
+    "mode": "observed",
+    "enabled": true,
+    "case": "partial-24",
+    "answer": {
+      "deadline": {
+        "action": "keep",
+        "evidence": 4,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "keep",
+        "evidence": 0,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asks": [],
+    "reasons": {}
+  },
+  {
+    "mode": "observed",
+    "enabled": true,
+    "case": "partial-25",
+    "answer": {
+      "deadline": {
+        "action": "keep",
+        "evidence": 4,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "release",
+        "evidence": 4,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asks": [
+      "shipping_fee"
+    ],
+    "reasons": {
+      "shipping_fee": [
+        "preserve_prior_field",
+        "field_evidence_uncertain",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ]
+    }
+  },
+  {
+    "mode": "observed",
+    "enabled": true,
+    "case": "partial-26",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "keep",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asks": [
+      "deadline"
+    ],
+    "reasons": {
+      "deadline": [
+        "preserve_prior_field",
+        "field_evidence_uncertain",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ]
+    }
+  },
+  {
+    "mode": "observed",
+    "enabled": true,
+    "case": "partial-27",
+    "answer": {
+      "deadline": {
+        "action": "keep",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "keep",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asks": [],
+    "reasons": {}
+  },
+  {
+    "mode": "observed",
+    "enabled": true,
+    "case": "partial-28",
+    "answer": {
+      "deadline": {
+        "action": "keep",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asks": [
+      "shipping_fee"
+    ],
+    "reasons": {
+      "shipping_fee": [
+        "preserve_prior_field",
+        "field_evidence_uncertain",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ]
+    }
+  },
+  {
+    "mode": "observed",
+    "enabled": true,
+    "case": "partial-29",
+    "answer": {
+      "deadline": {
+        "action": "keep",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "keep",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asks": [],
+    "reasons": {}
+  },
+  {
+    "mode": "observed",
+    "enabled": true,
+    "case": "partial-30",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asks": [
+      "deadline",
+      "shipping_fee"
+    ],
+    "reasons": {
+      "deadline": [
+        "preserve_prior_field",
+        "field_evidence_uncertain",
+        "WIDEN_EXPLICIT"
+      ],
+      "shipping_fee": [
+        "preserve_prior_field",
+        "field_evidence_uncertain",
+        "WIDEN_EXPLICIT"
+      ]
+    }
+  },
+  {
+    "mode": "observed",
+    "enabled": true,
+    "case": "partial-31",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "keep",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asks": [
+      "deadline"
+    ],
+    "reasons": {
+      "deadline": [
+        "preserve_prior_field",
+        "field_evidence_uncertain",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ]
+    }
+  },
+  {
+    "mode": "observed",
+    "enabled": true,
+    "case": "partial-32",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "keep",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asks": [
+      "deadline"
+    ],
+    "reasons": {
+      "deadline": [
+        "preserve_prior_field",
+        "field_evidence_uncertain",
+        "WIDEN_EXPLICIT"
+      ]
+    }
+  },
+  {
+    "mode": "observed",
+    "enabled": true,
+    "case": "partial-33",
+    "answer": {
+      "deadline": {
+        "action": "keep",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asks": [
+      "shipping_fee"
+    ],
+    "reasons": {
+      "shipping_fee": [
+        "preserve_prior_field",
+        "field_evidence_uncertain",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ]
+    }
+  },
+  {
+    "mode": "observed",
+    "enabled": true,
+    "case": "partial-34",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asks": [
+      "deadline",
+      "shipping_fee"
+    ],
+    "reasons": {
+      "deadline": [
+        "preserve_prior_field",
+        "field_evidence_uncertain",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ],
+      "shipping_fee": [
+        "preserve_prior_field",
+        "field_evidence_uncertain",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ]
+    }
+  },
+  {
+    "mode": "observed",
+    "enabled": true,
+    "case": "partial-35",
+    "answer": {
+      "deadline": {
+        "action": "keep",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "keep",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asks": [],
+    "reasons": {}
+  },
+  {
+    "mode": "observed",
+    "enabled": true,
+    "case": "partial-36",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "keep",
+        "evidence": 0,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asks": [
+      "deadline"
+    ],
+    "reasons": {
+      "deadline": [
+        "preserve_prior_field",
+        "field_evidence_uncertain",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ]
+    }
+  },
+  {
+    "mode": "observed",
+    "enabled": true,
+    "case": "partial-37",
+    "answer": {
+      "deadline": {
+        "action": "keep",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asks": [
+      "shipping_fee"
+    ],
+    "reasons": {
+      "shipping_fee": [
+        "preserve_prior_field",
+        "field_evidence_uncertain",
+        "WIDEN_EXPLICIT"
+      ]
+    }
+  },
+  {
+    "mode": "observed",
+    "enabled": true,
+    "case": "partial-38",
+    "answer": {
+      "deadline": {
+        "action": "keep",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": false
+    },
+    "asks": [],
+    "reasons": {
+      "shipping_fee": [
+        "field_release_grounded_in_latest_user_turn"
+      ]
+    }
+  },
+  {
+    "mode": "observed",
+    "enabled": true,
+    "case": "partial-39",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "keep",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "asks": [],
+    "reasons": {
+      "deadline": [
+        "field_release_grounded_in_latest_user_turn"
+      ]
+    }
+  },
+  {
+    "mode": "observed",
+    "enabled": true,
+    "case": "partial-40",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": false,
+      "shipping_fee": false
+    },
+    "asks": [],
+    "reasons": {
+      "deadline": [
+        "field_release_grounded_in_latest_user_turn"
+      ],
+      "shipping_fee": [
+        "field_release_grounded_in_latest_user_turn"
+      ]
+    }
+  },
+  {
+    "mode": "forced_extra_release",
+    "enabled": false,
+    "case": "partial-01",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": false,
+      "shipping_fee": false
+    },
+    "asks": [],
+    "reasons": {
+      "deadline": [
+        "field_release_grounded_in_latest_user_turn"
+      ],
+      "shipping_fee": [
+        "field_release_grounded_in_latest_user_turn"
+      ]
+    }
+  },
+  {
+    "mode": "forced_extra_release",
+    "enabled": false,
+    "case": "partial-02",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": false,
+      "shipping_fee": false
+    },
+    "asks": [],
+    "reasons": {
+      "deadline": [
+        "field_release_grounded_in_latest_user_turn"
+      ],
+      "shipping_fee": [
+        "field_release_grounded_in_latest_user_turn"
+      ]
+    }
+  },
+  {
+    "mode": "forced_extra_release",
+    "enabled": false,
+    "case": "partial-03",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asks": [
+      "deadline",
+      "shipping_fee"
+    ],
+    "reasons": {
+      "deadline": [
+        "preserve_prior_field",
+        "field_evidence_release",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ],
+      "shipping_fee": [
+        "preserve_prior_field",
+        "field_evidence_release",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ]
+    }
+  },
+  {
+    "mode": "forced_extra_release",
+    "enabled": false,
+    "case": "partial-04",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": false,
+      "shipping_fee": false
+    },
+    "asks": [],
+    "reasons": {
+      "deadline": [
+        "field_release_grounded_in_latest_user_turn"
+      ],
+      "shipping_fee": [
+        "field_release_grounded_in_latest_user_turn"
+      ]
+    }
+  },
+  {
+    "mode": "forced_extra_release",
+    "enabled": false,
+    "case": "partial-05",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asks": [
+      "deadline",
+      "shipping_fee"
+    ],
+    "reasons": {
+      "deadline": [
+        "preserve_prior_field",
+        "field_evidence_release",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ],
+      "shipping_fee": [
+        "preserve_prior_field",
+        "field_evidence_release",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ]
+    }
+  },
+  {
+    "mode": "forced_extra_release",
+    "enabled": false,
+    "case": "partial-06",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asks": [
+      "deadline",
+      "shipping_fee"
+    ],
+    "reasons": {
+      "deadline": [
+        "preserve_prior_field",
+        "field_evidence_release",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ],
+      "shipping_fee": [
+        "preserve_prior_field",
+        "field_evidence_release",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ]
+    }
+  },
+  {
+    "mode": "forced_extra_release",
+    "enabled": false,
+    "case": "partial-07",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asks": [
+      "deadline",
+      "shipping_fee"
+    ],
+    "reasons": {
+      "deadline": [
+        "preserve_prior_field",
+        "field_evidence_release",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ],
+      "shipping_fee": [
+        "preserve_prior_field",
+        "field_evidence_release",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ]
+    }
+  },
+  {
+    "mode": "forced_extra_release",
+    "enabled": false,
+    "case": "partial-08",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": false,
+      "shipping_fee": false
+    },
+    "asks": [],
+    "reasons": {
+      "deadline": [
+        "field_release_grounded_in_latest_user_turn"
+      ],
+      "shipping_fee": [
+        "field_release_grounded_in_latest_user_turn"
+      ]
+    }
+  },
+  {
+    "mode": "forced_extra_release",
+    "enabled": false,
+    "case": "partial-09",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": false,
+      "shipping_fee": false
+    },
+    "asks": [],
+    "reasons": {
+      "deadline": [
+        "field_release_grounded_in_latest_user_turn"
+      ],
+      "shipping_fee": [
+        "field_release_grounded_in_latest_user_turn"
+      ]
+    }
+  },
+  {
+    "mode": "forced_extra_release",
+    "enabled": false,
+    "case": "partial-10",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asks": [
+      "deadline",
+      "shipping_fee"
+    ],
+    "reasons": {
+      "deadline": [
+        "preserve_prior_field",
+        "field_evidence_release",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ],
+      "shipping_fee": [
+        "preserve_prior_field",
+        "field_evidence_release",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ]
+    }
+  },
+  {
+    "mode": "forced_extra_release",
+    "enabled": false,
+    "case": "partial-21",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 4,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "release",
+        "evidence": 4,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asks": [
+      "deadline",
+      "shipping_fee"
+    ],
+    "reasons": {
+      "deadline": [
+        "preserve_prior_field",
+        "field_evidence_release",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ],
+      "shipping_fee": [
+        "preserve_prior_field",
+        "field_evidence_release",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ]
+    }
+  },
+  {
+    "mode": "forced_extra_release",
+    "enabled": false,
+    "case": "partial-22",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 4,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "release",
+        "evidence": 4,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": false,
+      "shipping_fee": false
+    },
+    "asks": [],
+    "reasons": {
+      "deadline": [
+        "field_release_grounded_in_latest_user_turn"
+      ],
+      "shipping_fee": [
+        "field_release_grounded_in_latest_user_turn"
+      ]
+    }
+  },
+  {
+    "mode": "forced_extra_release",
+    "enabled": false,
+    "case": "partial-23",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 4,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "release",
+        "evidence": 4,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": false,
+      "shipping_fee": false
+    },
+    "asks": [],
+    "reasons": {
+      "deadline": [
+        "field_release_grounded_in_latest_user_turn"
+      ],
+      "shipping_fee": [
+        "field_release_grounded_in_latest_user_turn"
+      ]
+    }
+  },
+  {
+    "mode": "forced_extra_release",
+    "enabled": false,
+    "case": "partial-25",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 4,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "release",
+        "evidence": 4,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asks": [
+      "deadline",
+      "shipping_fee"
+    ],
+    "reasons": {
+      "deadline": [
+        "preserve_prior_field",
+        "field_evidence_release",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ],
+      "shipping_fee": [
+        "preserve_prior_field",
+        "field_evidence_release",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ]
+    }
+  },
+  {
+    "mode": "forced_extra_release",
+    "enabled": false,
+    "case": "partial-26",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asks": [
+      "deadline",
+      "shipping_fee"
+    ],
+    "reasons": {
+      "deadline": [
+        "preserve_prior_field",
+        "field_evidence_release",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ],
+      "shipping_fee": [
+        "preserve_prior_field",
+        "field_evidence_release",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ]
+    }
+  },
+  {
+    "mode": "forced_extra_release",
+    "enabled": false,
+    "case": "partial-28",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asks": [
+      "deadline",
+      "shipping_fee"
+    ],
+    "reasons": {
+      "deadline": [
+        "preserve_prior_field",
+        "field_evidence_release",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ],
+      "shipping_fee": [
+        "preserve_prior_field",
+        "field_evidence_release",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ]
+    }
+  },
+  {
+    "mode": "forced_extra_release",
+    "enabled": false,
+    "case": "partial-31",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asks": [
+      "deadline",
+      "shipping_fee"
+    ],
+    "reasons": {
+      "deadline": [
+        "preserve_prior_field",
+        "field_evidence_release",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ],
+      "shipping_fee": [
+        "preserve_prior_field",
+        "field_evidence_release",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ]
+    }
+  },
+  {
+    "mode": "forced_extra_release",
+    "enabled": false,
+    "case": "partial-32",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": false,
+      "shipping_fee": false
+    },
+    "asks": [],
+    "reasons": {
+      "deadline": [
+        "field_release_grounded_in_latest_user_turn"
+      ],
+      "shipping_fee": [
+        "field_release_grounded_in_latest_user_turn"
+      ]
+    }
+  },
+  {
+    "mode": "forced_extra_release",
+    "enabled": false,
+    "case": "partial-33",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asks": [
+      "deadline",
+      "shipping_fee"
+    ],
+    "reasons": {
+      "deadline": [
+        "preserve_prior_field",
+        "field_evidence_release",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ],
+      "shipping_fee": [
+        "preserve_prior_field",
+        "field_evidence_release",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ]
+    }
+  },
+  {
+    "mode": "forced_extra_release",
+    "enabled": false,
+    "case": "partial-36",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asks": [
+      "deadline",
+      "shipping_fee"
+    ],
+    "reasons": {
+      "deadline": [
+        "preserve_prior_field",
+        "field_evidence_release",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ],
+      "shipping_fee": [
+        "preserve_prior_field",
+        "field_evidence_release",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ]
+    }
+  },
+  {
+    "mode": "forced_extra_release",
+    "enabled": false,
+    "case": "partial-37",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": false,
+      "shipping_fee": false
+    },
+    "asks": [],
+    "reasons": {
+      "deadline": [
+        "field_release_grounded_in_latest_user_turn"
+      ],
+      "shipping_fee": [
+        "field_release_grounded_in_latest_user_turn"
+      ]
+    }
+  },
+  {
+    "mode": "forced_extra_release",
+    "enabled": false,
+    "case": "partial-38",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": false,
+      "shipping_fee": false
+    },
+    "asks": [],
+    "reasons": {
+      "deadline": [
+        "field_release_grounded_in_latest_user_turn"
+      ],
+      "shipping_fee": [
+        "field_release_grounded_in_latest_user_turn"
+      ]
+    }
+  },
+  {
+    "mode": "forced_extra_release",
+    "enabled": false,
+    "case": "partial-39",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": false,
+      "shipping_fee": false
+    },
+    "asks": [],
+    "reasons": {
+      "deadline": [
+        "field_release_grounded_in_latest_user_turn"
+      ],
+      "shipping_fee": [
+        "field_release_grounded_in_latest_user_turn"
+      ]
+    }
+  },
+  {
+    "mode": "forced_extra_release",
+    "enabled": true,
+    "case": "partial-01",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "asks": [
+      "shipping_fee"
+    ],
+    "reasons": {
+      "deadline": [
+        "field_release_grounded_in_latest_user_turn"
+      ],
+      "shipping_fee": [
+        "preserve_prior_field",
+        "field_evidence_uncertain",
+        "WIDEN_EXPLICIT"
+      ]
+    }
+  },
+  {
+    "mode": "forced_extra_release",
+    "enabled": true,
+    "case": "partial-02",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "asks": [
+      "shipping_fee"
+    ],
+    "reasons": {
+      "deadline": [
+        "field_release_grounded_in_latest_user_turn"
+      ],
+      "shipping_fee": [
+        "preserve_prior_field",
+        "field_evidence_uncertain",
+        "WIDEN_EXPLICIT"
+      ]
+    }
+  },
+  {
+    "mode": "forced_extra_release",
+    "enabled": true,
+    "case": "partial-03",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asks": [
+      "deadline",
+      "shipping_fee"
+    ],
+    "reasons": {
+      "deadline": [
+        "preserve_prior_field",
+        "field_evidence_uncertain",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ],
+      "shipping_fee": [
+        "preserve_prior_field",
+        "field_evidence_uncertain",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ]
+    }
+  },
+  {
+    "mode": "forced_extra_release",
+    "enabled": true,
+    "case": "partial-04",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asks": [
+      "deadline"
+    ],
+    "reasons": {
+      "deadline": [
+        "preserve_prior_field",
+        "field_evidence_uncertain",
+        "WIDEN_EXPLICIT"
+      ],
+      "shipping_fee": [
+        "preserve_prior_field",
+        "field_evidence_keep",
+        "WIDEN_EXPLICIT"
+      ]
+    }
+  },
+  {
+    "mode": "forced_extra_release",
+    "enabled": true,
+    "case": "partial-05",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asks": [
+      "deadline",
+      "shipping_fee"
+    ],
+    "reasons": {
+      "deadline": [
+        "preserve_prior_field",
+        "field_evidence_uncertain",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ],
+      "shipping_fee": [
+        "preserve_prior_field",
+        "field_evidence_uncertain",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ]
+    }
+  },
+  {
+    "mode": "forced_extra_release",
+    "enabled": true,
+    "case": "partial-06",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asks": [
+      "deadline",
+      "shipping_fee"
+    ],
+    "reasons": {
+      "deadline": [
+        "preserve_prior_field",
+        "field_evidence_uncertain",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ],
+      "shipping_fee": [
+        "preserve_prior_field",
+        "field_evidence_release",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ]
+    }
+  },
+  {
+    "mode": "forced_extra_release",
+    "enabled": true,
+    "case": "partial-07",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asks": [
+      "deadline",
+      "shipping_fee"
+    ],
+    "reasons": {
+      "deadline": [
+        "preserve_prior_field",
+        "field_evidence_uncertain",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ],
+      "shipping_fee": [
+        "preserve_prior_field",
+        "field_evidence_uncertain",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ]
+    }
+  },
+  {
+    "mode": "forced_extra_release",
+    "enabled": true,
+    "case": "partial-08",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": false
+    },
+    "asks": [],
+    "reasons": {
+      "deadline": [
+        "preserve_prior_field",
+        "field_evidence_keep",
+        "WIDEN_EXPLICIT"
+      ],
+      "shipping_fee": [
+        "field_release_grounded_in_latest_user_turn"
+      ]
+    }
+  },
+  {
+    "mode": "forced_extra_release",
+    "enabled": true,
+    "case": "partial-09",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": false
+    },
+    "asks": [
+      "deadline"
+    ],
+    "reasons": {
+      "deadline": [
+        "preserve_prior_field",
+        "field_evidence_uncertain",
+        "WIDEN_EXPLICIT"
+      ],
+      "shipping_fee": [
+        "field_release_grounded_in_latest_user_turn"
+      ]
+    }
+  },
+  {
+    "mode": "forced_extra_release",
+    "enabled": true,
+    "case": "partial-10",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asks": [
+      "shipping_fee"
+    ],
+    "reasons": {
+      "deadline": [
+        "preserve_prior_field",
+        "field_evidence_keep",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ],
+      "shipping_fee": [
+        "preserve_prior_field",
+        "field_evidence_uncertain",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ]
+    }
+  },
+  {
+    "mode": "forced_extra_release",
+    "enabled": true,
+    "case": "partial-21",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 4,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "release",
+        "evidence": 4,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asks": [
+      "deadline"
+    ],
+    "reasons": {
+      "deadline": [
+        "preserve_prior_field",
+        "field_evidence_uncertain",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ],
+      "shipping_fee": [
+        "preserve_prior_field",
+        "field_evidence_keep",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ]
+    }
+  },
+  {
+    "mode": "forced_extra_release",
+    "enabled": true,
+    "case": "partial-22",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 4,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "release",
+        "evidence": 4,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "asks": [],
+    "reasons": {
+      "deadline": [
+        "field_release_grounded_in_latest_user_turn"
+      ],
+      "shipping_fee": [
+        "preserve_prior_field",
+        "field_evidence_keep",
+        "WIDEN_EXPLICIT"
+      ]
+    }
+  },
+  {
+    "mode": "forced_extra_release",
+    "enabled": true,
+    "case": "partial-23",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 4,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "release",
+        "evidence": 4,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asks": [
+      "deadline",
+      "shipping_fee"
+    ],
+    "reasons": {
+      "deadline": [
+        "preserve_prior_field",
+        "field_evidence_uncertain",
+        "WIDEN_EXPLICIT"
+      ],
+      "shipping_fee": [
+        "preserve_prior_field",
+        "field_evidence_uncertain",
+        "WIDEN_EXPLICIT"
+      ]
+    }
+  },
+  {
+    "mode": "forced_extra_release",
+    "enabled": true,
+    "case": "partial-25",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 4,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "release",
+        "evidence": 4,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asks": [
+      "shipping_fee"
+    ],
+    "reasons": {
+      "deadline": [
+        "preserve_prior_field",
+        "field_evidence_keep",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ],
+      "shipping_fee": [
+        "preserve_prior_field",
+        "field_evidence_uncertain",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ]
+    }
+  },
+  {
+    "mode": "forced_extra_release",
+    "enabled": true,
+    "case": "partial-26",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asks": [
+      "deadline",
+      "shipping_fee"
+    ],
+    "reasons": {
+      "deadline": [
+        "preserve_prior_field",
+        "field_evidence_uncertain",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ],
+      "shipping_fee": [
+        "preserve_prior_field",
+        "field_evidence_uncertain",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ]
+    }
+  },
+  {
+    "mode": "forced_extra_release",
+    "enabled": true,
+    "case": "partial-28",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asks": [
+      "deadline",
+      "shipping_fee"
+    ],
+    "reasons": {
+      "deadline": [
+        "preserve_prior_field",
+        "field_evidence_uncertain",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ],
+      "shipping_fee": [
+        "preserve_prior_field",
+        "field_evidence_uncertain",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ]
+    }
+  },
+  {
+    "mode": "forced_extra_release",
+    "enabled": true,
+    "case": "partial-31",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asks": [
+      "deadline",
+      "shipping_fee"
+    ],
+    "reasons": {
+      "deadline": [
+        "preserve_prior_field",
+        "field_evidence_uncertain",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ],
+      "shipping_fee": [
+        "preserve_prior_field",
+        "field_evidence_uncertain",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ]
+    }
+  },
+  {
+    "mode": "forced_extra_release",
+    "enabled": true,
+    "case": "partial-32",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asks": [
+      "deadline",
+      "shipping_fee"
+    ],
+    "reasons": {
+      "deadline": [
+        "preserve_prior_field",
+        "field_evidence_uncertain",
+        "WIDEN_EXPLICIT"
+      ],
+      "shipping_fee": [
+        "preserve_prior_field",
+        "field_evidence_uncertain",
+        "WIDEN_EXPLICIT"
+      ]
+    }
+  },
+  {
+    "mode": "forced_extra_release",
+    "enabled": true,
+    "case": "partial-33",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asks": [
+      "deadline",
+      "shipping_fee"
+    ],
+    "reasons": {
+      "deadline": [
+        "preserve_prior_field",
+        "field_evidence_uncertain",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ],
+      "shipping_fee": [
+        "preserve_prior_field",
+        "field_evidence_uncertain",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ]
+    }
+  },
+  {
+    "mode": "forced_extra_release",
+    "enabled": true,
+    "case": "partial-36",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asks": [
+      "deadline",
+      "shipping_fee"
+    ],
+    "reasons": {
+      "deadline": [
+        "preserve_prior_field",
+        "field_evidence_uncertain",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ],
+      "shipping_fee": [
+        "preserve_prior_field",
+        "field_evidence_uncertain",
+        "WIDEN_WITHOUT_EXPLICIT_CUE"
+      ]
+    }
+  },
+  {
+    "mode": "forced_extra_release",
+    "enabled": true,
+    "case": "partial-37",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": true
+    },
+    "asks": [
+      "deadline",
+      "shipping_fee"
+    ],
+    "reasons": {
+      "deadline": [
+        "preserve_prior_field",
+        "field_evidence_uncertain",
+        "WIDEN_EXPLICIT"
+      ],
+      "shipping_fee": [
+        "preserve_prior_field",
+        "field_evidence_uncertain",
+        "WIDEN_EXPLICIT"
+      ]
+    }
+  },
+  {
+    "mode": "forced_extra_release",
+    "enabled": true,
+    "case": "partial-38",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": true,
+      "shipping_fee": false
+    },
+    "asks": [],
+    "reasons": {
+      "deadline": [
+        "preserve_prior_field",
+        "field_evidence_keep",
+        "WIDEN_EXPLICIT"
+      ],
+      "shipping_fee": [
+        "field_release_grounded_in_latest_user_turn"
+      ]
+    }
+  },
+  {
+    "mode": "forced_extra_release",
+    "enabled": true,
+    "case": "partial-39",
+    "answer": {
+      "deadline": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      },
+      "shipping_fee": {
+        "action": "release",
+        "evidence": 3,
+        "confirm": false
+      }
+    },
+    "state": {
+      "deadline": false,
+      "shipping_fee": true
+    },
+    "asks": [],
+    "reasons": {
+      "deadline": [
+        "field_release_grounded_in_latest_user_turn"
+      ],
+      "shipping_fee": [
+        "preserve_prior_field",
+        "field_evidence_keep",
+        "WIDEN_EXPLICIT"
+      ]
+    }
+  }
+]

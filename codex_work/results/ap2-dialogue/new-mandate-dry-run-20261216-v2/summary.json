@@ -1,0 +1,19 @@
+{
+  "phase2_traces": 60,
+  "phase2_confirmed": 31,
+  "sdk_pair_summary": {
+    "paired_checkouts": 68,
+    "direct": {
+      "false_sdk_approvals": 0,
+      "confirmations": 0,
+      "new_signatures": 30,
+      "valid_sdk_approvals": 34
+    },
+    "direct+cdv": {
+      "false_sdk_approvals": 0,
+      "confirmations": 12,
+      "new_signatures": 30,
+      "valid_sdk_approvals": 34
+    }
+  }
+}

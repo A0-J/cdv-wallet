@@ -1,0 +1,20 @@
+{"timestamp": "2026-12-16T12:47:46.708459", "event": "verify", "stage": "before", "data": {"mode": "chain", "num_tokens": 2, "payload_type": null, "has_aud": true, "has_nonce": true}}
+{"timestamp": "2026-12-16T12:47:46.715759", "event": "verify", "stage": "after", "data": {"success": true, "num_payloads": 2}}
+{"timestamp": "2026-12-16T12:47:46.716244", "event": "payment_mandate_chain.verify", "stage": "before", "data": {"has_expected_transaction_id": true, "has_expected_open_checkout_hash": true, "has_mandate_context": false}}
+{"timestamp": "2026-12-16T12:47:46.716522", "event": "payment_mandate_chain.verify", "stage": "after", "data": {"success": true, "violations": []}}
+{"timestamp": "2026-12-16T12:47:46.717308", "event": "verify", "stage": "before", "data": {"mode": "chain", "num_tokens": 2, "payload_type": null, "has_aud": true, "has_nonce": true}}
+{"timestamp": "2026-12-16T12:47:46.718138", "event": "verify", "stage": "after", "data": {"success": true, "num_payloads": 2}}
+{"timestamp": "2026-12-16T12:47:46.718469", "event": "payment_mandate_chain.verify", "stage": "before", "data": {"has_expected_transaction_id": true, "has_expected_open_checkout_hash": true, "has_mandate_context": false}}
+{"timestamp": "2026-12-16T12:47:46.718731", "event": "payment_mandate_chain.verify", "stage": "after", "data": {"success": true, "violations": []}}
+{"timestamp": "2026-12-16T12:47:46.719255", "event": "verify", "stage": "before", "data": {"mode": "chain", "num_tokens": 2, "payload_type": null, "has_aud": true, "has_nonce": true}}
+{"timestamp": "2026-12-16T12:47:46.719993", "event": "verify", "stage": "after", "data": {"success": true, "num_payloads": 2}}
+{"timestamp": "2026-12-16T12:47:46.720310", "event": "payment_mandate_chain.verify", "stage": "before", "data": {"has_expected_transaction_id": true, "has_expected_open_checkout_hash": true, "has_mandate_context": false}}
+{"timestamp": "2026-12-16T12:47:46.720554", "event": "payment_mandate_chain.verify", "stage": "after", "data": {"success": true, "violations": []}}
+{"timestamp": "2026-12-16T12:47:46.721201", "event": "verify", "stage": "before", "data": {"mode": "chain", "num_tokens": 2, "payload_type": null, "has_aud": true, "has_nonce": true}}
+{"timestamp": "2026-12-16T12:47:46.721934", "event": "verify", "stage": "after", "data": {"success": true, "num_payloads": 2}}
+{"timestamp": "2026-12-16T12:47:46.722250", "event": "payment_mandate_chain.verify", "stage": "before", "data": {"has_expected_transaction_id": true, "has_expected_open_checkout_hash": true, "has_mandate_context": false}}
+{"timestamp": "2026-12-16T12:47:46.722500", "event": "payment_mandate_chain.verify", "stage": "after", "data": {"success": true, "violations": []}}
+{"timestamp": "2026-12-16T12:47:46.723011", "event": "verify", "stage": "before", "data": {"mode": "chain", "num_tokens": 2, "payload_type": null, "has_aud": true, "has_nonce": true}}
+{"timestamp": "2026-12-16T12:47:46.723715", "event": "verify", "stage": "after", "data": {"success": true, "num_payloads": 2}}
+{"timestamp": "2026-12-16T12:47:46.724046", "event": "payment_mandate_chain.verify", "stage": "before", "data": {"has_expected_transaction_id": true, "has_expected_open_checkout_hash": true, "has_mandate_context": false}}
+{"timestamp": "2026-12-16T12:47:46.724282", "event": "payment_mandate_chain.verify", "stage": "after", "data": {"success": true, "violations": []}}

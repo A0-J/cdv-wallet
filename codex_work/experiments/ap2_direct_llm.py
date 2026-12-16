@@ -31,24 +31,31 @@ def request_data(turns):
     ids = [r["turn"] for r in parsed if r["budget_candidate"] is not None or r["deadline_candidate"] is not None]
     if not ids or any(CANCEL.search(turn) for turn in turns):
         return None, []
+    return assessment_payload(INITIAL, parsed, ids), ids
+
+
+def assessment_payload(starting_scope, turns, ids):
     keys = [f"turn_{index}" for index in ids]
     schema = {
         "type": "object", "required": keys, "additionalProperties": False,
         "properties": {key: {"type": "string", "enum": ["accept", "keep", "confirm"]} for key in keys},
     }
-    request = {
+    return {
         "model": MODEL, "instructions": PROMPT,
-        "input": json.dumps({"starting_scope": INITIAL, "turns": parsed}),
+        "input": json.dumps({"starting_scope": starting_scope, "turns": turns}),
         "text": {"format": {"type": "json_schema", "name": "purchase_change", "strict": True, "schema": schema}},
         "reasoning": {"effort": "none"}, "max_output_tokens": 160, "store": False,
     }
-    return request, ids
 
 
 def classify(dialogue, key):
     payload, ids = request_data(dialogue.turns)
     if not ids:
         return dialogue.name, {"decisions": {}, "called": False}
+    return dialogue.name, request_assessment(dialogue.name, payload, ids, key)
+
+
+def request_assessment(name, payload, ids, key):
     request = Request("https://api.openai.com/v1/responses", data=json.dumps(payload).encode(),
                       headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"})
     started = perf_counter_ns()
@@ -56,19 +63,19 @@ def classify(dialogue, key):
         with urlopen(request, timeout=30) as response:
             result = json.load(response)
     except HTTPError as exc:
-        raise RuntimeError(f"Direct LLM request for {dialogue.name} failed (HTTP {exc.code})") from None
+        raise RuntimeError(f"Direct LLM request for {name} failed (HTTP {exc.code})") from None
     except URLError:
-        raise RuntimeError(f"Direct LLM endpoint unreachable for {dialogue.name}") from None
+        raise RuntimeError(f"Direct LLM endpoint unreachable for {name}") from None
     elapsed_ms = (perf_counter_ns() - started) / 1_000_000
     content = [part["text"] for item in result["output"] if item["type"] == "message"
                for part in item["content"] if part["type"] == "output_text"]
     if result["status"] != "completed" or len(content) != 1:
-        raise RuntimeError(f"Incomplete Direct LLM response for {dialogue.name}")
+        raise RuntimeError(f"Incomplete Direct LLM response for {name}")
     values = json.loads(content[0])
     decisions = {int(key.removeprefix("turn_")): value for key, value in values.items()}
     if sorted(decisions) != ids:
-        raise RuntimeError(f"Direct LLM returned mismatched candidate turns for {dialogue.name}")
-    return dialogue.name, {"decisions": decisions, "called": True, "api_ms": elapsed_ms,
+        raise RuntimeError(f"Direct LLM returned mismatched candidate turns for {name}")
+    return {"decisions": decisions, "called": True, "api_ms": elapsed_ms,
                            "model": result["model"], "usage": result["usage"]}
 
 

@@ -1,0 +1,208 @@
+C:\ct\external\ap2_upstream\.venv\Lib\site-packages\google\adk\cli\fast_api.py:192: UserWarning: [EXPERIMENTAL] InMemoryCredentialService: This feature is experimental and may change or be removed in future versions without notice. It may introduce breaking changes at any time.
+  credential_service = InMemoryCredentialService()
+C:\ct\external\ap2_upstream\.venv\Lib\site-packages\google\adk\auth\credential_service\in_memory_credential_service.py:33: UserWarning: [EXPERIMENTAL] BaseCredentialService: This feature is experimental and may change or be removed in future versions without notice. It may introduce breaking changes at any time.
+  super().__init__()
+C:\ct\external\ap2_upstream\.venv\Lib\site-packages\google\adk\cli\fast_api.py:588: UserWarning: [EXPERIMENTAL] A2aAgentExecutor: ADK Implementation for A2A support (A2aAgentExecutor, RemoteA2aAgent and corresponding supporting components etc.) is in experimental mode and is subject to breaking changes. A2A protocol and SDK are themselves not experimental. Once it's stable enough the experimental mode will be removed. Your feedback is welcome.
+  agent_executor = A2aAgentExecutor(
+C:\ct\external\ap2_upstream\.venv\Lib\site-packages\google\adk\a2a\executor\a2a_agent_executor.py:81: UserWarning: [EXPERIMENTAL] A2aAgentExecutorConfig: ADK Implementation for A2A support (A2aAgentExecutor, RemoteA2aAgent and corresponding supporting components etc.) is in experimental mode and is subject to breaking changes. A2A protocol and SDK are themselves not experimental. Once it's stable enough the experimental mode will be removed. Your feedback is welcome.
+  self._config = config or A2aAgentExecutorConfig()
+INFO:     Started server process [8188]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8080 (Press CTRL+C to quit)
+INFO:     127.0.0.1:62687 - "GET /a2a/shopping_agent/.well-known/agent-card.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62688 - "POST /a2a/shopping_agent HTTP/1.1" 200 OK
+C:\ct\external\ap2_upstream\.venv\Lib\site-packages\google\adk\a2a\executor\a2a_agent_executor.py:211: UserWarning: [EXPERIMENTAL] convert_a2a_request_to_agent_run_request: ADK Implementation for A2A support (A2aAgentExecutor, RemoteA2aAgent and corresponding supporting components etc.) is in experimental mode and is subject to breaking changes. A2A protocol and SDK are themselves not experimental. Once it's stable enough the experimental mode will be removed. Your feedback is welcome.
+  run_request = self._config.request_converter(
+C:\ct\external\ap2_upstream\.venv\Lib\site-packages\google\adk\a2a\converters\request_converter.py:104: UserWarning: [EXPERIMENTAL] convert_a2a_part_to_genai_part: ADK Implementation for A2A support (A2aAgentExecutor, RemoteA2aAgent and corresponding supporting components etc.) is in experimental mode and is subject to breaking changes. A2A protocol and SDK are themselves not experimental. Once it's stable enough the experimental mode will be removed. Your feedback is welcome.
+  genai_parts = part_converter(a2a_part)
+C:\ct\external\ap2_upstream\.venv\Lib\site-packages\google\adk\a2a\converters\request_converter.py:109: UserWarning: [EXPERIMENTAL] AgentRunRequest: ADK Implementation for A2A support (A2aAgentExecutor, RemoteA2aAgent and corresponding supporting components etc.) is in experimental mode and is subject to breaking changes. A2A protocol and SDK are themselves not experimental. Once it's stable enough the experimental mode will be removed. Your feedback is welcome.
+  return AgentRunRequest(
+C:\ct\external\ap2_upstream\.venv\Lib\site-packages\google\adk\a2a\executor\a2a_agent_executor.py:253: UserWarning: [EXPERIMENTAL] TaskResultAggregator: ADK Implementation for A2A support (A2aAgentExecutor, RemoteA2aAgent and corresponding supporting components etc.) is in experimental mode and is subject to breaking changes. A2A protocol and SDK are themselves not experimental. Once it's stable enough the experimental mode will be removed. Your feedback is welcome.
+  task_result_aggregator = TaskResultAggregator()
+
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                                                                             │
+│                                                                             │
+│                        ▄▀▀ ▄▀█ █▀▀ ▀█▀ █▀▄▀█ █▀▀ █▀█                        │
+│                        █▀  █▀█ ▄▄█  █  █ ▀ █ █▄▄ █▀▀                        │
+│                                                                             │
+│                                                                             │
+│                                                                             │
+│                                FastMCP 3.1.0                                │
+│                            https://gofastmcp.com                            │
+│                                                                             │
+│                 🖥  Server:      Merchant MCP Server, 3.1.0                  │
+│                 🚀 Deploy free: https://fastmcp.cloud                       │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                         🎉 Update available: 4.2.9                          │
+│                     Run: pip install --upgrade fastmcp                      │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+
+[12/16/26 02:56:53] INFO     Starting MCP server 'Merchant MCP transport.py:183
+                             Server' with transport 'stdio'                    
+C:\ct\external\ap2_upstream\.venv\Lib\site-packages\google\adk\features\_feature_decorator.py:72: UserWarning: [EXPERIMENTAL] feature FeatureName.BASE_AUTHENTICATED_TOOL is enabled.
+  check_feature_enabled()
+C:\ct\external\ap2_upstream\.venv\Lib\site-packages\google\adk\a2a\executor\a2a_agent_executor.py:256: UserWarning: [EXPERIMENTAL] convert_event_to_a2a_events: ADK Implementation for A2A support (A2aAgentExecutor, RemoteA2aAgent and corresponding supporting components etc.) is in experimental mode and is subject to breaking changes. A2A protocol and SDK are themselves not experimental. Once it's stable enough the experimental mode will be removed. Your feedback is welcome.
+  for a2a_event in self._config.event_converter(
+C:\ct\external\ap2_upstream\.venv\Lib\site-packages\google\adk\a2a\converters\event_converter.py:572: UserWarning: [EXPERIMENTAL] convert_event_to_a2a_message: ADK Implementation for A2A support (A2aAgentExecutor, RemoteA2aAgent and corresponding supporting components etc.) is in experimental mode and is subject to breaking changes. A2A protocol and SDK are themselves not experimental. Once it's stable enough the experimental mode will be removed. Your feedback is welcome.
+  message = convert_event_to_a2a_message(
+C:\ct\external\ap2_upstream\.venv\Lib\site-packages\google\adk\a2a\converters\event_converter.py:401: UserWarning: [EXPERIMENTAL] convert_genai_part_to_a2a_part: ADK Implementation for A2A support (A2aAgentExecutor, RemoteA2aAgent and corresponding supporting components etc.) is in experimental mode and is subject to breaking changes. A2A protocol and SDK are themselves not experimental. Once it's stable enough the experimental mode will be removed. Your feedback is welcome.
+  a2a_parts = part_converter(part)
+INFO:     127.0.0.1:62697 - "POST /a2a/shopping_agent HTTP/1.1" 200 OK
+C:\ct\external\ap2_upstream\.venv\Lib\site-packages\google\adk\a2a\executor\a2a_agent_executor.py:211: UserWarning: [EXPERIMENTAL] convert_a2a_request_to_agent_run_request: ADK Implementation for A2A support (A2aAgentExecutor, RemoteA2aAgent and corresponding supporting components etc.) is in experimental mode and is subject to breaking changes. A2A protocol and SDK are themselves not experimental. Once it's stable enough the experimental mode will be removed. Your feedback is welcome.
+  run_request = self._config.request_converter(
+C:\ct\external\ap2_upstream\.venv\Lib\site-packages\google\adk\a2a\converters\request_converter.py:104: UserWarning: [EXPERIMENTAL] convert_a2a_part_to_genai_part: ADK Implementation for A2A support (A2aAgentExecutor, RemoteA2aAgent and corresponding supporting components etc.) is in experimental mode and is subject to breaking changes. A2A protocol and SDK are themselves not experimental. Once it's stable enough the experimental mode will be removed. Your feedback is welcome.
+  genai_parts = part_converter(a2a_part)
+C:\ct\external\ap2_upstream\.venv\Lib\site-packages\google\adk\a2a\converters\request_converter.py:109: UserWarning: [EXPERIMENTAL] AgentRunRequest: ADK Implementation for A2A support (A2aAgentExecutor, RemoteA2aAgent and corresponding supporting components etc.) is in experimental mode and is subject to breaking changes. A2A protocol and SDK are themselves not experimental. Once it's stable enough the experimental mode will be removed. Your feedback is welcome.
+  return AgentRunRequest(
+C:\ct\external\ap2_upstream\.venv\Lib\site-packages\google\adk\a2a\executor\a2a_agent_executor.py:253: UserWarning: [EXPERIMENTAL] TaskResultAggregator: ADK Implementation for A2A support (A2aAgentExecutor, RemoteA2aAgent and corresponding supporting components etc.) is in experimental mode and is subject to breaking changes. A2A protocol and SDK are themselves not experimental. Once it's stable enough the experimental mode will be removed. Your feedback is welcome.
+  task_result_aggregator = TaskResultAggregator()
+C:\ct\external\ap2_upstream\.venv\Lib\site-packages\google\adk\a2a\executor\a2a_agent_executor.py:256: UserWarning: [EXPERIMENTAL] convert_event_to_a2a_events: ADK Implementation for A2A support (A2aAgentExecutor, RemoteA2aAgent and corresponding supporting components etc.) is in experimental mode and is subject to breaking changes. A2A protocol and SDK are themselves not experimental. Once it's stable enough the experimental mode will be removed. Your feedback is welcome.
+  for a2a_event in self._config.event_converter(
+C:\ct\external\ap2_upstream\.venv\Lib\site-packages\google\adk\a2a\converters\event_converter.py:572: UserWarning: [EXPERIMENTAL] convert_event_to_a2a_message: ADK Implementation for A2A support (A2aAgentExecutor, RemoteA2aAgent and corresponding supporting components etc.) is in experimental mode and is subject to breaking changes. A2A protocol and SDK are themselves not experimental. Once it's stable enough the experimental mode will be removed. Your feedback is welcome.
+  message = convert_event_to_a2a_message(
+C:\ct\external\ap2_upstream\.venv\Lib\site-packages\google\adk\a2a\converters\event_converter.py:401: UserWarning: [EXPERIMENTAL] convert_genai_part_to_a2a_part: ADK Implementation for A2A support (A2aAgentExecutor, RemoteA2aAgent and corresponding supporting components etc.) is in experimental mode and is subject to breaking changes. A2A protocol and SDK are themselves not experimental. Once it's stable enough the experimental mode will be removed. Your feedback is welcome.
+  a2a_parts = part_converter(part)
+C:\ct\external\ap2_upstream\.venv\Lib\site-packages\google\adk\a2a\executor\a2a_agent_executor.py:256: UserWarning: [EXPERIMENTAL] convert_event_to_a2a_events: ADK Implementation for A2A support (A2aAgentExecutor, RemoteA2aAgent and corresponding supporting components etc.) is in experimental mode and is subject to breaking changes. A2A protocol and SDK are themselves not experimental. Once it's stable enough the experimental mode will be removed. Your feedback is welcome.
+  for a2a_event in self._config.event_converter(
+C:\ct\external\ap2_upstream\.venv\Lib\site-packages\google\adk\a2a\converters\event_converter.py:572: UserWarning: [EXPERIMENTAL] convert_event_to_a2a_message: ADK Implementation for A2A support (A2aAgentExecutor, RemoteA2aAgent and corresponding supporting components etc.) is in experimental mode and is subject to breaking changes. A2A protocol and SDK are themselves not experimental. Once it's stable enough the experimental mode will be removed. Your feedback is welcome.
+  message = convert_event_to_a2a_message(
+C:\ct\external\ap2_upstream\.venv\Lib\site-packages\google\adk\a2a\converters\event_converter.py:401: UserWarning: [EXPERIMENTAL] convert_genai_part_to_a2a_part: ADK Implementation for A2A support (A2aAgentExecutor, RemoteA2aAgent and corresponding supporting components etc.) is in experimental mode and is subject to breaking changes. A2A protocol and SDK are themselves not experimental. Once it's stable enough the experimental mode will be removed. Your feedback is welcome.
+  a2a_parts = part_converter(part)
+
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                                                                             │
+│                                                                             │
+│                        ▄▀▀ ▄▀█ █▀▀ ▀█▀ █▀▄▀█ █▀▀ █▀█                        │
+│                        █▀  █▀█ ▄▄█  █  █ ▀ █ █▄▄ █▀▀                        │
+│                                                                             │
+│                                                                             │
+│                                                                             │
+│                                FastMCP 3.1.0                                │
+│                            https://gofastmcp.com                            │
+│                                                                             │
+│                 🖥  Server:      Merchant MCP Server, 3.1.0                  │
+│                 🚀 Deploy free: https://fastmcp.cloud                       │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                         🎉 Update available: 4.2.9                          │
+│                     Run: pip install --upgrade fastmcp                      │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+
+[12/16/26 02:57:05] INFO     Starting MCP server 'Merchant MCP transport.py:183
+                             Server' with transport 'stdio'                    
+C:\ct\external\ap2_upstream\.venv\Lib\site-packages\google\adk\a2a\executor\a2a_agent_executor.py:256: UserWarning: [EXPERIMENTAL] convert_event_to_a2a_events: ADK Implementation for A2A support (A2aAgentExecutor, RemoteA2aAgent and corresponding supporting components etc.) is in experimental mode and is subject to breaking changes. A2A protocol and SDK are themselves not experimental. Once it's stable enough the experimental mode will be removed. Your feedback is welcome.
+  for a2a_event in self._config.event_converter(
+C:\ct\external\ap2_upstream\.venv\Lib\site-packages\google\adk\a2a\converters\event_converter.py:572: UserWarning: [EXPERIMENTAL] convert_event_to_a2a_message: ADK Implementation for A2A support (A2aAgentExecutor, RemoteA2aAgent and corresponding supporting components etc.) is in experimental mode and is subject to breaking changes. A2A protocol and SDK are themselves not experimental. Once it's stable enough the experimental mode will be removed. Your feedback is welcome.
+  message = convert_event_to_a2a_message(
+C:\ct\external\ap2_upstream\.venv\Lib\site-packages\google\adk\a2a\converters\event_converter.py:401: UserWarning: [EXPERIMENTAL] convert_genai_part_to_a2a_part: ADK Implementation for A2A support (A2aAgentExecutor, RemoteA2aAgent and corresponding supporting components etc.) is in experimental mode and is subject to breaking changes. A2A protocol and SDK are themselves not experimental. Once it's stable enough the experimental mode will be removed. Your feedback is welcome.
+  a2a_parts = part_converter(part)
+Error handling A2A request: Mandate open_pay_4b26389e1df44de39ab959d77cfacf02 not found
+Traceback (most recent call last):
+  File "C:\ct\external\ap2_upstream\.venv\Lib\site-packages\google\adk\a2a\executor\a2a_agent_executor.py", line 174, in execute
+    await self._handle_request(context, event_queue)
+  File "C:\ct\external\ap2_upstream\.venv\Lib\site-packages\google\adk\a2a\executor\a2a_agent_executor.py", line 255, in _handle_request
+    async for adk_event in agen:
+    ...<17 lines>...
+        await event_queue.enqueue_event(a2a_event)
+  File "C:\ct\external\ap2_upstream\.venv\Lib\site-packages\google\adk\runners.py", line 632, in run_async
+    async for event in agen:
+      yield event
+  File "C:\ct\external\ap2_upstream\.venv\Lib\site-packages\google\adk\runners.py", line 617, in _run_with_trace
+    async for event in agen:
+      yield event
+  File "C:\ct\external\ap2_upstream\.venv\Lib\site-packages\google\adk\runners.py", line 853, in _exec_with_plugin
+    async for event in agen:
+    ...<64 lines>...
+        yield event
+  File "C:\ct\external\ap2_upstream\.venv\Lib\site-packages\google\adk\runners.py", line 606, in execute
+    async for event in agen:
+      yield event
+  File "C:\ct\external\ap2_upstream\.venv\Lib\site-packages\google\adk\agents\base_agent.py", line 297, in run_async
+    async for event in agen:
+      yield event
+  File "C:\ct\external\ap2_upstream\.venv\Lib\site-packages\google\adk\agents\llm_agent.py", line 479, in _run_async_impl
+    async for event in agen:
+    ...<5 lines>...
+        should_pause = True
+  File "C:\ct\external\ap2_upstream\.venv\Lib\site-packages\google\adk\flows\llm_flows\base_llm_flow.py", line 754, in run_async
+    async for event in agen:
+      last_event = event
+      yield event
+  File "C:\ct\external\ap2_upstream\.venv\Lib\site-packages\google\adk\flows\llm_flows\base_llm_flow.py", line 841, in _run_one_step_async
+    async for event in agen:
+    ...<3 lines>...
+      yield event
+  File "C:\ct\external\ap2_upstream\.venv\Lib\site-packages\google\adk\flows\llm_flows\base_llm_flow.py", line 934, in _postprocess_async
+    async for event in agen:
+      yield event
+  File "C:\ct\external\ap2_upstream\.venv\Lib\site-packages\google\adk\flows\llm_flows\base_llm_flow.py", line 1087, in _postprocess_handle_function_calls_async
+    async for event in agen:
+      yield event
+  File "C:\ct\external\ap2_upstream\.venv\Lib\site-packages\google\adk\agents\base_agent.py", line 297, in run_async
+    async for event in agen:
+      yield event
+  File "C:\ct\external\ap2_upstream\.venv\Lib\site-packages\google\adk\agents\llm_agent.py", line 479, in _run_async_impl
+    async for event in agen:
+    ...<5 lines>...
+        should_pause = True
+  File "C:\ct\external\ap2_upstream\.venv\Lib\site-packages\google\adk\flows\llm_flows\base_llm_flow.py", line 754, in run_async
+    async for event in agen:
+      last_event = event
+      yield event
+  File "C:\ct\external\ap2_upstream\.venv\Lib\site-packages\google\adk\flows\llm_flows\base_llm_flow.py", line 841, in _run_one_step_async
+    async for event in agen:
+    ...<3 lines>...
+      yield event
+  File "C:\ct\external\ap2_upstream\.venv\Lib\site-packages\google\adk\flows\llm_flows\base_llm_flow.py", line 934, in _postprocess_async
+    async for event in agen:
+      yield event
+  File "C:\ct\external\ap2_upstream\.venv\Lib\site-packages\google\adk\flows\llm_flows\base_llm_flow.py", line 1052, in _postprocess_handle_function_calls_async
+    if function_response_event := await functions.handle_function_calls_async(
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        invocation_context, function_call_event, llm_request.tools_dict
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ):
+    ^
+  File "C:\ct\external\ap2_upstream\.venv\Lib\site-packages\google\adk\flows\llm_flows\functions.py", line 358, in handle_function_calls_async
+    return await handle_function_call_list_async(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "C:\ct\external\ap2_upstream\.venv\Lib\site-packages\google\adk\flows\llm_flows\functions.py", line 404, in handle_function_call_list_async
+    function_response_events = await asyncio.gather(*tasks)
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ct\external\ap2_upstream\.venv\Lib\site-packages\google\adk\flows\llm_flows\functions.py", line 592, in _execute_single_function_call_async
+    function_response_event = await _run_with_trace()
+                              ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ct\external\ap2_upstream\.venv\Lib\site-packages\google\adk\flows\llm_flows\functions.py", line 539, in _run_with_trace
+    raise tool_error
+  File "C:\ct\external\ap2_upstream\.venv\Lib\site-packages\google\adk\flows\llm_flows\functions.py", line 526, in _run_with_trace
+    function_response = await __call_tool_async(
+                        ^^^^^^^^^^^^^^^^^^^^^^^^
+        tool, args=function_args, tool_context=tool_context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\ct\external\ap2_upstream\.venv\Lib\site-packages\google\adk\flows\llm_flows\functions.py", line 1111, in __call_tool_async
+    return await tool.run_async(args=args, tool_context=tool_context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ct\external\ap2_upstream\.venv\Lib\site-packages\google\adk\tools\function_tool.py", line 221, in run_async
+    return await self._invoke_callable(self.func, args_to_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ct\external\ap2_upstream\.venv\Lib\site-packages\google\adk\tools\function_tool.py", line 238, in _invoke_callable
+    return target(**args_to_call)
+  File "C:\ct\external\ap2_upstream\AP2\code\samples\python\src\roles\shopping_agent_v2\shopping_agent\mandate_tools.py", line 622, in check_constraints_against_mandate
+    open_payment = _resolve_mandate(open_payment_id, 'open_pay_')
+  File "C:\ct\external\ap2_upstream\AP2\code\samples\python\src\roles\shopping_agent_v2\shopping_agent\mandate_tools.py", line 137, in _resolve_mandate
+    raise ValueError(f'Mandate {mandate_or_id} not found')
+ValueError: Mandate open_pay_4b26389e1df44de39ab959d77cfacf02 not found

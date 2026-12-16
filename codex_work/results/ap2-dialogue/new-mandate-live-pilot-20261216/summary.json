@@ -1,0 +1,19 @@
+{
+  "native_trials": 4,
+  "paired_candidates": 2,
+  "sdk_pair_summary": {
+    "paired_checkouts": 2,
+    "direct": {
+      "false_sdk_approvals": 0,
+      "confirmations": 0,
+      "new_signatures": 2,
+      "valid_sdk_approvals": 2
+    },
+    "direct+cdv": {
+      "false_sdk_approvals": 0,
+      "confirmations": 0,
+      "new_signatures": 2,
+      "valid_sdk_approvals": 2
+    }
+  }
+}

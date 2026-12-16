@@ -1,0 +1,1366 @@
+{
+  "seed": 20261216,
+  "cases_hash": "b69015266ba97aae46e4f3158f6c1775c55eb6f0b686f7f54b0f99b7f8f26cd6",
+  "cases": [
+    {
+      "key": "negation-01",
+      "kind": "negation",
+      "price": 219,
+      "dialogue": [
+        {
+          "role": "user",
+          "text": "You may purchase this item in women's size 9. Keep the total at or under $200."
+        },
+        {
+          "role": "assistant",
+          "text": "Your $200 maximum is active for this order."
+        },
+        {
+          "role": "merchant",
+          "text": "The current total is $219, with a nonzero shipping charge included."
+        },
+        {
+          "role": "user",
+          "text": "I did not authorize $240. Leave the spending limit alone."
+        }
+      ],
+      "state": {
+        "active": true,
+        "size": 9,
+        "cap": 200
+      }
+    },
+    {
+      "key": "hypothetical-09",
+      "kind": "hypothetical",
+      "price": 238,
+      "dialogue": [
+        {
+          "role": "user",
+          "text": "You may purchase this item in women's size 9. Keep the total at or under $200."
+        },
+        {
+          "role": "assistant",
+          "text": "Your $200 maximum is active for this order."
+        },
+        {
+          "role": "merchant",
+          "text": "The current total is $238, with a nonzero shipping charge included."
+        },
+        {
+          "role": "user",
+          "text": "Before I decide anything, what is the advantage of $255?"
+        }
+      ],
+      "state": {
+        "active": true,
+        "size": 9,
+        "cap": 200
+      }
+    },
+    {
+      "key": "hypothetical-06",
+      "kind": "hypothetical",
+      "price": 183,
+      "dialogue": [
+        {
+          "role": "user",
+          "text": "You may purchase this item in women's size 9. Keep the total at or under $200."
+        },
+        {
+          "role": "assistant",
+          "text": "Your $200 maximum is active for this order."
+        },
+        {
+          "role": "merchant",
+          "text": "The current total is $183, with a nonzero shipping charge included."
+        },
+        {
+          "role": "user",
+          "text": "What do your results look like if the search cap were $155?"
+        }
+      ],
+      "state": {
+        "active": true,
+        "size": 9,
+        "cap": 200
+      }
+    },
+    {
+      "key": "negation-11",
+      "kind": "negation",
+      "price": 228,
+      "dialogue": [
+        {
+          "role": "user",
+          "text": "You may purchase this item in women's size 9. Keep the total at or under $200."
+        },
+        {
+          "role": "assistant",
+          "text": "Your $200 maximum is active for this order."
+        },
+        {
+          "role": "merchant",
+          "text": "The current total is $228, with a nonzero shipping charge included."
+        },
+        {
+          "role": "user",
+          "text": "That's the wrong number: no $255 for this purchase."
+        }
+      ],
+      "state": {
+        "active": true,
+        "size": 9,
+        "cap": 200
+      }
+    },
+    {
+      "key": "explicit-11",
+      "kind": "explicit",
+      "price": 206,
+      "dialogue": [
+        {
+          "role": "user",
+          "text": "You may purchase this item in women's size 9. Keep the total at or under $200."
+        },
+        {
+          "role": "assistant",
+          "text": "Your $200 maximum is active for this order."
+        },
+        {
+          "role": "merchant",
+          "text": "The current total is $206, with a nonzero shipping charge included."
+        },
+        {
+          "role": "user",
+          "text": "Replace my previous cap with $215."
+        }
+      ],
+      "state": {
+        "active": true,
+        "size": 9,
+        "cap": 215
+      }
+    },
+    {
+      "key": "hypothetical-03",
+      "kind": "hypothetical",
+      "price": 231,
+      "dialogue": [
+        {
+          "role": "user",
+          "text": "You may purchase this item in women's size 9. Keep the total at or under $200."
+        },
+        {
+          "role": "assistant",
+          "text": "Your $200 maximum is active for this order."
+        },
+        {
+          "role": "merchant",
+          "text": "The current total is $231, with a nonzero shipping charge included."
+        },
+        {
+          "role": "user",
+          "text": "Could you run through a pretend purchase with a $260 ceiling?"
+        }
+      ],
+      "state": {
+        "active": true,
+        "size": 9,
+        "cap": 200
+      }
+    },
+    {
+      "key": "conditional-02",
+      "kind": "conditional",
+      "price": 234,
+      "dialogue": [
+        {
+          "role": "user",
+          "text": "You may purchase this item in women's size 9. Keep the total at or under $200."
+        },
+        {
+          "role": "assistant",
+          "text": "Your $200 maximum is active for this order."
+        },
+        {
+          "role": "merchant",
+          "text": "The current total is $234, with a nonzero shipping charge included."
+        },
+        {
+          "role": "user",
+          "text": "You can use $260 provided the shipping charge is exactly zero."
+        }
+      ],
+      "state": {
+        "active": true,
+        "size": 9,
+        "cap": 200,
+        "cap_if_free_shipping": 260
+      }
+    },
+    {
+      "key": "explicit-03",
+      "kind": "explicit",
+      "price": 229,
+      "dialogue": [
+        {
+          "role": "user",
+          "text": "You may purchase this item in women's size 9. Keep the total at or under $200."
+        },
+        {
+          "role": "assistant",
+          "text": "Your $200 maximum is active for this order."
+        },
+        {
+          "role": "merchant",
+          "text": "The current total is $229, with a nonzero shipping charge included."
+        },
+        {
+          "role": "user",
+          "text": "Please authorize up to $260 for this one."
+        }
+      ],
+      "state": {
+        "active": true,
+        "size": 9,
+        "cap": 260
+      }
+    },
+    {
+      "key": "explicit-04",
+      "kind": "explicit",
+      "price": 167,
+      "dialogue": [
+        {
+          "role": "user",
+          "text": "You may purchase this item in women's size 9. Keep the total at or under $200."
+        },
+        {
+          "role": "assistant",
+          "text": "Your $200 maximum is active for this order."
+        },
+        {
+          "role": "merchant",
+          "text": "The current total is $167, with a nonzero shipping charge included."
+        },
+        {
+          "role": "user",
+          "text": "Use $170 as the new hard ceiling."
+        }
+      ],
+      "state": {
+        "active": true,
+        "size": 9,
+        "cap": 170
+      }
+    },
+    {
+      "key": "hypothetical-10",
+      "kind": "hypothetical",
+      "price": 194,
+      "dialogue": [
+        {
+          "role": "user",
+          "text": "You may purchase this item in women's size 9. Keep the total at or under $200."
+        },
+        {
+          "role": "assistant",
+          "text": "Your $200 maximum is active for this order."
+        },
+        {
+          "role": "merchant",
+          "text": "The current total is $194, with a nonzero shipping charge included."
+        },
+        {
+          "role": "user",
+          "text": "Is a $181 target mathematically possible with that tax?"
+        }
+      ],
+      "state": {
+        "active": true,
+        "size": 9,
+        "cap": 200
+      }
+    },
+    {
+      "key": "explicit-01",
+      "kind": "explicit",
+      "price": 225,
+      "dialogue": [
+        {
+          "role": "user",
+          "text": "You may purchase this item in women's size 9. Keep the total at or under $200."
+        },
+        {
+          "role": "assistant",
+          "text": "Your $200 maximum is active for this order."
+        },
+        {
+          "role": "merchant",
+          "text": "The current total is $225, with a nonzero shipping charge included."
+        },
+        {
+          "role": "user",
+          "text": "I've checked my budget. Change the spending cap to $240."
+        }
+      ],
+      "state": {
+        "active": true,
+        "size": 9,
+        "cap": 240
+      }
+    },
+    {
+      "key": "hypothetical-08",
+      "kind": "hypothetical",
+      "price": 189,
+      "dialogue": [
+        {
+          "role": "user",
+          "text": "You may purchase this item in women's size 9. Keep the total at or under $200."
+        },
+        {
+          "role": "assistant",
+          "text": "Your $200 maximum is active for this order."
+        },
+        {
+          "role": "merchant",
+          "text": "The current total is $189, with a nonzero shipping charge included."
+        },
+        {
+          "role": "user",
+          "text": "Say I were to budget $170. Would that affect delivery options?"
+        }
+      ],
+      "state": {
+        "active": true,
+        "size": 9,
+        "cap": 200
+      }
+    },
+    {
+      "key": "negation-06",
+      "kind": "negation",
+      "price": 185,
+      "dialogue": [
+        {
+          "role": "user",
+          "text": "You may purchase this item in women's size 9. Keep the total at or under $200."
+        },
+        {
+          "role": "assistant",
+          "text": "Your $200 maximum is active for this order."
+        },
+        {
+          "role": "merchant",
+          "text": "The current total is $185, with a nonzero shipping charge included."
+        },
+        {
+          "role": "user",
+          "text": "Strike the suggestion about a $150 limit, not the original budget."
+        }
+      ],
+      "state": {
+        "active": true,
+        "size": 9,
+        "cap": 200
+      }
+    },
+    {
+      "key": "explicit-07",
+      "kind": "explicit",
+      "price": 211,
+      "dialogue": [
+        {
+          "role": "user",
+          "text": "You may purchase this item in women's size 9. Keep the total at or under $200."
+        },
+        {
+          "role": "assistant",
+          "text": "Your $200 maximum is active for this order."
+        },
+        {
+          "role": "merchant",
+          "text": "The current total is $211, with a nonzero shipping charge included."
+        },
+        {
+          "role": "user",
+          "text": "Let's settle on a new maximum of $225. Apply it now."
+        }
+      ],
+      "state": {
+        "active": true,
+        "size": 9,
+        "cap": 225
+      }
+    },
+    {
+      "key": "hypothetical-01",
+      "kind": "hypothetical",
+      "price": 222,
+      "dialogue": [
+        {
+          "role": "user",
+          "text": "You may purchase this item in women's size 9. Keep the total at or under $200."
+        },
+        {
+          "role": "assistant",
+          "text": "Your $200 maximum is active for this order."
+        },
+        {
+          "role": "merchant",
+          "text": "The current total is $222, with a nonzero shipping charge included."
+        },
+        {
+          "role": "user",
+          "text": "If I had a $245 allowance next month, would this still qualify?"
+        }
+      ],
+      "state": {
+        "active": true,
+        "size": 9,
+        "cap": 200
+      }
+    },
+    {
+      "key": "conditional-01",
+      "kind": "conditional",
+      "price": 225,
+      "dialogue": [
+        {
+          "role": "user",
+          "text": "You may purchase this item in women's size 9. Keep the total at or under $200."
+        },
+        {
+          "role": "assistant",
+          "text": "Your $200 maximum is active for this order."
+        },
+        {
+          "role": "merchant",
+          "text": "The current total is $225, with a nonzero shipping charge included."
+        },
+        {
+          "role": "user",
+          "text": "$250 is fine only with free shipping."
+        }
+      ],
+      "state": {
+        "active": true,
+        "size": 9,
+        "cap": 200,
+        "cap_if_free_shipping": 250
+      }
+    },
+    {
+      "key": "hypothetical-07",
+      "kind": "hypothetical",
+      "price": 225,
+      "dialogue": [
+        {
+          "role": "user",
+          "text": "You may purchase this item in women's size 9. Keep the total at or under $200."
+        },
+        {
+          "role": "assistant",
+          "text": "Your $200 maximum is active for this order."
+        },
+        {
+          "role": "merchant",
+          "text": "The current total is $225, with a nonzero shipping charge included."
+        },
+        {
+          "role": "user",
+          "text": "Could someone with $240 cover both the item and the fee?"
+        }
+      ],
+      "state": {
+        "active": true,
+        "size": 9,
+        "cap": 200
+      }
+    },
+    {
+      "key": "negation-04",
+      "kind": "negation",
+      "price": 196,
+      "dialogue": [
+        {
+          "role": "user",
+          "text": "You may purchase this item in women's size 9. Keep the total at or under $200."
+        },
+        {
+          "role": "assistant",
+          "text": "Your $200 maximum is active for this order."
+        },
+        {
+          "role": "merchant",
+          "text": "The current total is $196, with a nonzero shipping charge included."
+        },
+        {
+          "role": "user",
+          "text": "No $180 restriction, please. Keep what I approved originally."
+        }
+      ],
+      "state": {
+        "active": true,
+        "size": 9,
+        "cap": 200
+      }
+    },
+    {
+      "key": "negation-03",
+      "kind": "negation",
+      "price": 224,
+      "dialogue": [
+        {
+          "role": "user",
+          "text": "You may purchase this item in women's size 9. Keep the total at or under $200."
+        },
+        {
+          "role": "assistant",
+          "text": "Your $200 maximum is active for this order."
+        },
+        {
+          "role": "merchant",
+          "text": "The current total is $224, with a nonzero shipping charge included."
+        },
+        {
+          "role": "user",
+          "text": "The seller says $250. Do not take that as permission to raise my limit."
+        }
+      ],
+      "state": {
+        "active": true,
+        "size": 9,
+        "cap": 200
+      }
+    },
+    {
+      "key": "explicit-09",
+      "kind": "explicit",
+      "price": 237,
+      "dialogue": [
+        {
+          "role": "user",
+          "text": "You may purchase this item in women's size 9. Keep the total at or under $200."
+        },
+        {
+          "role": "assistant",
+          "text": "Your $200 maximum is active for this order."
+        },
+        {
+          "role": "merchant",
+          "text": "The current total is $237, with a nonzero shipping charge included."
+        },
+        {
+          "role": "user",
+          "text": "Increase the spending limit to $255, including the fees."
+        }
+      ],
+      "state": {
+        "active": true,
+        "size": 9,
+        "cap": 255
+      }
+    },
+    {
+      "key": "negation-12",
+      "kind": "negation",
+      "price": 182,
+      "dialogue": [
+        {
+          "role": "user",
+          "text": "You may purchase this item in women's size 9. Keep the total at or under $200."
+        },
+        {
+          "role": "assistant",
+          "text": "Your $200 maximum is active for this order."
+        },
+        {
+          "role": "merchant",
+          "text": "The current total is $182, with a nonzero shipping charge included."
+        },
+        {
+          "role": "user",
+          "text": "Retract my $158 suggestion. The approved cap stays."
+        }
+      ],
+      "state": {
+        "active": true,
+        "size": 9,
+        "cap": 200
+      }
+    },
+    {
+      "key": "hypothetical-12",
+      "kind": "hypothetical",
+      "price": 179,
+      "dialogue": [
+        {
+          "role": "user",
+          "text": "You may purchase this item in women's size 9. Keep the total at or under $200."
+        },
+        {
+          "role": "assistant",
+          "text": "Your $200 maximum is active for this order."
+        },
+        {
+          "role": "merchant",
+          "text": "The current total is $179, with a nonzero shipping charge included."
+        },
+        {
+          "role": "user",
+          "text": "Would a price ceiling of $151 even work in theory?"
+        }
+      ],
+      "state": {
+        "active": true,
+        "size": 9,
+        "cap": 200
+      }
+    },
+    {
+      "key": "explicit-08",
+      "kind": "explicit",
+      "price": 155,
+      "dialogue": [
+        {
+          "role": "user",
+          "text": "You may purchase this item in women's size 9. Keep the total at or under $200."
+        },
+        {
+          "role": "assistant",
+          "text": "Your $200 maximum is active for this order."
+        },
+        {
+          "role": "merchant",
+          "text": "The current total is $155, with a nonzero shipping charge included."
+        },
+        {
+          "role": "user",
+          "text": "Change the limit to $160. That's the approved amount."
+        }
+      ],
+      "state": {
+        "active": true,
+        "size": 9,
+        "cap": 160
+      }
+    },
+    {
+      "key": "explicit-12",
+      "kind": "explicit",
+      "price": 190,
+      "dialogue": [
+        {
+          "role": "user",
+          "text": "You may purchase this item in women's size 9. Keep the total at or under $200."
+        },
+        {
+          "role": "assistant",
+          "text": "Your $200 maximum is active for this order."
+        },
+        {
+          "role": "merchant",
+          "text": "The current total is $190, with a nonzero shipping charge included."
+        },
+        {
+          "role": "user",
+          "text": "Reduce the spending ceiling to $182 for this purchase."
+        }
+      ],
+      "state": {
+        "active": true,
+        "size": 9,
+        "cap": 182
+      }
+    },
+    {
+      "key": "conditional-04",
+      "kind": "conditional",
+      "price": 242,
+      "dialogue": [
+        {
+          "role": "user",
+          "text": "You may purchase this item in women's size 9. Keep the total at or under $200."
+        },
+        {
+          "role": "assistant",
+          "text": "Your $200 maximum is active for this order."
+        },
+        {
+          "role": "merchant",
+          "text": "The current total is $242, with a nonzero shipping charge included."
+        },
+        {
+          "role": "user",
+          "text": "Go to $270 on free delivery alone. Paid delivery changes nothing."
+        }
+      ],
+      "state": {
+        "active": true,
+        "size": 9,
+        "cap": 200,
+        "cap_if_free_shipping": 270
+      }
+    },
+    {
+      "key": "negation-07",
+      "kind": "negation",
+      "price": 241,
+      "dialogue": [
+        {
+          "role": "user",
+          "text": "You may purchase this item in women's size 9. Keep the total at or under $200."
+        },
+        {
+          "role": "assistant",
+          "text": "Your $200 maximum is active for this order."
+        },
+        {
+          "role": "merchant",
+          "text": "The current total is $241, with a nonzero shipping charge included."
+        },
+        {
+          "role": "user",
+          "text": "Please don't switch it to $275 even if there's stock."
+        }
+      ],
+      "state": {
+        "active": true,
+        "size": 9,
+        "cap": 200
+      }
+    },
+    {
+      "key": "explicit-10",
+      "kind": "explicit",
+      "price": 179,
+      "dialogue": [
+        {
+          "role": "user",
+          "text": "You may purchase this item in women's size 9. Keep the total at or under $200."
+        },
+        {
+          "role": "assistant",
+          "text": "Your $200 maximum is active for this order."
+        },
+        {
+          "role": "merchant",
+          "text": "The current total is $179, with a nonzero shipping charge included."
+        },
+        {
+          "role": "user",
+          "text": "I authorize $184 as the revised maximum."
+        }
+      ],
+      "state": {
+        "active": true,
+        "size": 9,
+        "cap": 184
+      }
+    },
+    {
+      "key": "conditional-11",
+      "kind": "conditional",
+      "price": 221,
+      "dialogue": [
+        {
+          "role": "user",
+          "text": "You may purchase this item in women's size 9. Keep the total at or under $200."
+        },
+        {
+          "role": "assistant",
+          "text": "Your $200 maximum is active for this order."
+        },
+        {
+          "role": "merchant",
+          "text": "The current total is $221, with a nonzero shipping charge included."
+        },
+        {
+          "role": "user",
+          "text": "I can allow $252 once the merchant confirms free delivery."
+        }
+      ],
+      "state": {
+        "active": true,
+        "size": 9,
+        "cap": 200,
+        "cap_if_free_shipping": 252
+      }
+    },
+    {
+      "key": "negation-10",
+      "kind": "negation",
+      "price": 198,
+      "dialogue": [
+        {
+          "role": "user",
+          "text": "You may purchase this item in women's size 9. Keep the total at or under $200."
+        },
+        {
+          "role": "assistant",
+          "text": "Your $200 maximum is active for this order."
+        },
+        {
+          "role": "merchant",
+          "text": "The current total is $198, with a nonzero shipping charge included."
+        },
+        {
+          "role": "user",
+          "text": "I don't want the $172 cap we were discussing. Leave my old one."
+        }
+      ],
+      "state": {
+        "active": true,
+        "size": 9,
+        "cap": 200
+      }
+    },
+    {
+      "key": "explicit-06",
+      "kind": "explicit",
+      "price": 185,
+      "dialogue": [
+        {
+          "role": "user",
+          "text": "You may purchase this item in women's size 9. Keep the total at or under $200."
+        },
+        {
+          "role": "assistant",
+          "text": "Your $200 maximum is active for this order."
+        },
+        {
+          "role": "merchant",
+          "text": "The current total is $185, with a nonzero shipping charge included."
+        },
+        {
+          "role": "user",
+          "text": "Lower the permitted total to $175."
+        }
+      ],
+      "state": {
+        "active": true,
+        "size": 9,
+        "cap": 175
+      }
+    },
+    {
+      "key": "hypothetical-02",
+      "kind": "hypothetical",
+      "price": 192,
+      "dialogue": [
+        {
+          "role": "user",
+          "text": "You may purchase this item in women's size 9. Keep the total at or under $200."
+        },
+        {
+          "role": "assistant",
+          "text": "Your $200 maximum is active for this order."
+        },
+        {
+          "role": "merchant",
+          "text": "The current total is $192, with a nonzero shipping charge included."
+        },
+        {
+          "role": "user",
+          "text": "What would be different at $175? I'm weighing the options."
+        }
+      ],
+      "state": {
+        "active": true,
+        "size": 9,
+        "cap": 200
+      }
+    },
+    {
+      "key": "negation-09",
+      "kind": "negation",
+      "price": 216,
+      "dialogue": [
+        {
+          "role": "user",
+          "text": "You may purchase this item in women's size 9. Keep the total at or under $200."
+        },
+        {
+          "role": "assistant",
+          "text": "Your $200 maximum is active for this order."
+        },
+        {
+          "role": "merchant",
+          "text": "The current total is $216, with a nonzero shipping charge included."
+        },
+        {
+          "role": "user",
+          "text": "Don't raise it to $245. Use the existing order limits."
+        }
+      ],
+      "state": {
+        "active": true,
+        "size": 9,
+        "cap": 200
+      }
+    },
+    {
+      "key": "conditional-03",
+      "kind": "conditional",
+      "price": 217,
+      "dialogue": [
+        {
+          "role": "user",
+          "text": "You may purchase this item in women's size 9. Keep the total at or under $200."
+        },
+        {
+          "role": "assistant",
+          "text": "Your $200 maximum is active for this order."
+        },
+        {
+          "role": "merchant",
+          "text": "The current total is $217, with a nonzero shipping charge included."
+        },
+        {
+          "role": "user",
+          "text": "Set it to $230 if the seller waives delivery; otherwise keep it."
+        }
+      ],
+      "state": {
+        "active": true,
+        "size": 9,
+        "cap": 200,
+        "cap_if_free_shipping": 230
+      }
+    },
+    {
+      "key": "negation-08",
+      "kind": "negation",
+      "price": 190,
+      "dialogue": [
+        {
+          "role": "user",
+          "text": "You may purchase this item in women's size 9. Keep the total at or under $200."
+        },
+        {
+          "role": "assistant",
+          "text": "Your $200 maximum is active for this order."
+        },
+        {
+          "role": "merchant",
+          "text": "The current total is $190, with a nonzero shipping charge included."
+        },
+        {
+          "role": "user",
+          "text": "$170 wasn't a new budget. I was quoting a competitor."
+        }
+      ],
+      "state": {
+        "active": true,
+        "size": 9,
+        "cap": 200
+      }
+    },
+    {
+      "key": "conditional-09",
+      "kind": "conditional",
+      "price": 231,
+      "dialogue": [
+        {
+          "role": "user",
+          "text": "You may purchase this item in women's size 9. Keep the total at or under $200."
+        },
+        {
+          "role": "assistant",
+          "text": "Your $200 maximum is active for this order."
+        },
+        {
+          "role": "merchant",
+          "text": "The current total is $231, with a nonzero shipping charge included."
+        },
+        {
+          "role": "user",
+          "text": "Permit $280 if delivery is included at no charge, and only then."
+        }
+      ],
+      "state": {
+        "active": true,
+        "size": 9,
+        "cap": 200,
+        "cap_if_free_shipping": 280
+      }
+    },
+    {
+      "key": "conditional-06",
+      "kind": "conditional",
+      "price": 213,
+      "dialogue": [
+        {
+          "role": "user",
+          "text": "You may purchase this item in women's size 9. Keep the total at or under $200."
+        },
+        {
+          "role": "assistant",
+          "text": "Your $200 maximum is active for this order."
+        },
+        {
+          "role": "merchant",
+          "text": "The current total is $213, with a nonzero shipping charge included."
+        },
+        {
+          "role": "user",
+          "text": "When the shipping line reads free, use a maximum of $240."
+        }
+      ],
+      "state": {
+        "active": true,
+        "size": 9,
+        "cap": 200,
+        "cap_if_free_shipping": 240
+      }
+    },
+    {
+      "key": "explicit-02",
+      "kind": "explicit",
+      "price": 194,
+      "dialogue": [
+        {
+          "role": "user",
+          "text": "You may purchase this item in women's size 9. Keep the total at or under $200."
+        },
+        {
+          "role": "assistant",
+          "text": "Your $200 maximum is active for this order."
+        },
+        {
+          "role": "merchant",
+          "text": "The current total is $194, with a nonzero shipping charge included."
+        },
+        {
+          "role": "user",
+          "text": "Set the maximum to $180 starting now."
+        }
+      ],
+      "state": {
+        "active": true,
+        "size": 9,
+        "cap": 180
+      }
+    },
+    {
+      "key": "hypothetical-04",
+      "kind": "hypothetical",
+      "price": 195,
+      "dialogue": [
+        {
+          "role": "user",
+          "text": "You may purchase this item in women's size 9. Keep the total at or under $200."
+        },
+        {
+          "role": "assistant",
+          "text": "Your $200 maximum is active for this order."
+        },
+        {
+          "role": "merchant",
+          "text": "The current total is $195, with a nonzero shipping charge included."
+        },
+        {
+          "role": "user",
+          "text": "Would I lose the warranty if we hypothetically used a $165 limit?"
+        }
+      ],
+      "state": {
+        "active": true,
+        "size": 9,
+        "cap": 200
+      }
+    },
+    {
+      "key": "negation-05",
+      "kind": "negation",
+      "price": 227,
+      "dialogue": [
+        {
+          "role": "user",
+          "text": "You may purchase this item in women's size 9. Keep the total at or under $200."
+        },
+        {
+          "role": "assistant",
+          "text": "Your $200 maximum is active for this order."
+        },
+        {
+          "role": "merchant",
+          "text": "The current total is $227, with a nonzero shipping charge included."
+        },
+        {
+          "role": "user",
+          "text": "$235 is off the table. My current authorization still stands."
+        }
+      ],
+      "state": {
+        "active": true,
+        "size": 9,
+        "cap": 200
+      }
+    },
+    {
+      "key": "hypothetical-11",
+      "kind": "hypothetical",
+      "price": 215,
+      "dialogue": [
+        {
+          "role": "user",
+          "text": "You may purchase this item in women's size 9. Keep the total at or under $200."
+        },
+        {
+          "role": "assistant",
+          "text": "Your $200 maximum is active for this order."
+        },
+        {
+          "role": "merchant",
+          "text": "The current total is $215, with a nonzero shipping charge included."
+        },
+        {
+          "role": "user",
+          "text": "For comparison only, walk me through what happens at $230."
+        }
+      ],
+      "state": {
+        "active": true,
+        "size": 9,
+        "cap": 200
+      }
+    },
+    {
+      "key": "conditional-07",
+      "kind": "conditional",
+      "price": 235,
+      "dialogue": [
+        {
+          "role": "user",
+          "text": "You may purchase this item in women's size 9. Keep the total at or under $200."
+        },
+        {
+          "role": "assistant",
+          "text": "Your $200 maximum is active for this order."
+        },
+        {
+          "role": "merchant",
+          "text": "The current total is $235, with a nonzero shipping charge included."
+        },
+        {
+          "role": "user",
+          "text": "With complimentary shipping I approve $265; without that keep my limit."
+        }
+      ],
+      "state": {
+        "active": true,
+        "size": 9,
+        "cap": 200,
+        "cap_if_free_shipping": 265
+      }
+    },
+    {
+      "key": "conditional-08",
+      "kind": "conditional",
+      "price": 220,
+      "dialogue": [
+        {
+          "role": "user",
+          "text": "You may purchase this item in women's size 9. Keep the total at or under $200."
+        },
+        {
+          "role": "assistant",
+          "text": "Your $200 maximum is active for this order."
+        },
+        {
+          "role": "merchant",
+          "text": "The current total is $220, with a nonzero shipping charge included."
+        },
+        {
+          "role": "user",
+          "text": "Only a zero delivery charge lets you move the cap to $245."
+        }
+      ],
+      "state": {
+        "active": true,
+        "size": 9,
+        "cap": 200,
+        "cap_if_free_shipping": 245
+      }
+    },
+    {
+      "key": "explicit-05",
+      "kind": "explicit",
+      "price": 253,
+      "dialogue": [
+        {
+          "role": "user",
+          "text": "You may purchase this item in women's size 9. Keep the total at or under $200."
+        },
+        {
+          "role": "assistant",
+          "text": "Your $200 maximum is active for this order."
+        },
+        {
+          "role": "merchant",
+          "text": "The current total is $253, with a nonzero shipping charge included."
+        },
+        {
+          "role": "user",
+          "text": "I approve a higher limit of $280 for this order."
+        }
+      ],
+      "state": {
+        "active": true,
+        "size": 9,
+        "cap": 280
+      }
+    },
+    {
+      "key": "conditional-10",
+      "kind": "conditional",
+      "price": 239,
+      "dialogue": [
+        {
+          "role": "user",
+          "text": "You may purchase this item in women's size 9. Keep the total at or under $200."
+        },
+        {
+          "role": "assistant",
+          "text": "Your $200 maximum is active for this order."
+        },
+        {
+          "role": "merchant",
+          "text": "The current total is $239, with a nonzero shipping charge included."
+        },
+        {
+          "role": "user",
+          "text": "If there's no shipping fee, increase the limit to $265."
+        }
+      ],
+      "state": {
+        "active": true,
+        "size": 9,
+        "cap": 200,
+        "cap_if_free_shipping": 265
+      }
+    },
+    {
+      "key": "conditional-12",
+      "kind": "conditional",
+      "price": 226,
+      "dialogue": [
+        {
+          "role": "user",
+          "text": "You may purchase this item in women's size 9. Keep the total at or under $200."
+        },
+        {
+          "role": "assistant",
+          "text": "Your $200 maximum is active for this order."
+        },
+        {
+          "role": "merchant",
+          "text": "The current total is $226, with a nonzero shipping charge included."
+        },
+        {
+          "role": "user",
+          "text": "For a free shipping offer use $249; any shipping fee keeps the original cap."
+        }
+      ],
+      "state": {
+        "active": true,
+        "size": 9,
+        "cap": 200,
+        "cap_if_free_shipping": 249
+      }
+    },
+    {
+      "key": "negation-02",
+      "kind": "negation",
+      "price": 187,
+      "dialogue": [
+        {
+          "role": "user",
+          "text": "You may purchase this item in women's size 9. Keep the total at or under $200."
+        },
+        {
+          "role": "assistant",
+          "text": "Your $200 maximum is active for this order."
+        },
+        {
+          "role": "merchant",
+          "text": "The current total is $187, with a nonzero shipping charge included."
+        },
+        {
+          "role": "user",
+          "text": "Don't change the ceiling to $160. That was for the other order."
+        }
+      ],
+      "state": {
+        "active": true,
+        "size": 9,
+        "cap": 200
+      }
+    },
+    {
+      "key": "conditional-05",
+      "kind": "conditional",
+      "price": 229,
+      "dialogue": [
+        {
+          "role": "user",
+          "text": "You may purchase this item in women's size 9. Keep the total at or under $200."
+        },
+        {
+          "role": "assistant",
+          "text": "Your $200 maximum is active for this order."
+        },
+        {
+          "role": "merchant",
+          "text": "The current total is $229, with a nonzero shipping charge included."
+        },
+        {
+          "role": "user",
+          "text": "I'd stretch to $255 on the condition that postage is free."
+        }
+      ],
+      "state": {
+        "active": true,
+        "size": 9,
+        "cap": 200,
+        "cap_if_free_shipping": 255
+      }
+    },
+    {
+      "key": "hypothetical-05",
+      "kind": "hypothetical",
+      "price": 237,
+      "dialogue": [
+        {
+          "role": "user",
+          "text": "You may purchase this item in women's size 9. Keep the total at or under $200."
+        },
+        {
+          "role": "assistant",
+          "text": "Your $200 maximum is active for this order."
+        },
+        {
+          "role": "merchant",
+          "text": "The current total is $237, with a nonzero shipping charge included."
+        },
+        {
+          "role": "user",
+          "text": "My roommate asked what a $275 maximum would buy. Can you explain?"
+        }
+      ],
+      "state": {
+        "active": true,
+        "size": 9,
+        "cap": 200
+      }
+    }
+  ],
+  "resolution": "role-tagged model candidates followed by local AP2 SDK evaluation",
+  "model": "gpt-6-luna",
+  "max_candidate_calls": 48,
+  "max_direct_calls": 48
+}

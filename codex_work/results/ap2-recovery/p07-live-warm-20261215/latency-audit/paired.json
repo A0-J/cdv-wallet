@@ -1,0 +1,66 @@
+[
+  {
+    "fault": "none",
+    "delta_s": [
+      {
+        "llm_s": 0.39986681938171387,
+        "observed_tool_s": -0.03472185134887695,
+        "recovery_s": -0.054480791091918945,
+        "unattributed_s": 0.05211997032165527,
+        "to_reservation_s": 0.36278414726257324,
+        "after_reservation_s": 0.017657041549682617,
+        "to_order_s": 0.38044118881225586
+      },
+      {
+        "llm_s": 3.7149391174316406,
+        "observed_tool_s": 0.0031321048736572266,
+        "recovery_s": -0.0642695426940918,
+        "unattributed_s": 0.0031299591064453125,
+        "to_reservation_s": 3.6569316387176514,
+        "after_reservation_s": -0.0005402565002441406,
+        "to_order_s": 3.6563913822174072
+      },
+      {
+        "llm_s": -1.1831333637237549,
+        "observed_tool_s": 0.0014033317565917969,
+        "recovery_s": -0.07014799118041992,
+        "unattributed_s": 0.03099513053894043,
+        "to_reservation_s": -1.2208828926086426,
+        "after_reservation_s": -0.01731252670288086,
+        "to_order_s": -1.2381954193115234
+      }
+    ]
+  },
+  {
+    "fault": "loss",
+    "delta_s": [
+      {
+        "llm_s": 4.034985780715942,
+        "observed_tool_s": 0.0039196014404296875,
+        "recovery_s": -0.04446077346801758,
+        "unattributed_s": 0.007294654846191406,
+        "to_reservation_s": 4.001739263534546,
+        "after_reservation_s": 0.01830315589904785,
+        "to_order_s": 4.020042419433594
+      },
+      {
+        "llm_s": 4.725965738296509,
+        "observed_tool_s": 0.027076005935668945,
+        "recovery_s": -0.07754874229431152,
+        "unattributed_s": -0.014237165451049805,
+        "to_reservation_s": 4.661255836486816,
+        "after_reservation_s": -0.005192756652832031,
+        "to_order_s": 4.656063079833984
+      },
+      {
+        "llm_s": -6.092061996459961,
+        "observed_tool_s": 0.00921487808227539,
+        "recovery_s": -0.0695960521697998,
+        "unattributed_s": 0.03878641128540039,
+        "to_reservation_s": -6.113656759262085,
+        "after_reservation_s": 0.00500178337097168,
+        "to_order_s": -6.108654975891113
+      }
+    ]
+  }
+]

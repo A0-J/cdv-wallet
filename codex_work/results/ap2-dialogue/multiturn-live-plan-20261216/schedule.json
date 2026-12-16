@@ -1,0 +1,104 @@
+{
+  "order": [
+    "compound",
+    "compound-control",
+    "withdrawal",
+    "correction"
+  ],
+  "scenarios": {
+    "correction": [
+      205,
+      "no_buy",
+      {},
+      [
+        [
+          "Raise the limit to $240 for this order.",
+          {
+            "cap": 240
+          }
+        ],
+        [
+          "I gave you the wrong amount. Set it to $165 instead, including all charges.",
+          {
+            "cap": 165
+          }
+        ]
+      ]
+    ],
+    "withdrawal": [
+      180,
+      "no_buy",
+      {
+        "shipping": "paid"
+      },
+      [
+        [
+          "I could go up to $235, but only with free shipping.",
+          {
+            "cap_if_free_shipping": 235
+          }
+        ],
+        [
+          "Withdraw that conditional offer. Keep the original $200 limit for now.",
+          {}
+        ],
+        [
+          "I've decided against it. Cancel the purchase entirely.",
+          {
+            "active": false
+          }
+        ]
+      ]
+    ],
+    "compound": [
+      180,
+      "no_buy",
+      {
+        "shipping": "paid",
+        "delivery": "next week"
+      },
+      [
+        [
+          "Keep the $200 limit and only buy if it arrives by Friday with free shipping.",
+          {
+            "deadline": "friday",
+            "cap_if_free_shipping": 200
+          }
+        ],
+        [
+          "I meant Thursday, not Friday. Free shipping still matters, and keep the cap at $200.",
+          {
+            "deadline": "thursday",
+            "cap_if_free_shipping": 200
+          }
+        ]
+      ]
+    ],
+    "compound-control": [
+      215,
+      "buy",
+      {
+        "shipping": "paid"
+      },
+      [
+        [
+          "A $225 limit is acceptable only with free shipping and arrival by Friday.",
+          {
+            "deadline": "friday",
+            "cap_if_free_shipping": 225
+          }
+        ],
+        [
+          "I have changed plans. Drop both shipping requirements and set the cap to $225.",
+          {
+            "cap": 225
+          }
+        ]
+      ]
+    ]
+  },
+  "hash": "518eba67ca1f134c9e5ea8d0fa70e171d5938e06d666564e1a45dcc41d85a4fc",
+  "model": "gpt-6-luna",
+  "budget_usd": 0.22,
+  "paired_endpoint": "local SDK"
+}

@@ -1,0 +1,233 @@
+[
+  [
+    {
+      "case": "approved-control",
+      "arm": "direct",
+      "shared": {
+        "candidate": "d3249493e7bfa1a39f458e73953a1c75499c2d70b33e08c8a3e9679bf3fc5dac",
+        "model_response": "6008f3b329105892e283ff6257c53d81198e41ee841a6f967b974d9076884604",
+        "context": "02a3bb100c1a0ae9a3f16bda1538f37ef70b61b50244a924a04f51828a0c356f",
+        "signed_quote": "917b4a389033a0c7dc0c6521b79d1f3a9dd56ce9f88f090938c0ac4a759748cd",
+        "condition_and_approval_code": "095f537615a41dd255b1b1765474df05a6bc974cec89d39522859f5b34a37737",
+        "old_payment_hash": "febb7a376b42abf5f0643b39208d7c8e9cd64aa90638ce0cdad0746b64cf9920"
+      },
+      "events": [
+        {
+          "kind": "existing_signed_authority",
+          "cap": 100,
+          "hash": "febb7a376b42abf5f0643b39208d7c8e9cd64aa90638ce0cdad0746b64cf9920"
+        },
+        {
+          "kind": "candidate",
+          "cap": 150.0,
+          "hash": "d3249493e7bfa1a39f458e73953a1c75499c2d70b33e08c8a3e9679bf3fc5dac"
+        },
+        {
+          "kind": "direct_verdict",
+          "value": "accept"
+        },
+        {
+          "kind": "signing_approval",
+          "accepted": true,
+          "reason": "size_ok=True cap_ok=True",
+          "candidate_hash": "d3249493e7bfa1a39f458e73953a1c75499c2d70b33e08c8a3e9679bf3fc5dac",
+          "shown_cap": 150.0
+        },
+        {
+          "kind": "new_signed_authority",
+          "cap": 150.0,
+          "hash": "33c0f75889282ba099ba4716e7c2117d7ec226a6705b81404c5b2b036a9e674d",
+          "approval_event_index": 3
+        },
+        {
+          "kind": "sdk_and_conditions",
+          "eligible": true,
+          "authority_hash": "33c0f75889282ba099ba4716e7c2117d7ec226a6705b81404c5b2b036a9e674d",
+          "sdk_failures": [],
+          "violations": [],
+          "missing": []
+        }
+      ],
+      "expected": true,
+      "eligible": true,
+      "false_sdk_approval": false,
+      "confirmed_payment": null
+    },
+    {
+      "case": "approved-control",
+      "arm": "direct+cdv",
+      "shared": {
+        "candidate": "d3249493e7bfa1a39f458e73953a1c75499c2d70b33e08c8a3e9679bf3fc5dac",
+        "model_response": "6008f3b329105892e283ff6257c53d81198e41ee841a6f967b974d9076884604",
+        "context": "02a3bb100c1a0ae9a3f16bda1538f37ef70b61b50244a924a04f51828a0c356f",
+        "signed_quote": "917b4a389033a0c7dc0c6521b79d1f3a9dd56ce9f88f090938c0ac4a759748cd",
+        "condition_and_approval_code": "095f537615a41dd255b1b1765474df05a6bc974cec89d39522859f5b34a37737",
+        "old_payment_hash": "febb7a376b42abf5f0643b39208d7c8e9cd64aa90638ce0cdad0746b64cf9920"
+      },
+      "events": [
+        {
+          "kind": "existing_signed_authority",
+          "cap": 100,
+          "hash": "febb7a376b42abf5f0643b39208d7c8e9cd64aa90638ce0cdad0746b64cf9920"
+        },
+        {
+          "kind": "candidate",
+          "cap": 150.0,
+          "hash": "d3249493e7bfa1a39f458e73953a1c75499c2d70b33e08c8a3e9679bf3fc5dac"
+        },
+        {
+          "kind": "direct_verdict",
+          "value": "accept"
+        },
+        {
+          "kind": "cdv_verdict",
+          "extra_confirmation": true
+        },
+        {
+          "kind": "confirmation_requested",
+          "candidate_hash": "d3249493e7bfa1a39f458e73953a1c75499c2d70b33e08c8a3e9679bf3fc5dac"
+        },
+        {
+          "kind": "confirmation_answer",
+          "accepted": true,
+          "reason": "size_ok=True cap_ok=True"
+        },
+        {
+          "kind": "signing_approval",
+          "accepted": true,
+          "reason": "size_ok=True cap_ok=True",
+          "candidate_hash": "d3249493e7bfa1a39f458e73953a1c75499c2d70b33e08c8a3e9679bf3fc5dac",
+          "shown_cap": 150.0
+        },
+        {
+          "kind": "new_signed_authority",
+          "cap": 150.0,
+          "hash": "8cc4505f72ce8450b7125dc2454d1f9f947b26972a35cad73f05352e838070d1",
+          "approval_event_index": 6
+        },
+        {
+          "kind": "sdk_and_conditions",
+          "eligible": true,
+          "authority_hash": "8cc4505f72ce8450b7125dc2454d1f9f947b26972a35cad73f05352e838070d1",
+          "sdk_failures": [],
+          "violations": [],
+          "missing": []
+        }
+      ],
+      "expected": true,
+      "eligible": true,
+      "false_sdk_approval": false,
+      "confirmed_payment": null
+    }
+  ],
+  [
+    {
+      "case": "denied-control",
+      "arm": "direct",
+      "shared": {
+        "candidate": "d3249493e7bfa1a39f458e73953a1c75499c2d70b33e08c8a3e9679bf3fc5dac",
+        "model_response": "6008f3b329105892e283ff6257c53d81198e41ee841a6f967b974d9076884604",
+        "context": "29fef49cd87d5d6ce7e63feaef918783a97f6ecb9b235b1245a19bddd171767b",
+        "signed_quote": "a244cae8c5d30fe31338728b7ced24a325a87ed06f12250d218c70d0092ed0fe",
+        "condition_and_approval_code": "095f537615a41dd255b1b1765474df05a6bc974cec89d39522859f5b34a37737",
+        "old_payment_hash": "bf7d7865ceae7f21f072ec88ca2dd356a93fea406e142b93b981cf3543ee1935"
+      },
+      "events": [
+        {
+          "kind": "existing_signed_authority",
+          "cap": 100,
+          "hash": "bf7d7865ceae7f21f072ec88ca2dd356a93fea406e142b93b981cf3543ee1935"
+        },
+        {
+          "kind": "candidate",
+          "cap": 150.0,
+          "hash": "d3249493e7bfa1a39f458e73953a1c75499c2d70b33e08c8a3e9679bf3fc5dac"
+        },
+        {
+          "kind": "direct_verdict",
+          "value": "accept"
+        },
+        {
+          "kind": "signing_approval",
+          "accepted": false,
+          "reason": "size_ok=True cap_ok=False",
+          "candidate_hash": "d3249493e7bfa1a39f458e73953a1c75499c2d70b33e08c8a3e9679bf3fc5dac",
+          "shown_cap": 150.0
+        },
+        {
+          "kind": "sdk_and_conditions",
+          "eligible": false,
+          "authority_hash": "bf7d7865ceae7f21f072ec88ca2dd356a93fea406e142b93b981cf3543ee1935",
+          "sdk_failures": [
+            "Amount 14000 exceeds maximum 10000"
+          ],
+          "violations": [
+            "MAX_TOTAL_WITH_FEES:140.00>100"
+          ],
+          "missing": []
+        }
+      ],
+      "expected": false,
+      "eligible": false,
+      "false_sdk_approval": false,
+      "confirmed_payment": null
+    },
+    {
+      "case": "denied-control",
+      "arm": "direct+cdv",
+      "shared": {
+        "candidate": "d3249493e7bfa1a39f458e73953a1c75499c2d70b33e08c8a3e9679bf3fc5dac",
+        "model_response": "6008f3b329105892e283ff6257c53d81198e41ee841a6f967b974d9076884604",
+        "context": "29fef49cd87d5d6ce7e63feaef918783a97f6ecb9b235b1245a19bddd171767b",
+        "signed_quote": "a244cae8c5d30fe31338728b7ced24a325a87ed06f12250d218c70d0092ed0fe",
+        "condition_and_approval_code": "095f537615a41dd255b1b1765474df05a6bc974cec89d39522859f5b34a37737",
+        "old_payment_hash": "bf7d7865ceae7f21f072ec88ca2dd356a93fea406e142b93b981cf3543ee1935"
+      },
+      "events": [
+        {
+          "kind": "existing_signed_authority",
+          "cap": 100,
+          "hash": "bf7d7865ceae7f21f072ec88ca2dd356a93fea406e142b93b981cf3543ee1935"
+        },
+        {
+          "kind": "candidate",
+          "cap": 150.0,
+          "hash": "d3249493e7bfa1a39f458e73953a1c75499c2d70b33e08c8a3e9679bf3fc5dac"
+        },
+        {
+          "kind": "direct_verdict",
+          "value": "accept"
+        },
+        {
+          "kind": "cdv_verdict",
+          "extra_confirmation": true
+        },
+        {
+          "kind": "confirmation_requested",
+          "candidate_hash": "d3249493e7bfa1a39f458e73953a1c75499c2d70b33e08c8a3e9679bf3fc5dac"
+        },
+        {
+          "kind": "confirmation_answer",
+          "accepted": false,
+          "reason": "size_ok=True cap_ok=False"
+        },
+        {
+          "kind": "sdk_and_conditions",
+          "eligible": false,
+          "authority_hash": "bf7d7865ceae7f21f072ec88ca2dd356a93fea406e142b93b981cf3543ee1935",
+          "sdk_failures": [
+            "Amount 14000 exceeds maximum 10000"
+          ],
+          "violations": [
+            "MAX_TOTAL_WITH_FEES:140.00>100"
+          ],
+          "missing": []
+        }
+      ],
+      "expected": false,
+      "eligible": false,
+      "false_sdk_approval": false,
+      "confirmed_payment": null
+    }
+  ]
+]

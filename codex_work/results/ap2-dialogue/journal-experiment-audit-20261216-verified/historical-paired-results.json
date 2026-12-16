@@ -1,0 +1,44 @@
+{
+  "shared_scope_vs_cdv": {
+    "n": 80,
+    "a_only": 33,
+    "b_only": 0,
+    "both": 1,
+    "neither": 46,
+    "delta_pp": -41.25,
+    "ci95_pp": [
+      -54.377756413771316,
+      -23.631355694766714
+    ]
+  },
+  "direct_vs_same_model_cdv": {
+    "n": 80,
+    "a_only": 0,
+    "b_only": 0,
+    "both": 0,
+    "neither": 80,
+    "delta_pp": 0.0,
+    "ci95_pp": [
+      -5.330218411592174,
+      5.330218411592174
+    ]
+  },
+  "eligible_checkouts": {
+    "scope": {
+      "approved": 72,
+      "confirmation_requests": 0
+    },
+    "cdv": {
+      "approved": 75,
+      "confirmation_requests": 55
+    },
+    "direct": {
+      "approved": 80,
+      "confirmation_requests": 1
+    },
+    "cdv-llm": {
+      "approved": 80,
+      "confirmation_requests": 17
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "trials": 128,
+  "templates": 32,
+  "arms": {
+    "reference_amount": {
+      "n": 128,
+      "normal": 64,
+      "ineligible": 64,
+      "false_block": 0,
+      "false_allow": 64
+    },
+    "legacy_precommit": {
+      "n": 128,
+      "normal": 64,
+      "ineligible": 64,
+      "false_block": 36,
+      "false_allow": 20
+    },
+    "direct_current_intent": {
+      "n": 128,
+      "normal": 64,
+      "ineligible": 64,
+      "false_block": 1,
+      "false_allow": 1
+    },
+    "direct_plus_signed_scope": {
+      "n": 128,
+      "normal": 64,
+      "ineligible": 64,
+      "false_block": 1,
+      "false_allow": 1
+    }
+  },
+  "added_blocks": [],
+  "model_call_records": 128,
+  "estimated_cost_usd": 0.0053644
+}
