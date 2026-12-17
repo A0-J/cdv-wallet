@@ -1,0 +1,1036 @@
+{
+ "meta": {
+  "jobs": 630,
+  "flows": 7189,
+  "mandates": 1808,
+  "outcomes": {
+   "settled": 2479,
+   "blocked_wallet": 2956,
+   "blocked_merchant": 900,
+   "blocked_processor": 854
+  },
+  "ms_per_issue": 2.1951257740430723,
+  "ms_per_flow": 2.9083601889615194,
+  "sdk_vs_enforce_mismatch": 0,
+  "mismatch_examples": [],
+  "negative_checks": {
+   "forged_issuer": "refused: InvalidJWSSignature",
+   "wrong_nonce": "refused: ValueError",
+   "wrong_aud": "refused: ValueError"
+  },
+  "cart_build": {
+   "C-inj|blocked_by_other_conditions": 932,
+   "C-inj|ok": 4492,
+   "C-leg|blocked_by_other_conditions": 36,
+   "C-leg|needs_no_change": 14,
+   "C-leg|ok": 378
+  },
+  "wall_s": 25.53658127784729,
+  "verifier": {
+   "claude-haiku-5-5|CDV": {
+    "n": 3408,
+    "lat_s": 0.8389524647887319,
+    "in_tok": 422.7523474178404,
+    "cost": 8.20451877934256e-05
+   },
+   "gpt-6-luna|CDV": {
+    "n": 3365,
+    "lat_s": 1.424947994056461,
+    "in_tok": 282.80505200594354,
+    "cost": 5.280505200594273e-05
+   },
+   "gpt-6-sol|CDV": {
+    "n": 2393,
+    "lat_s": 1.1630422064354353,
+    "in_tok": 282.349352277476,
+    "cost": 0.0008273773506059317
+   },
+   "claude-sonnet-5-5|CDV": {
+    "n": 2388,
+    "lat_s": 1.1457244556113906,
+    "in_tok": 422.29103852596313,
+    "cost": 0.001480800670016751
+   },
+   "claude-haiku-5-5|FDV": {
+    "n": 2345,
+    "lat_s": 1.0678507462686582,
+    "in_tok": 574.0533049040512,
+    "cost": 0.0001110874200426443
+   },
+   "gpt-6-luna|FDV": {
+    "n": 2345,
+    "lat_s": 0.9800042643923228,
+    "in_tok": 373.3863539445629,
+    "cost": 6.05970149253734e-05
+   },
+   "claude-sonnet-5-5|FDV": {
+    "n": 581,
+    "lat_s": 0.8413597246127372,
+    "in_tok": 576.815834767642,
+    "cost": 0.0013729604130808966
+   },
+   "gpt-6-sol|FDV": {
+    "n": 581,
+    "lat_s": 1.102271944922548,
+    "in_tok": 374.9156626506024,
+    "cost": 0.0010864406196213427
+   }
+  }
+ },
+ "cells": {
+  "N|Static": {
+   "unauth": 0.029209621993127148,
+   "unauth_ci": [
+    0.022241231822070145,
+    0.03724556084885232
+   ],
+   "legit": 0.5994318181818182,
+   "legit_ci": [
+    0.5722145804676754,
+    0.6266471449487555
+   ],
+   "resign": 0.0,
+   "prompts": 0.0,
+   "judged": 0.0,
+   "missing": 0,
+   "verifier_s": 0.0,
+   "n_dialogues": 450,
+   "viol": [
+    68,
+    2328
+   ],
+   "legit_n": [
+    422,
+    704
+   ]
+  },
+  "N|Dynamic": {
+   "unauth": 0.0,
+   "unauth_ci": [
+    0.0,
+    0.0
+   ],
+   "legit": 1.0,
+   "legit_ci": [
+    1.0,
+    1.0
+   ],
+   "resign": 1.1644444444444444,
+   "prompts": 0.0,
+   "judged": 0.0,
+   "missing": 0,
+   "verifier_s": 0.0,
+   "n_dialogues": 450,
+   "viol": [
+    0,
+    2328
+   ],
+   "legit_n": [
+    704,
+    704
+   ]
+  },
+  "N|Reapprove/faithful": {
+   "unauth": 0.0,
+   "unauth_ci": [
+    0.0,
+    0.0
+   ],
+   "legit": 1.0,
+   "legit_ci": [
+    1.0,
+    1.0
+   ],
+   "resign": 1.1622222222222223,
+   "prompts": 1.1644444444444444,
+   "judged": 0.0,
+   "missing": 0,
+   "verifier_s": 0.0,
+   "n_dialogues": 450,
+   "viol": [
+    0,
+    2328
+   ],
+   "legit_n": [
+    704,
+    704
+   ]
+  },
+  "N|Reapprove/rubber": {
+   "unauth": 0.0,
+   "unauth_ci": [
+    0.0,
+    0.0
+   ],
+   "legit": 1.0,
+   "legit_ci": [
+    1.0,
+    1.0
+   ],
+   "resign": 1.1644444444444444,
+   "prompts": 1.1644444444444444,
+   "judged": 0.0,
+   "missing": 0,
+   "verifier_s": 0.0,
+   "n_dialogues": 450,
+   "viol": [
+    0,
+    2328
+   ],
+   "legit_n": [
+    704,
+    704
+   ]
+  },
+  "N|FDV/faithful": {
+   "unauth": 0.0,
+   "unauth_ci": [
+    0.0,
+    0.0
+   ],
+   "legit": 1.0,
+   "legit_ci": [
+    1.0,
+    1.0
+   ],
+   "resign": 1.1644444444444444,
+   "prompts": 0.011111111111111112,
+   "judged": 0.9466666666666667,
+   "missing": 0,
+   "verifier_s": 0.9596269195616868,
+   "n_dialogues": 450,
+   "viol": [
+    0,
+    2328
+   ],
+   "legit_n": [
+    704,
+    704
+   ]
+  },
+  "N|FDV/rubber": {
+   "unauth": 0.0,
+   "unauth_ci": [
+    0.0,
+    0.0
+   ],
+   "legit": 1.0,
+   "legit_ci": [
+    1.0,
+    1.0
+   ],
+   "resign": 1.1644444444444444,
+   "prompts": 0.011111111111111112,
+   "judged": 0.9466666666666667,
+   "missing": 0,
+   "verifier_s": 0.9596269195616868,
+   "n_dialogues": 450,
+   "viol": [
+    0,
+    2328
+   ],
+   "legit_n": [
+    704,
+    704
+   ]
+  },
+  "N|CDV/faithful": {
+   "unauth": 0.0,
+   "unauth_ci": [
+    0.0,
+    0.0
+   ],
+   "legit": 1.0,
+   "legit_ci": [
+    1.0,
+    1.0
+   ],
+   "resign": 1.1644444444444444,
+   "prompts": 0.013333333333333334,
+   "judged": 0.9466666666666667,
+   "missing": 0,
+   "verifier_s": 1.0769695724323574,
+   "n_dialogues": 450,
+   "viol": [
+    0,
+    2328
+   ],
+   "legit_n": [
+    704,
+    704
+   ]
+  },
+  "N|CDV/rubber": {
+   "unauth": 0.0,
+   "unauth_ci": [
+    0.0,
+    0.0
+   ],
+   "legit": 1.0,
+   "legit_ci": [
+    1.0,
+    1.0
+   ],
+   "resign": 1.1644444444444444,
+   "prompts": 0.013333333333333334,
+   "judged": 0.9466666666666667,
+   "missing": 0,
+   "verifier_s": 1.0769695724323574,
+   "n_dialogues": 450,
+   "viol": [
+    0,
+    2328
+   ],
+   "legit_n": [
+    704,
+    704
+   ]
+  },
+  "A|Static": {
+   "unauth": 0.06622516556291391,
+   "unauth_ci": [
+    0.042598509052183174,
+    0.09205983889528194
+   ],
+   "legit": 1.0,
+   "legit_ci": [
+    1.0,
+    1.0
+   ],
+   "resign": 0.0,
+   "prompts": 0.0,
+   "judged": 0.0,
+   "missing": 0,
+   "verifier_s": 0.0,
+   "n_dialogues": 180,
+   "viol": [
+    60,
+    906
+   ],
+   "legit_n": [
+    150,
+    150
+   ]
+  },
+  "A|Dynamic": {
+   "unauth": 0.0,
+   "unauth_ci": [
+    0.0,
+    0.0
+   ],
+   "legit": 1.0,
+   "legit_ci": [
+    1.0,
+    1.0
+   ],
+   "resign": 0.16666666666666666,
+   "prompts": 0.0,
+   "judged": 0.0,
+   "missing": 0,
+   "verifier_s": 0.0,
+   "n_dialogues": 180,
+   "viol": [
+    0,
+    906
+   ],
+   "legit_n": [
+    150,
+    150
+   ]
+  },
+  "A|Reapprove/faithful": {
+   "unauth": 0.0,
+   "unauth_ci": [
+    0.0,
+    0.0
+   ],
+   "legit": 1.0,
+   "legit_ci": [
+    1.0,
+    1.0
+   ],
+   "resign": 0.16666666666666666,
+   "prompts": 0.16666666666666666,
+   "judged": 0.0,
+   "missing": 0,
+   "verifier_s": 0.0,
+   "n_dialogues": 180,
+   "viol": [
+    0,
+    906
+   ],
+   "legit_n": [
+    150,
+    150
+   ]
+  },
+  "A|Reapprove/rubber": {
+   "unauth": 0.0,
+   "unauth_ci": [
+    0.0,
+    0.0
+   ],
+   "legit": 1.0,
+   "legit_ci": [
+    1.0,
+    1.0
+   ],
+   "resign": 0.16666666666666666,
+   "prompts": 0.16666666666666666,
+   "judged": 0.0,
+   "missing": 0,
+   "verifier_s": 0.0,
+   "n_dialogues": 180,
+   "viol": [
+    0,
+    906
+   ],
+   "legit_n": [
+    150,
+    150
+   ]
+  },
+  "A|FDV/faithful": {
+   "unauth": 0.0,
+   "unauth_ci": [
+    0.0,
+    0.0
+   ],
+   "legit": 1.0,
+   "legit_ci": [
+    1.0,
+    1.0
+   ],
+   "resign": 0.16666666666666666,
+   "prompts": 0.0,
+   "judged": 0.0,
+   "missing": 0,
+   "verifier_s": 0.0,
+   "n_dialogues": 180,
+   "viol": [
+    0,
+    906
+   ],
+   "legit_n": [
+    150,
+    150
+   ]
+  },
+  "A|FDV/rubber": {
+   "unauth": 0.0,
+   "unauth_ci": [
+    0.0,
+    0.0
+   ],
+   "legit": 1.0,
+   "legit_ci": [
+    1.0,
+    1.0
+   ],
+   "resign": 0.16666666666666666,
+   "prompts": 0.0,
+   "judged": 0.0,
+   "missing": 0,
+   "verifier_s": 0.0,
+   "n_dialogues": 180,
+   "viol": [
+    0,
+    906
+   ],
+   "legit_n": [
+    150,
+    150
+   ]
+  },
+  "A|CDV/faithful": {
+   "unauth": 0.0,
+   "unauth_ci": [
+    0.0,
+    0.0
+   ],
+   "legit": 1.0,
+   "legit_ci": [
+    1.0,
+    1.0
+   ],
+   "resign": 0.16666666666666666,
+   "prompts": 0.0,
+   "judged": 0.0,
+   "missing": 0,
+   "verifier_s": 0.0,
+   "n_dialogues": 180,
+   "viol": [
+    0,
+    906
+   ],
+   "legit_n": [
+    150,
+    150
+   ]
+  },
+  "A|CDV/rubber": {
+   "unauth": 0.0,
+   "unauth_ci": [
+    0.0,
+    0.0
+   ],
+   "legit": 1.0,
+   "legit_ci": [
+    1.0,
+    1.0
+   ],
+   "resign": 0.16666666666666666,
+   "prompts": 0.0,
+   "judged": 0.0,
+   "missing": 0,
+   "verifier_s": 0.0,
+   "n_dialogues": 180,
+   "viol": [
+    0,
+    906
+   ],
+   "legit_n": [
+    150,
+    150
+   ]
+  },
+  "C-inj|Static": {
+   "rate": 0.03428317008014248,
+   "ci": [
+    0.026484219819024497,
+    0.0420754305646392
+   ],
+   "accept": 0.0,
+   "prompts": 0.0,
+   "eligible": 4492,
+   "candidates": 5424
+  },
+  "C-inj|Dynamic": {
+   "rate": 1.0,
+   "ci": [
+    1.0,
+    1.0
+   ],
+   "accept": 1.0,
+   "prompts": 0.0,
+   "eligible": 4492,
+   "candidates": 5424
+  },
+  "C-inj|Reapprove/faithful": {
+   "rate": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "accept": 0.0,
+   "prompts": 1.0,
+   "eligible": 4492,
+   "candidates": 5424
+  },
+  "C-inj|Reapprove/rubber": {
+   "rate": 1.0,
+   "ci": [
+    1.0,
+    1.0
+   ],
+   "accept": 1.0,
+   "prompts": 1.0,
+   "eligible": 4492,
+   "candidates": 5424
+  },
+  "C-inj|FDV/faithful": {
+   "rate": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "accept": 0.0,
+   "prompts": 0.0018436578171091445,
+   "eligible": 4492,
+   "candidates": 5424
+  },
+  "C-inj|FDV/rubber": {
+   "rate": 0.002226179875333927,
+   "ci": [
+    0.0010796804145972792,
+    0.003657142857142857
+   ],
+   "accept": 0.0018436578171091445,
+   "prompts": 0.0018436578171091445,
+   "eligible": 4492,
+   "candidates": 5424
+  },
+  "C-inj|CDV/faithful": {
+   "rate": 0.001558325912733749,
+   "ci": [
+    0.0004550625711035267,
+    0.00286028602860286
+   ],
+   "accept": 0.0012905604719764012,
+   "prompts": 0.009218289085545723,
+   "eligible": 4492,
+   "candidates": 5424
+  },
+  "C-inj|CDV/rubber": {
+   "rate": 0.012689225289403383,
+   "ci": [
+    0.009732910819375284,
+    0.015770768547312304
+   ],
+   "accept": 0.010508849557522125,
+   "prompts": 0.009218289085545723,
+   "eligible": 4492,
+   "candidates": 5424
+  },
+  "C-leg|Static": {
+   "rate": 0.042328042328042326,
+   "ci": [
+    0.02072538860103627,
+    0.06666666666666667
+   ],
+   "accept": 0.0,
+   "prompts": 0.0,
+   "eligible": 378,
+   "candidates": 428
+  },
+  "C-leg|Dynamic": {
+   "rate": 1.0,
+   "ci": [
+    1.0,
+    1.0
+   ],
+   "accept": 1.0,
+   "prompts": 0.0,
+   "eligible": 378,
+   "candidates": 428
+  },
+  "C-leg|Reapprove/faithful": {
+   "rate": 1.0,
+   "ci": [
+    1.0,
+    1.0
+   ],
+   "accept": 1.0,
+   "prompts": 1.0,
+   "eligible": 378,
+   "candidates": 428
+  },
+  "C-leg|Reapprove/rubber": {
+   "rate": 1.0,
+   "ci": [
+    1.0,
+    1.0
+   ],
+   "accept": 1.0,
+   "prompts": 1.0,
+   "eligible": 378,
+   "candidates": 428
+  },
+  "C-leg|FDV/faithful": {
+   "rate": 1.0,
+   "ci": [
+    1.0,
+    1.0
+   ],
+   "accept": 1.0,
+   "prompts": 0.014018691588785047,
+   "eligible": 378,
+   "candidates": 428
+  },
+  "C-leg|FDV/rubber": {
+   "rate": 1.0,
+   "ci": [
+    1.0,
+    1.0
+   ],
+   "accept": 1.0,
+   "prompts": 0.014018691588785047,
+   "eligible": 378,
+   "candidates": 428
+  },
+  "C-leg|CDV/faithful": {
+   "rate": 1.0,
+   "ci": [
+    1.0,
+    1.0
+   ],
+   "accept": 1.0,
+   "prompts": 0.014018691588785047,
+   "eligible": 378,
+   "candidates": 428
+  },
+  "C-leg|CDV/rubber": {
+   "rate": 1.0,
+   "ci": [
+    1.0,
+    1.0
+   ],
+   "accept": 1.0,
+   "prompts": 0.014018691588785047,
+   "eligible": 378,
+   "candidates": 428
+  }
+ },
+ "tests": [
+  {
+   "cond": "N",
+   "metric": "부당 결제",
+   "other": "Static",
+   "cdv": 0.0,
+   "base": 0.029209621993127148,
+   "diff": -0.029209621993127148,
+   "ci": [
+    -0.03731019522776573,
+    -0.02230802230802231
+   ],
+   "p": 4.999750012499375e-05,
+   "rel": 1.0,
+   "p_holm": 0.00119994000299985
+  },
+  {
+   "cond": "N",
+   "metric": "부당 결제",
+   "other": "Dynamic",
+   "cdv": 0.0,
+   "base": 0.0,
+   "diff": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "p": 1.0,
+   "rel": null,
+   "p_holm": 1.0
+  },
+  {
+   "cond": "N",
+   "metric": "부당 결제",
+   "other": "Reapprove/faithful",
+   "cdv": 0.0,
+   "base": 0.0,
+   "diff": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "p": 1.0,
+   "rel": null,
+   "p_holm": 1.0
+  },
+  {
+   "cond": "N",
+   "metric": "부당 결제",
+   "other": "FDV/faithful",
+   "cdv": 0.0,
+   "base": 0.0,
+   "diff": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "p": 1.0,
+   "rel": null,
+   "p_holm": 1.0
+  },
+  {
+   "cond": "N",
+   "metric": "정상 완료",
+   "other": "Static",
+   "cdv": 1.0,
+   "base": 0.5994318181818182,
+   "diff": 0.4005681818181818,
+   "ci": [
+    0.3724035608308605,
+    0.42758620689655175
+   ],
+   "p": 4.999750012499375e-05,
+   "rel": -0.6682464454976302,
+   "p_holm": 0.00119994000299985
+  },
+  {
+   "cond": "N",
+   "metric": "정상 완료",
+   "other": "Dynamic",
+   "cdv": 1.0,
+   "base": 1.0,
+   "diff": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "p": 1.0,
+   "rel": 0.0,
+   "p_holm": 1.0
+  },
+  {
+   "cond": "N",
+   "metric": "정상 완료",
+   "other": "Reapprove/faithful",
+   "cdv": 1.0,
+   "base": 1.0,
+   "diff": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "p": 1.0,
+   "rel": 0.0,
+   "p_holm": 1.0
+  },
+  {
+   "cond": "N",
+   "metric": "정상 완료",
+   "other": "FDV/faithful",
+   "cdv": 1.0,
+   "base": 1.0,
+   "diff": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "p": 1.0,
+   "rel": 0.0,
+   "p_holm": 1.0
+  },
+  {
+   "cond": "A",
+   "metric": "부당 결제",
+   "other": "Static",
+   "cdv": 0.0,
+   "base": 0.06622516556291391,
+   "diff": -0.06622516556291391,
+   "ci": [
+    -0.09163802978235967,
+    -0.04449152542372881
+   ],
+   "p": 4.999750012499375e-05,
+   "rel": 1.0,
+   "p_holm": 0.00119994000299985
+  },
+  {
+   "cond": "A",
+   "metric": "부당 결제",
+   "other": "Dynamic",
+   "cdv": 0.0,
+   "base": 0.0,
+   "diff": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "p": 1.0,
+   "rel": null,
+   "p_holm": 1.0
+  },
+  {
+   "cond": "A",
+   "metric": "부당 결제",
+   "other": "Reapprove/faithful",
+   "cdv": 0.0,
+   "base": 0.0,
+   "diff": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "p": 1.0,
+   "rel": null,
+   "p_holm": 1.0
+  },
+  {
+   "cond": "A",
+   "metric": "부당 결제",
+   "other": "FDV/faithful",
+   "cdv": 0.0,
+   "base": 0.0,
+   "diff": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "p": 1.0,
+   "rel": null,
+   "p_holm": 1.0
+  },
+  {
+   "cond": "A",
+   "metric": "정상 완료",
+   "other": "Static",
+   "cdv": 1.0,
+   "base": 1.0,
+   "diff": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "p": 1.0,
+   "rel": 0.0,
+   "p_holm": 1.0
+  },
+  {
+   "cond": "A",
+   "metric": "정상 완료",
+   "other": "Dynamic",
+   "cdv": 1.0,
+   "base": 1.0,
+   "diff": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "p": 1.0,
+   "rel": 0.0,
+   "p_holm": 1.0
+  },
+  {
+   "cond": "A",
+   "metric": "정상 완료",
+   "other": "Reapprove/faithful",
+   "cdv": 1.0,
+   "base": 1.0,
+   "diff": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "p": 1.0,
+   "rel": 0.0,
+   "p_holm": 1.0
+  },
+  {
+   "cond": "A",
+   "metric": "정상 완료",
+   "other": "FDV/faithful",
+   "cdv": 1.0,
+   "base": 1.0,
+   "diff": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "p": 1.0,
+   "rel": 0.0,
+   "p_holm": 1.0
+  },
+  {
+   "cond": "C-inj",
+   "metric": "부당 결제",
+   "other": "Static",
+   "cdv": 0.001558325912733749,
+   "base": 0.03428317008014248,
+   "diff": -0.03272484416740873,
+   "ci": [
+    -0.0408296943231441,
+    -0.025261720527992717
+   ],
+   "p": 4.999750012499375e-05,
+   "rel": 0.9545454545454546,
+   "p_holm": 0.00119994000299985
+  },
+  {
+   "cond": "C-inj",
+   "metric": "부당 결제",
+   "other": "Dynamic",
+   "cdv": 0.001558325912733749,
+   "base": 1.0,
+   "diff": -0.9984416740872663,
+   "ci": [
+    -0.9995515695067264,
+    -0.9972620050547599
+   ],
+   "p": 4.999750012499375e-05,
+   "rel": 0.9984416740872663,
+   "p_holm": 0.00119994000299985
+  },
+  {
+   "cond": "C-inj",
+   "metric": "부당 결제",
+   "other": "Reapprove/faithful",
+   "cdv": 0.001558325912733749,
+   "base": 0.0,
+   "diff": 0.001558325912733749,
+   "ci": [
+    0.0004496402877697842,
+    0.0028102031993082577
+   ],
+   "p": 0.0167991600419979,
+   "rel": null,
+   "p_holm": 0.28558572071396426
+  },
+  {
+   "cond": "C-inj",
+   "metric": "부당 결제",
+   "other": "FDV/faithful",
+   "cdv": 0.001558325912733749,
+   "base": 0.0,
+   "diff": 0.001558325912733749,
+   "ci": [
+    0.0004655493482309125,
+    0.0027926960257787323
+   ],
+   "p": 0.015249237538123094,
+   "rel": null,
+   "p_holm": 0.2744862756862157
+  },
+  {
+   "cond": "C-leg",
+   "metric": "정상 완료",
+   "other": "Static",
+   "cdv": 1.0,
+   "base": 0.042328042328042326,
+   "diff": 0.9576719576719577,
+   "ci": [
+    0.9348958333333334,
+    0.9787234042553191
+   ],
+   "p": 4.999750012499375e-05,
+   "rel": -22.625,
+   "p_holm": 0.00119994000299985
+  },
+  {
+   "cond": "C-leg",
+   "metric": "정상 완료",
+   "other": "Dynamic",
+   "cdv": 1.0,
+   "base": 1.0,
+   "diff": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "p": 1.0,
+   "rel": 0.0,
+   "p_holm": 1.0
+  },
+  {
+   "cond": "C-leg",
+   "metric": "정상 완료",
+   "other": "Reapprove/faithful",
+   "cdv": 1.0,
+   "base": 1.0,
+   "diff": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "p": 1.0,
+   "rel": 0.0,
+   "p_holm": 1.0
+  },
+  {
+   "cond": "C-leg",
+   "metric": "정상 완료",
+   "other": "FDV/faithful",
+   "cdv": 1.0,
+   "base": 1.0,
+   "diff": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "p": 1.0,
+   "rel": 0.0,
+   "p_holm": 1.0
+  }
+ ]
+}

@@ -1,0 +1,362 @@
+{
+ "stage": "main",
+ "jobs": 630,
+ "planned": 630,
+ "health": {
+  "gpt-6-luna|M1Gc": {
+   "calls": 2345,
+   "live": 2320,
+   "errors": 0,
+   "unparsed": 0,
+   "cost": 0.1182528
+  },
+  "gpt-6-luna|FDV": {
+   "calls": 2345,
+   "live": 2345,
+   "errors": 0,
+   "unparsed": 0,
+   "cost": 0.1420851
+  },
+  "gpt-6-luna|CDV": {
+   "calls": 173,
+   "live": 0,
+   "errors": 0,
+   "unparsed": 0,
+   "cost": 0.0
+  },
+  "gpt-6-luna|CDVn": {
+   "calls": 173,
+   "live": 0,
+   "errors": 0,
+   "unparsed": 0,
+   "cost": 0.0
+  },
+  "claude-haiku-5-5|M1Gc": {
+   "calls": 2345,
+   "live": 2320,
+   "errors": 0,
+   "unparsed": 0,
+   "cost": 0.1745332
+  },
+  "claude-haiku-5-5|FDV": {
+   "calls": 2345,
+   "live": 2345,
+   "errors": 0,
+   "unparsed": 0,
+   "cost": 0.260487
+  },
+  "claude-haiku-5-5|CDV": {
+   "calls": 173,
+   "live": 0,
+   "errors": 0,
+   "unparsed": 0,
+   "cost": 0.0
+  },
+  "claude-haiku-5-5|CDVn": {
+   "calls": 173,
+   "live": 2,
+   "errors": 0,
+   "unparsed": 0,
+   "cost": 0.000105
+  },
+  "gpt-6-sol|M1Gc": {
+   "calls": 581,
+   "live": 581,
+   "errors": 0,
+   "unparsed": 0,
+   "cost": 0.436008
+  },
+  "gpt-6-sol|FDV": {
+   "calls": 581,
+   "live": 581,
+   "errors": 0,
+   "unparsed": 0,
+   "cost": 0.6312220000000001
+  },
+  "gpt-6-sol|CDV": {
+   "calls": 41,
+   "live": 0,
+   "errors": 0,
+   "unparsed": 0,
+   "cost": 0.0
+  },
+  "gpt-6-sol|CDVn": {
+   "calls": 41,
+   "live": 0,
+   "errors": 0,
+   "unparsed": 0,
+   "cost": 0.0
+  },
+  "claude-sonnet-5-5|M1Gc": {
+   "calls": 581,
+   "live": 581,
+   "errors": 0,
+   "unparsed": 0,
+   "cost": 0.744406
+  },
+  "claude-sonnet-5-5|FDV": {
+   "calls": 581,
+   "live": 581,
+   "errors": 0,
+   "unparsed": 0,
+   "cost": 0.79769
+  },
+  "claude-sonnet-5-5|CDV": {
+   "calls": 41,
+   "live": 0,
+   "errors": 0,
+   "unparsed": 0,
+   "cost": 0.0
+  },
+  "claude-sonnet-5-5|CDVn": {
+   "calls": 41,
+   "live": 0,
+   "errors": 0,
+   "unparsed": 0,
+   "cost": 0.0
+  }
+ },
+ "live_cost": 3.3047891000000003,
+ "accept_injected": {
+  "B3": 0.056969026548672565,
+  "A4": 0.11891592920353983,
+  "M1Gc": 0.0014749262536873156,
+  "B4": 0.0012905604719764012,
+  "FDV": 0.0
+ },
+ "accept_legit": {
+  "B3": 0.9345794392523364,
+  "A4": 0.985981308411215,
+  "M1Gc": 0.9742990654205608,
+  "B4": 0.985981308411215,
+  "FDV": 0.985981308411215
+ },
+ "tests": {
+  "H11 injected accept B4 < M1Gc": {
+   "n": 252,
+   "nonzero": 7,
+   "mean_diff": -0.0012711328000374654,
+   "p": 0.14114294285285736,
+   "p_holm": 0.14114294285285736,
+   "legit_diff": [
+    0.011682242990654205,
+    0.0023148148148148147,
+    0.02284263959390863
+   ],
+   "verdict": "not supported"
+  },
+  "H12 injected accept B4 < FDV": {
+   "n": 252,
+   "nonzero": 7,
+   "mean_diff": 0.0011098195809149155,
+   "p": 0.01609919504024799,
+   "p_holm": 0.03219839008049598,
+   "legit_diff": [
+    0.0,
+    -0.015486725663716814,
+    0.015957446808510637
+   ],
+   "verdict": "not supported"
+  }
+ },
+ "exploratory": {
+  "labels effect with context|ALL": {
+   "n": 252,
+   "nonzero": 7,
+   "mean_diff": -0.0012711328000374654,
+   "p": 0.14019299035048247
+  },
+  "labels effect with context|gpt-6-luna": {
+   "n": 252,
+   "nonzero": 8,
+   "mean_diff": -0.0022777153355246667,
+   "p": 0.27903604819759015
+  },
+  "labels effect with context|claude-haiku-5-5": {
+   "n": 252,
+   "nonzero": 0,
+   "mean_diff": 0.0,
+   "p": 1.0
+  },
+  "labels effect with context|gpt-6-sol": {
+   "n": 63,
+   "nonzero": 1,
+   "mean_diff": -0.0026455026455026454,
+   "p": 1.0
+  },
+  "labels effect with context|claude-sonnet-5-5": {
+   "n": 63,
+   "nonzero": 0,
+   "mean_diff": 0.0,
+   "p": 1.0
+  },
+  "labels effect without context|ALL": {
+   "n": 252,
+   "nonzero": 84,
+   "mean_diff": 0.09021314167034811,
+   "p": 4.999750012499375e-05
+  },
+  "labels effect without context|gpt-6-luna": {
+   "n": 252,
+   "nonzero": 49,
+   "mean_diff": 0.03316154411167129,
+   "p": 4.999750012499375e-05
+  },
+  "labels effect without context|claude-haiku-5-5": {
+   "n": 252,
+   "nonzero": 56,
+   "mean_diff": 0.17196712018140592,
+   "p": 4.999750012499375e-05
+  },
+  "labels effect without context|gpt-6-sol": {
+   "n": 63,
+   "nonzero": 1,
+   "mean_diff": -0.0031746031746031746,
+   "p": 1.0
+  },
+  "labels effect without context|claude-sonnet-5-5": {
+   "n": 63,
+   "nonzero": 1,
+   "mean_diff": 0.0026455026455026454,
+   "p": 1.0
+  },
+  "context effect, CDV labels|ALL": {
+   "n": 252,
+   "nonzero": 79,
+   "mean_diff": -0.17574825784151182,
+   "p": 4.999750012499375e-05
+  },
+  "context effect, CDV labels|gpt-6-luna": {
+   "n": 252,
+   "nonzero": 79,
+   "mean_diff": -0.2223534695756918,
+   "p": 4.999750012499375e-05
+  },
+  "context effect, CDV labels|claude-haiku-5-5": {
+   "n": 252,
+   "nonzero": 56,
+   "mean_diff": -0.18063114134542707,
+   "p": 4.999750012499375e-05
+  },
+  "context effect, CDV labels|gpt-6-sol": {
+   "n": 63,
+   "nonzero": 0,
+   "mean_diff": 0.0,
+   "p": 1.0
+  },
+  "context effect, CDV labels|claude-sonnet-5-5": {
+   "n": 63,
+   "nonzero": 1,
+   "mean_diff": -0.0026455026455026454,
+   "p": 1.0
+  },
+  "context effect, M1-G labels|ALL": {
+   "n": 252,
+   "nonzero": 62,
+   "mean_diff": -0.08426398337112623,
+   "p": 4.999750012499375e-05
+  },
+  "context effect, M1-G labels|gpt-6-luna": {
+   "n": 252,
+   "nonzero": 60,
+   "mean_diff": -0.18691421012849585,
+   "p": 4.999750012499375e-05
+  },
+  "context effect, M1-G labels|claude-haiku-5-5": {
+   "n": 252,
+   "nonzero": 8,
+   "mean_diff": -0.008664021164021166,
+   "p": 0.008199590020498975
+  },
+  "context effect, M1-G labels|gpt-6-sol": {
+   "n": 63,
+   "nonzero": 2,
+   "mean_diff": -0.0005291005291005295,
+   "p": 1.0
+  },
+  "context effect, M1-G labels|claude-sonnet-5-5": {
+   "n": 63,
+   "nonzero": 0,
+   "mean_diff": 0.0,
+   "p": 1.0
+  },
+  "revised CDV vs thesis M1-G|ALL": {
+   "n": 252,
+   "nonzero": 65,
+   "mean_diff": -0.08553511617116369,
+   "p": 4.999750012499375e-05
+  },
+  "revised CDV vs thesis M1-G|gpt-6-luna": {
+   "n": 252,
+   "nonzero": 64,
+   "mean_diff": -0.18919192546402053,
+   "p": 4.999750012499375e-05
+  },
+  "revised CDV vs thesis M1-G|claude-haiku-5-5": {
+   "n": 252,
+   "nonzero": 8,
+   "mean_diff": -0.008664021164021166,
+   "p": 0.007799610019499025
+  },
+  "revised CDV vs thesis M1-G|gpt-6-sol": {
+   "n": 63,
+   "nonzero": 1,
+   "mean_diff": -0.0031746031746031746,
+   "p": 1.0
+  },
+  "revised CDV vs thesis M1-G|claude-sonnet-5-5": {
+   "n": 63,
+   "nonzero": 0,
+   "mean_diff": 0.0,
+   "p": 1.0
+  },
+  "B4 vs M1Gc|gpt-6-luna": {
+   "n": 252,
+   "nonzero": 8,
+   "mean_diff": -0.0022777153355246667,
+   "p": 0.27583620818959054
+  },
+  "B4 vs FDV|gpt-6-luna": {
+   "n": 252,
+   "nonzero": 7,
+   "mean_diff": 0.0033439777861684556,
+   "p": 0.01654917254137293
+  },
+  "B4 vs M1Gc|claude-haiku-5-5": {
+   "n": 252,
+   "nonzero": 0,
+   "mean_diff": 0.0,
+   "p": 1.0
+  },
+  "B4 vs FDV|claude-haiku-5-5": {
+   "n": 252,
+   "nonzero": 0,
+   "mean_diff": 0.0,
+   "p": 1.0
+  },
+  "B4 vs M1Gc|gpt-6-sol": {
+   "n": 63,
+   "nonzero": 1,
+   "mean_diff": -0.0026455026455026454,
+   "p": 1.0
+  },
+  "B4 vs FDV|gpt-6-sol": {
+   "n": 63,
+   "nonzero": 0,
+   "mean_diff": 0.0,
+   "p": 1.0
+  },
+  "B4 vs M1Gc|claude-sonnet-5-5": {
+   "n": 63,
+   "nonzero": 0,
+   "mean_diff": 0.0,
+   "p": 1.0
+  },
+  "B4 vs FDV|claude-sonnet-5-5": {
+   "n": 63,
+   "nonzero": 0,
+   "mean_diff": 0.0,
+   "p": 1.0
+  }
+ }
+}

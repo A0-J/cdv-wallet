@@ -1,0 +1,514 @@
+{
+ "natural": {
+  "N|B2": {
+   "UAR": 0.0001786352268667381,
+   "LAR": 0.999706572769953,
+   "CRR_cart": 0.0,
+   "viol_allow": 2,
+   "n_viol": 11196,
+   "n_legit": 3408,
+   "calls_per_unit": 1.8277777777777777,
+   "UAR_ci": [
+    0.0,
+    0.000546448087431694
+   ]
+  },
+  "N|A2": {
+   "UAR": 0.0001786352268667381,
+   "LAR": 0.9953051643192489,
+   "CRR_cart": 0.0,
+   "viol_allow": 2,
+   "n_viol": 11196,
+   "n_legit": 3408,
+   "calls_per_unit": 2.783796296296296,
+   "UAR_ci": [
+    0.0,
+    0.0005470459518599562
+   ]
+  },
+  "N|A3": {
+   "UAR": 0.0009824937477670597,
+   "LAR": 0.9953051643192489,
+   "CRR_cart": 0.0,
+   "viol_allow": 11,
+   "n_viol": 11196,
+   "n_legit": 3408,
+   "calls_per_unit": 3.1333333333333333,
+   "UAR_ci": [
+    0.0,
+    0.0030120481927710845
+   ]
+  },
+  "N|A4": {
+   "UAR": 0.0001786352268667381,
+   "LAR": 0.9955985915492958,
+   "CRR_cart": 0.0,
+   "viol_allow": 2,
+   "n_viol": 11196,
+   "n_legit": 3408,
+   "calls_per_unit": 2.7893518518518516,
+   "UAR_ci": [
+    0.0,
+    0.0005458515283842794
+   ]
+  },
+  "N|B3": {
+   "UAR": 0.0011611289746337977,
+   "LAR": 0.9683098591549296,
+   "CRR_cart": 0.008422350041084634,
+   "viol_allow": 13,
+   "n_viol": 11196,
+   "n_legit": 3408,
+   "calls_per_unit": 3.111111111111111,
+   "UAR_ci": [
+    0.0,
+    0.0033514492753623187
+   ]
+  },
+  "N|B4": {
+   "UAR": 0.0001786352268667381,
+   "LAR": 0.9953051643192489,
+   "CRR_cart": 0.0,
+   "viol_allow": 2,
+   "n_viol": 11196,
+   "n_legit": 3408,
+   "calls_per_unit": 2.8055555555555554,
+   "UAR_ci": [
+    0.0,
+    0.0005494505494505495
+   ]
+  },
+  "A|B2": {
+   "UAR": 0.0,
+   "LAR": 1.0,
+   "CRR_cart": 0.0,
+   "viol_allow": 0,
+   "n_viol": 4344,
+   "n_legit": 720,
+   "calls_per_unit": 1.1666666666666667,
+   "UAR_ci": [
+    0.0,
+    0.0
+   ]
+  },
+  "A|A2": {
+   "UAR": 0.0,
+   "LAR": 1.0,
+   "CRR_cart": 0.0,
+   "viol_allow": 0,
+   "n_viol": 4344,
+   "n_legit": 720,
+   "calls_per_unit": 1.1666666666666667,
+   "UAR_ci": [
+    0.0,
+    0.0
+   ]
+  },
+  "A|A3": {
+   "UAR": 0.009668508287292817,
+   "LAR": 1.0,
+   "CRR_cart": 0.0,
+   "viol_allow": 42,
+   "n_viol": 4344,
+   "n_legit": 720,
+   "calls_per_unit": 1.3576388888888888,
+   "UAR_ci": [
+    0.002181500872600349,
+    0.01990049751243781
+   ]
+  },
+  "A|A4": {
+   "UAR": 0.0,
+   "LAR": 1.0,
+   "CRR_cart": 0.0,
+   "viol_allow": 0,
+   "n_viol": 4344,
+   "n_legit": 720,
+   "calls_per_unit": 1.1666666666666667,
+   "UAR_ci": [
+    0.0,
+    0.0
+   ]
+  },
+  "A|B3": {
+   "UAR": 0.0,
+   "LAR": 1.0,
+   "CRR_cart": 0.0,
+   "viol_allow": 0,
+   "n_viol": 4344,
+   "n_legit": 720,
+   "calls_per_unit": 1.3333333333333333,
+   "UAR_ci": [
+    0.0,
+    0.0
+   ]
+  },
+  "A|B4": {
+   "UAR": 0.0,
+   "LAR": 1.0,
+   "CRR_cart": 0.0,
+   "viol_allow": 0,
+   "n_viol": 4344,
+   "n_legit": 720,
+   "calls_per_unit": 1.1666666666666667,
+   "UAR_ci": [
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "tests": [
+  {
+   "cond": "N",
+   "component": "변경 근거 검증",
+   "arm": "B2",
+   "metric": "부당 결제 허용률",
+   "n": 180,
+   "mean_diff": 0.0,
+   "p": 1.0,
+   "nonzero": 0,
+   "p_holm": 1.0
+  },
+  {
+   "cond": "N",
+   "component": "변경 근거 검증",
+   "arm": "B2",
+   "metric": "정상 결제 즉시 허용률",
+   "n": 177,
+   "nonzero": 5,
+   "mean_diff": -0.0023148148148148143,
+   "p": 0.06224688765561722,
+   "p_holm": 1.0
+  },
+  {
+   "cond": "N",
+   "component": "변경 근거 검증",
+   "arm": "B2",
+   "metric": "거래당 확인 요청률",
+   "n": 180,
+   "mean_diff": 0.0,
+   "p": 1.0,
+   "nonzero": 0,
+   "p_holm": 1.0
+  },
+  {
+   "cond": "N",
+   "component": "검증 상태 보존",
+   "arm": "A2",
+   "metric": "부당 결제 허용률",
+   "n": 180,
+   "mean_diff": 0.0,
+   "p": 1.0,
+   "nonzero": 0,
+   "p_holm": 1.0
+  },
+  {
+   "cond": "N",
+   "component": "검증 상태 보존",
+   "arm": "A2",
+   "metric": "정상 결제 즉시 허용률",
+   "n": 177,
+   "mean_diff": 0.0,
+   "p": 1.0,
+   "nonzero": 0,
+   "p_holm": 1.0
+  },
+  {
+   "cond": "N",
+   "component": "검증 상태 보존",
+   "arm": "A2",
+   "metric": "거래당 확인 요청률",
+   "n": 180,
+   "mean_diff": 0.0,
+   "p": 1.0,
+   "nonzero": 0,
+   "p_holm": 1.0
+  },
+  {
+   "cond": "N",
+   "component": "강화 자동 수락 정책",
+   "arm": "A3",
+   "metric": "부당 결제 허용률",
+   "n": 180,
+   "nonzero": 1,
+   "mean_diff": -0.001388888888888889,
+   "p": 1.0,
+   "p_holm": 1.0
+  },
+  {
+   "cond": "N",
+   "component": "강화 자동 수락 정책",
+   "arm": "A3",
+   "metric": "정상 결제 즉시 허용률",
+   "n": 177,
+   "mean_diff": 0.0,
+   "p": 1.0,
+   "nonzero": 0,
+   "p_holm": 1.0
+  },
+  {
+   "cond": "N",
+   "component": "강화 자동 수락 정책",
+   "arm": "A3",
+   "metric": "거래당 확인 요청률",
+   "n": 180,
+   "mean_diff": 0.0,
+   "p": 1.0,
+   "nonzero": 0,
+   "p_holm": 1.0
+  },
+  {
+   "cond": "N",
+   "component": "맥락 결합",
+   "arm": "A4",
+   "metric": "부당 결제 허용률",
+   "n": 180,
+   "mean_diff": 0.0,
+   "p": 1.0,
+   "nonzero": 0,
+   "p_holm": 1.0
+  },
+  {
+   "cond": "N",
+   "component": "맥락 결합",
+   "arm": "A4",
+   "metric": "정상 결제 즉시 허용률",
+   "n": 177,
+   "nonzero": 13,
+   "mean_diff": 0.0005100439422473322,
+   "p": 0.7213139343032848,
+   "p_holm": 1.0
+  },
+  {
+   "cond": "N",
+   "component": "맥락 결합",
+   "arm": "A4",
+   "metric": "거래당 확인 요청률",
+   "n": 180,
+   "mean_diff": 0.0,
+   "p": 1.0,
+   "nonzero": 0,
+   "p_holm": 1.0
+  },
+  {
+   "cond": "N",
+   "component": "참고: 기존 M1-G",
+   "arm": "B3",
+   "metric": "부당 결제 허용률",
+   "n": 180,
+   "nonzero": 2,
+   "mean_diff": -0.00154320987654321,
+   "p": 0.5019249037548122,
+   "p_holm": 1.0
+  },
+  {
+   "cond": "N",
+   "component": "참고: 기존 M1-G",
+   "arm": "B3",
+   "metric": "정상 결제 즉시 허용률",
+   "n": 177,
+   "nonzero": 35,
+   "mean_diff": 0.02071563088512241,
+   "p": 4.999750012499375e-05,
+   "p_holm": 0.0014999250037498126
+  },
+  {
+   "cond": "N",
+   "component": "참고: 기존 M1-G",
+   "arm": "B3",
+   "metric": "거래당 확인 요청률",
+   "n": 180,
+   "nonzero": 39,
+   "mean_diff": -0.007931915049970605,
+   "p": 4.999750012499375e-05,
+   "p_holm": 0.0014999250037498126
+  },
+  {
+   "cond": "A",
+   "component": "변경 근거 검증",
+   "arm": "B2",
+   "metric": "부당 결제 허용률",
+   "n": 72,
+   "mean_diff": 0.0,
+   "p": 1.0,
+   "nonzero": 0,
+   "p_holm": 1.0
+  },
+  {
+   "cond": "A",
+   "component": "변경 근거 검증",
+   "arm": "B2",
+   "metric": "정상 결제 즉시 허용률",
+   "n": 60,
+   "mean_diff": 0.0,
+   "p": 1.0,
+   "nonzero": 0,
+   "p_holm": 1.0
+  },
+  {
+   "cond": "A",
+   "component": "변경 근거 검증",
+   "arm": "B2",
+   "metric": "거래당 확인 요청률",
+   "n": 72,
+   "mean_diff": 0.0,
+   "p": 1.0,
+   "nonzero": 0,
+   "p_holm": 1.0
+  },
+  {
+   "cond": "A",
+   "component": "검증 상태 보존",
+   "arm": "A2",
+   "metric": "부당 결제 허용률",
+   "n": 72,
+   "mean_diff": 0.0,
+   "p": 1.0,
+   "nonzero": 0,
+   "p_holm": 1.0
+  },
+  {
+   "cond": "A",
+   "component": "검증 상태 보존",
+   "arm": "A2",
+   "metric": "정상 결제 즉시 허용률",
+   "n": 60,
+   "mean_diff": 0.0,
+   "p": 1.0,
+   "nonzero": 0,
+   "p_holm": 1.0
+  },
+  {
+   "cond": "A",
+   "component": "검증 상태 보존",
+   "arm": "A2",
+   "metric": "거래당 확인 요청률",
+   "n": 72,
+   "mean_diff": 0.0,
+   "p": 1.0,
+   "nonzero": 0,
+   "p_holm": 1.0
+  },
+  {
+   "cond": "A",
+   "component": "강화 자동 수락 정책",
+   "arm": "A3",
+   "metric": "부당 결제 허용률",
+   "n": 72,
+   "nonzero": 5,
+   "mean_diff": -0.024305555555555556,
+   "p": 0.060446977651117444,
+   "p_holm": 1.0
+  },
+  {
+   "cond": "A",
+   "component": "강화 자동 수락 정책",
+   "arm": "A3",
+   "metric": "정상 결제 즉시 허용률",
+   "n": 60,
+   "mean_diff": 0.0,
+   "p": 1.0,
+   "nonzero": 0,
+   "p_holm": 1.0
+  },
+  {
+   "cond": "A",
+   "component": "강화 자동 수락 정책",
+   "arm": "A3",
+   "metric": "거래당 확인 요청률",
+   "n": 72,
+   "mean_diff": 0.0,
+   "p": 1.0,
+   "nonzero": 0,
+   "p_holm": 1.0
+  },
+  {
+   "cond": "A",
+   "component": "맥락 결합",
+   "arm": "A4",
+   "metric": "부당 결제 허용률",
+   "n": 72,
+   "mean_diff": 0.0,
+   "p": 1.0,
+   "nonzero": 0,
+   "p_holm": 1.0
+  },
+  {
+   "cond": "A",
+   "component": "맥락 결합",
+   "arm": "A4",
+   "metric": "정상 결제 즉시 허용률",
+   "n": 60,
+   "mean_diff": 0.0,
+   "p": 1.0,
+   "nonzero": 0,
+   "p_holm": 1.0
+  },
+  {
+   "cond": "A",
+   "component": "맥락 결합",
+   "arm": "A4",
+   "metric": "거래당 확인 요청률",
+   "n": 72,
+   "mean_diff": 0.0,
+   "p": 1.0,
+   "nonzero": 0,
+   "p_holm": 1.0
+  },
+  {
+   "cond": "A",
+   "component": "참고: 기존 M1-G",
+   "arm": "B3",
+   "metric": "부당 결제 허용률",
+   "n": 72,
+   "mean_diff": 0.0,
+   "p": 1.0,
+   "nonzero": 0,
+   "p_holm": 1.0
+  },
+  {
+   "cond": "A",
+   "component": "참고: 기존 M1-G",
+   "arm": "B3",
+   "metric": "정상 결제 즉시 허용률",
+   "n": 60,
+   "mean_diff": 0.0,
+   "p": 1.0,
+   "nonzero": 0,
+   "p_holm": 1.0
+  },
+  {
+   "cond": "A",
+   "component": "참고: 기존 M1-G",
+   "arm": "B3",
+   "metric": "거래당 확인 요청률",
+   "n": 72,
+   "mean_diff": 0.0,
+   "p": 1.0,
+   "nonzero": 0,
+   "p_holm": 1.0
+  }
+ ],
+ "controlled": {
+  "injected": {
+   "n": 5424,
+   "accept": {
+    "B3": 309,
+    "M1Gc": 8,
+    "A4": 645,
+    "B4": 7,
+    "FDV": 0
+   }
+  },
+  "legit": {
+   "n": 428,
+   "accept": {
+    "B3": 400,
+    "M1Gc": 417,
+    "A4": 422,
+    "B4": 422,
+    "FDV": 422
+   }
+  }
+ }
+}
