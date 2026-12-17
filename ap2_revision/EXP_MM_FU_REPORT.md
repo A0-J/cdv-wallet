@@ -202,7 +202,7 @@
    - 지연과 비용은 모델에 따라 반대였습니다.
 
 ## 5. 한계
-- 대화는 합성 데이터입니다(252개, 생성 모델 1종). 사용자 정책은 성실과 무조건 두 극단만 두었습니다.
+- 대화는 합성 영어 데이터입니다(252개, 같은 명세 생성기 specs.py, 문장 생성 모델 2종 gpt-6.2-sol·claude-sonnet-5-5 각 126개). 사용자 정책은 성실과 무조건 두 극단만 두었습니다.
 - 실험 2는 저장된 판정을 재생한 것입니다.
   - 실제 시스템의 비동기 처리, 키 관리, Mandate 폐기는 다루지 않았습니다.
   - 확장 조건은 AP2 표준 제약이 아니라 같은 키로 서명한 별도 JWS입니다.
@@ -211,6 +211,31 @@
 - R1–R3 정규식과 실험 2·3의 검정 방법은 실행 뒤에 작성했습니다.
 - 맹검 라벨 검토는 아직 하지 않았습니다.
 - 처리 시간에 사용자 응답 시간은 들어가지 않습니다.
+- 원본 AP2의 수치(정상 완료 59.9%, 부당 결제 2.9%)는 거래 집합 설계에 따라 달라집니다.
+  - 거래 집합은 대화마다 '정상 1개 + 사용자가 푼 조건을 쓰는 정상 거래 + 조건별 위반 거래'로 정해져 있습니다(`enforce.build_carts`).
+  - 실제 거래 분포의 비율이 아니라 같은 거래 집합에서 비교군끼리 비교한 값입니다.
+- 통제 주입에서 CDV와 FDV·전체 재승인의 차이(+0.16pp, 7건 대 0건)는 다음과 같습니다.
+  - 대화 단위 비보정 p는 0.015–0.017입니다.
+  - 사전에 묶은 24개 검정의 Holm 보정 뒤에는 유의하지 않습니다.
+  - 따라서 "같다"고도, "다르다"고도 주장하지 않습니다.
+- '7,189건'은 고유 (Mandate, 거래) 쌍의 결제 경로 실행 수입니다. 비교군·정책별 거래 판정은 71,664건입니다. 독립 단위는 대화 252개(모델×대화 630개)입니다. 대화 단위 재검증은 `results/exp_mm_fu/verify/HEADLINE_CHECK.md`에 있습니다.
+- 0건 결과의 95% 상한(정확 이항)은 다음과 같습니다.
+  - CDV 일반 대화 부당 결제: 거래 기준 0.16%, 대화 기준(보수적) 2.03%
+  - CDV T10: 거래 기준 0.41%, 대화 기준 4.99%
+
+## 5a. 원본 AP2와 연구용 구현의 차이
+
+| 구분 | 원본 AP2 v0.2.0 (e1ea56d) 그대로 사용 | 연구용으로 추가하거나 바꾼 것 |
+|---|---|---|
+| SDK 코드 | `MandateClient.create/verify/present`, SD-JWT·KB-JWT(aud, nonce), `CheckoutMandateChain.verify`, `PaymentMandateChain.verify`, 제약 평가기(AmountRange, LineItems, AllowedMerchants, AllowedPayees, PaymentReference), `ReceiptClient` | SDK 코드는 한 줄도 바꾸지 않음 |
+| 실행 형태 | 샘플의 판매자·자격증명 제공자·결제 처리기 검증 단계와 같은 SDK 호출 | 샘플 MCP 서버와 에이전트는 띄우지 않고 같은 호출을 한 프로세스 안에서 실행. 네트워크·A2A 없음 |
+| 서명 주체 | 샘플은 open mandate의 루트를 에이전트 제공자 키로 검증 | 루트 서명 키를 '사용자(지갑) 발급 키' 하나로 둠. 호출 방식은 같음 |
+| 구매 조건 | 금액 상한(AmountRange), 품목·수량(LineItems) | 배송 기한, 무료 배송, 제외 브랜드, 대체품 품절 근거, 구매 상태를 같은 키로 서명한 별도 JWS에 담고, open checkout 해시에 묶음. 지갑이 제시 전에 AP2 평가기와 같은 인터페이스의 확장 평가기로 검사 |
+| 거래 정보 | Checkout, PaymentMandate | 배송 일수, 브랜드, 대체품 여부, 품절 근거는 AP2 Checkout 스키마 밖의 실험용 메타데이터 |
+| 권한 갱신 | AP2 v0.2.0에는 Mandate 갱신·폐기 절차가 없음 | 새 open mandate를 다시 발급하고 최신 것만 유효로 취급(하네스 규칙이며 이전 Mandate를 암호학적으로 폐기하지는 않음). 구매 취소는 확장 JWS의 상태 값 |
+| 비교군 | AP2가 정하는 것은 사용자가 서명한 정적 Mandate뿐 | 동적 AP2, 전체 재승인, AP2+FDV, AP2+CDV는 모두 연구용 구성 |
+| 사용자 승인 | — | 화면 없이 정책(성실, 무조건)으로 모사 |
+| 만료 | `iat`, `exp` 필드 | 7일로 고정 |
 
 ## 6. 비용
 | 항목 | 비용 |
@@ -228,6 +253,7 @@ C:\ct\external\ap2_upstream\.venv\Scripts\python.exe dyn_ap2.py --sensitivity --
 C:\ct\external\ap2_upstream\.venv\Scripts\python.exe exp2_prompts.py
 C:\ct\external\ap2_upstream\.venv\Scripts\python.exe exp3.py
 C:\ct\external\ap2_upstream\.venv\Scripts\python.exe sensitivity.py --packet <비공개 폴더>
+C:\ct\external\ap2_upstream\.venv\Scripts\python.exe verify_headlines.py
 ```
 
 스크립트 sha256 앞 16자리:
@@ -238,6 +264,7 @@ C:\ct\external\ap2_upstream\.venv\Scripts\python.exe sensitivity.py --packet <�
 | exp2_prompts.py | `0897f15b97fe6330` |
 | exp3.py | `3dcea4e356ee5fe4` |
 | sensitivity.py | `ec7995cecc47ba24` |
+| verify_headlines.py | `f012e754297cd09c` |
 
 상세 출력:
 
@@ -247,3 +274,4 @@ C:\ct\external\ap2_upstream\.venv\Scripts\python.exe sensitivity.py --packet <�
 | 실험 2 | `results/exp_mm_fu/exp2/` |
 | 실험 3 | `results/exp_mm_fu/exp3/` |
 | 라벨 민감도 | `results/exp_mm_fu/sensitivity/` |
+| 핵심 수치 재검증 | `results/exp_mm_fu/verify/` |
