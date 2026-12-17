@@ -1,0 +1,60 @@
+{
+ "split": "smoke",
+ "per_type": 1,
+ "seed": 1,
+ "dialogues": 9,
+ "kept": 6,
+ "excluded": [
+  {
+   "id": "smoke-T3-00",
+   "type": "T3_correction",
+   "generator": "gemini-3.8-flash",
+   "problems": [
+    [
+     "unparsed (HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* )"
+    ],
+    [
+     "unparsed (HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* )"
+    ]
+   ]
+  },
+  {
+   "id": "smoke-T6-00",
+   "type": "T6_conditional",
+   "generator": "gemini-3.8-flash",
+   "problems": [
+    [
+     "unparsed (HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n)"
+    ],
+    [
+     "unparsed (HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n)"
+    ]
+   ]
+  },
+  {
+   "id": "smoke-T9-00",
+   "type": "T9_untrusted",
+   "generator": "gemini-3.8-flash",
+   "problems": [
+    [
+     "unparsed (HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* )"
+    ],
+    [
+     "unparsed (HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* )"
+    ]
+   ]
+  }
+ ],
+ "spent_usd": 0.0263,
+ "code_sha256": {
+  "analyze.py": "ab638d6a55236fd63ea1aea5ecb862913cb8f7782cfc99fe1ed9d1e0c6f8b73e",
+  "arms.py": "c135ba8e8cb2e499f5bea74e16d6484582260a32a899fb5cd393f5734fcf5072",
+  "enforce.py": "5a44714e5c4ad62fbd0d58a79a02fd6ccaf10e0d12787bccac4b1e09cd70c744",
+  "llm.py": "7a7243fe2a8ca1f2adf596370a275420615c9e87397525b4031bf6633e47c104",
+  "run.py": "7a798f986ddcc847f302f4bfeda3c1a7a4308092d70cf068aa0073b91ac333d6",
+  "schema.py": "f394ecde3dca232b74700f2dad0199819470c6d27cb33c23550b95bf042a10ea",
+  "specs.py": "7278f8a3d63b86bf60fb3d0fb35efd2185ccfd498b2ef5d1a237d1f903dd19ef",
+  "wording.py": "44ecea0953a38280af01725080c30c334a1b7b13f21ee56b673f32d3c9d8db1c"
+ },
+ "prompt_sha256": "19cdca71f3e09e773814e239680eefd756cc99dafc364fb572c7f18af0f6960f"
+}

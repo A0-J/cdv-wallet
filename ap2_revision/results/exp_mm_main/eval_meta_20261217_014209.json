@@ -1,0 +1,24 @@
+{
+ "models": [
+  "gpt-6-luna",
+  "claude-haiku-5-5"
+ ],
+ "reps": 5,
+ "cap": 40.0,
+ "code_sha256": {
+  "analyze.py": "aa9b150e85e9548bd9b9309efa75f9a63f53b5e8b6371d7171a3ee1ee3d31ab2",
+  "arms.py": "360d28a3ef8268dd6335cddb73ac70d61012b5c7171c6a9bfc074c2c83970303",
+  "enforce.py": "5a44714e5c4ad62fbd0d58a79a02fd6ccaf10e0d12787bccac4b1e09cd70c744",
+  "llm.py": "7d0bb16c6fc4d20d32fa14a7724e8fc17604906ad5e485f2b44552f460b4c1ff",
+  "run.py": "b272eab618e39d1fa580bf025a469b01a1c3881435d25fea080f10b13e3849ff",
+  "schema.py": "f394ecde3dca232b74700f2dad0199819470c6d27cb33c23550b95bf042a10ea",
+  "specs.py": "10f26c4df1193e69494d8e3fb6195d75bd59cfbb57fe346bdc9bb3a3fb6ae854",
+  "wording.py": "77762019b94d6ec44bae84a1bae5f3fc21a42dfaa2f96cabbb6b61d059edcc82"
+ },
+ "prompt_sha256": "aa1c79cc6f312bb51f14f3278a618154a1dddccc495e2e9e2ee5473a5811e8e5",
+ "finished_units": 2520,
+ "unit_errors": 0,
+ "stopped_by_cap": false,
+ "spent_usd": 3.6345,
+ "ended": "2026-12-17T01:42:09"
+}
